@@ -1,0 +1,967 @@
+{
+  "fps": 30,
+  "duration": 133.86,
+  "durationInFrames": 4016,
+  "segments": [
+    {
+      "id": "s2p4-hook",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "hook",
+      "file": "story2/voiceover/part4/fx/s2p4-hook.wav",
+      "overlay": false,
+      "start": 0.3,
+      "end": 3.936,
+      "fileDuration": 3.806,
+      "captions": [
+        {
+          "text": "हवेली के नीचे",
+          "start": 0.3,
+          "end": 1.069
+        },
+        {
+          "text": "एक तहख़ाना था।",
+          "start": 1.069,
+          "end": 2.048
+        },
+        {
+          "text": "और उस रात…",
+          "start": 2.048,
+          "end": 2.887
+        },
+        {
+          "text": "मैं उसमें उतरा।",
+          "start": 2.887,
+          "end": 3.936
+        }
+      ]
+    },
+    {
+      "id": "s2p4-recap",
+      "voice": "NARRATOR",
+      "fx": "boli",
+      "scene": "recap",
+      "file": "story2/voiceover/part4/fx/s2p4-recap.wav",
+      "overlay": false,
+      "start": 6.336,
+      "end": 7.986,
+      "fileDuration": 1.737,
+      "captions": [
+        {
+          "text": "चार घुँघरू और…",
+          "start": 6.336,
+          "end": 7.986
+        }
+      ]
+    },
+    {
+      "id": "s2p4-rub",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "rub",
+      "file": "story2/voiceover/part4/fx/s2p4-rub.wav",
+      "overlay": false,
+      "start": 9.186,
+      "end": 15.201,
+      "fileDuration": 6.186,
+      "captions": [
+        {
+          "text": "मैंने चेहरा रगड़ा…",
+          "start": 9.186,
+          "end": 10.671
+        },
+        {
+          "text": "रंग नहीं उतरा।",
+          "start": 10.671,
+          "end": 11.711
+        },
+        {
+          "text": "वो चमड़ी के",
+          "start": 11.711,
+          "end": 12.379
+        },
+        {
+          "text": "नीचे था।",
+          "start": 12.379,
+          "end": 13.047
+        },
+        {
+          "text": "तभी मुनिया ने",
+          "start": 13.047,
+          "end": 13.864
+        },
+        {
+          "text": "मेरा कुर्ता खींचा।",
+          "start": 13.864,
+          "end": 15.201
+        }
+      ]
+    },
+    {
+      "id": "s2p4-munia",
+      "voice": "MUNIA",
+      "fx": "ear",
+      "scene": "munia",
+      "file": "story2/voiceover/part4/fx/s2p4-munia.wav",
+      "overlay": false,
+      "start": 15.701,
+      "end": 22.654,
+      "fileDuration": 7.035,
+      "captions": [
+        {
+          "text": "भैया…",
+          "start": 15.701,
+          "end": 16.744
+        },
+        {
+          "text": "अभी चलो।",
+          "start": 16.744,
+          "end": 17.787
+        },
+        {
+          "text": "वो सो",
+          "start": 17.787,
+          "end": 18.25
+        },
+        {
+          "text": "रहा है।",
+          "start": 18.25,
+          "end": 19.178
+        },
+        {
+          "text": "सिर्फ़ अभी…",
+          "start": 19.178,
+          "end": 20.8
+        },
+        {
+          "text": "तहख़ाना खुलेगा।",
+          "start": 20.8,
+          "end": 22.654
+        }
+      ]
+    },
+    {
+      "id": "s2p4-call",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "call",
+      "file": "story2/voiceover/part4/fx/s2p4-call.wav",
+      "overlay": false,
+      "start": 23.354,
+      "end": 27.224,
+      "fileDuration": 4.063,
+      "captions": [
+        {
+          "text": "मैंने सनी को",
+          "start": 23.354,
+          "end": 24.021
+        },
+        {
+          "text": "वीडियो कॉल किया।",
+          "start": 24.021,
+          "end": 25.089
+        },
+        {
+          "text": "अगर मुझे",
+          "start": 25.089,
+          "end": 25.556
+        },
+        {
+          "text": "कुछ हुआ…",
+          "start": 25.556,
+          "end": 26.29
+        },
+        {
+          "text": "तो कोई",
+          "start": 26.29,
+          "end": 26.623
+        },
+        {
+          "text": "तो देखे।",
+          "start": 26.623,
+          "end": 27.224
+        }
+      ]
+    },
+    {
+      "id": "s2p4-trap",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "trap",
+      "file": "story2/voiceover/part4/fx/s2p4-trap.wav",
+      "overlay": false,
+      "start": 28.224,
+      "end": 37.741,
+      "fileDuration": 9.686,
+      "captions": [
+        {
+          "text": "आँगन के सूखे",
+          "start": 28.224,
+          "end": 28.998
+        },
+        {
+          "text": "फव्वारे के नीचे…",
+          "start": 28.998,
+          "end": 30.39
+        },
+        {
+          "text": "एक चोर-दरवाज़ा था।",
+          "start": 30.39,
+          "end": 31.783
+        },
+        {
+          "text": "नीचे घूमती सीढ़ियाँ…",
+          "start": 31.783,
+          "end": 33.485
+        },
+        {
+          "text": "और हर",
+          "start": 33.485,
+          "end": 33.795
+        },
+        {
+          "text": "मोड़ पर,",
+          "start": 33.795,
+          "end": 34.259
+        },
+        {
+          "text": "दीवार से",
+          "start": 34.259,
+          "end": 34.801
+        },
+        {
+          "text": "निकला एक लकड़ी",
+          "start": 34.801,
+          "end": 35.729
+        },
+        {
+          "text": "का हाथ…",
+          "start": 35.729,
+          "end": 36.503
+        },
+        {
+          "text": "उँगलियाँ फैलाए।",
+          "start": 36.503,
+          "end": 37.741
+        }
+      ]
+    },
+    {
+      "id": "s2p4-breath",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "stairs",
+      "file": "story2/voiceover/part4/fx/s2p4-breath.wav",
+      "overlay": false,
+      "start": 38.541,
+      "end": 42.859,
+      "fileDuration": 4.404,
+      "captions": [
+        {
+          "text": "और नीचे से…",
+          "start": 38.541,
+          "end": 39.581
+        },
+        {
+          "text": "किसी के साँस",
+          "start": 39.581,
+          "end": 40.38
+        },
+        {
+          "text": "लेने की आवाज़",
+          "start": 40.38,
+          "end": 41.26
+        },
+        {
+          "text": "आ रही थी।",
+          "start": 41.26,
+          "end": 41.979
+        },
+        {
+          "text": "सीटी जैसी।",
+          "start": 41.979,
+          "end": 42.859
+        }
+      ]
+    },
+    {
+      "id": "s2p4-sunny-1",
+      "voice": "SUNNY",
+      "fx": "phone",
+      "scene": "behind",
+      "file": "story2/voiceover/part4/fx/s2p4-sunny-1.wav",
+      "overlay": false,
+      "start": 43.859,
+      "end": 48.554,
+      "fileDuration": 4.766,
+      "captions": [
+        {
+          "text": "रुक! भाई…",
+          "start": 43.859,
+          "end": 44.7
+        },
+        {
+          "text": "वीडियो में…",
+          "start": 44.7,
+          "end": 45.681
+        },
+        {
+          "text": "तेरे पीछे",
+          "start": 45.681,
+          "end": 46.242
+        },
+        {
+          "text": "सीढ़ियों पर…",
+          "start": 46.242,
+          "end": 47.293
+        },
+        {
+          "text": "कोई और भी",
+          "start": 47.293,
+          "end": 47.783
+        },
+        {
+          "text": "उतर रहा है।",
+          "start": 47.783,
+          "end": 48.554
+        }
+      ]
+    },
+    {
+      "id": "s2p4-lamps",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "hall",
+      "file": "story2/voiceover/part4/fx/s2p4-lamps.wav",
+      "overlay": false,
+      "start": 50.554,
+      "end": 61.226,
+      "fileDuration": 10.822,
+      "captions": [
+        {
+          "text": "नीचे दीये अपने",
+          "start": 50.554,
+          "end": 51.532
+        },
+        {
+          "text": "आप जल उठे।",
+          "start": 51.532,
+          "end": 52.346
+        },
+        {
+          "text": "एक छेनी की",
+          "start": 52.346,
+          "end": 52.998
+        },
+        {
+          "text": "धार पर…",
+          "start": 52.998,
+          "end": 53.813
+        },
+        {
+          "text": "अभी भी ताज़ा,",
+          "start": 53.813,
+          "end": 54.627
+        },
+        {
+          "text": "गीला लाल",
+          "start": 54.627,
+          "end": 55.198
+        },
+        {
+          "text": "रंग था।",
+          "start": 55.198,
+          "end": 55.849
+        },
+        {
+          "text": "छत से अधूरे",
+          "start": 55.849,
+          "end": 56.582
+        },
+        {
+          "text": "पुतले लटके थे…",
+          "start": 56.582,
+          "end": 57.886
+        },
+        {
+          "text": "और हर पुतले",
+          "start": 57.886,
+          "end": 58.619
+        },
+        {
+          "text": "का चेहरा…",
+          "start": 58.619,
+          "end": 59.597
+        },
+        {
+          "text": "किसी असली इंसान",
+          "start": 59.597,
+          "end": 60.656
+        },
+        {
+          "text": "का था।",
+          "start": 60.656,
+          "end": 61.226
+        }
+      ]
+    },
+    {
+      "id": "s2p4-tourist",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "tourist",
+      "file": "story2/voiceover/part4/fx/s2p4-tourist.wav",
+      "overlay": false,
+      "start": 62.026,
+      "end": 66.498,
+      "fileDuration": 4.641,
+      "captions": [
+        {
+          "text": "एक विदेशी लड़की…",
+          "start": 62.026,
+          "end": 63.463
+        },
+        {
+          "text": "सुनहरे बाल…",
+          "start": 63.463,
+          "end": 64.581
+        },
+        {
+          "text": "पीठ पर",
+          "start": 64.581,
+          "end": 64.981
+        },
+        {
+          "text": "अब भी बैग",
+          "start": 64.981,
+          "end": 65.54
+        },
+        {
+          "text": "बँधा हुआ…",
+          "start": 65.54,
+          "end": 66.498
+        }
+      ]
+    },
+    {
+      "id": "s2p4-maa",
+      "voice": "MUNIA",
+      "fx": "ear",
+      "scene": "parents",
+      "file": "story2/voiceover/part4/fx/s2p4-maa.wav",
+      "overlay": false,
+      "start": 68.698,
+      "end": 71.063,
+      "fileDuration": 2.454,
+      "captions": [
+        {
+          "text": "माँ…",
+          "start": 68.698,
+          "end": 69.811
+        },
+        {
+          "text": "बाबा…",
+          "start": 69.811,
+          "end": 71.063
+        }
+      ]
+    },
+    {
+      "id": "s2p4-table",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "table",
+      "file": "story2/voiceover/part4/fx/s2p4-table.wav",
+      "overlay": false,
+      "start": 72.063,
+      "end": 79.25,
+      "fileDuration": 7.46,
+      "captions": [
+        {
+          "text": "और बीच की",
+          "start": 72.063,
+          "end": 72.561
+        },
+        {
+          "text": "मेज़ पर…",
+          "start": 72.561,
+          "end": 73.344
+        },
+        {
+          "text": "एक अधूरा पुतला",
+          "start": 73.344,
+          "end": 74.198
+        },
+        {
+          "text": "पड़ा था।",
+          "start": 74.198,
+          "end": 74.838
+        },
+        {
+          "text": "उसका चेहरा…",
+          "start": 74.838,
+          "end": 75.834
+        },
+        {
+          "text": "मेरा था।",
+          "start": 75.834,
+          "end": 76.475
+        },
+        {
+          "text": "पास में एक",
+          "start": 76.475,
+          "end": 77.044
+        },
+        {
+          "text": "पुराना रजिस्टर…",
+          "start": 77.044,
+          "end": 78.325
+        },
+        {
+          "text": "और आख़िरी लाइन—",
+          "start": 78.325,
+          "end": 79.25
+        }
+      ]
+    },
+    {
+      "id": "s2p4-register",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "register",
+      "file": "story2/voiceover/part4/fx/s2p4-register.wav",
+      "overlay": false,
+      "start": 79.85,
+      "end": 83.594,
+      "fileDuration": 3.852,
+      "captions": [
+        {
+          "text": "अभय…",
+          "start": 79.85,
+          "end": 80.531
+        },
+        {
+          "text": "कमरा नंबर दो…",
+          "start": 80.531,
+          "end": 81.807
+        },
+        {
+          "text": "सात घुँघरू…",
+          "start": 81.807,
+          "end": 82.998
+        },
+        {
+          "text": "बाकी।",
+          "start": 82.998,
+          "end": 83.594
+        }
+      ]
+    },
+    {
+      "id": "s2p4-sunny-2",
+      "voice": "SUNNY",
+      "fx": "phone",
+      "scene": "sunny",
+      "file": "story2/voiceover/part4/fx/s2p4-sunny-2.wav",
+      "overlay": false,
+      "start": 84.794,
+      "end": 88.257,
+      "fileDuration": 3.564,
+      "captions": [
+        {
+          "text": "भाई…",
+          "start": 84.794,
+          "end": 85.383
+        },
+        {
+          "text": "तेरी आवाज़ में…",
+          "start": 85.383,
+          "end": 86.636
+        },
+        {
+          "text": "ये सीटी",
+          "start": 86.636,
+          "end": 87.078
+        },
+        {
+          "text": "सी क्यों आ",
+          "start": 87.078,
+          "end": 87.668
+        },
+        {
+          "text": "रही है?",
+          "start": 87.668,
+          "end": 88.257
+        }
+      ]
+    },
+    {
+      "id": "s2p4-sunny-3",
+      "voice": "SUNNY",
+      "fx": "phone",
+      "scene": "sunny",
+      "file": "story2/voiceover/part4/fx/s2p4-sunny-3.wav",
+      "overlay": false,
+      "start": 88.957,
+      "end": 94.001,
+      "fileDuration": 5.099,
+      "captions": [
+        {
+          "text": "और भाई…",
+          "start": 88.957,
+          "end": 89.688
+        },
+        {
+          "text": "मेरी कलाई पे",
+          "start": 89.688,
+          "end": 90.419
+        },
+        {
+          "text": "लाल निशान है…",
+          "start": 90.419,
+          "end": 91.516
+        },
+        {
+          "text": "मैंने तो सिर्फ़…",
+          "start": 91.516,
+          "end": 92.831
+        },
+        {
+          "text": "फुटेज देखी थी…",
+          "start": 92.831,
+          "end": 94.001
+        }
+      ]
+    },
+    {
+      "id": "s2p4-upload",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "upload",
+      "file": "story2/voiceover/part4/fx/s2p4-upload.wav",
+      "overlay": false,
+      "start": 94.801,
+      "end": 99.48,
+      "fileDuration": 4.789,
+      "captions": [
+        {
+          "text": "और तभी याद",
+          "start": 94.801,
+          "end": 95.405
+        },
+        {
+          "text": "आया— पहली रात",
+          "start": 95.405,
+          "end": 96.235
+        },
+        {
+          "text": "की वो फुटेज…",
+          "start": 96.235,
+          "end": 97.291
+        },
+        {
+          "text": "मैंने अपने चैनल",
+          "start": 97.291,
+          "end": 98.273
+        },
+        {
+          "text": "पर अपलोड कर",
+          "start": 98.273,
+          "end": 98.952
+        },
+        {
+          "text": "दी थी।",
+          "start": 98.952,
+          "end": 99.48
+        }
+      ]
+    },
+    {
+      "id": "s2p4-views",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "views",
+      "file": "story2/voiceover/part4/fx/s2p4-views.wav",
+      "overlay": false,
+      "start": 100.28,
+      "end": 103.228,
+      "fileDuration": 3.157,
+      "captions": [
+        {
+          "text": "बीस लाख व्यूज़।",
+          "start": 100.28,
+          "end": 101.508
+        },
+        {
+          "text": "बीस लाख…",
+          "start": 101.508,
+          "end": 102.409
+        },
+        {
+          "text": "कलाइयाँ।",
+          "start": 102.409,
+          "end": 103.228
+        }
+      ]
+    },
+    {
+      "id": "s2p4-sunny-boli",
+      "voice": "SUNNY",
+      "fx": "phone-boli",
+      "scene": "sunnyJump",
+      "file": "story2/voiceover/part4/fx/s2p4-sunny-boli.wav",
+      "overlay": false,
+      "start": 104.628,
+      "end": 105.705,
+      "fileDuration": 1.181,
+      "captions": [
+        {
+          "text": "पधारो सा…",
+          "start": 104.628,
+          "end": 105.705
+        }
+      ]
+    },
+    {
+      "id": "s2p4-shadow",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "shadow",
+      "file": "story2/voiceover/part4/fx/s2p4-shadow.wav",
+      "overlay": false,
+      "start": 108.305,
+      "end": 117.822,
+      "fileDuration": 9.611,
+      "captions": [
+        {
+          "text": "वो सीटी",
+          "start": 108.305,
+          "end": 108.734
+        },
+        {
+          "text": "जैसी साँसें…",
+          "start": 108.734,
+          "end": 109.808
+        },
+        {
+          "text": "रुक गई थीं।",
+          "start": 109.808,
+          "end": 110.595
+        },
+        {
+          "text": "अँधेरे से एक",
+          "start": 110.595,
+          "end": 111.31
+        },
+        {
+          "text": "लंबी परछाईं उठी।",
+          "start": 111.31,
+          "end": 112.455
+        },
+        {
+          "text": "उसकी उँगलियाँ…",
+          "start": 112.455,
+          "end": 113.672
+        },
+        {
+          "text": "हाथ से",
+          "start": 113.672,
+          "end": 114.03
+        },
+        {
+          "text": "दुगनी लंबी…",
+          "start": 114.03,
+          "end": 115.031
+        },
+        {
+          "text": "और उसकी",
+          "start": 115.031,
+          "end": 115.461
+        },
+        {
+          "text": "डंडी से…",
+          "start": 115.461,
+          "end": 116.248
+        },
+        {
+          "text": "लाखों धागे ऊपर",
+          "start": 116.248,
+          "end": 117.106
+        },
+        {
+          "text": "जा रहे थे।",
+          "start": 117.106,
+          "end": 117.822
+        }
+      ]
+    },
+    {
+      "id": "s2p4-sutradhar",
+      "voice": "SUTRADHAR",
+      "fx": "boli-deep",
+      "scene": "sutradhar",
+      "file": "story2/voiceover/part4/fx/s2p4-sutradhar.wav",
+      "overlay": false,
+      "start": 118.822,
+      "end": 125.353,
+      "fileDuration": 7.642,
+      "captions": [
+        {
+          "text": "पधारो सा…",
+          "start": 118.822,
+          "end": 120.455
+        },
+        {
+          "text": "अभय।",
+          "start": 120.455,
+          "end": 121.271
+        },
+        {
+          "text": "बीस लाख मेहमान…",
+          "start": 121.271,
+          "end": 123.584
+        },
+        {
+          "text": "अर एक कारीगर।",
+          "start": 123.584,
+          "end": 125.353
+        }
+      ]
+    },
+    {
+      "id": "s2p4-cta",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cta",
+      "file": "story2/voiceover/part4/fx/s2p4-cta.wav",
+      "overlay": false,
+      "start": 128.553,
+      "end": 132.46,
+      "fileDuration": 3.932,
+      "captions": [
+        {
+          "text": "तुमने भी वो",
+          "start": 128.553,
+          "end": 129.181
+        },
+        {
+          "text": "फुटेज देखी है…",
+          "start": 129.181,
+          "end": 130.297
+        },
+        {
+          "text": "अपनी कलाई देखो।",
+          "start": 130.297,
+          "end": 131.344
+        },
+        {
+          "text": "आख़िरी भाग जल्द।",
+          "start": 131.344,
+          "end": 132.46
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 4.286
+    },
+    {
+      "id": "recap",
+      "start": 4.286,
+      "end": 8.336
+    },
+    {
+      "id": "rub",
+      "start": 8.336,
+      "end": 15.451
+    },
+    {
+      "id": "munia",
+      "start": 15.451,
+      "end": 23.004
+    },
+    {
+      "id": "call",
+      "start": 23.004,
+      "end": 27.574
+    },
+    {
+      "id": "trap",
+      "start": 27.574,
+      "end": 38.091
+    },
+    {
+      "id": "stairs",
+      "start": 38.091,
+      "end": 43.209
+    },
+    {
+      "id": "behind",
+      "start": 43.209,
+      "end": 48.904
+    },
+    {
+      "id": "hall",
+      "start": 48.904,
+      "end": 61.576
+    },
+    {
+      "id": "tourist",
+      "start": 61.576,
+      "end": 66.848
+    },
+    {
+      "id": "parents",
+      "start": 66.848,
+      "end": 71.413
+    },
+    {
+      "id": "table",
+      "start": 71.413,
+      "end": 79.55
+    },
+    {
+      "id": "register",
+      "start": 79.55,
+      "end": 83.944
+    },
+    {
+      "id": "sunny",
+      "start": 83.944,
+      "end": 94.351
+    },
+    {
+      "id": "upload",
+      "start": 94.351,
+      "end": 99.83
+    },
+    {
+      "id": "views",
+      "start": 99.83,
+      "end": 103.578
+    },
+    {
+      "id": "sunnyJump",
+      "start": 103.578,
+      "end": 106.055
+    },
+    {
+      "id": "shadow",
+      "start": 106.055,
+      "end": 118.172
+    },
+    {
+      "id": "sutradhar",
+      "start": 118.172,
+      "end": 125.703
+    },
+    {
+      "id": "cta",
+      "start": 125.703,
+      "end": 133.86
+    }
+  ]
+}

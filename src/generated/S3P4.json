@@ -1,0 +1,1034 @@
+{
+  "fps": 30,
+  "duration": 175.031,
+  "durationInFrames": 5251,
+  "segments": [
+    {
+      "id": "s3p4-mara",
+      "voice": "BABUJI",
+      "fx": "whisper-around",
+      "scene": "cold",
+      "file": "story3/voiceover/part4/fx/s3p4-mara.wav",
+      "overlay": false,
+      "start": 6.6,
+      "end": 10.668,
+      "fileDuration": 4.068,
+      "captions": [
+        {
+          "text": "जिसने मुझे मारा…",
+          "start": 6.6,
+          "end": 8.303
+        },
+        {
+          "text": "उसे लगा",
+          "start": 8.303,
+          "end": 8.871
+        },
+        {
+          "text": "था मैं सब",
+          "start": 8.871,
+          "end": 9.533
+        },
+        {
+          "text": "भूल जाऊँगा?",
+          "start": 9.533,
+          "end": 10.668
+        }
+      ]
+    },
+    {
+      "id": "s3p4-din8",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "day8",
+      "file": "story3/voiceover/part4/fx/s3p4-din8.wav",
+      "overlay": false,
+      "start": 15.268,
+      "end": 20.238,
+      "fileDuration": 5.123,
+      "captions": [
+        {
+          "text": "आठवें दिन",
+          "start": 15.268,
+          "end": 15.861
+        },
+        {
+          "text": "रमेश ने वो",
+          "start": 15.861,
+          "end": 16.455
+        },
+        {
+          "text": "अलमारी खोली…",
+          "start": 16.455,
+          "end": 17.568
+        },
+        {
+          "text": "जिसकी चाबी बाबूजी",
+          "start": 17.568,
+          "end": 18.68
+        },
+        {
+          "text": "हमेशा अपने पास",
+          "start": 18.68,
+          "end": 19.57
+        },
+        {
+          "text": "रखते थे।",
+          "start": 19.57,
+          "end": 20.238
+        }
+      ]
+    },
+    {
+      "id": "s3p4-chabi",
+      "voice": "KAMLA",
+      "fx": "room",
+      "scene": "day8",
+      "file": "story3/voiceover/part4/fx/s3p4-chabi.wav",
+      "overlay": false,
+      "start": 22.838,
+      "end": 24.768,
+      "fileDuration": 2.751,
+      "captions": [
+        {
+          "text": "ये चाबी तेरे",
+          "start": 22.838,
+          "end": 23.715
+        },
+        {
+          "text": "पास कैसे आई?",
+          "start": 23.715,
+          "end": 24.768
+        }
+      ]
+    },
+    {
+      "id": "s3p4-gaya",
+      "voice": "RAMESH",
+      "fx": "room",
+      "scene": "day8",
+      "file": "story3/voiceover/part4/fx/s3p4-gaya.wav",
+      "overlay": false,
+      "start": 25.468,
+      "end": 30.184,
+      "fileDuration": 5.327,
+      "captions": [
+        {
+          "text": "उस रात…",
+          "start": 25.468,
+          "end": 26.229
+        },
+        {
+          "text": "मैं बाबूजी",
+          "start": 26.229,
+          "end": 26.913
+        },
+        {
+          "text": "के कमरे में",
+          "start": 26.913,
+          "end": 27.598
+        },
+        {
+          "text": "गया था।",
+          "start": 27.598,
+          "end": 28.206
+        },
+        {
+          "text": "लेकिन दरवाज़ा अंदर",
+          "start": 28.206,
+          "end": 29.423
+        },
+        {
+          "text": "से बंद था।",
+          "start": 29.423,
+          "end": 30.184
+        }
+      ]
+    },
+    {
+      "id": "s3p4-bataya",
+      "voice": "KAMLA",
+      "fx": "room",
+      "scene": "day8",
+      "file": "story3/voiceover/part4/fx/s3p4-bataya.wav",
+      "overlay": false,
+      "start": 30.784,
+      "end": 32.782,
+      "fileDuration": 2.73,
+      "captions": [
+        {
+          "text": "तो तूने",
+          "start": 30.784,
+          "end": 31.197
+        },
+        {
+          "text": "किसी को बताया",
+          "start": 31.197,
+          "end": 31.955
+        },
+        {
+          "text": "क्यों नहीं?",
+          "start": 31.955,
+          "end": 32.782
+        }
+      ]
+    },
+    {
+      "id": "s3p4-rona",
+      "voice": "RAMESH",
+      "fx": "room",
+      "scene": "day8",
+      "file": "story3/voiceover/part4/fx/s3p4-rona.wav",
+      "overlay": false,
+      "start": 33.582,
+      "end": 36.989,
+      "fileDuration": 3.908,
+      "captions": [
+        {
+          "text": "क्योंकि अंदर से…",
+          "start": 33.582,
+          "end": 34.834
+        },
+        {
+          "text": "किसी बच्ची के",
+          "start": 34.834,
+          "end": 35.598
+        },
+        {
+          "text": "रोने की आवाज़",
+          "start": 35.598,
+          "end": 36.363
+        },
+        {
+          "text": "आ रही थी।",
+          "start": 36.363,
+          "end": 36.989
+        }
+      ]
+    },
+    {
+      "id": "s3p4-kholiye",
+      "voice": "RAMESH",
+      "fx": "room",
+      "scene": "flash1",
+      "file": "story3/voiceover/part4/fx/s3p4-kholiye.wav",
+      "overlay": false,
+      "start": 40.989,
+      "end": 43.072,
+      "fileDuration": 2.707,
+      "captions": [
+        {
+          "text": "बाबूजी! दरवाज़ा खोलिए!",
+          "start": 40.989,
+          "end": 43.072
+        }
+      ]
+    },
+    {
+      "id": "s3p4-sob",
+      "voice": "DIDI",
+      "fx": "door",
+      "scene": "flash1",
+      "file": "story3/voiceover/part4/fx/s3p4-sob.wav",
+      "overlay": true,
+      "start": 38.389,
+      "end": 41.389,
+      "fileDuration": 3.11,
+      "captions": []
+    },
+    {
+      "id": "s3p4-lejaa",
+      "voice": "BABUJI",
+      "fx": "door",
+      "scene": "flash1",
+      "file": "story3/voiceover/part4/fx/s3p4-lejaa.wav",
+      "overlay": false,
+      "start": 43.872,
+      "end": 48.479,
+      "fileDuration": 4.806,
+      "captions": [
+        {
+          "text": "उसे वापस",
+          "start": 43.872,
+          "end": 44.678
+        },
+        {
+          "text": "ले जा…",
+          "start": 44.678,
+          "end": 45.715
+        },
+        {
+          "text": "मैंने कहा था,",
+          "start": 45.715,
+          "end": 46.867
+        },
+        {
+          "text": "उसे यहीं",
+          "start": 46.867,
+          "end": 47.673
+        },
+        {
+          "text": "मत लाना!",
+          "start": 47.673,
+          "end": 48.479
+        }
+      ]
+    },
+    {
+      "id": "s3p4-hansi",
+      "voice": "DIDI",
+      "fx": "door",
+      "scene": "flash1",
+      "file": "story3/voiceover/part4/fx/s3p4-hansi.wav",
+      "overlay": false,
+      "start": 49.079,
+      "end": 51.079,
+      "fileDuration": 2.242,
+      "captions": []
+    },
+    {
+      "id": "s3p4-bhaga",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "flash1",
+      "file": "story3/voiceover/part4/fx/s3p4-bhaga.wav",
+      "overlay": false,
+      "start": 52.279,
+      "end": 58.708,
+      "fileDuration": 6.517,
+      "captions": [
+        {
+          "text": "रमेश उस रात",
+          "start": 52.279,
+          "end": 52.908
+        },
+        {
+          "text": "डरकर भाग गया।",
+          "start": 52.908,
+          "end": 53.816
+        },
+        {
+          "text": "लेकिन उसने",
+          "start": 53.816,
+          "end": 54.445
+        },
+        {
+          "text": "किसी से ये",
+          "start": 54.445,
+          "end": 55.004
+        },
+        {
+          "text": "नहीं कहा…",
+          "start": 55.004,
+          "end": 55.843
+        },
+        {
+          "text": "कि मरने से",
+          "start": 55.843,
+          "end": 56.402
+        },
+        {
+          "text": "पहले बाबूजी किसी",
+          "start": 56.402,
+          "end": 57.38
+        },
+        {
+          "text": "से माफ़ी माँग",
+          "start": 57.38,
+          "end": 58.149
+        },
+        {
+          "text": "रहे थे।",
+          "start": 58.149,
+          "end": 58.708
+        }
+      ]
+    },
+    {
+      "id": "s3p4-chhupaya",
+      "voice": "KAMLA",
+      "fx": "room",
+      "scene": "day9",
+      "file": "story3/voiceover/part4/fx/s3p4-chhupaya.wav",
+      "overlay": false,
+      "start": 62.108,
+      "end": 65.551,
+      "fileDuration": 4.205,
+      "captions": [
+        {
+          "text": "भाभी…",
+          "start": 62.108,
+          "end": 62.923
+        },
+        {
+          "text": "तुमने हमसे कुछ",
+          "start": 62.923,
+          "end": 64.011
+        },
+        {
+          "text": "और भी छुपाया",
+          "start": 64.011,
+          "end": 64.917
+        },
+        {
+          "text": "है ना?",
+          "start": 64.917,
+          "end": 65.551
+        }
+      ]
+    },
+    {
+      "id": "s3p4-wapas",
+      "voice": "SUNITA",
+      "fx": "room",
+      "scene": "day9",
+      "file": "story3/voiceover/part4/fx/s3p4-wapas.wav",
+      "overlay": false,
+      "start": 66.351,
+      "end": 68.63,
+      "fileDuration": 2.696,
+      "captions": [
+        {
+          "text": "मैं उस रात",
+          "start": 66.351,
+          "end": 67.052
+        },
+        {
+          "text": "दूध लेने वापस",
+          "start": 67.052,
+          "end": 68.016
+        },
+        {
+          "text": "गई थी।",
+          "start": 68.016,
+          "end": 68.63
+        }
+      ]
+    },
+    {
+      "id": "s3p4-zinda",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "day9",
+      "file": "story3/voiceover/part4/fx/s3p4-zinda.wav",
+      "overlay": false,
+      "start": 69.63,
+      "end": 75.541,
+      "fileDuration": 6.027,
+      "captions": [
+        {
+          "text": "सुनीता ने पहली",
+          "start": 69.63,
+          "end": 70.506
+        },
+        {
+          "text": "बार माना…",
+          "start": 70.506,
+          "end": 71.381
+        },
+        {
+          "text": "कि आख़िरी रात",
+          "start": 71.381,
+          "end": 72.184
+        },
+        {
+          "text": "बाबूजी ज़िंदा थे,",
+          "start": 72.184,
+          "end": 73.206
+        },
+        {
+          "text": "जब वह दोबारा",
+          "start": 73.206,
+          "end": 73.936
+        },
+        {
+          "text": "उनके कमरे में",
+          "start": 73.936,
+          "end": 74.738
+        },
+        {
+          "text": "पहुँची थी।",
+          "start": 74.738,
+          "end": 75.541
+        }
+      ]
+    },
+    {
+      "id": "s3p4-laut",
+      "voice": "BABUJI",
+      "fx": "room",
+      "scene": "flash2",
+      "file": "story3/voiceover/part4/fx/s3p4-laut.wav",
+      "overlay": false,
+      "start": 77.541,
+      "end": 80.847,
+      "fileDuration": 4.119,
+      "captions": [
+        {
+          "text": "बहू…",
+          "start": 77.541,
+          "end": 78.599
+        },
+        {
+          "text": "वो बच्ची लौट",
+          "start": 78.599,
+          "end": 79.921
+        },
+        {
+          "text": "आई है।",
+          "start": 79.921,
+          "end": 80.847
+        }
+      ]
+    },
+    {
+      "id": "s3p4-kaunb",
+      "voice": "SUNITA",
+      "fx": "room",
+      "scene": "flash2",
+      "file": "story3/voiceover/part4/fx/s3p4-kaunb.wav",
+      "overlay": false,
+      "start": 81.447,
+      "end": 82.354,
+      "fileDuration": 1.386,
+      "captions": [
+        {
+          "text": "कौन बच्ची?",
+          "start": 81.447,
+          "end": 82.354
+        }
+      ]
+    },
+    {
+      "id": "s3p4-mitaya",
+      "voice": "BABUJI",
+      "fx": "room",
+      "scene": "flash2",
+      "file": "story3/voiceover/part4/fx/s3p4-mitaya.wav",
+      "overlay": false,
+      "start": 83.154,
+      "end": 85.428,
+      "fileDuration": 2.974,
+      "captions": [
+        {
+          "text": "जिसका नाम…",
+          "start": 83.154,
+          "end": 84.139
+        },
+        {
+          "text": "हमने मिटा",
+          "start": 84.139,
+          "end": 84.746
+        },
+        {
+          "text": "दिया था।",
+          "start": 84.746,
+          "end": 85.428
+        }
+      ]
+    },
+    {
+      "id": "s3p4-haath",
+      "voice": "BABUJI",
+      "fx": "whisper-around",
+      "scene": "mirror",
+      "file": "story3/voiceover/part4/fx/s3p4-haath.wav",
+      "overlay": false,
+      "start": 92.428,
+      "end": 96.727,
+      "fileDuration": 4.308,
+      "captions": [
+        {
+          "text": "बहू…",
+          "start": 92.428,
+          "end": 93.192
+        },
+        {
+          "text": "मेरे दूध में",
+          "start": 93.192,
+          "end": 94.148
+        },
+        {
+          "text": "आख़िरी बार हाथ",
+          "start": 94.148,
+          "end": 95.294
+        },
+        {
+          "text": "किसने लगाया था?",
+          "start": 95.294,
+          "end": 96.727
+        }
+      ]
+    },
+    {
+      "id": "s3p4-do",
+      "voice": "SUNITA",
+      "fx": "room",
+      "scene": "mirror",
+      "file": "story3/voiceover/part4/fx/s3p4-do.wav",
+      "overlay": false,
+      "start": 97.327,
+      "end": 99.433,
+      "fileDuration": 2.718,
+      "captions": [
+        {
+          "text": "मैंने सिर्फ़ दो",
+          "start": 97.327,
+          "end": 98.305
+        },
+        {
+          "text": "गोलियाँ डाली थीं!",
+          "start": 98.305,
+          "end": 99.433
+        }
+      ]
+    },
+    {
+      "id": "s3p4-chhe",
+      "voice": "BABUJI",
+      "fx": "whisper-around",
+      "scene": "mirror",
+      "file": "story3/voiceover/part4/fx/s3p4-chhe.wav",
+      "overlay": false,
+      "start": 101.033,
+      "end": 102.468,
+      "fileDuration": 1.436,
+      "captions": [
+        {
+          "text": "तो बाकी छह…",
+          "start": 101.033,
+          "end": 102.468
+        }
+      ]
+    },
+    {
+      "id": "s3p4-naam",
+      "voice": "DIDI",
+      "fx": "room",
+      "scene": "mirror",
+      "file": "story3/voiceover/part4/fx/s3p4-naam.wav",
+      "overlay": false,
+      "start": 104.968,
+      "end": 106.988,
+      "fileDuration": 2.668,
+      "captions": [
+        {
+          "text": "मेरा नाम",
+          "start": 104.968,
+          "end": 105.978
+        },
+        {
+          "text": "वापस दो!",
+          "start": 105.978,
+          "end": 106.988
+        }
+      ]
+    },
+    {
+      "id": "s3p4-vakil1",
+      "voice": "VAKIL",
+      "fx": "room",
+      "scene": "day10",
+      "file": "story3/voiceover/part4/fx/s3p4-vakil1.wav",
+      "overlay": false,
+      "start": 110.988,
+      "end": 117.285,
+      "fileDuration": 6.954,
+      "captions": [
+        {
+          "text": "मास्टरजी की",
+          "start": 110.988,
+          "end": 111.68
+        },
+        {
+          "text": "नई वसीयत मुझे",
+          "start": 111.68,
+          "end": 112.441
+        },
+        {
+          "text": "मिली है।",
+          "start": 112.441,
+          "end": 113.064
+        },
+        {
+          "text": "लेकिन इस पर",
+          "start": 113.064,
+          "end": 113.687
+        },
+        {
+          "text": "किए गए दस्तख़त…",
+          "start": 113.687,
+          "end": 114.863
+        },
+        {
+          "text": "उनके पुराने",
+          "start": 114.863,
+          "end": 115.555
+        },
+        {
+          "text": "दस्तख़तों से मेल",
+          "start": 115.555,
+          "end": 116.524
+        },
+        {
+          "text": "नहीं खाते।",
+          "start": 116.524,
+          "end": 117.285
+        }
+      ]
+    },
+    {
+      "id": "s3p4-vakil2",
+      "voice": "VAKIL",
+      "fx": "room",
+      "scene": "day10",
+      "file": "story3/voiceover/part4/fx/s3p4-vakil2.wav",
+      "overlay": false,
+      "start": 119.485,
+      "end": 123.377,
+      "fileDuration": 4.498,
+      "captions": [
+        {
+          "text": "और मरने से",
+          "start": 119.485,
+          "end": 120.062
+        },
+        {
+          "text": "पहले मास्टरजी ने",
+          "start": 120.062,
+          "end": 121.071
+        },
+        {
+          "text": "मेरे पास एक",
+          "start": 121.071,
+          "end": 121.719
+        },
+        {
+          "text": "बंद लिफ़ाफ़ा भी",
+          "start": 121.719,
+          "end": 122.656
+        },
+        {
+          "text": "छोड़ा था।",
+          "start": 122.656,
+          "end": 123.377
+        }
+      ]
+    },
+    {
+      "id": "s3p4-chitthi-n",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "day10",
+      "file": "story3/voiceover/part4/fx/s3p4-chitthi-n.wav",
+      "overlay": false,
+      "start": 125.577,
+      "end": 127.278,
+      "fileDuration": 1.955,
+      "captions": [
+        {
+          "text": "चिट्ठी में सिर्फ़",
+          "start": 125.577,
+          "end": 126.35
+        },
+        {
+          "text": "एक ही बात",
+          "start": 126.35,
+          "end": 126.711
+        },
+        {
+          "text": "लिखी थी…",
+          "start": 126.711,
+          "end": 127.278
+        }
+      ]
+    },
+    {
+      "id": "s3p4-chitthi",
+      "voice": "BABUJI",
+      "fx": "whisper-around",
+      "scene": "day10",
+      "file": "story3/voiceover/part4/fx/s3p4-chitthi.wav",
+      "overlay": false,
+      "start": 128.078,
+      "end": 132.489,
+      "fileDuration": 4.411,
+      "captions": [
+        {
+          "text": "ग्यारह साल पहले",
+          "start": 128.078,
+          "end": 129.14
+        },
+        {
+          "text": "उस बच्ची के",
+          "start": 129.14,
+          "end": 129.875
+        },
+        {
+          "text": "साथ जो हुआ…",
+          "start": 129.875,
+          "end": 130.937
+        },
+        {
+          "text": "वो दुर्घटना",
+          "start": 130.937,
+          "end": 131.754
+        },
+        {
+          "text": "नहीं थी।",
+          "start": 131.754,
+          "end": 132.489
+        }
+      ]
+    },
+    {
+      "id": "s3p4-nahimara",
+      "voice": "AMMA",
+      "fx": "room",
+      "scene": "tulsi",
+      "file": "story3/voiceover/part4/fx/s3p4-nahimara.wav",
+      "overlay": false,
+      "start": 137.889,
+      "end": 140.571,
+      "fileDuration": 3.43,
+      "captions": [
+        {
+          "text": "मैंने उसे",
+          "start": 137.889,
+          "end": 138.454
+        },
+        {
+          "text": "नहीं मारा…",
+          "start": 138.454,
+          "end": 139.371
+        },
+        {
+          "text": "मैंने उसे",
+          "start": 139.371,
+          "end": 139.936
+        },
+        {
+          "text": "नहीं मारा!",
+          "start": 139.936,
+          "end": 140.571
+        }
+      ]
+    },
+    {
+      "id": "s3p4-darwaza",
+      "voice": "DIDI",
+      "fx": "well",
+      "scene": "tulsi",
+      "file": "story3/voiceover/part4/fx/s3p4-darwaza.wav",
+      "overlay": false,
+      "start": 142.971,
+      "end": 146.919,
+      "fileDuration": 6.344,
+      "captions": [
+        {
+          "text": "पर जब मैं",
+          "start": 142.971,
+          "end": 143.535
+        },
+        {
+          "text": "रो रही थी…",
+          "start": 143.535,
+          "end": 144.502
+        },
+        {
+          "text": "तब तुमने दरवाज़ा",
+          "start": 144.502,
+          "end": 145.63
+        },
+        {
+          "text": "क्यों नहीं खोला?",
+          "start": 145.63,
+          "end": 146.919
+        }
+      ]
+    },
+    {
+      "id": "s3p4-cheekh",
+      "voice": "AMMA",
+      "fx": "room",
+      "scene": "tulsi",
+      "file": "story3/voiceover/part4/fx/s3p4-cheekh.wav",
+      "overlay": false,
+      "start": 149.119,
+      "end": 149.725,
+      "fileDuration": 1.395,
+      "captions": []
+    },
+    {
+      "id": "s3p4-darte",
+      "voice": "CHINU",
+      "fx": "room",
+      "scene": "end1",
+      "file": "story3/voiceover/part4/fx/s3p4-darte.wav",
+      "overlay": false,
+      "start": 152.125,
+      "end": 155.645,
+      "fileDuration": 4.276,
+      "captions": [
+        {
+          "text": "दादाजी…",
+          "start": 152.125,
+          "end": 153.298
+        },
+        {
+          "text": "आप दीदी से",
+          "start": 153.298,
+          "end": 154.152
+        },
+        {
+          "text": "डरते क्यों हो?",
+          "start": 154.152,
+          "end": 155.645
+        }
+      ]
+    },
+    {
+      "id": "s3p4-jaag",
+      "voice": "CHINU",
+      "fx": "room",
+      "scene": "end1",
+      "file": "story3/voiceover/part4/fx/s3p4-jaag.wav",
+      "overlay": false,
+      "start": 157.445,
+      "end": 164.764,
+      "fileDuration": 8.051,
+      "captions": [
+        {
+          "text": "दादाजी कह",
+          "start": 157.445,
+          "end": 158.346
+        },
+        {
+          "text": "रहे हैं…",
+          "start": 158.346,
+          "end": 159.584
+        },
+        {
+          "text": "जिस रात उनकी",
+          "start": 159.584,
+          "end": 160.71
+        },
+        {
+          "text": "मौत हुई,",
+          "start": 160.71,
+          "end": 161.386
+        },
+        {
+          "text": "उस रात घर",
+          "start": 161.386,
+          "end": 162.174
+        },
+        {
+          "text": "में एक",
+          "start": 162.174,
+          "end": 162.737
+        },
+        {
+          "text": "और इंसान जाग",
+          "start": 162.737,
+          "end": 163.863
+        },
+        {
+          "text": "रहा था।",
+          "start": 163.863,
+          "end": 164.764
+        }
+      ]
+    },
+    {
+      "id": "s3p4-end",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "end",
+      "file": "story3/voiceover/part4/fx/s3p4-end.wav",
+      "overlay": false,
+      "start": 166.964,
+      "end": 170.831,
+      "fileDuration": 4.012,
+      "captions": [
+        {
+          "text": "वो कौन था…",
+          "start": 166.964,
+          "end": 167.84
+        },
+        {
+          "text": "और ग्यारह साल",
+          "start": 167.84,
+          "end": 168.642
+        },
+        {
+          "text": "पुरानी मौत",
+          "start": 168.642,
+          "end": 169.299
+        },
+        {
+          "text": "से उसका क्या",
+          "start": 169.299,
+          "end": 170.028
+        },
+        {
+          "text": "रिश्ता था?",
+          "start": 170.028,
+          "end": 170.831
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "cold",
+      "start": 0,
+      "end": 11.018
+    },
+    {
+      "id": "day8",
+      "start": 11.018,
+      "end": 37.339
+    },
+    {
+      "id": "flash1",
+      "start": 37.339,
+      "end": 59.058
+    },
+    {
+      "id": "day9",
+      "start": 59.058,
+      "end": 75.891
+    },
+    {
+      "id": "flash2",
+      "start": 75.891,
+      "end": 85.778
+    },
+    {
+      "id": "mirror",
+      "start": 85.778,
+      "end": 107.338
+    },
+    {
+      "id": "day10",
+      "start": 107.338,
+      "end": 132.839
+    },
+    {
+      "id": "tulsi",
+      "start": 132.839,
+      "end": 150.075
+    },
+    {
+      "id": "end1",
+      "start": 150.075,
+      "end": 165.114
+    },
+    {
+      "id": "end",
+      "start": 165.114,
+      "end": 175.031
+    }
+  ]
+}

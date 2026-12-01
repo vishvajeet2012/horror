@@ -1,0 +1,151 @@
+{
+  "fps": 30,
+  "duration": 16.148,
+  "durationInFrames": 485,
+  "segments": [
+    {
+      "id": "ty-call",
+      "voice": "MAA",
+      "fx": "far",
+      "scene": "door",
+      "file": "story1/voiceover/ig-story/fx/ty-call.wav",
+      "overlay": false,
+      "start": 0.3,
+      "end": 1.298,
+      "fileDuration": 2.462,
+      "captions": [
+        {
+          "text": "आरू…",
+          "start": 0.3,
+          "end": 1.298
+        }
+      ]
+    },
+    {
+      "id": "ty-million",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "door",
+      "file": "story1/voiceover/ig-story/fx/ty-million.wav",
+      "overlay": false,
+      "start": 1.798,
+      "end": 3.947,
+      "fileDuration": 2.252,
+      "captions": [
+        {
+          "text": "दस लाख",
+          "start": 1.798,
+          "end": 2.156
+        },
+        {
+          "text": "लोगों ने मेरी",
+          "start": 2.156,
+          "end": 2.944
+        },
+        {
+          "text": "आवाज़ सुनी…",
+          "start": 2.944,
+          "end": 3.947
+        }
+      ]
+    },
+    {
+      "id": "ty-jawab",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "door",
+      "file": "story1/voiceover/ig-story/fx/ty-jawab.wav",
+      "overlay": false,
+      "start": 4.247,
+      "end": 5.525,
+      "fileDuration": 1.395,
+      "captions": [
+        {
+          "text": "और किसी ने",
+          "start": 4.247,
+          "end": 4.692
+        },
+        {
+          "text": "जवाब नहीं दिया।",
+          "start": 4.692,
+          "end": 5.525
+        }
+      ]
+    },
+    {
+      "id": "ty-shukriya",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "door",
+      "file": "story1/voiceover/ig-story/fx/ty-shukriya.wav",
+      "overlay": false,
+      "start": 6.025,
+      "end": 6.631,
+      "fileDuration": 0.735,
+      "captions": [
+        {
+          "text": "शुक्रिया।",
+          "start": 6.025,
+          "end": 6.631
+        }
+      ]
+    },
+    {
+      "id": "ty-nani",
+      "voice": "NANI",
+      "fx": "whisper-around",
+      "scene": "photo",
+      "file": "story1/voiceover/ig-story/fx/ty-nani.wav",
+      "overlay": false,
+      "start": 7.631,
+      "end": 11.477,
+      "fileDuration": 3.846,
+      "captions": [
+        {
+          "text": "अब मैं…",
+          "start": 7.631,
+          "end": 8.957
+        },
+        {
+          "text": "दस लाख नाम",
+          "start": 8.957,
+          "end": 10.018
+        },
+        {
+          "text": "जानती हूँ।",
+          "start": 10.018,
+          "end": 11.477
+        }
+      ]
+    },
+    {
+      "id": "ty-end",
+      "voice": "MAA",
+      "fx": "far",
+      "scene": "end",
+      "file": "story1/voiceover/ig-story/fx/ty-end.wav",
+      "overlay": false,
+      "start": 13.877,
+      "end": 15.148,
+      "fileDuration": 2.623,
+      "captions": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "door",
+      "start": 0,
+      "end": 6.981
+    },
+    {
+      "id": "photo",
+      "start": 6.981,
+      "end": 11.827
+    },
+    {
+      "id": "end",
+      "start": 11.827,
+      "end": 16.148
+    }
+  ]
+}

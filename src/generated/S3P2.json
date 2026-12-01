@@ -1,0 +1,787 @@
+{
+  "fps": 30,
+  "duration": 165.756,
+  "durationInFrames": 4973,
+  "segments": [
+    {
+      "id": "s3p2-goliyan",
+      "voice": "BABUJI",
+      "fx": "room",
+      "scene": "cold",
+      "file": "story3/voiceover/part2/fx/s3p2-goliyan.wav",
+      "overlay": false,
+      "start": 3.8,
+      "end": 8.495,
+      "fileDuration": 5.392,
+      "captions": [
+        {
+          "text": "बहू…",
+          "start": 3.8,
+          "end": 4.763
+        },
+        {
+          "text": "आज दूध",
+          "start": 4.763,
+          "end": 5.365
+        },
+        {
+          "text": "में कितनी गोलियाँ",
+          "start": 5.365,
+          "end": 7.171
+        },
+        {
+          "text": "मिलाई हैं?",
+          "start": 7.171,
+          "end": 8.495
+        }
+      ]
+    },
+    {
+      "id": "s3p2-giggle",
+      "voice": "DIDI",
+      "fx": "well",
+      "scene": "cold",
+      "file": "story3/voiceover/part2/fx/s3p2-giggle.wav",
+      "overlay": false,
+      "start": 10.495,
+      "end": 11.67,
+      "fileDuration": 3.563,
+      "captions": []
+    },
+    {
+      "id": "s3p2-din2",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "day2",
+      "file": "story3/voiceover/part2/fx/s3p2-din2.wav",
+      "overlay": false,
+      "start": 15.57,
+      "end": 23.389,
+      "fileDuration": 7.96,
+      "captions": [
+        {
+          "text": "बाबूजी की मौत",
+          "start": 15.57,
+          "end": 16.381
+        },
+        {
+          "text": "को दो दिन",
+          "start": 16.381,
+          "end": 16.898
+        },
+        {
+          "text": "हुए थे।",
+          "start": 16.898,
+          "end": 17.488
+        },
+        {
+          "text": "मगर हर सुबह",
+          "start": 17.488,
+          "end": 18.152
+        },
+        {
+          "text": "उनकी खड़ाऊँ तुलसी",
+          "start": 18.152,
+          "end": 19.258
+        },
+        {
+          "text": "के सामने मिलती…",
+          "start": 19.258,
+          "end": 20.512
+        },
+        {
+          "text": "जबकि रात में",
+          "start": 20.512,
+          "end": 21.25
+        },
+        {
+          "text": "उन्हें कमरे",
+          "start": 21.25,
+          "end": 21.987
+        },
+        {
+          "text": "में बंद किया",
+          "start": 21.987,
+          "end": 22.725
+        },
+        {
+          "text": "जाता था।",
+          "start": 22.725,
+          "end": 23.389
+        }
+      ]
+    },
+    {
+      "id": "s3p2-lock",
+      "voice": "RAMESH",
+      "fx": "room",
+      "scene": "day2",
+      "file": "story3/voiceover/part2/fx/s3p2-lock.wav",
+      "overlay": false,
+      "start": 24.789,
+      "end": 26.412,
+      "fileDuration": 2.336,
+      "captions": [
+        {
+          "text": "अब देखते हैं",
+          "start": 24.789,
+          "end": 25.495
+        },
+        {
+          "text": "कौन निकालता है!",
+          "start": 25.495,
+          "end": 26.412
+        }
+      ]
+    },
+    {
+      "id": "s3p2-wall",
+      "voice": "BABUJI",
+      "fx": "door",
+      "scene": "day2",
+      "file": "story3/voiceover/part2/fx/s3p2-wall.wav",
+      "overlay": false,
+      "start": 34.912,
+      "end": 37.157,
+      "fileDuration": 2.446,
+      "captions": [
+        {
+          "text": "रमेश…",
+          "start": 34.912,
+          "end": 35.83
+        },
+        {
+          "text": "मकान बेचेगा?",
+          "start": 35.83,
+          "end": 37.157
+        }
+      ]
+    },
+    {
+      "id": "s3p2-din3",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "day3",
+      "file": "story3/voiceover/part2/fx/s3p2-din3.wav",
+      "overlay": false,
+      "start": 39.657,
+      "end": 44.178,
+      "fileDuration": 4.628,
+      "captions": [
+        {
+          "text": "तीसरे दिन",
+          "start": 39.657,
+          "end": 40.231
+        },
+        {
+          "text": "चिनू अकेले बातें",
+          "start": 40.231,
+          "end": 41.236
+        },
+        {
+          "text": "करने लगी।",
+          "start": 41.236,
+          "end": 41.953
+        },
+        {
+          "text": "कभी तुलसी से…",
+          "start": 41.953,
+          "end": 43.03
+        },
+        {
+          "text": "कभी खाली",
+          "start": 43.03,
+          "end": 43.532
+        },
+        {
+          "text": "कमरे से।",
+          "start": 43.532,
+          "end": 44.178
+        }
+      ]
+    },
+    {
+      "id": "s3p2-sunq",
+      "voice": "SUNITA",
+      "fx": "room",
+      "scene": "day3",
+      "file": "story3/voiceover/part2/fx/s3p2-sunq.wav",
+      "overlay": false,
+      "start": 44.978,
+      "end": 47.354,
+      "fileDuration": 2.814,
+      "captions": [
+        {
+          "text": "चिनू,",
+          "start": 44.978,
+          "end": 45.41
+        },
+        {
+          "text": "किससे बात कर",
+          "start": 45.41,
+          "end": 46.49
+        },
+        {
+          "text": "रही है?",
+          "start": 46.49,
+          "end": 47.354
+        }
+      ]
+    },
+    {
+      "id": "s3p2-aaina",
+      "voice": "CHINU",
+      "fx": "room",
+      "scene": "day3",
+      "file": "story3/voiceover/part2/fx/s3p2-aaina.wav",
+      "overlay": false,
+      "start": 47.954,
+      "end": 52.056,
+      "fileDuration": 4.858,
+      "captions": [
+        {
+          "text": "दीदी से।",
+          "start": 47.954,
+          "end": 49.145
+        },
+        {
+          "text": "वो कहती है",
+          "start": 49.145,
+          "end": 50.203
+        },
+        {
+          "text": "आईना मत खोलना।",
+          "start": 50.203,
+          "end": 52.056
+        }
+      ]
+    },
+    {
+      "id": "s3p2-rgoli",
+      "voice": "RAMESH",
+      "fx": "room",
+      "scene": "pills",
+      "file": "story3/voiceover/part2/fx/s3p2-rgoli.wav",
+      "overlay": false,
+      "start": 60.556,
+      "end": 63.324,
+      "fileDuration": 3.375,
+      "captions": [
+        {
+          "text": "सुनीता! ये गोलियाँ",
+          "start": 60.556,
+          "end": 61.821
+        },
+        {
+          "text": "यहाँ क्या कर",
+          "start": 61.821,
+          "end": 62.612
+        },
+        {
+          "text": "रही हैं?",
+          "start": 62.612,
+          "end": 63.324
+        }
+      ]
+    },
+    {
+      "id": "s3p2-scry",
+      "voice": "SUNITA",
+      "fx": "room",
+      "scene": "pills",
+      "file": "story3/voiceover/part2/fx/s3p2-scry.wav",
+      "overlay": false,
+      "start": 64.124,
+      "end": 70.545,
+      "fileDuration": 6.868,
+      "captions": [
+        {
+          "text": "बाबूजी रात भर",
+          "start": 64.124,
+          "end": 65.078
+        },
+        {
+          "text": "चिल्लाते थे…",
+          "start": 65.078,
+          "end": 66.38
+        },
+        {
+          "text": "उस रात दूध",
+          "start": 66.38,
+          "end": 67.074
+        },
+        {
+          "text": "में बस दो",
+          "start": 67.074,
+          "end": 67.682
+        },
+        {
+          "text": "गोलियाँ मिलाई थीं…",
+          "start": 67.682,
+          "end": 69.417
+        },
+        {
+          "text": "ताकि सो जाएँ।",
+          "start": 69.417,
+          "end": 70.545
+        }
+      ]
+    },
+    {
+      "id": "s3p2-chhe",
+      "voice": "KAMLA",
+      "fx": "room",
+      "scene": "pills",
+      "file": "story3/voiceover/part2/fx/s3p2-chhe.wav",
+      "overlay": false,
+      "start": 71.145,
+      "end": 72.871,
+      "fileDuration": 2.574,
+      "captions": [
+        {
+          "text": "तो बाकी छह",
+          "start": 71.145,
+          "end": 71.773
+        },
+        {
+          "text": "कहाँ गईं,",
+          "start": 71.773,
+          "end": 72.322
+        },
+        {
+          "text": "भाभी?",
+          "start": 72.322,
+          "end": 72.871
+        }
+      ]
+    },
+    {
+      "id": "s3p2-ngoli",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "pills",
+      "file": "story3/voiceover/part2/fx/s3p2-ngoli.wav",
+      "overlay": false,
+      "start": 75.871,
+      "end": 80.892,
+      "fileDuration": 5.187,
+      "captions": [
+        {
+          "text": "सुनीता ने",
+          "start": 75.871,
+          "end": 76.373
+        },
+        {
+          "text": "दूध में कुछ",
+          "start": 76.373,
+          "end": 76.938
+        },
+        {
+          "text": "मिलाया था।",
+          "start": 76.938,
+          "end": 77.628
+        },
+        {
+          "text": "लेकिन बाकी गोलियाँ",
+          "start": 77.628,
+          "end": 78.633
+        },
+        {
+          "text": "किसने निकालीं…",
+          "start": 78.633,
+          "end": 79.7
+        },
+        {
+          "text": "ये कोई नहीं",
+          "start": 79.7,
+          "end": 80.264
+        },
+        {
+          "text": "जानता था।",
+          "start": 80.264,
+          "end": 80.892
+        }
+      ]
+    },
+    {
+      "id": "s3p2-doodh",
+      "voice": "BABUJI",
+      "fx": "whisper-around",
+      "scene": "night",
+      "file": "story3/voiceover/part2/fx/s3p2-doodh.wav",
+      "overlay": false,
+      "start": 93.892,
+      "end": 96.896,
+      "fileDuration": 3.006,
+      "captions": [
+        {
+          "text": "बहू…",
+          "start": 93.892,
+          "end": 94.75
+        },
+        {
+          "text": "आज मेरा दूध",
+          "start": 94.75,
+          "end": 95.716
+        },
+        {
+          "text": "नहीं दिया?",
+          "start": 95.716,
+          "end": 96.896
+        }
+      ]
+    },
+    {
+      "id": "s3p2-akele",
+      "voice": "BABUJI",
+      "fx": "ear",
+      "scene": "night",
+      "file": "story3/voiceover/part2/fx/s3p2-akele.wav",
+      "overlay": false,
+      "start": 104.396,
+      "end": 107.175,
+      "fileDuration": 2.822,
+      "captions": [
+        {
+          "text": "दूध…",
+          "start": 104.396,
+          "end": 105.113
+        },
+        {
+          "text": "मैंने अकेले नहीं",
+          "start": 105.113,
+          "end": 106.368
+        },
+        {
+          "text": "पिया था।",
+          "start": 106.368,
+          "end": 107.175
+        }
+      ]
+    },
+    {
+      "id": "s3p2-scream",
+      "voice": "SUNITA",
+      "fx": "room",
+      "scene": "night",
+      "file": "story3/voiceover/part2/fx/s3p2-scream.wav",
+      "overlay": false,
+      "start": 108.075,
+      "end": 109.017,
+      "fileDuration": 1.42,
+      "captions": []
+    },
+    {
+      "id": "s3p2-cdidi",
+      "voice": "CHINU",
+      "fx": "room",
+      "scene": "tulsi",
+      "file": "story3/voiceover/part2/fx/s3p2-cdidi.wav",
+      "overlay": false,
+      "start": 114.017,
+      "end": 117.445,
+      "fileDuration": 4.027,
+      "captions": [
+        {
+          "text": "दीदी…",
+          "start": 114.017,
+          "end": 114.851
+        },
+        {
+          "text": "मम्मी ने",
+          "start": 114.851,
+          "end": 115.499
+        },
+        {
+          "text": "दादाजी को नहीं",
+          "start": 115.499,
+          "end": 116.611
+        },
+        {
+          "text": "मारा ना?",
+          "start": 116.611,
+          "end": 117.445
+        }
+      ]
+    },
+    {
+      "id": "s3p2-dekha",
+      "voice": "DIDI",
+      "fx": "well",
+      "scene": "tulsi",
+      "file": "story3/voiceover/part2/fx/s3p2-dekha.wav",
+      "overlay": false,
+      "start": 118.245,
+      "end": 120.352,
+      "fileDuration": 4.507,
+      "captions": [
+        {
+          "text": "मैंने…",
+          "start": 118.245,
+          "end": 119.248
+        },
+        {
+          "text": "सब देखा था।",
+          "start": 119.248,
+          "end": 120.352
+        }
+      ]
+    },
+    {
+      "id": "s3p2-kkis",
+      "voice": "KAMLA",
+      "fx": "room",
+      "scene": "tulsi",
+      "file": "story3/voiceover/part2/fx/s3p2-kkis.wav",
+      "overlay": false,
+      "start": 121.052,
+      "end": 123.203,
+      "fileDuration": 2.938,
+      "captions": [
+        {
+          "text": "चिनू! किससे बात",
+          "start": 121.052,
+          "end": 122.268
+        },
+        {
+          "text": "कर रही है?",
+          "start": 122.268,
+          "end": 123.203
+        }
+      ]
+    },
+    {
+      "id": "s3p2-didise",
+      "voice": "CHINU",
+      "fx": "room",
+      "scene": "tulsi",
+      "file": "story3/voiceover/part2/fx/s3p2-didise.wav",
+      "overlay": false,
+      "start": 123.703,
+      "end": 124.989,
+      "fileDuration": 1.955,
+      "captions": [
+        {
+          "text": "दीदी से।",
+          "start": 123.703,
+          "end": 124.989
+        }
+      ]
+    },
+    {
+      "id": "s3p2-kaun",
+      "voice": "KAMLA",
+      "fx": "room",
+      "scene": "tulsi",
+      "file": "story3/voiceover/part2/fx/s3p2-kaun.wav",
+      "overlay": false,
+      "start": 125.489,
+      "end": 126.375,
+      "fileDuration": 1.632,
+      "captions": [
+        {
+          "text": "कौन दीदी?",
+          "start": 125.489,
+          "end": 126.375
+        }
+      ]
+    },
+    {
+      "id": "s3p2-neeche",
+      "voice": "CHINU",
+      "fx": "room",
+      "scene": "tulsi",
+      "file": "story3/voiceover/part2/fx/s3p2-neeche.wav",
+      "overlay": false,
+      "start": 127.175,
+      "end": 128.762,
+      "fileDuration": 2.417,
+      "captions": [
+        {
+          "text": "जो नीचे",
+          "start": 127.175,
+          "end": 127.81
+        },
+        {
+          "text": "सोती है।",
+          "start": 127.81,
+          "end": 128.762
+        }
+      ]
+    },
+    {
+      "id": "s3p2-bahar",
+      "voice": "DIDI",
+      "fx": "well",
+      "scene": "tulsi",
+      "file": "story3/voiceover/part2/fx/s3p2-bahar.wav",
+      "overlay": false,
+      "start": 137.762,
+      "end": 139.692,
+      "fileDuration": 4.321,
+      "captions": [
+        {
+          "text": "मुझे बाहर निकालो!",
+          "start": 137.762,
+          "end": 139.692
+        }
+      ]
+    },
+    {
+      "id": "s3p2-subah",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "morning",
+      "file": "story3/voiceover/part2/fx/s3p2-subah.wav",
+      "overlay": false,
+      "start": 142.692,
+      "end": 147.317,
+      "fileDuration": 4.74,
+      "captions": [
+        {
+          "text": "सुबह अम्मा ने",
+          "start": 142.692,
+          "end": 143.429
+        },
+        {
+          "text": "तुलसी की उखड़ी",
+          "start": 143.429,
+          "end": 144.234
+        },
+        {
+          "text": "मिट्टी फिर बराबर",
+          "start": 144.234,
+          "end": 145.172
+        },
+        {
+          "text": "कर दी।",
+          "start": 145.172,
+          "end": 145.641
+        },
+        {
+          "text": "जैसे वहाँ कभी",
+          "start": 145.641,
+          "end": 146.379
+        },
+        {
+          "text": "कुछ हुआ ही",
+          "start": 146.379,
+          "end": 146.915
+        },
+        {
+          "text": "न हो।",
+          "start": 146.915,
+          "end": 147.317
+        }
+      ]
+    },
+    {
+      "id": "s3p2-dabaya",
+      "voice": "CHINU",
+      "fx": "room",
+      "scene": "morning",
+      "file": "story3/voiceover/part2/fx/s3p2-dabaya.wav",
+      "overlay": false,
+      "start": 151.817,
+      "end": 155.542,
+      "fileDuration": 4.385,
+      "captions": [
+        {
+          "text": "अम्मा…",
+          "start": 151.817,
+          "end": 152.913
+        },
+        {
+          "text": "दीदी को फिर",
+          "start": 152.913,
+          "end": 153.899
+        },
+        {
+          "text": "क्यों दबा दिया?",
+          "start": 153.899,
+          "end": 155.542
+        }
+      ]
+    },
+    {
+      "id": "s3p2-end",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "end",
+      "file": "story3/voiceover/part2/fx/s3p2-end.wav",
+      "overlay": false,
+      "start": 158.542,
+      "end": 161.756,
+      "fileDuration": 3.299,
+      "captions": [
+        {
+          "text": "तुलसी के नीचे",
+          "start": 158.542,
+          "end": 159.279
+        },
+        {
+          "text": "कौन है…",
+          "start": 159.279,
+          "end": 159.948
+        },
+        {
+          "text": "और अम्मा",
+          "start": 159.948,
+          "end": 160.417
+        },
+        {
+          "text": "किसका सच छुपा",
+          "start": 160.417,
+          "end": 161.153
+        },
+        {
+          "text": "रही हैं?",
+          "start": 161.153,
+          "end": 161.756
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "cold",
+      "start": 0,
+      "end": 12.02
+    },
+    {
+      "id": "day2",
+      "start": 12.02,
+      "end": 37.507
+    },
+    {
+      "id": "day3",
+      "start": 37.507,
+      "end": 52.406
+    },
+    {
+      "id": "pills",
+      "start": 52.406,
+      "end": 81.242
+    },
+    {
+      "id": "night",
+      "start": 81.242,
+      "end": 109.367
+    },
+    {
+      "id": "tulsi",
+      "start": 109.367,
+      "end": 140.042
+    },
+    {
+      "id": "morning",
+      "start": 140.042,
+      "end": 155.892
+    },
+    {
+      "id": "end",
+      "start": 155.892,
+      "end": 165.756
+    }
+  ]
+}

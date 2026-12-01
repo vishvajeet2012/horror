@@ -1,0 +1,1265 @@
+{
+  "fps": 30,
+  "duration": 171.853,
+  "durationInFrames": 5156,
+  "segments": [
+    {
+      "id": "s6p3-recap",
+      "voice": "CHUTKI",
+      "fx": "ear",
+      "scene": "recap",
+      "file": "story6/voiceover/part3/fx/s6p3-recap.wav",
+      "overlay": false,
+      "start": 0.15,
+      "end": 3.588,
+      "fileDuration": 3.46,
+      "captions": [
+        {
+          "text": "भैया…",
+          "start": 0.15,
+          "end": 1.148
+        },
+        {
+          "text": "वो तुम्हें बुला",
+          "start": 1.148,
+          "end": 2.59
+        },
+        {
+          "text": "रहे हैं।",
+          "start": 2.59,
+          "end": 3.588
+        }
+      ]
+    },
+    {
+      "id": "s6p3-hook2",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "hook",
+      "file": "story6/voiceover/part3/fx/s6p3-hook2.wav",
+      "overlay": false,
+      "start": 3.938,
+      "end": 9.117,
+      "fileDuration": 5.243,
+      "captions": [
+        {
+          "text": "आज रात…",
+          "start": 3.938,
+          "end": 4.657
+        },
+        {
+          "text": "पैर चादर के",
+          "start": 4.657,
+          "end": 5.305
+        },
+        {
+          "text": "अंदर रखना।",
+          "start": 5.305,
+          "end": 6.096
+        },
+        {
+          "text": "उस रात",
+          "start": 6.096,
+          "end": 6.456
+        },
+        {
+          "text": "मेरे पैर…",
+          "start": 6.456,
+          "end": 7.319
+        },
+        {
+          "text": "किसी ने दरवाज़े",
+          "start": 7.319,
+          "end": 8.254
+        },
+        {
+          "text": "तक खींचे थे।",
+          "start": 8.254,
+          "end": 9.117
+        }
+      ]
+    },
+    {
+      "id": "s6p3-kandha",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "dawn",
+      "file": "story6/voiceover/part3/fx/s6p3-kandha.wav",
+      "overlay": false,
+      "start": 11.117,
+      "end": 16.658,
+      "fileDuration": 5.655,
+      "captions": [
+        {
+          "text": "सुबह तक मेरा",
+          "start": 11.117,
+          "end": 11.957
+        },
+        {
+          "text": "दायाँ कंधा…",
+          "start": 11.957,
+          "end": 13.132
+        },
+        {
+          "text": "ऐसे भारी था,",
+          "start": 13.132,
+          "end": 13.888
+        },
+        {
+          "text": "जैसे रात भर",
+          "start": 13.888,
+          "end": 14.643
+        },
+        {
+          "text": "किसी ने उस",
+          "start": 14.643,
+          "end": 15.315
+        },
+        {
+          "text": "पर कुछ रखे",
+          "start": 15.315,
+          "end": 15.986
+        },
+        {
+          "text": "रखा हो।",
+          "start": 15.986,
+          "end": 16.658
+        }
+      ]
+    },
+    {
+      "id": "s6p3-premise",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "dawn",
+      "file": "story6/voiceover/part3/fx/s6p3-premise.wav",
+      "overlay": false,
+      "start": 17.258,
+      "end": 21.783,
+      "fileDuration": 4.663,
+      "captions": [
+        {
+          "text": "तीन कंधों वाली",
+          "start": 17.258,
+          "end": 18.194
+        },
+        {
+          "text": "वो अर्थी…",
+          "start": 18.194,
+          "end": 19.13
+        },
+        {
+          "text": "हर रात",
+          "start": 19.13,
+          "end": 19.521
+        },
+        {
+          "text": "आती थी।",
+          "start": 19.521,
+          "end": 20.145
+        },
+        {
+          "text": "उसे चौथा कंधा",
+          "start": 20.145,
+          "end": 21.003
+        },
+        {
+          "text": "चाहिए था।",
+          "start": 21.003,
+          "end": 21.783
+        }
+      ]
+    },
+    {
+      "id": "s6p3-chutki",
+      "voice": "CHUTKI",
+      "fx": "room",
+      "scene": "chutki",
+      "file": "story6/voiceover/part3/fx/s6p3-chutki.wav",
+      "overlay": false,
+      "start": 22.683,
+      "end": 25.636,
+      "fileDuration": 3.576,
+      "captions": [
+        {
+          "text": "भैया…",
+          "start": 22.683,
+          "end": 23.667
+        },
+        {
+          "text": "उन्हें कंधा चाहिए।",
+          "start": 23.667,
+          "end": 25.636
+        }
+      ]
+    },
+    {
+      "id": "s6p3-maa2",
+      "voice": "MAA",
+      "fx": "close",
+      "scene": "maa",
+      "file": "story6/voiceover/part3/fx/s6p3-maa2.wav",
+      "overlay": false,
+      "start": 26.436,
+      "end": 30.508,
+      "fileDuration": 4.072,
+      "captions": [
+        {
+          "text": "घाट चलेगा",
+          "start": 26.436,
+          "end": 27.271
+        },
+        {
+          "text": "मेरे साथ?…",
+          "start": 27.271,
+          "end": 28.524
+        },
+        {
+          "text": "तेरा होना",
+          "start": 28.524,
+          "end": 29.359
+        },
+        {
+          "text": "ज़रूरी है।",
+          "start": 29.359,
+          "end": 30.508
+        }
+      ]
+    },
+    {
+      "id": "s6p3-papa",
+      "voice": "PAPA",
+      "fx": "close",
+      "scene": "papa",
+      "file": "story6/voiceover/part3/fx/s6p3-papa.wav",
+      "overlay": false,
+      "start": 31.508,
+      "end": 36.698,
+      "fileDuration": 5.204,
+      "captions": [
+        {
+          "text": "घाट मत",
+          "start": 31.508,
+          "end": 32.072
+        },
+        {
+          "text": "जाया कर,",
+          "start": 32.072,
+          "end": 32.749
+        },
+        {
+          "text": "मनु।",
+          "start": 32.749,
+          "end": 33.426
+        },
+        {
+          "text": "वहाँ…",
+          "start": 33.426,
+          "end": 34.441
+        },
+        {
+          "text": "तेरा कंधा दुखता",
+          "start": 34.441,
+          "end": 35.908
+        },
+        {
+          "text": "है ना?",
+          "start": 35.908,
+          "end": 36.698
+        }
+      ]
+    },
+    {
+      "id": "s6p3-palak",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "papa",
+      "file": "story6/voiceover/part3/fx/s6p3-palak.wav",
+      "overlay": false,
+      "start": 37.198,
+      "end": 40.089,
+      "fileDuration": 2.962,
+      "captions": [
+        {
+          "text": "और वो…",
+          "start": 37.198,
+          "end": 38.127
+        },
+        {
+          "text": "पलक नहीं झपका",
+          "start": 38.127,
+          "end": 39.263
+        },
+        {
+          "text": "रहे थे।",
+          "start": 39.263,
+          "end": 40.089
+        }
+      ]
+    },
+    {
+      "id": "s6p3-bataya",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "shoulder",
+      "file": "story6/voiceover/part3/fx/s6p3-bataya.wav",
+      "overlay": false,
+      "start": 40.689,
+      "end": 44.12,
+      "fileDuration": 3.565,
+      "captions": [
+        {
+          "text": "कंधे के दर्द",
+          "start": 40.689,
+          "end": 41.324
+        },
+        {
+          "text": "के बारे में…",
+          "start": 41.324,
+          "end": 42.214
+        },
+        {
+          "text": "मैंने पापा को",
+          "start": 42.214,
+          "end": 42.913
+        },
+        {
+          "text": "कभी बताया ही",
+          "start": 42.913,
+          "end": 43.548
+        },
+        {
+          "text": "नहीं था।",
+          "start": 43.548,
+          "end": 44.12
+        }
+      ]
+    },
+    {
+      "id": "s6p3-ghat",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "ghat",
+      "file": "story6/voiceover/part3/fx/s6p3-ghat.wav",
+      "overlay": false,
+      "start": 45.02,
+      "end": 48.995,
+      "fileDuration": 4.129,
+      "captions": [
+        {
+          "text": "उस रात मैं",
+          "start": 45.02,
+          "end": 45.644
+        },
+        {
+          "text": "अकेला घाट गया।",
+          "start": 45.644,
+          "end": 46.735
+        },
+        {
+          "text": "जानना था…",
+          "start": 46.735,
+          "end": 47.67
+        },
+        {
+          "text": "वो अर्थी",
+          "start": 47.67,
+          "end": 48.216
+        },
+        {
+          "text": "किसकी है।",
+          "start": 48.216,
+          "end": 48.995
+        }
+      ]
+    },
+    {
+      "id": "s6p3-murda",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "pyre",
+      "file": "story6/voiceover/part3/fx/s6p3-murda.wav",
+      "overlay": false,
+      "start": 51.895,
+      "end": 54.62,
+      "fileDuration": 2.9,
+      "captions": [
+        {
+          "text": "एक चिता पर…",
+          "start": 51.895,
+          "end": 52.852
+        },
+        {
+          "text": "मुर्दा अचानक उठकर",
+          "start": 52.852,
+          "end": 53.957
+        },
+        {
+          "text": "बैठ गया।",
+          "start": 53.957,
+          "end": 54.62
+        }
+      ]
+    },
+    {
+      "id": "s6p3-babu1",
+      "voice": "BABU",
+      "fx": "room",
+      "scene": "babu",
+      "file": "story6/voiceover/part3/fx/s6p3-babu1.wav",
+      "overlay": false,
+      "start": 56.02,
+      "end": 59.205,
+      "fileDuration": 3.939,
+      "captions": [
+        {
+          "text": "तीन दिन पहले",
+          "start": 56.02,
+          "end": 56.93
+        },
+        {
+          "text": "की एक एंट्री…",
+          "start": 56.93,
+          "end": 58.295
+        },
+        {
+          "text": "अधूरी है।",
+          "start": 58.295,
+          "end": 59.205
+        }
+      ]
+    },
+    {
+      "id": "s6p3-naam",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "register",
+      "file": "story6/voiceover/part3/fx/s6p3-naam.wav",
+      "overlay": false,
+      "start": 60.405,
+      "end": 64.667,
+      "fileDuration": 4.377,
+      "captions": [
+        {
+          "text": "मुर्दों के",
+          "start": 60.405,
+          "end": 61.078
+        },
+        {
+          "text": "रजिस्टर में…",
+          "start": 61.078,
+          "end": 62.2
+        },
+        {
+          "text": "मेरा नाम था।",
+          "start": 62.2,
+          "end": 63.097
+        },
+        {
+          "text": "और उस पर…",
+          "start": 63.097,
+          "end": 63.919
+        },
+        {
+          "text": "लाल लकीर।",
+          "start": 63.919,
+          "end": 64.667
+        }
+      ]
+    },
+    {
+      "id": "s6p3-babu2",
+      "voice": "BABU",
+      "fx": "room",
+      "scene": "register",
+      "file": "story6/voiceover/part3/fx/s6p3-babu2.wav",
+      "overlay": false,
+      "start": 65.467,
+      "end": 69.024,
+      "fileDuration": 4.356,
+      "captions": [
+        {
+          "text": "इस एंट्री",
+          "start": 65.467,
+          "end": 66.197
+        },
+        {
+          "text": "की अर्थी…",
+          "start": 66.197,
+          "end": 67.291
+        },
+        {
+          "text": "अभी घाट",
+          "start": 67.291,
+          "end": 67.838
+        },
+        {
+          "text": "नहीं पहुँची।",
+          "start": 67.838,
+          "end": 69.024
+        }
+      ]
+    },
+    {
+      "id": "s6p3-babu4",
+      "voice": "BABU",
+      "fx": "room",
+      "scene": "register",
+      "file": "story6/voiceover/part3/fx/s6p3-babu4.wav",
+      "overlay": false,
+      "start": 69.524,
+      "end": 73.667,
+      "fileDuration": 4.926,
+      "captions": [
+        {
+          "text": "चौथे कंधे",
+          "start": 69.524,
+          "end": 70.277
+        },
+        {
+          "text": "के बिना…",
+          "start": 70.277,
+          "end": 71.313
+        },
+        {
+          "text": "ये अर्थी घाट",
+          "start": 71.313,
+          "end": 72.255
+        },
+        {
+          "text": "नहीं पहुँचेगी।",
+          "start": 72.255,
+          "end": 73.667
+        }
+      ]
+    },
+    {
+      "id": "s6p3-babu3",
+      "voice": "BABU",
+      "fx": "room",
+      "scene": "register",
+      "file": "story6/voiceover/part3/fx/s6p3-babu3.wav",
+      "overlay": false,
+      "start": 74.067,
+      "end": 78.664,
+      "fileDuration": 5.293,
+      "captions": [
+        {
+          "text": "ये एंट्री…",
+          "start": 74.067,
+          "end": 75.525
+        },
+        {
+          "text": "वही पूरी करेगा,",
+          "start": 75.525,
+          "end": 76.87
+        },
+        {
+          "text": "जिसका नाम",
+          "start": 76.87,
+          "end": 77.767
+        },
+        {
+          "text": "कटा है।",
+          "start": 77.767,
+          "end": 78.664
+        }
+      ]
+    },
+    {
+      "id": "s6p3-neend",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "sleep",
+      "file": "story6/voiceover/part3/fx/s6p3-neend.wav",
+      "overlay": false,
+      "start": 80.464,
+      "end": 85.099,
+      "fileDuration": 4.756,
+      "captions": [
+        {
+          "text": "मैंने तय",
+          "start": 80.464,
+          "end": 80.987
+        },
+        {
+          "text": "किया था…",
+          "start": 80.987,
+          "end": 81.81
+        },
+        {
+          "text": "सोऊँगा नहीं।",
+          "start": 81.81,
+          "end": 82.781
+        },
+        {
+          "text": "पर तीन रातों",
+          "start": 82.781,
+          "end": 83.529
+        },
+        {
+          "text": "की नींद…",
+          "start": 83.529,
+          "end": 84.351
+        },
+        {
+          "text": "एक साथ आई।",
+          "start": 84.351,
+          "end": 85.099
+        }
+      ]
+    },
+    {
+      "id": "s6p3-amma-yaad",
+      "voice": "AMMA",
+      "fx": "memory",
+      "scene": "memory",
+      "file": "story6/voiceover/part3/fx/s6p3-amma-yaad.wav",
+      "overlay": false,
+      "start": 85.699,
+      "end": 90.271,
+      "fileDuration": 5.005,
+      "captions": [
+        {
+          "text": "बेटा…",
+          "start": 85.699,
+          "end": 86.782
+        },
+        {
+          "text": "दरवाज़े की",
+          "start": 86.782,
+          "end": 87.865
+        },
+        {
+          "text": "तरफ़ पैर करके",
+          "start": 87.865,
+          "end": 89.188
+        },
+        {
+          "text": "मत सोना।",
+          "start": 89.188,
+          "end": 90.271
+        }
+      ]
+    },
+    {
+      "id": "s6p3-chant-far",
+      "voice": "PITAR",
+      "fx": "far",
+      "scene": "dark",
+      "file": "story6/voiceover/part3/fx/s6p3-chant-far.wav",
+      "overlay": false,
+      "start": 90.871,
+      "end": 93.501,
+      "fileDuration": 4.23,
+      "captions": []
+    },
+    {
+      "id": "s6p3-chant-jaldi",
+      "voice": "PITAR",
+      "fx": "door",
+      "scene": "dark",
+      "file": "story6/voiceover/part3/fx/s6p3-chant-jaldi.wav",
+      "overlay": false,
+      "start": 95.701,
+      "end": 100.134,
+      "fileDuration": 4.578,
+      "captions": []
+    },
+    {
+      "id": "s6p3-ram",
+      "voice": "PITAR",
+      "fx": "room",
+      "scene": "grip",
+      "file": "story6/voiceover/part3/fx/s6p3-ram.wav",
+      "overlay": false,
+      "start": 101.934,
+      "end": 102.516,
+      "fileDuration": 1.436,
+      "captions": []
+    },
+    {
+      "id": "s6p3-ghaseet",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "drag",
+      "file": "story6/voiceover/part3/fx/s6p3-ghaseet.wav",
+      "overlay": false,
+      "start": 103.416,
+      "end": 109.69,
+      "fileDuration": 6.375,
+      "captions": [
+        {
+          "text": "आँख खुली…",
+          "start": 103.416,
+          "end": 104.302
+        },
+        {
+          "text": "तो कोई",
+          "start": 104.302,
+          "end": 104.671
+        },
+        {
+          "text": "मेरे पैर…",
+          "start": 104.671,
+          "end": 105.557
+        },
+        {
+          "text": "धीरे-धीरे दरवाज़े",
+          "start": 105.557,
+          "end": 106.738
+        },
+        {
+          "text": "की तरफ़ घसीट",
+          "start": 106.738,
+          "end": 107.476
+        },
+        {
+          "text": "रहा था।",
+          "start": 107.476,
+          "end": 108.066
+        },
+        {
+          "text": "और मैं",
+          "start": 108.066,
+          "end": 108.435
+        },
+        {
+          "text": "हिल नहीं पा",
+          "start": 108.435,
+          "end": 109.1
+        },
+        {
+          "text": "रहा था।",
+          "start": 109.1,
+          "end": 109.69
+        }
+      ]
+    },
+    {
+      "id": "s6p3-maa-kaun",
+      "voice": "MAA",
+      "fx": "room",
+      "scene": "maa",
+      "file": "story6/voiceover/part3/fx/s6p3-maa-kaun.wav",
+      "overlay": false,
+      "start": 110.49,
+      "end": 116.567,
+      "fileDuration": 6.598,
+      "captions": [
+        {
+          "text": "मनु?…",
+          "start": 110.49,
+          "end": 111.547
+        },
+        {
+          "text": "इतनी रात को",
+          "start": 111.547,
+          "end": 112.736
+        },
+        {
+          "text": "दरवाज़ा किसने खोला?",
+          "start": 112.736,
+          "end": 115.246
+        },
+        {
+          "text": "बंद कर दे।",
+          "start": 115.246,
+          "end": 116.567
+        }
+      ]
+    },
+    {
+      "id": "s6p3-kundi",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "maa",
+      "file": "story6/voiceover/part3/fx/s6p3-kundi.wav",
+      "overlay": false,
+      "start": 117.067,
+      "end": 119.156,
+      "fileDuration": 2.237,
+      "captions": [
+        {
+          "text": "कुंडी…",
+          "start": 117.067,
+          "end": 117.763
+        },
+        {
+          "text": "मैंने अंदर से",
+          "start": 117.763,
+          "end": 118.529
+        },
+        {
+          "text": "लगाई थी।",
+          "start": 118.529,
+          "end": 119.156
+        }
+      ]
+    },
+    {
+      "id": "s6p3-arthi",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "pov",
+      "file": "story6/voiceover/part3/fx/s6p3-arthi.wav",
+      "overlay": false,
+      "start": 121.756,
+      "end": 128.68,
+      "fileDuration": 7.094,
+      "captions": [
+        {
+          "text": "मैं अर्थी",
+          "start": 121.756,
+          "end": 122.385
+        },
+        {
+          "text": "पर था।",
+          "start": 122.385,
+          "end": 122.936
+        },
+        {
+          "text": "गली ऊपर से",
+          "start": 122.936,
+          "end": 123.566
+        },
+        {
+          "text": "गुज़र रही थी…",
+          "start": 123.566,
+          "end": 124.746
+        },
+        {
+          "text": "उल्टी।",
+          "start": 124.746,
+          "end": 125.375
+        },
+        {
+          "text": "और राम नाम",
+          "start": 125.375,
+          "end": 126.005
+        },
+        {
+          "text": "सत्य है…",
+          "start": 126.005,
+          "end": 126.87
+        },
+        {
+          "text": "मेरे ऊपर",
+          "start": 126.87,
+          "end": 127.421
+        },
+        {
+          "text": "से बोला जा",
+          "start": 127.421,
+          "end": 128.051
+        },
+        {
+          "text": "रहा था।",
+          "start": 128.051,
+          "end": 128.68
+        }
+      ]
+    },
+    {
+      "id": "s6p3-chant-a",
+      "voice": "PITAR",
+      "fx": "above",
+      "scene": "pov",
+      "file": "story6/voiceover/part3/fx/s6p3-chant-a.wav",
+      "overlay": true,
+      "start": 119.556,
+      "end": 128.556,
+      "fileDuration": 9.423,
+      "captions": []
+    },
+    {
+      "id": "s6p3-chant-b2",
+      "voice": "PITAR3",
+      "fx": "above",
+      "scene": "pov",
+      "file": "story6/voiceover/part3/fx/s6p3-chant-b2.wav",
+      "overlay": true,
+      "start": 119.706,
+      "end": 128.706,
+      "fileDuration": 9.37,
+      "captions": []
+    },
+    {
+      "id": "s6p3-bagal",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cheek",
+      "file": "story6/voiceover/part3/fx/s6p3-bagal.wav",
+      "overlay": false,
+      "start": 129.68,
+      "end": 135.797,
+      "fileDuration": 6.241,
+      "captions": [
+        {
+          "text": "और कफ़न",
+          "start": 129.68,
+          "end": 130.117
+        },
+        {
+          "text": "के नीचे…",
+          "start": 130.117,
+          "end": 130.918
+        },
+        {
+          "text": "मैं अकेला",
+          "start": 130.918,
+          "end": 131.501
+        },
+        {
+          "text": "नहीं था।",
+          "start": 131.501,
+          "end": 132.156
+        },
+        {
+          "text": "कोई मेरे बगल",
+          "start": 132.156,
+          "end": 132.884
+        },
+        {
+          "text": "में लेटा था।",
+          "start": 132.884,
+          "end": 133.758
+        },
+        {
+          "text": "उसका गाल…",
+          "start": 133.758,
+          "end": 134.632
+        },
+        {
+          "text": "बर्फ़ जैसा ठंडा।",
+          "start": 134.632,
+          "end": 135.797
+        }
+      ]
+    },
+    {
+      "id": "s6p3-chant-paas",
+      "voice": "PITAR",
+      "fx": "above",
+      "scene": "cheek",
+      "file": "story6/voiceover/part3/fx/s6p3-chant-paas.wav",
+      "overlay": true,
+      "start": 129.08,
+      "end": 133.519,
+      "fileDuration": 4.839,
+      "captions": []
+    },
+    {
+      "id": "s6p3-ginti",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "count",
+      "file": "story6/voiceover/part3/fx/s6p3-ginti.wav",
+      "overlay": false,
+      "start": 136.697,
+      "end": 143.842,
+      "fileDuration": 7.267,
+      "captions": [
+        {
+          "text": "मैंने कंधे गिने…",
+          "start": 136.697,
+          "end": 138.305
+        },
+        {
+          "text": "एक…",
+          "start": 138.305,
+          "end": 138.93
+        },
+        {
+          "text": "दो…",
+          "start": 138.93,
+          "end": 139.555
+        },
+        {
+          "text": "तीन।",
+          "start": 139.555,
+          "end": 140.091
+        },
+        {
+          "text": "चौथा कोना",
+          "start": 140.091,
+          "end": 140.805
+        },
+        {
+          "text": "ख़ाली था…",
+          "start": 140.805,
+          "end": 141.877
+        },
+        {
+          "text": "तो ये घाट",
+          "start": 141.877,
+          "end": 142.502
+        },
+        {
+          "text": "नहीं पहुँचेगी।",
+          "start": 142.502,
+          "end": 143.842
+        }
+      ]
+    },
+    {
+      "id": "s6p3-amma-palat",
+      "voice": "AMMA",
+      "fx": "whisper-around",
+      "scene": "fourth",
+      "file": "story6/voiceover/part3/fx/s6p3-amma-palat.wav",
+      "overlay": false,
+      "start": 147.042,
+      "end": 152.891,
+      "fileDuration": 5.85,
+      "captions": [
+        {
+          "text": "देखना मत,",
+          "start": 147.042,
+          "end": 147.76
+        },
+        {
+          "text": "बेटा…",
+          "start": 147.76,
+          "end": 148.684
+        },
+        {
+          "text": "उन्हें तेरी लाश",
+          "start": 148.684,
+          "end": 150.018
+        },
+        {
+          "text": "नहीं चाहिए।",
+          "start": 150.018,
+          "end": 151.249
+        },
+        {
+          "text": "तेरा कंधा चाहिए।",
+          "start": 151.249,
+          "end": 152.891
+        }
+      ]
+    },
+    {
+      "id": "s6p3-main",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "fourth",
+      "file": "story6/voiceover/part3/fx/s6p3-main.wav",
+      "overlay": false,
+      "start": 154.191,
+      "end": 157.621,
+      "fileDuration": 3.526,
+      "captions": [
+        {
+          "text": "इस बार चौथा",
+          "start": 154.191,
+          "end": 154.909
+        },
+        {
+          "text": "कंधा भी कोई",
+          "start": 154.909,
+          "end": 155.627
+        },
+        {
+          "text": "दे रहा था।",
+          "start": 155.627,
+          "end": 156.424
+        },
+        {
+          "text": "वो…",
+          "start": 156.424,
+          "end": 156.983
+        },
+        {
+          "text": "मैं था।",
+          "start": 156.983,
+          "end": 157.621
+        }
+      ]
+    },
+    {
+      "id": "s6p3-bhaaga",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "mandir",
+      "file": "story6/voiceover/part3/fx/s6p3-bhaaga.wav",
+      "overlay": false,
+      "start": 162.321,
+      "end": 165.39,
+      "fileDuration": 3.189,
+      "captions": [
+        {
+          "text": "और मोड़ पर…",
+          "start": 162.321,
+          "end": 163.228
+        },
+        {
+          "text": "वो \"मैं\"…",
+          "start": 163.228,
+          "end": 164.065
+        },
+        {
+          "text": "कंधा छोड़कर",
+          "start": 164.065,
+          "end": 164.762
+        },
+        {
+          "text": "भाग गया।",
+          "start": 164.762,
+          "end": 165.39
+        }
+      ]
+    },
+    {
+      "id": "s6p3-cta2",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cta",
+      "file": "story6/voiceover/part3/fx/s6p3-cta2.wav",
+      "overlay": false,
+      "start": 166.69,
+      "end": 169.853,
+      "fileDuration": 3.281,
+      "captions": [
+        {
+          "text": "भाग 4…",
+          "start": 166.69,
+          "end": 167.368
+        },
+        {
+          "text": "ठीक यहीं से",
+          "start": 167.368,
+          "end": 168.046
+        },
+        {
+          "text": "शुरू होगा।",
+          "start": 168.046,
+          "end": 168.874
+        },
+        {
+          "text": "Follow कर लो।",
+          "start": 168.874,
+          "end": 169.853
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "recap",
+      "start": 0,
+      "end": 3.763
+    },
+    {
+      "id": "hook",
+      "start": 3.763,
+      "end": 9.467
+    },
+    {
+      "id": "dawn",
+      "start": 9.467,
+      "end": 22.133
+    },
+    {
+      "id": "chutki",
+      "start": 22.133,
+      "end": 25.986
+    },
+    {
+      "id": "maa",
+      "start": 25.986,
+      "end": 30.858
+    },
+    {
+      "id": "papa",
+      "start": 30.858,
+      "end": 40.389
+    },
+    {
+      "id": "shoulder",
+      "start": 40.389,
+      "end": 44.47
+    },
+    {
+      "id": "ghat",
+      "start": 44.47,
+      "end": 49.345
+    },
+    {
+      "id": "pyre",
+      "start": 49.345,
+      "end": 54.97
+    },
+    {
+      "id": "babu",
+      "start": 54.97,
+      "end": 59.555
+    },
+    {
+      "id": "register",
+      "start": 59.555,
+      "end": 79.014
+    },
+    {
+      "id": "sleep",
+      "start": 79.014,
+      "end": 85.399
+    },
+    {
+      "id": "memory",
+      "start": 85.399,
+      "end": 90.571
+    },
+    {
+      "id": "dark",
+      "start": 90.571,
+      "end": 100.484
+    },
+    {
+      "id": "grip",
+      "start": 100.484,
+      "end": 102.866
+    },
+    {
+      "id": "drag",
+      "start": 102.866,
+      "end": 110.04
+    },
+    {
+      "id": "maa",
+      "start": 110.04,
+      "end": 119.506
+    },
+    {
+      "id": "pov",
+      "start": 119.506,
+      "end": 129.03
+    },
+    {
+      "id": "cheek",
+      "start": 129.03,
+      "end": 136.147
+    },
+    {
+      "id": "count",
+      "start": 136.147,
+      "end": 144.192
+    },
+    {
+      "id": "fourth",
+      "start": 144.192,
+      "end": 157.971
+    },
+    {
+      "id": "mandir",
+      "start": 157.971,
+      "end": 165.74
+    },
+    {
+      "id": "cta",
+      "start": 165.74,
+      "end": 171.853
+    }
+  ]
+}

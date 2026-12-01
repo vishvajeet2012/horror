@@ -1,0 +1,664 @@
+{
+  "fps": 30,
+  "duration": 123.567,
+  "durationInFrames": 3708,
+  "segments": [
+    {
+      "id": "s8p3-recap",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "recap",
+      "file": "story8/voiceover/part3/fx/s8p3-recap.wav",
+      "overlay": false,
+      "start": 0.15,
+      "end": 2.725,
+      "fileDuration": 2.66,
+      "captions": [
+        {
+          "text": "वो राख में…",
+          "start": 0.15,
+          "end": 1.055
+        },
+        {
+          "text": "जले हुए नाख़ून",
+          "start": 1.055,
+          "end": 1.89
+        },
+        {
+          "text": "ढूँढ रही थी।",
+          "start": 1.89,
+          "end": 2.725
+        }
+      ]
+    },
+    {
+      "id": "s8p3-hook",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "hook",
+      "file": "story8/voiceover/part3/fx/s8p3-hook.wav",
+      "overlay": false,
+      "start": 3.075,
+      "end": 6.237,
+      "fileDuration": 3.252,
+      "captions": [
+        {
+          "text": "आज रात",
+          "start": 3.075,
+          "end": 3.47
+        },
+        {
+          "text": "छत से टक-टक",
+          "start": 3.47,
+          "end": 4.182
+        },
+        {
+          "text": "सुनाई दे…",
+          "start": 4.182,
+          "end": 5.13
+        },
+        {
+          "text": "तो ऊपर",
+          "start": 5.13,
+          "end": 5.526
+        },
+        {
+          "text": "मत जाना।",
+          "start": 5.526,
+          "end": 6.237
+        }
+      ]
+    },
+    {
+      "id": "s8p3-nani",
+      "voice": "NANI",
+      "fx": "close",
+      "scene": "night3",
+      "file": "story8/voiceover/part3/fx/s8p3-nani.wav",
+      "overlay": false,
+      "start": 7.887,
+      "end": 16.198,
+      "fileDuration": 8.325,
+      "captions": [
+        {
+          "text": "हर रात वो",
+          "start": 7.887,
+          "end": 8.663
+        },
+        {
+          "text": "पिछली रात से",
+          "start": 8.663,
+          "end": 9.771
+        },
+        {
+          "text": "ज़्यादा ले जाएगी,",
+          "start": 9.771,
+          "end": 11.322
+        },
+        {
+          "text": "आरू।",
+          "start": 11.322,
+          "end": 11.987
+        },
+        {
+          "text": "और जितने नाख़ून",
+          "start": 11.987,
+          "end": 13.428
+        },
+        {
+          "text": "उसके पास…",
+          "start": 13.428,
+          "end": 14.757
+        },
+        {
+          "text": "उतना तू उसका।",
+          "start": 14.757,
+          "end": 16.198
+        }
+      ]
+    },
+    {
+      "id": "s8p3-chaar",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "night3",
+      "file": "story8/voiceover/part3/fx/s8p3-chaar.wav",
+      "overlay": false,
+      "start": 16.798,
+      "end": 21.721,
+      "fileDuration": 5.072,
+      "captions": [
+        {
+          "text": "पाँच नाख़ून अब",
+          "start": 16.798,
+          "end": 17.63
+        },
+        {
+          "text": "मेरे नहीं थे।",
+          "start": 17.63,
+          "end": 18.531
+        },
+        {
+          "text": "और माँ…",
+          "start": 18.531,
+          "end": 19.225
+        },
+        {
+          "text": "पूरी शाम…",
+          "start": 19.225,
+          "end": 20.057
+        },
+        {
+          "text": "मुझसे नज़रें चुरा",
+          "start": 20.057,
+          "end": 21.097
+        },
+        {
+          "text": "रही थीं।",
+          "start": 21.097,
+          "end": 21.721
+        }
+      ]
+    },
+    {
+      "id": "s8p3-takatak",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "takatak",
+      "file": "story8/voiceover/part3/fx/s8p3-takatak.wav",
+      "overlay": false,
+      "start": 23.521,
+      "end": 30.164,
+      "fileDuration": 6.732,
+      "captions": [
+        {
+          "text": "रात दो बजे…",
+          "start": 23.521,
+          "end": 24.47
+        },
+        {
+          "text": "पीछे वाली भूसे",
+          "start": 24.47,
+          "end": 25.346
+        },
+        {
+          "text": "की कोठरी की",
+          "start": 25.346,
+          "end": 26.003
+        },
+        {
+          "text": "छत से टक-टक",
+          "start": 26.003,
+          "end": 26.66
+        },
+        {
+          "text": "आने लगी।",
+          "start": 26.66,
+          "end": 27.317
+        },
+        {
+          "text": "जैसे कोई",
+          "start": 27.317,
+          "end": 27.828
+        },
+        {
+          "text": "लंबा नाख़ून…",
+          "start": 27.828,
+          "end": 28.923
+        },
+        {
+          "text": "लकड़ी पर चल",
+          "start": 28.923,
+          "end": 29.58
+        },
+        {
+          "text": "रहा हो।",
+          "start": 29.58,
+          "end": 30.164
+        }
+      ]
+    },
+    {
+      "id": "s8p3-seedhi",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "takatak",
+      "file": "story8/voiceover/part3/fx/s8p3-seedhi.wav",
+      "overlay": false,
+      "start": 36.764,
+      "end": 41.24,
+      "fileDuration": 4.58,
+      "captions": [
+        {
+          "text": "कुंडी बाहर",
+          "start": 36.764,
+          "end": 37.414
+        },
+        {
+          "text": "से लगाकर…",
+          "start": 37.414,
+          "end": 38.28
+        },
+        {
+          "text": "मैं लालटेन लेकर",
+          "start": 38.28,
+          "end": 39.219
+        },
+        {
+          "text": "कोठरी तक गया।",
+          "start": 39.219,
+          "end": 40.157
+        },
+        {
+          "text": "और सीढ़ी",
+          "start": 40.157,
+          "end": 40.662
+        },
+        {
+          "text": "लगा दी।",
+          "start": 40.662,
+          "end": 41.24
+        }
+      ]
+    },
+    {
+      "id": "s8p3-deewar",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "potli",
+      "file": "story8/voiceover/part3/fx/s8p3-deewar.wav",
+      "overlay": false,
+      "start": 52.64,
+      "end": 55.583,
+      "fileDuration": 3.061,
+      "captions": [
+        {
+          "text": "दीवार में…",
+          "start": 52.64,
+          "end": 53.647
+        },
+        {
+          "text": "सैकड़ों नाख़ून धँसे",
+          "start": 53.647,
+          "end": 54.963
+        },
+        {
+          "text": "हुए थे।",
+          "start": 54.963,
+          "end": 55.583
+        }
+      ]
+    },
+    {
+      "id": "s8p3-potli",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "potli",
+      "file": "story8/voiceover/part3/fx/s8p3-potli.wav",
+      "overlay": false,
+      "start": 56.283,
+      "end": 65.999,
+      "fileDuration": 9.844,
+      "captions": [
+        {
+          "text": "ऊपर मेरे पाँच",
+          "start": 56.283,
+          "end": 57.125
+        },
+        {
+          "text": "नाख़ून थे।",
+          "start": 57.125,
+          "end": 57.966
+        },
+        {
+          "text": "और उनके नीचे…",
+          "start": 57.966,
+          "end": 59.114
+        },
+        {
+          "text": "किसी औरत के",
+          "start": 59.114,
+          "end": 59.802
+        },
+        {
+          "text": "पतले नाख़ून…",
+          "start": 59.802,
+          "end": 60.95
+        },
+        {
+          "text": "मेहँदी लगे…",
+          "start": 60.95,
+          "end": 62.021
+        },
+        {
+          "text": "सैकड़ों।",
+          "start": 62.021,
+          "end": 62.786
+        },
+        {
+          "text": "जैसे कोई",
+          "start": 62.786,
+          "end": 63.321
+        },
+        {
+          "text": "बरसों से…",
+          "start": 63.321,
+          "end": 64.239
+        },
+        {
+          "text": "यहाँ एक-एक करके",
+          "start": 64.239,
+          "end": 65.234
+        },
+        {
+          "text": "रख रहा हो।",
+          "start": 65.234,
+          "end": 65.999
+        }
+      ]
+    },
+    {
+      "id": "s8p3-phenk",
+      "voice": "NANI",
+      "fx": "far",
+      "scene": "potli",
+      "file": "story8/voiceover/part3/fx/s8p3-phenk.wav",
+      "overlay": false,
+      "start": 66.649,
+      "end": 75.434,
+      "fileDuration": 10.343,
+      "captions": [
+        {
+          "text": "आरू! पोटली",
+          "start": 66.649,
+          "end": 67.499
+        },
+        {
+          "text": "नीचे ला…",
+          "start": 67.499,
+          "end": 68.538
+        },
+        {
+          "text": "चूल्हे में!",
+          "start": 68.538,
+          "end": 69.483
+        },
+        {
+          "text": "पोटली जली…",
+          "start": 69.483,
+          "end": 70.711
+        },
+        {
+          "text": "तो उसके सारे",
+          "start": 70.711,
+          "end": 71.656
+        },
+        {
+          "text": "नाख़ून लौट जाएँगे…",
+          "start": 71.656,
+          "end": 73.545
+        },
+        {
+          "text": "और वो",
+          "start": 73.545,
+          "end": 73.923
+        },
+        {
+          "text": "भी उसी आग",
+          "start": 73.923,
+          "end": 74.584
+        },
+        {
+          "text": "में जलेगी!",
+          "start": 74.584,
+          "end": 75.434
+        }
+      ]
+    },
+    {
+      "id": "s8p3-ginti",
+      "voice": "NAKHCHUNI",
+      "fx": "ear",
+      "scene": "darkcount",
+      "file": "story8/voiceover/part3/fx/s8p3-ginti.wav",
+      "overlay": false,
+      "start": 87.434,
+      "end": 89.872,
+      "fileDuration": 2.453,
+      "captions": [
+        {
+          "text": "…नौ…",
+          "start": 87.434,
+          "end": 88.176
+        },
+        {
+          "text": "दस…",
+          "start": 88.176,
+          "end": 88.918
+        },
+        {
+          "text": "ग्यारह।",
+          "start": 88.918,
+          "end": 89.872
+        }
+      ]
+    },
+    {
+      "id": "s8p3-gin",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "darkcount",
+      "file": "story8/voiceover/part3/fx/s8p3-gin.wav",
+      "overlay": false,
+      "start": 90.572,
+      "end": 93.737,
+      "fileDuration": 3.268,
+      "captions": [
+        {
+          "text": "मैं कुछ",
+          "start": 90.572,
+          "end": 91.047
+        },
+        {
+          "text": "देख नहीं पा",
+          "start": 91.047,
+          "end": 91.759
+        },
+        {
+          "text": "रहा था…",
+          "start": 91.759,
+          "end": 92.55
+        },
+        {
+          "text": "बस गिन पा",
+          "start": 92.55,
+          "end": 93.104
+        },
+        {
+          "text": "रहा था।",
+          "start": 93.104,
+          "end": 93.737
+        }
+      ]
+    },
+    {
+      "id": "s8p3-phir",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "fall",
+      "file": "story8/voiceover/part3/fx/s8p3-phir.wav",
+      "overlay": false,
+      "start": 97.937,
+      "end": 103.7,
+      "fileDuration": 5.838,
+      "captions": [
+        {
+          "text": "पोटली…",
+          "start": 97.937,
+          "end": 98.615
+        },
+        {
+          "text": "फिर उसके",
+          "start": 98.615,
+          "end": 99.09
+        },
+        {
+          "text": "पास थी।",
+          "start": 99.09,
+          "end": 99.632
+        },
+        {
+          "text": "हाथ की नौ",
+          "start": 99.632,
+          "end": 100.107
+        },
+        {
+          "text": "उँगलियों के बाद…",
+          "start": 100.107,
+          "end": 101.327
+        },
+        {
+          "text": "वो मेरे पैरों",
+          "start": 101.327,
+          "end": 102.073
+        },
+        {
+          "text": "के दो नाख़ून",
+          "start": 102.073,
+          "end": 102.751
+        },
+        {
+          "text": "भी काट ले",
+          "start": 102.751,
+          "end": 103.225
+        },
+        {
+          "text": "गई थी।",
+          "start": 103.225,
+          "end": 103.7
+        }
+      ]
+    },
+    {
+      "id": "s8p3-khaali",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cliff",
+      "file": "story8/voiceover/part3/fx/s8p3-khaali.wav",
+      "overlay": false,
+      "start": 106.1,
+      "end": 107.873,
+      "fileDuration": 1.91,
+      "captions": [
+        {
+          "text": "माँ की खाट…",
+          "start": 106.1,
+          "end": 107.102
+        },
+        {
+          "text": "ख़ाली थी।",
+          "start": 107.102,
+          "end": 107.873
+        }
+      ]
+    },
+    {
+      "id": "s8p3-le",
+      "voice": "MAA",
+      "fx": "far",
+      "scene": "cliff",
+      "file": "story8/voiceover/part3/fx/s8p3-le.wav",
+      "overlay": false,
+      "start": 109.473,
+      "end": 110.572,
+      "fileDuration": 2.665,
+      "captions": [
+        {
+          "text": "ले…",
+          "start": 109.473,
+          "end": 110.572
+        }
+      ]
+    },
+    {
+      "id": "s8p3-cta",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "cta",
+      "file": "story8/voiceover/part3/fx/s8p3-cta.wav",
+      "overlay": false,
+      "start": 118.572,
+      "end": 121.767,
+      "fileDuration": 3.263,
+      "captions": [
+        {
+          "text": "भाग 4…",
+          "start": 118.572,
+          "end": 119.257
+        },
+        {
+          "text": "ठीक यहीं से",
+          "start": 119.257,
+          "end": 119.941
+        },
+        {
+          "text": "शुरू होगा।",
+          "start": 119.941,
+          "end": 120.778
+        },
+        {
+          "text": "Follow कर लो।",
+          "start": 120.778,
+          "end": 121.767
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "recap",
+      "start": 0,
+      "end": 2.9
+    },
+    {
+      "id": "hook",
+      "start": 2.9,
+      "end": 6.587
+    },
+    {
+      "id": "night3",
+      "start": 6.587,
+      "end": 22.071
+    },
+    {
+      "id": "takatak",
+      "start": 22.071,
+      "end": 41.59
+    },
+    {
+      "id": "potli",
+      "start": 41.59,
+      "end": 75.784
+    },
+    {
+      "id": "darkcount",
+      "start": 75.784,
+      "end": 94.087
+    },
+    {
+      "id": "fall",
+      "start": 94.087,
+      "end": 104.05
+    },
+    {
+      "id": "cliff",
+      "start": 104.05,
+      "end": 110.922
+    },
+    {
+      "id": "cta",
+      "start": 110.922,
+      "end": 123.567
+    }
+  ]
+}

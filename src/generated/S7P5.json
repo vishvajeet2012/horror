@@ -1,0 +1,788 @@
+{
+  "fps": 30,
+  "duration": 151.791,
+  "durationInFrames": 4554,
+  "segments": [
+    {
+      "id": "s7p5-recap",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "recap",
+      "file": "story7/voiceover/part5/fx/s7p5-recap.wav",
+      "overlay": false,
+      "start": 0.15,
+      "end": 2.674,
+      "fileDuration": 2.692,
+      "captions": [
+        {
+          "text": "…और मेरी",
+          "start": 0.15,
+          "end": 0.595
+        },
+        {
+          "text": "परछाईं ने…",
+          "start": 0.595,
+          "end": 1.56
+        },
+        {
+          "text": "एक पल",
+          "start": 1.56,
+          "end": 1.857
+        },
+        {
+          "text": "बाद उठाया।",
+          "start": 1.857,
+          "end": 2.674
+        }
+      ]
+    },
+    {
+      "id": "s7p5-hook",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "hook",
+      "file": "story7/voiceover/part5/fx/s7p5-hook.wav",
+      "overlay": false,
+      "start": 3.124,
+      "end": 8.562,
+      "fileDuration": 5.528,
+      "captions": [
+        {
+          "text": "आज रात अगर",
+          "start": 3.124,
+          "end": 3.682
+        },
+        {
+          "text": "माँ की",
+          "start": 3.682,
+          "end": 4.03
+        },
+        {
+          "text": "आवाज़ में लोरी",
+          "start": 4.03,
+          "end": 4.867
+        },
+        {
+          "text": "सुनाई दे…",
+          "start": 4.867,
+          "end": 5.704
+        },
+        {
+          "text": "और माँ",
+          "start": 5.704,
+          "end": 6.052
+        },
+        {
+          "text": "बगल में सो",
+          "start": 6.052,
+          "end": 6.61
+        },
+        {
+          "text": "रही हों…",
+          "start": 6.61,
+          "end": 7.377
+        },
+        {
+          "text": "तो आँखें",
+          "start": 7.377,
+          "end": 7.865
+        },
+        {
+          "text": "मत खोलना।",
+          "start": 7.865,
+          "end": 8.562
+        }
+      ]
+    },
+    {
+      "id": "s7p5-nazar",
+      "voice": "DADI",
+      "fx": "close",
+      "scene": "nazar",
+      "file": "story7/voiceover/part5/fx/s7p5-nazar.wav",
+      "overlay": false,
+      "start": 10.462,
+      "end": 14.797,
+      "fileDuration": 4.348,
+      "captions": [
+        {
+          "text": "जिसकी परछाईं देर",
+          "start": 10.462,
+          "end": 11.942
+        },
+        {
+          "text": "से चले…",
+          "start": 11.942,
+          "end": 13
+        },
+        {
+          "text": "उस पर उसकी",
+          "start": 13,
+          "end": 13.845
+        },
+        {
+          "text": "नज़र है।",
+          "start": 13.845,
+          "end": 14.797
+        }
+      ]
+    },
+    {
+      "id": "s7p5-jaag",
+      "voice": "DADI",
+      "fx": "close",
+      "scene": "nazar",
+      "file": "story7/voiceover/part5/fx/s7p5-jaag.wav",
+      "overlay": false,
+      "start": 15.297,
+      "end": 21.434,
+      "fileDuration": 6.137,
+      "captions": [
+        {
+          "text": "आज रात",
+          "start": 15.297,
+          "end": 15.876
+        },
+        {
+          "text": "तू जागेगा…",
+          "start": 15.876,
+          "end": 17.381
+        },
+        {
+          "text": "और जब-जब",
+          "start": 17.381,
+          "end": 18.192
+        },
+        {
+          "text": "अँधेरा हो…",
+          "start": 18.192,
+          "end": 19.697
+        },
+        {
+          "text": "तीली तू जलाएगा।",
+          "start": 19.697,
+          "end": 21.434
+        }
+      ]
+    },
+    {
+      "id": "s7p5-tel",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "nazar",
+      "file": "story7/voiceover/part5/fx/s7p5-tel.wav",
+      "overlay": false,
+      "start": 22.734,
+      "end": 26.322,
+      "fileDuration": 3.815,
+      "captions": [
+        {
+          "text": "तेल थोड़ा",
+          "start": 22.734,
+          "end": 23.345
+        },
+        {
+          "text": "बचा था।",
+          "start": 23.345,
+          "end": 23.955
+        },
+        {
+          "text": "और माचिस में…",
+          "start": 23.955,
+          "end": 25.101
+        },
+        {
+          "text": "बस पाँच तीलियाँ।",
+          "start": 25.101,
+          "end": 26.322
+        }
+      ]
+    },
+    {
+      "id": "s7p5-munni1",
+      "voice": "MUNNI",
+      "fx": "close",
+      "scene": "munni",
+      "file": "story7/voiceover/part5/fx/s7p5-munni1.wav",
+      "overlay": false,
+      "start": 27.322,
+      "end": 30.539,
+      "fileDuration": 3.231,
+      "captions": [
+        {
+          "text": "भैया…",
+          "start": 27.322,
+          "end": 28.528
+        },
+        {
+          "text": "मैं भी जागूँगी।",
+          "start": 28.528,
+          "end": 30.539
+        }
+      ]
+    },
+    {
+      "id": "s7p5-rakh",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "munni",
+      "file": "story7/voiceover/part5/fx/s7p5-rakh.wav",
+      "overlay": false,
+      "start": 31.339,
+      "end": 34.077,
+      "fileDuration": 2.836,
+      "captions": [
+        {
+          "text": "ये रख ले।",
+          "start": 31.339,
+          "end": 32.064
+        },
+        {
+          "text": "अँधेरा हो…",
+          "start": 32.064,
+          "end": 33.111
+        },
+        {
+          "text": "तो जला देना।",
+          "start": 33.111,
+          "end": 34.077
+        }
+      ]
+    },
+    {
+      "id": "s7p5-munni2",
+      "voice": "MUNNI",
+      "fx": "close",
+      "scene": "munni",
+      "file": "story7/voiceover/part5/fx/s7p5-munni2.wav",
+      "overlay": false,
+      "start": 35.677,
+      "end": 42.219,
+      "fileDuration": 6.556,
+      "captions": [
+        {
+          "text": "भैया…",
+          "start": 35.677,
+          "end": 36.788
+        },
+        {
+          "text": "दीवार वाले रात",
+          "start": 36.788,
+          "end": 38.269
+        },
+        {
+          "text": "भर खटखटाते हैं…",
+          "start": 38.269,
+          "end": 40.367
+        },
+        {
+          "text": "कुछ माँगते हैं।",
+          "start": 40.367,
+          "end": 42.219
+        }
+      ]
+    },
+    {
+      "id": "s7p5-lori1",
+      "voice": "MAA",
+      "fx": "far",
+      "scene": "lori",
+      "file": "story7/voiceover/part5/fx/s7p5-lori1.wav",
+      "overlay": false,
+      "start": 45.419,
+      "end": 48.761,
+      "fileDuration": 4.903,
+      "captions": [
+        {
+          "text": "सो जा दीपू…",
+          "start": 45.419,
+          "end": 47.394
+        },
+        {
+          "text": "सो जा…",
+          "start": 47.394,
+          "end": 48.761
+        }
+      ]
+    },
+    {
+      "id": "s7p5-kaun",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "lori",
+      "file": "story7/voiceover/part5/fx/s7p5-kaun.wav",
+      "overlay": false,
+      "start": 49.361,
+      "end": 53.199,
+      "fileDuration": 4.007,
+      "captions": [
+        {
+          "text": "माँ मेरे",
+          "start": 49.361,
+          "end": 49.859
+        },
+        {
+          "text": "बगल में सो",
+          "start": 49.859,
+          "end": 50.427
+        },
+        {
+          "text": "रही थीं।",
+          "start": 50.427,
+          "end": 51.067
+        },
+        {
+          "text": "तो लोरी…",
+          "start": 51.067,
+          "end": 51.849
+        },
+        {
+          "text": "कोने से कौन",
+          "start": 51.849,
+          "end": 52.488
+        },
+        {
+          "text": "गा रहा था?",
+          "start": 52.488,
+          "end": 53.199
+        }
+      ]
+    },
+    {
+      "id": "s7p5-lori2",
+      "voice": "MAA",
+      "fx": "above",
+      "scene": "js1",
+      "file": "story7/voiceover/part5/fx/s7p5-lori2.wav",
+      "overlay": false,
+      "start": 54.899,
+      "end": 57.872,
+      "fileDuration": 3.329,
+      "captions": [
+        {
+          "text": "सो जा…",
+          "start": 54.899,
+          "end": 56.115
+        },
+        {
+          "text": "सो जा दीपू…",
+          "start": 56.115,
+          "end": 57.872
+        }
+      ]
+    },
+    {
+      "id": "s7p5-lori3",
+      "voice": "MAA",
+      "fx": "close",
+      "scene": "after1",
+      "file": "story7/voiceover/part5/fx/s7p5-lori3.wav",
+      "overlay": false,
+      "start": 62.272,
+      "end": 67.005,
+      "fileDuration": 4.733,
+      "captions": [
+        {
+          "text": "सो जा दीपू…",
+          "start": 62.272,
+          "end": 64.323
+        },
+        {
+          "text": "आँखें बंद",
+          "start": 64.323,
+          "end": 65.585
+        },
+        {
+          "text": "कर ले…",
+          "start": 65.585,
+          "end": 67.005
+        }
+      ]
+    },
+    {
+      "id": "s7p5-lori3-drop",
+      "voice": "MAA",
+      "fx": "close",
+      "scene": "after1",
+      "file": "story7/voiceover/part5/fx/s7p5-lori3-drop.wav",
+      "overlay": true,
+      "start": 67.055,
+      "end": 68.581,
+      "fileDuration": 1.54,
+      "captions": []
+    },
+    {
+      "id": "s7p5-sheesha",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "after1",
+      "file": "story7/voiceover/part5/fx/s7p5-sheesha.wav",
+      "overlay": false,
+      "start": 71.205,
+      "end": 75.162,
+      "fileDuration": 4.104,
+      "captions": [
+        {
+          "text": "मैंने आँखें बंद",
+          "start": 71.205,
+          "end": 72.077
+        },
+        {
+          "text": "नहीं कीं।",
+          "start": 72.077,
+          "end": 72.748
+        },
+        {
+          "text": "मैंने लालटेन के",
+          "start": 72.748,
+          "end": 73.619
+        },
+        {
+          "text": "शीशे में…",
+          "start": 73.619,
+          "end": 74.424
+        },
+        {
+          "text": "पीछे देखा।",
+          "start": 74.424,
+          "end": 75.162
+        }
+      ]
+    },
+    {
+      "id": "s7p5-lori4",
+      "voice": "MAA",
+      "fx": "room",
+      "scene": "js2",
+      "file": "story7/voiceover/part5/fx/s7p5-lori4.wav",
+      "overlay": false,
+      "start": 78.962,
+      "end": 83.362,
+      "fileDuration": 4.944,
+      "captions": []
+    },
+    {
+      "id": "s7p5-telkhatm",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "js2",
+      "file": "story7/voiceover/part5/fx/s7p5-telkhatm.wav",
+      "overlay": false,
+      "start": 85.962,
+      "end": 87.387,
+      "fileDuration": 1.606,
+      "captions": [
+        {
+          "text": "तेल ख़त्म।",
+          "start": 85.962,
+          "end": 87.387
+        }
+      ]
+    },
+    {
+      "id": "s7p5-teeli",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "andhera",
+      "file": "story7/voiceover/part5/fx/s7p5-teeli.wav",
+      "overlay": false,
+      "start": 88.987,
+      "end": 90.407,
+      "fileDuration": 1.509,
+      "captions": [
+        {
+          "text": "मैंने तीली निकाली…",
+          "start": 88.987,
+          "end": 90.407
+        }
+      ]
+    },
+    {
+      "id": "s7p5-ungli",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "andhera",
+      "file": "story7/voiceover/part5/fx/s7p5-ungli.wav",
+      "overlay": false,
+      "start": 93.207,
+      "end": 97.266,
+      "fileDuration": 4.161,
+      "captions": [
+        {
+          "text": "तीली घिसने ही",
+          "start": 93.207,
+          "end": 93.905
+        },
+        {
+          "text": "वाला था…",
+          "start": 93.905,
+          "end": 94.602
+        },
+        {
+          "text": "कि किसी की",
+          "start": 94.602,
+          "end": 95.11
+        },
+        {
+          "text": "ठंडी उँगलियाँ…",
+          "start": 95.11,
+          "end": 96.188
+        },
+        {
+          "text": "मेरी कलाई पर",
+          "start": 96.188,
+          "end": 96.822
+        },
+        {
+          "text": "आ गईं।",
+          "start": 96.822,
+          "end": 97.266
+        }
+      ]
+    },
+    {
+      "id": "s7p5-bikhar",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "andhera",
+      "file": "story7/voiceover/part5/fx/s7p5-bikhar.wav",
+      "overlay": false,
+      "start": 99.866,
+      "end": 101.669,
+      "fileDuration": 1.861,
+      "captions": [
+        {
+          "text": "तीलियाँ…",
+          "start": 99.866,
+          "end": 100.564
+        },
+        {
+          "text": "अँधेरे में",
+          "start": 100.564,
+          "end": 101.087
+        },
+        {
+          "text": "बिखर गईं।",
+          "start": 101.087,
+          "end": 101.669
+        }
+      ]
+    },
+    {
+      "id": "s7p5-phunkaar",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "phunkaar",
+      "file": "story7/voiceover/part5/fx/s7p5-phunkaar.wav",
+      "overlay": false,
+      "start": 116.169,
+      "end": 120.895,
+      "fileDuration": 4.871,
+      "captions": [
+        {
+          "text": "अँधेरे में…",
+          "start": 116.169,
+          "end": 117.203
+        },
+        {
+          "text": "किसी ने ग़ुस्से",
+          "start": 117.203,
+          "end": 118.163
+        },
+        {
+          "text": "से फुफकारा।",
+          "start": 118.163,
+          "end": 119.049
+        },
+        {
+          "text": "और चाची",
+          "start": 119.049,
+          "end": 119.492
+        },
+        {
+          "text": "की साँस…",
+          "start": 119.492,
+          "end": 120.304
+        },
+        {
+          "text": "लौट आई।",
+          "start": 120.304,
+          "end": 120.895
+        }
+      ]
+    },
+    {
+      "id": "s7p5-garv",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "phunkaar",
+      "file": "story7/voiceover/part5/fx/s7p5-garv.wav",
+      "overlay": false,
+      "start": 124.895,
+      "end": 127.882,
+      "fileDuration": 3.172,
+      "captions": [
+        {
+          "text": "दादी ने अपनी",
+          "start": 124.895,
+          "end": 125.624
+        },
+        {
+          "text": "जान पर खेलकर…",
+          "start": 125.624,
+          "end": 126.716
+        },
+        {
+          "text": "चाची को",
+          "start": 126.716,
+          "end": 127.153
+        },
+        {
+          "text": "बचा लिया।",
+          "start": 127.153,
+          "end": 127.882
+        }
+      ]
+    },
+    {
+      "id": "s7p5-maachis",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cliff",
+      "file": "story7/voiceover/part5/fx/s7p5-maachis.wav",
+      "overlay": false,
+      "start": 138.882,
+      "end": 142.462,
+      "fileDuration": 3.664,
+      "captions": [
+        {
+          "text": "किसी ने…",
+          "start": 138.882,
+          "end": 139.82
+        },
+        {
+          "text": "अँधेरे में…",
+          "start": 139.82,
+          "end": 141.013
+        },
+        {
+          "text": "मुझे माचिस",
+          "start": 141.013,
+          "end": 141.78
+        },
+        {
+          "text": "थमा दी।",
+          "start": 141.78,
+          "end": 142.462
+        }
+      ]
+    },
+    {
+      "id": "s7p5-lori5",
+      "voice": "MAA",
+      "fx": "far",
+      "scene": "cliff",
+      "file": "story7/voiceover/part5/fx/s7p5-lori5.wav",
+      "overlay": false,
+      "start": 144.262,
+      "end": 145.518,
+      "fileDuration": 2.726,
+      "captions": []
+    },
+    {
+      "id": "s7p5-cta",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cta",
+      "file": "story7/voiceover/part5/fx/s7p5-cta.wav",
+      "overlay": false,
+      "start": 147.118,
+      "end": 150.191,
+      "fileDuration": 3.182,
+      "captions": [
+        {
+          "text": "भाग 6…",
+          "start": 147.118,
+          "end": 147.776
+        },
+        {
+          "text": "ठीक यहीं से",
+          "start": 147.776,
+          "end": 148.435
+        },
+        {
+          "text": "शुरू होगा।",
+          "start": 148.435,
+          "end": 149.24
+        },
+        {
+          "text": "Follow कर लो।",
+          "start": 149.24,
+          "end": 150.191
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "recap",
+      "start": 0,
+      "end": 2.899
+    },
+    {
+      "id": "hook",
+      "start": 2.899,
+      "end": 8.912
+    },
+    {
+      "id": "nazar",
+      "start": 8.912,
+      "end": 26.672
+    },
+    {
+      "id": "munni",
+      "start": 26.672,
+      "end": 42.569
+    },
+    {
+      "id": "lori",
+      "start": 42.569,
+      "end": 53.549
+    },
+    {
+      "id": "js1",
+      "start": 53.549,
+      "end": 58.222
+    },
+    {
+      "id": "after1",
+      "start": 58.222,
+      "end": 75.512
+    },
+    {
+      "id": "js2",
+      "start": 75.512,
+      "end": 87.737
+    },
+    {
+      "id": "andhera",
+      "start": 87.737,
+      "end": 102.019
+    },
+    {
+      "id": "phunkaar",
+      "start": 102.019,
+      "end": 128.232
+    },
+    {
+      "id": "cliff",
+      "start": 128.232,
+      "end": 145.868
+    },
+    {
+      "id": "cta",
+      "start": 145.868,
+      "end": 151.791
+    }
+  ]
+}

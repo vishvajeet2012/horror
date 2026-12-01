@@ -1,0 +1,801 @@
+{
+  "fps": 30,
+  "duration": 130.68,
+  "durationInFrames": 3921,
+  "segments": [
+    {
+      "id": "s7p7-recap",
+      "voice": "CHACHI",
+      "fx": "narrator",
+      "scene": "recap",
+      "file": "story7/voiceover/part7/fx/s7p7-recap.wav",
+      "overlay": false,
+      "start": 0.15,
+      "end": 1.35,
+      "fileDuration": 1.2,
+      "captions": [
+        {
+          "text": "“शश्श्श…”",
+          "start": 0.15,
+          "end": 1.35
+        }
+      ]
+    },
+    {
+      "id": "s7p7-hook",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "hook",
+      "file": "story7/voiceover/part7/fx/s7p7-hook.wav",
+      "overlay": false,
+      "start": 1.65,
+      "end": 7.11,
+      "fileDuration": 5.46,
+      "captions": [
+        {
+          "text": "आज रात अपनी",
+          "start": 1.65,
+          "end": 2.91
+        },
+        {
+          "text": "दादी-नानी की परछाईं",
+          "start": 2.91,
+          "end": 4.17
+        },
+        {
+          "text": "देखना… वो उनके",
+          "start": 4.17,
+          "end": 5.43
+        },
+        {
+          "text": "साथ साँस लेती",
+          "start": 5.43,
+          "end": 6.69
+        },
+        {
+          "text": "है?",
+          "start": 6.69,
+          "end": 7.11
+        }
+      ]
+    },
+    {
+      "id": "s7p7-dadi1",
+      "voice": "DADI",
+      "fx": "room",
+      "scene": "setup",
+      "file": "story7/voiceover/part7/fx/s7p7-dadi1.wav",
+      "overlay": false,
+      "start": 9.11,
+      "end": 14.99,
+      "fileDuration": 5.88,
+      "captions": [
+        {
+          "text": "सत्तर साल पहले…",
+          "start": 9.11,
+          "end": 10.37
+        },
+        {
+          "text": "अकाल पड़ा था।",
+          "start": 10.37,
+          "end": 11.63
+        },
+        {
+          "text": "ढाणी के सारे",
+          "start": 11.63,
+          "end": 12.89
+        },
+        {
+          "text": "दीये… एक-एक कर",
+          "start": 12.89,
+          "end": 14.15
+        },
+        {
+          "text": "बुझ गए।",
+          "start": 14.15,
+          "end": 14.99
+        }
+      ]
+    },
+    {
+      "id": "s7p7-wall-whisp",
+      "voice": "CHACHI",
+      "fx": "whisper-around",
+      "scene": "setup",
+      "file": "story7/voiceover/part7/fx/s7p7-wall-whisp.wav",
+      "overlay": false,
+      "start": 15.44,
+      "end": 17.12,
+      "fileDuration": 1.68,
+      "captions": [
+        {
+          "text": "…बड़की ने… ख़ुद",
+          "start": 15.44,
+          "end": 16.7
+        },
+        {
+          "text": "बुझाया…",
+          "start": 16.7,
+          "end": 17.12
+        }
+      ]
+    },
+    {
+      "id": "s7p7-nar-echo",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "setup",
+      "file": "story7/voiceover/part7/fx/s7p7-nar-echo.wav",
+      "overlay": false,
+      "start": 17.62,
+      "end": 22.66,
+      "fileDuration": 5.04,
+      "captions": [
+        {
+          "text": "चाची वो दोहरा",
+          "start": 17.62,
+          "end": 18.88
+        },
+        {
+          "text": "रही थीं… जो",
+          "start": 18.88,
+          "end": 20.14
+        },
+        {
+          "text": "दादी कह ही",
+          "start": 20.14,
+          "end": 21.4
+        },
+        {
+          "text": "नहीं रही थीं।",
+          "start": 21.4,
+          "end": 22.66
+        }
+      ]
+    },
+    {
+      "id": "s7p7-dadi2",
+      "voice": "DADI",
+      "fx": "memory",
+      "scene": "flashback",
+      "file": "story7/voiceover/part7/fx/s7p7-dadi2.wav",
+      "overlay": false,
+      "start": 23.56,
+      "end": 29.86,
+      "fileDuration": 6.3,
+      "captions": [
+        {
+          "text": "मेरी बड़ी बहन",
+          "start": 23.56,
+          "end": 24.82
+        },
+        {
+          "text": "थी… बड़की। मैं",
+          "start": 24.82,
+          "end": 26.08
+        },
+        {
+          "text": "आठ बरस की",
+          "start": 26.08,
+          "end": 27.34
+        },
+        {
+          "text": "थी… अँधेरे से",
+          "start": 27.34,
+          "end": 28.6
+        },
+        {
+          "text": "बहुत डरती थी।",
+          "start": 28.6,
+          "end": 29.86
+        }
+      ]
+    },
+    {
+      "id": "s7p7-dadi3",
+      "voice": "DADI",
+      "fx": "room",
+      "scene": "flashback",
+      "file": "story7/voiceover/part7/fx/s7p7-dadi3.wav",
+      "overlay": false,
+      "start": 30.51,
+      "end": 33.03,
+      "fileDuration": 2.52,
+      "captions": [
+        {
+          "text": "और एक रात…",
+          "start": 30.51,
+          "end": 31.77
+        },
+        {
+          "text": "पूरा अँधेरा हुआ।",
+          "start": 31.77,
+          "end": 33.03
+        }
+      ]
+    },
+    {
+      "id": "s7p7-maa-plate",
+      "voice": "MAA",
+      "fx": "room",
+      "scene": "js1",
+      "file": "story7/voiceover/part7/fx/s7p7-maa-plate.wav",
+      "overlay": false,
+      "start": 35.13,
+      "end": 37.65,
+      "fileDuration": 2.52,
+      "captions": [
+        {
+          "text": "हाय राम… हाथ",
+          "start": 35.13,
+          "end": 36.39
+        },
+        {
+          "text": "से छूट गई।",
+          "start": 36.39,
+          "end": 37.65
+        }
+      ]
+    },
+    {
+      "id": "s7p7-dadi4",
+      "voice": "DADI",
+      "fx": "room",
+      "scene": "famine",
+      "file": "story7/voiceover/part7/fx/s7p7-dadi4.wav",
+      "overlay": false,
+      "start": 38.45,
+      "end": 41.39,
+      "fileDuration": 2.94,
+      "captions": [
+        {
+          "text": "हवा से… आख़िरी",
+          "start": 38.45,
+          "end": 39.71
+        },
+        {
+          "text": "दीया भी बुझ",
+          "start": 39.71,
+          "end": 40.97
+        },
+        {
+          "text": "गया।",
+          "start": 40.97,
+          "end": 41.39
+        }
+      ]
+    },
+    {
+      "id": "s7p7-dadi5",
+      "voice": "DADI",
+      "fx": "room",
+      "scene": "famine",
+      "file": "story7/voiceover/part7/fx/s7p7-dadi5.wav",
+      "overlay": false,
+      "start": 41.99,
+      "end": 47.03,
+      "fileDuration": 5.04,
+      "captions": [
+        {
+          "text": "सुबह बड़की की…",
+          "start": 41.99,
+          "end": 43.25
+        },
+        {
+          "text": "परछाईं नहीं थी।",
+          "start": 43.25,
+          "end": 44.51
+        },
+        {
+          "text": "तीसरे दिन वो…",
+          "start": 44.51,
+          "end": 45.77
+        },
+        {
+          "text": "उठी ही नहीं।",
+          "start": 45.77,
+          "end": 47.03
+        }
+      ]
+    },
+    {
+      "id": "s7p7-dadi6",
+      "voice": "DADI",
+      "fx": "room",
+      "scene": "famine",
+      "file": "story7/voiceover/part7/fx/s7p7-dadi6.wav",
+      "overlay": false,
+      "start": 47.68,
+      "end": 52.72,
+      "fileDuration": 5.04,
+      "captions": [
+        {
+          "text": "तब से मैंने",
+          "start": 47.68,
+          "end": 48.94
+        },
+        {
+          "text": "कभी… बत्ती नहीं",
+          "start": 48.94,
+          "end": 50.2
+        },
+        {
+          "text": "बुझने दी। सत्तर",
+          "start": 50.2,
+          "end": 51.46
+        },
+        {
+          "text": "साल। कभी नहीं।",
+          "start": 51.46,
+          "end": 52.72
+        }
+      ]
+    },
+    {
+      "id": "s7p7-nar-look",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "wallstory",
+      "file": "story7/voiceover/part7/fx/s7p7-nar-look.wav",
+      "overlay": false,
+      "start": 53.57,
+      "end": 60.29,
+      "fileDuration": 6.72,
+      "captions": [
+        {
+          "text": "सब रो रहे",
+          "start": 53.57,
+          "end": 54.83
+        },
+        {
+          "text": "थे। मैं भी।",
+          "start": 54.83,
+          "end": 56.09
+        },
+        {
+          "text": "तब तक… जब",
+          "start": 56.09,
+          "end": 57.35
+        },
+        {
+          "text": "तक मैंने दीवार",
+          "start": 57.35,
+          "end": 58.61
+        },
+        {
+          "text": "की तरफ़ नहीं",
+          "start": 58.61,
+          "end": 59.87
+        },
+        {
+          "text": "देखा।",
+          "start": 59.87,
+          "end": 60.29
+        }
+      ]
+    },
+    {
+      "id": "s7p7-dadi-match",
+      "voice": "DADI",
+      "fx": "room",
+      "scene": "wallstory",
+      "file": "story7/voiceover/part7/fx/s7p7-dadi-match.wav",
+      "overlay": false,
+      "start": 61.19,
+      "end": 64.55,
+      "fileDuration": 3.36,
+      "captions": [
+        {
+          "text": "…मैंने तीली जलाई…",
+          "start": 61.19,
+          "end": 62.45
+        },
+        {
+          "text": "बहुत डर लग",
+          "start": 62.45,
+          "end": 63.71
+        },
+        {
+          "text": "रहा था…",
+          "start": 63.71,
+          "end": 64.55
+        }
+      ]
+    },
+    {
+      "id": "s7p7-nar-lie",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "wallstory",
+      "file": "story7/voiceover/part7/fx/s7p7-nar-lie.wav",
+      "overlay": false,
+      "start": 65.15,
+      "end": 72.71,
+      "fileDuration": 7.56,
+      "captions": [
+        {
+          "text": "दादी कह रही",
+          "start": 65.15,
+          "end": 66.41
+        },
+        {
+          "text": "थीं… दीया हवा",
+          "start": 66.41,
+          "end": 67.67
+        },
+        {
+          "text": "से बुझा। पर",
+          "start": 67.67,
+          "end": 68.93
+        },
+        {
+          "text": "दीवार कह रही",
+          "start": 68.93,
+          "end": 70.19
+        },
+        {
+          "text": "थी… बड़की ने",
+          "start": 70.19,
+          "end": 71.45
+        },
+        {
+          "text": "ख़ुद बुझाया था।",
+          "start": 71.45,
+          "end": 72.71
+        }
+      ]
+    },
+    {
+      "id": "s7p7-baati",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "baati",
+      "file": "story7/voiceover/part7/fx/s7p7-baati.wav",
+      "overlay": false,
+      "start": 75.11,
+      "end": 80.15,
+      "fileDuration": 5.04,
+      "captions": [
+        {
+          "text": "लौ काँपी… और",
+          "start": 75.11,
+          "end": 76.37
+        },
+        {
+          "text": "दीवार की हर",
+          "start": 76.37,
+          "end": 77.63
+        },
+        {
+          "text": "परछाईं… लालटेन की",
+          "start": 77.63,
+          "end": 78.89
+        },
+        {
+          "text": "तरफ़ खिंच गई।",
+          "start": 78.89,
+          "end": 80.15
+        }
+      ]
+    },
+    {
+      "id": "s7p7-dadi-dar",
+      "voice": "DADI",
+      "fx": "demon",
+      "scene": "js2",
+      "file": "story7/voiceover/part7/fx/s7p7-dadi-dar.wav",
+      "overlay": false,
+      "start": 81.75,
+      "end": 82.95,
+      "fileDuration": 1.2,
+      "captions": [
+        {
+          "text": "…डर…",
+          "start": 81.75,
+          "end": 82.95
+        }
+      ]
+    },
+    {
+      "id": "s7p7-nar-laalten",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "js2",
+      "file": "story7/voiceover/part7/fx/s7p7-nar-laalten.wav",
+      "overlay": false,
+      "start": 84.75,
+      "end": 90.21,
+      "fileDuration": 5.46,
+      "captions": [
+        {
+          "text": "चाची यही दिखा",
+          "start": 84.75,
+          "end": 86.01
+        },
+        {
+          "text": "रही थीं। डर",
+          "start": 86.01,
+          "end": 87.27
+        },
+        {
+          "text": "अँधेरे से नहीं",
+          "start": 87.27,
+          "end": 88.53
+        },
+        {
+          "text": "था… लालटेन से",
+          "start": 88.53,
+          "end": 89.79
+        },
+        {
+          "text": "था।",
+          "start": 89.79,
+          "end": 90.21
+        }
+      ]
+    },
+    {
+      "id": "s7p7-maa-rahat",
+      "voice": "MAA",
+      "fx": "room",
+      "scene": "rahat",
+      "file": "story7/voiceover/part7/fx/s7p7-maa-rahat.wav",
+      "overlay": false,
+      "start": 91.21,
+      "end": 94.57,
+      "fileDuration": 3.36,
+      "captions": [
+        {
+          "text": "बस अम्मा… अब",
+          "start": 91.21,
+          "end": 92.47
+        },
+        {
+          "text": "मत रोओ। सब",
+          "start": 92.47,
+          "end": 93.73
+        },
+        {
+          "text": "ठीक है।",
+          "start": 93.73,
+          "end": 94.57
+        }
+      ]
+    },
+    {
+      "id": "s7p7-chacha-rahat",
+      "voice": "CHACHA",
+      "fx": "room",
+      "scene": "rahat",
+      "file": "story7/voiceover/part7/fx/s7p7-chacha-rahat.wav",
+      "overlay": false,
+      "start": 95.02,
+      "end": 96.28,
+      "fileDuration": 1.26,
+      "captions": [
+        {
+          "text": "सो जाओ अम्मा।",
+          "start": 95.02,
+          "end": 96.28
+        }
+      ]
+    },
+    {
+      "id": "s7p7-dadi-dur",
+      "voice": "DADI",
+      "fx": "close",
+      "scene": "js3prep",
+      "file": "story7/voiceover/part7/fx/s7p7-dadi-dur.wav",
+      "overlay": false,
+      "start": 98.38,
+      "end": 100.48,
+      "fileDuration": 2.1,
+      "captions": [
+        {
+          "text": "दीपू… लालटेन से",
+          "start": 98.38,
+          "end": 99.64
+        },
+        {
+          "text": "दूर रह।",
+          "start": 99.64,
+          "end": 100.48
+        }
+      ]
+    },
+    {
+      "id": "s7p7-nar-mud",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "js3",
+      "file": "story7/voiceover/part7/fx/s7p7-nar-mud.wav",
+      "overlay": false,
+      "start": 102.88,
+      "end": 107.92,
+      "fileDuration": 5.04,
+      "captions": [
+        {
+          "text": "दादी ने मुड़कर",
+          "start": 102.88,
+          "end": 104.14
+        },
+        {
+          "text": "देखा तक नहीं",
+          "start": 104.14,
+          "end": 105.4
+        },
+        {
+          "text": "था… पर उनकी",
+          "start": 105.4,
+          "end": 106.66
+        },
+        {
+          "text": "परछाईं ने देखा।",
+          "start": 106.66,
+          "end": 107.92
+        }
+      ]
+    },
+    {
+      "id": "s7p7-dadi-badki",
+      "voice": "DADI",
+      "fx": "room",
+      "scene": "cliff",
+      "file": "story7/voiceover/part7/fx/s7p7-dadi-badki.wav",
+      "overlay": false,
+      "start": 109.32,
+      "end": 110.52,
+      "fileDuration": 1.2,
+      "captions": [
+        {
+          "text": "बड़की…",
+          "start": 109.32,
+          "end": 110.52
+        }
+      ]
+    },
+    {
+      "id": "s7p7-mirror",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "cliff",
+      "file": "story7/voiceover/part7/fx/s7p7-mirror.wav",
+      "overlay": false,
+      "start": 116.02,
+      "end": 121.48,
+      "fileDuration": 5.46,
+      "captions": [
+        {
+          "text": "शीशे में… दादी",
+          "start": 116.02,
+          "end": 117.28
+        },
+        {
+          "text": "की गोद ख़ाली",
+          "start": 117.28,
+          "end": 118.54
+        },
+        {
+          "text": "थी। और लालटेन…",
+          "start": 118.54,
+          "end": 119.8
+        },
+        {
+          "text": "हवा में टिकी",
+          "start": 119.8,
+          "end": 121.06
+        },
+        {
+          "text": "थी।",
+          "start": 121.06,
+          "end": 121.48
+        }
+      ]
+    },
+    {
+      "id": "s7p7-cta",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cta",
+      "file": "story7/voiceover/part7/fx/s7p7-cta.wav",
+      "overlay": false,
+      "start": 124.68,
+      "end": 128.88,
+      "fileDuration": 4.2,
+      "captions": [
+        {
+          "text": "भाग 8… ठीक",
+          "start": 124.68,
+          "end": 125.94
+        },
+        {
+          "text": "यहीं से शुरू",
+          "start": 125.94,
+          "end": 127.2
+        },
+        {
+          "text": "होगा। Follow कर",
+          "start": 127.2,
+          "end": 128.46
+        },
+        {
+          "text": "लो।",
+          "start": 128.46,
+          "end": 128.88
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "recap",
+      "start": 0,
+      "end": 1.35
+    },
+    {
+      "id": "hook",
+      "start": 1.3499999999999999,
+      "end": 7.11
+    },
+    {
+      "id": "setup",
+      "start": 7.109999999999999,
+      "end": 22.66
+    },
+    {
+      "id": "flashback",
+      "start": 22.66,
+      "end": 33.03
+    },
+    {
+      "id": "js1",
+      "start": 33.03,
+      "end": 37.65
+    },
+    {
+      "id": "famine",
+      "start": 37.650000000000006,
+      "end": 52.72
+    },
+    {
+      "id": "wallstory",
+      "start": 52.72,
+      "end": 72.71
+    },
+    {
+      "id": "baati",
+      "start": 72.71,
+      "end": 80.15
+    },
+    {
+      "id": "js2",
+      "start": 80.15,
+      "end": 90.21
+    },
+    {
+      "id": "rahat",
+      "start": 90.21,
+      "end": 96.28
+    },
+    {
+      "id": "js3prep",
+      "start": 96.28,
+      "end": 100.48
+    },
+    {
+      "id": "js3",
+      "start": 100.47999999999999,
+      "end": 107.92
+    },
+    {
+      "id": "cliff",
+      "start": 107.91999999999999,
+      "end": 121.48
+    },
+    {
+      "id": "cta",
+      "start": 121.48,
+      "end": 130.68
+    }
+  ]
+}

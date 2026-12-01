@@ -1,0 +1,769 @@
+{
+  "fps": 30,
+  "duration": 117.983,
+  "durationInFrames": 3540,
+  "segments": [
+    {
+      "id": "u3-recap",
+      "voice": "GUDDI",
+      "fx": "narrator",
+      "scene": "recap",
+      "file": "story5/voiceover/part3/fx/u3-recap.wav",
+      "overlay": false,
+      "start": 0.15,
+      "end": 1.203,
+      "fileDuration": 1.299,
+      "captions": [
+        {
+          "text": "शुक्रिया भैया।",
+          "start": 0.15,
+          "end": 1.203
+        }
+      ]
+    },
+    {
+      "id": "u3-hook",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "hook",
+      "file": "story5/voiceover/part3/fx/u3-hook.wav",
+      "overlay": false,
+      "start": 2.203,
+      "end": 5.28,
+      "fileDuration": 3.201,
+      "captions": [
+        {
+          "text": "जिसकी बला उतारी",
+          "start": 2.203,
+          "end": 3.229
+        },
+        {
+          "text": "जाती है…",
+          "start": 3.229,
+          "end": 4.097
+        },
+        {
+          "text": "उसे पता",
+          "start": 4.097,
+          "end": 4.57
+        },
+        {
+          "text": "होता है?",
+          "start": 4.57,
+          "end": 5.28
+        }
+      ]
+    },
+    {
+      "id": "u3-raatein",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "nights",
+      "file": "story5/voiceover/part3/fx/u3-raatein.wav",
+      "overlay": false,
+      "start": 7.48,
+      "end": 10.803,
+      "fileDuration": 3.508,
+      "captions": [
+        {
+          "text": "अगली दो रातें…",
+          "start": 7.48,
+          "end": 8.636
+        },
+        {
+          "text": "मेरी आँख फिर",
+          "start": 8.636,
+          "end": 9.358
+        },
+        {
+          "text": "उसी पीपल के",
+          "start": 9.358,
+          "end": 10.008
+        },
+        {
+          "text": "नीचे खुली।",
+          "start": 10.008,
+          "end": 10.803
+        }
+      ]
+    },
+    {
+      "id": "u3-guddi1",
+      "voice": "GUDDI",
+      "fx": "outdoor",
+      "scene": "roof",
+      "file": "story5/voiceover/part3/fx/u3-guddi1.wav",
+      "overlay": false,
+      "start": 13.003,
+      "end": 21.114,
+      "fileDuration": 8.354,
+      "captions": [
+        {
+          "text": "छह महीने से…",
+          "start": 13.003,
+          "end": 14.355
+        },
+        {
+          "text": "मैं रात को",
+          "start": 14.355,
+          "end": 15.127
+        },
+        {
+          "text": "नींद में",
+          "start": 15.127,
+          "end": 15.803
+        },
+        {
+          "text": "पीपल तक चली",
+          "start": 15.803,
+          "end": 16.672
+        },
+        {
+          "text": "जाती थी।",
+          "start": 16.672,
+          "end": 17.541
+        },
+        {
+          "text": "शादी के गीत",
+          "start": 17.541,
+          "end": 18.41
+        },
+        {
+          "text": "गाती थी।",
+          "start": 18.41,
+          "end": 19.279
+        },
+        {
+          "text": "किसी और की",
+          "start": 19.279,
+          "end": 20.052
+        },
+        {
+          "text": "आवाज़ में।",
+          "start": 20.052,
+          "end": 21.114
+        }
+      ]
+    },
+    {
+      "id": "u3-guddi2",
+      "voice": "GUDDI",
+      "fx": "outdoor",
+      "scene": "roof",
+      "file": "story5/voiceover/part3/fx/u3-guddi2.wav",
+      "overlay": false,
+      "start": 21.714,
+      "end": 29.573,
+      "fileDuration": 8.111,
+      "captions": [
+        {
+          "text": "फिर हल्दी से",
+          "start": 21.714,
+          "end": 22.837
+        },
+        {
+          "text": "पहली रात…",
+          "start": 22.837,
+          "end": 24.184
+        },
+        {
+          "text": "माँ ओझा बाबा",
+          "start": 24.184,
+          "end": 25.307
+        },
+        {
+          "text": "के पास गईं।",
+          "start": 25.307,
+          "end": 26.542
+        },
+        {
+          "text": "और उसके बाद…",
+          "start": 26.542,
+          "end": 28.113
+        },
+        {
+          "text": "सब ठीक",
+          "start": 28.113,
+          "end": 28.675
+        },
+        {
+          "text": "हो गया।",
+          "start": 28.675,
+          "end": 29.573
+        }
+      ]
+    },
+    {
+      "id": "u3-theek",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "roof",
+      "file": "story5/voiceover/part3/fx/u3-theek.wav",
+      "overlay": false,
+      "start": 30.373,
+      "end": 32.207,
+      "fileDuration": 1.958,
+      "captions": [
+        {
+          "text": "सब ठीक हो",
+          "start": 30.373,
+          "end": 30.887
+        },
+        {
+          "text": "गया था।",
+          "start": 30.887,
+          "end": 31.473
+        },
+        {
+          "text": "उसके लिए।",
+          "start": 31.473,
+          "end": 32.207
+        }
+      ]
+    },
+    {
+      "id": "u3-nazar",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "roof",
+      "file": "story5/voiceover/part3/fx/u3-nazar.wav",
+      "overlay": false,
+      "start": 32.907,
+      "end": 36.701,
+      "fileDuration": 3.958,
+      "captions": [
+        {
+          "text": "मैंने खिड़की वाली",
+          "start": 32.907,
+          "end": 33.923
+        },
+        {
+          "text": "बात पूछनी चाही…",
+          "start": 33.923,
+          "end": 35.075
+        },
+        {
+          "text": "वो नज़र चुराकर",
+          "start": 35.075,
+          "end": 35.888
+        },
+        {
+          "text": "नीचे चली गई।",
+          "start": 35.888,
+          "end": 36.701
+        }
+      ]
+    },
+    {
+      "id": "u3-mandir",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "temple",
+      "file": "story5/voiceover/part3/fx/u3-mandir.wav",
+      "overlay": false,
+      "start": 38.101,
+      "end": 41.584,
+      "fileDuration": 3.627,
+      "captions": [
+        {
+          "text": "शाम को मैं",
+          "start": 38.101,
+          "end": 38.658
+        },
+        {
+          "text": "गाँव के बाहर…",
+          "start": 38.658,
+          "end": 39.703
+        },
+        {
+          "text": "ओझा बाबा के",
+          "start": 39.703,
+          "end": 40.33
+        },
+        {
+          "text": "टूटे मंदिर पहुँचा।",
+          "start": 40.33,
+          "end": 41.584
+        }
+      ]
+    },
+    {
+      "id": "u3-ojha1",
+      "voice": "OJHA",
+      "fx": "room",
+      "scene": "temple",
+      "file": "story5/voiceover/part3/fx/u3-ojha1.wav",
+      "overlay": false,
+      "start": 42.384,
+      "end": 47.18,
+      "fileDuration": 5.298,
+      "captions": [
+        {
+          "text": "ये उतारा मैंने",
+          "start": 42.384,
+          "end": 43.535
+        },
+        {
+          "text": "ही बाँधा था।",
+          "start": 43.535,
+          "end": 44.686
+        },
+        {
+          "text": "किसके कहने पर…",
+          "start": 44.686,
+          "end": 46.221
+        },
+        {
+          "text": "वो मत पूछ।",
+          "start": 46.221,
+          "end": 47.18
+        }
+      ]
+    },
+    {
+      "id": "u3-ojha2",
+      "voice": "OJHA",
+      "fx": "room",
+      "scene": "circle",
+      "file": "story5/voiceover/part3/fx/u3-ojha2.wav",
+      "overlay": false,
+      "start": 47.88,
+      "end": 51.697,
+      "fileDuration": 4.508,
+      "captions": [
+        {
+          "text": "बैठ जा।",
+          "start": 47.88,
+          "end": 48.778
+        },
+        {
+          "text": "अब देख…",
+          "start": 48.778,
+          "end": 49.901
+        },
+        {
+          "text": "बला कहाँ",
+          "start": 49.901,
+          "end": 50.687
+        },
+        {
+          "text": "बैठी है।",
+          "start": 50.687,
+          "end": 51.697
+        }
+      ]
+    },
+    {
+      "id": "u3-nimbu",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "circle",
+      "file": "story5/voiceover/part3/fx/u3-nimbu.wav",
+      "overlay": false,
+      "start": 55.097,
+      "end": 59.575,
+      "fileDuration": 4.592,
+      "captions": [
+        {
+          "text": "नींबू एक-एक करके",
+          "start": 55.097,
+          "end": 56.061
+        },
+        {
+          "text": "काले पड़ने लगे।",
+          "start": 56.061,
+          "end": 57.095
+        },
+        {
+          "text": "जैसे कोई…",
+          "start": 57.095,
+          "end": 57.922
+        },
+        {
+          "text": "मेरे चारों तरफ़",
+          "start": 57.922,
+          "end": 58.817
+        },
+        {
+          "text": "घूम रहा हो।",
+          "start": 58.817,
+          "end": 59.575
+        }
+      ]
+    },
+    {
+      "id": "u3-niyam",
+      "voice": "OJHA",
+      "fx": "room",
+      "scene": "ojha",
+      "file": "story5/voiceover/part3/fx/u3-niyam.wav",
+      "overlay": false,
+      "start": 60.375,
+      "end": 65.867,
+      "fileDuration": 6.263,
+      "captions": [
+        {
+          "text": "बला वहीं",
+          "start": 60.375,
+          "end": 61.336
+        },
+        {
+          "text": "लौटती है…",
+          "start": 61.336,
+          "end": 62.984
+        },
+        {
+          "text": "जहाँ से",
+          "start": 62.984,
+          "end": 63.807
+        },
+        {
+          "text": "उतारी गई…",
+          "start": 63.807,
+          "end": 65.455
+        },
+        {
+          "text": "जिन",
+          "start": 65.455,
+          "end": 65.867
+        }
+      ]
+    },
+    {
+      "id": "u3-gun",
+      "voice": "VO",
+      "fx": "demon",
+      "scene": "possessed",
+      "file": "story5/voiceover/part3/fx/u3-gun.wav",
+      "overlay": false,
+      "start": 68.867,
+      "end": 72.467,
+      "fileDuration": 3.745,
+      "captions": []
+    },
+    {
+      "id": "u3-awaaz",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "possessed",
+      "file": "story5/voiceover/part3/fx/u3-awaaz.wav",
+      "overlay": false,
+      "start": 72.767,
+      "end": 75.966,
+      "fileDuration": 3.33,
+      "captions": [
+        {
+          "text": "बाबा के",
+          "start": 72.767,
+          "end": 73.247
+        },
+        {
+          "text": "मुँह से…",
+          "start": 73.247,
+          "end": 74.127
+        },
+        {
+          "text": "किसी औरत",
+          "start": 74.127,
+          "end": 74.686
+        },
+        {
+          "text": "की आवाज़ आ",
+          "start": 74.686,
+          "end": 75.326
+        },
+        {
+          "text": "रही थी।",
+          "start": 75.326,
+          "end": 75.966
+        }
+      ]
+    },
+    {
+      "id": "u3-rona",
+      "voice": "VO",
+      "fx": "demon",
+      "scene": "grab",
+      "file": "story5/voiceover/part3/fx/u3-rona.wav",
+      "overlay": false,
+      "start": 76.666,
+      "end": 79.466,
+      "fileDuration": 2.945,
+      "captions": []
+    },
+    {
+      "id": "u3-hansi",
+      "voice": "VO",
+      "fx": "demon",
+      "scene": "grab",
+      "file": "story5/voiceover/part3/fx/u3-hansi.wav",
+      "overlay": false,
+      "start": 79.466,
+      "end": 81.866,
+      "fileDuration": 2.637,
+      "captions": []
+    },
+    {
+      "id": "u3-behosh",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "after",
+      "file": "story5/voiceover/part3/fx/u3-behosh.wav",
+      "overlay": false,
+      "start": 84.666,
+      "end": 90.579,
+      "fileDuration": 6.062,
+      "captions": [
+        {
+          "text": "रोशनी लौटी तो",
+          "start": 84.666,
+          "end": 85.533
+        },
+        {
+          "text": "बाबा ज़मीन पर",
+          "start": 85.533,
+          "end": 86.4
+        },
+        {
+          "text": "बेहोश पड़े थे।",
+          "start": 86.4,
+          "end": 87.504
+        },
+        {
+          "text": "और राख",
+          "start": 87.504,
+          "end": 87.898
+        },
+        {
+          "text": "के बीच…",
+          "start": 87.898,
+          "end": 88.687
+        },
+        {
+          "text": "एक आलता",
+          "start": 88.687,
+          "end": 89.16
+        },
+        {
+          "text": "लगे पैर का",
+          "start": 89.16,
+          "end": 89.791
+        },
+        {
+          "text": "निशान था।",
+          "start": 89.791,
+          "end": 90.579
+        }
+      ]
+    },
+    {
+      "id": "u3-jin",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "after",
+      "file": "story5/voiceover/part3/fx/u3-jin.wav",
+      "overlay": false,
+      "start": 91.379,
+      "end": 94.493,
+      "fileDuration": 3.264,
+      "captions": [
+        {
+          "text": "बाबा की बात",
+          "start": 91.379,
+          "end": 92.157
+        },
+        {
+          "text": "अधूरी रह गई।",
+          "start": 92.157,
+          "end": 93.195
+        },
+        {
+          "text": "\"जिन…\" जिन क्या?",
+          "start": 93.195,
+          "end": 94.493
+        }
+      ]
+    },
+    {
+      "id": "u3-thaali",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "thaali",
+      "file": "story5/voiceover/part3/fx/u3-thaali.wav",
+      "overlay": false,
+      "start": 96.293,
+      "end": 101.587,
+      "fileDuration": 5.448,
+      "captions": [
+        {
+          "text": "घर लौटा तो",
+          "start": 96.293,
+          "end": 96.89
+        },
+        {
+          "text": "बुआ की पूजा",
+          "start": 96.89,
+          "end": 97.561
+        },
+        {
+          "text": "की थाली में…",
+          "start": 97.561,
+          "end": 98.604
+        },
+        {
+          "text": "वही काला",
+          "start": 98.604,
+          "end": 99.126
+        },
+        {
+          "text": "धागा था।",
+          "start": 99.126,
+          "end": 99.797
+        },
+        {
+          "text": "और उसका एक",
+          "start": 99.797,
+          "end": 100.394
+        },
+        {
+          "text": "घुँघरू ग़ायब था।",
+          "start": 100.394,
+          "end": 101.587
+        }
+      ]
+    },
+    {
+      "id": "u3-bua",
+      "voice": "BUA",
+      "fx": "room",
+      "scene": "door",
+      "file": "story5/voiceover/part3/fx/u3-bua.wav",
+      "overlay": false,
+      "start": 104.187,
+      "end": 108.411,
+      "fileDuration": 4.811,
+      "captions": [
+        {
+          "text": "खाना खा ले,",
+          "start": 104.187,
+          "end": 105.394
+        },
+        {
+          "text": "अंकित।",
+          "start": 105.394,
+          "end": 106.601
+        },
+        {
+          "text": "रात लंबी है।",
+          "start": 106.601,
+          "end": 108.411
+        }
+      ]
+    },
+    {
+      "id": "u3-cta",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cta",
+      "file": "story5/voiceover/part3/fx/u3-cta.wav",
+      "overlay": false,
+      "start": 111.811,
+      "end": 115.983,
+      "fileDuration": 4.316,
+      "captions": [
+        {
+          "text": "उतारा किसने",
+          "start": 111.811,
+          "end": 112.473
+        },
+        {
+          "text": "रखा था?",
+          "start": 112.473,
+          "end": 113.003
+        },
+        {
+          "text": "कमेंट करो।",
+          "start": 113.003,
+          "end": 113.731
+        },
+        {
+          "text": "Follow करो…",
+          "start": 113.731,
+          "end": 114.659
+        },
+        {
+          "text": "@hauntedtoons.horror",
+          "start": 114.659,
+          "end": 115.983
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "recap",
+      "start": 0,
+      "end": 1.553
+    },
+    {
+      "id": "hook",
+      "start": 1.553,
+      "end": 5.63
+    },
+    {
+      "id": "nights",
+      "start": 5.63,
+      "end": 11.153
+    },
+    {
+      "id": "roof",
+      "start": 11.153,
+      "end": 37.051
+    },
+    {
+      "id": "temple",
+      "start": 37.051,
+      "end": 47.53
+    },
+    {
+      "id": "circle",
+      "start": 47.53,
+      "end": 59.925
+    },
+    {
+      "id": "ojha",
+      "start": 59.925,
+      "end": 66.217
+    },
+    {
+      "id": "possessed",
+      "start": 66.217,
+      "end": 76.316
+    },
+    {
+      "id": "grab",
+      "start": 76.316,
+      "end": 82.216
+    },
+    {
+      "id": "after",
+      "start": 82.216,
+      "end": 94.843
+    },
+    {
+      "id": "thaali",
+      "start": 94.843,
+      "end": 101.937
+    },
+    {
+      "id": "door",
+      "start": 101.937,
+      "end": 108.761
+    },
+    {
+      "id": "cta",
+      "start": 108.761,
+      "end": 117.983
+    }
+  ]
+}

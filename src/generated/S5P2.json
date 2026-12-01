@@ -1,0 +1,819 @@
+{
+  "fps": 30,
+  "duration": 112.25,
+  "durationInFrames": 3368,
+  "segments": [
+    {
+      "id": "u2-recap1",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "recap",
+      "file": "story5/voiceover/part2/fx/u2-recap1.wav",
+      "overlay": false,
+      "start": 0.15,
+      "end": 3.367,
+      "fileDuration": 3.391,
+      "captions": [
+        {
+          "text": "मेरी आँख खुली…",
+          "start": 0.15,
+          "end": 1.32
+        },
+        {
+          "text": "तो मैं चौराहे",
+          "start": 1.32,
+          "end": 2.124
+        },
+        {
+          "text": "पर था।",
+          "start": 2.124,
+          "end": 2.636
+        },
+        {
+          "text": "नंगे पैर।",
+          "start": 2.636,
+          "end": 3.367
+        }
+      ]
+    },
+    {
+      "id": "u2-recap2",
+      "voice": "VO",
+      "fx": "narrator",
+      "scene": "recap",
+      "file": "story5/voiceover/part2/fx/u2-recap2.wav",
+      "overlay": false,
+      "start": 3.667,
+      "end": 6.067,
+      "fileDuration": 2.891,
+      "captions": []
+    },
+    {
+      "id": "u2-hook",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "hook",
+      "file": "story5/voiceover/part2/fx/u2-hook.wav",
+      "overlay": false,
+      "start": 6.867,
+      "end": 10.759,
+      "fileDuration": 3.958,
+      "captions": [
+        {
+          "text": "आप कभी नींद",
+          "start": 6.867,
+          "end": 7.516
+        },
+        {
+          "text": "में चले हो?",
+          "start": 7.516,
+          "end": 8.308
+        },
+        {
+          "text": "मैं हर रात",
+          "start": 8.308,
+          "end": 8.885
+        },
+        {
+          "text": "चलता हूँ…",
+          "start": 8.885,
+          "end": 9.75
+        },
+        {
+          "text": "उसी चौराहे तक।",
+          "start": 9.75,
+          "end": 10.759
+        }
+      ]
+    },
+    {
+      "id": "u2-haldi",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "haldi",
+      "file": "story5/voiceover/part2/fx/u2-haldi.wav",
+      "overlay": false,
+      "start": 12.959,
+      "end": 19.386,
+      "fileDuration": 6.594,
+      "captions": [
+        {
+          "text": "सुबह घर",
+          "start": 12.959,
+          "end": 13.418
+        },
+        {
+          "text": "में हल्दी की",
+          "start": 13.418,
+          "end": 14.183
+        },
+        {
+          "text": "रस्म थी।",
+          "start": 14.183,
+          "end": 14.872
+        },
+        {
+          "text": "सब गा",
+          "start": 14.872,
+          "end": 15.178
+        },
+        {
+          "text": "रहे थे,",
+          "start": 15.178,
+          "end": 15.56
+        },
+        {
+          "text": "हँस रहे थे…",
+          "start": 15.56,
+          "end": 16.555
+        },
+        {
+          "text": "और मेरे पैरों",
+          "start": 16.555,
+          "end": 17.397
+        },
+        {
+          "text": "में अब",
+          "start": 17.397,
+          "end": 17.779
+        },
+        {
+          "text": "भी चौराहे की",
+          "start": 17.779,
+          "end": 18.544
+        },
+        {
+          "text": "मिट्टी थी।",
+          "start": 18.544,
+          "end": 19.386
+        }
+      ]
+    },
+    {
+      "id": "u2-takiya",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "pillow",
+      "file": "story5/voiceover/part2/fx/u2-takiya.wav",
+      "overlay": false,
+      "start": 20.286,
+      "end": 23.874,
+      "fileDuration": 3.699,
+      "captions": [
+        {
+          "text": "जो गुड़िया मैं",
+          "start": 20.286,
+          "end": 21.069
+        },
+        {
+          "text": "चौराहे पर छोड़",
+          "start": 21.069,
+          "end": 21.852
+        },
+        {
+          "text": "आया था…",
+          "start": 21.852,
+          "end": 22.504
+        },
+        {
+          "text": "वो मेरे तकिए",
+          "start": 22.504,
+          "end": 23.156
+        },
+        {
+          "text": "के नीचे थी।",
+          "start": 23.156,
+          "end": 23.874
+        }
+      ]
+    },
+    {
+      "id": "u2-dadi1",
+      "voice": "DADI",
+      "fx": "room",
+      "scene": "dadi",
+      "file": "story5/voiceover/part2/fx/u2-dadi1.wav",
+      "overlay": false,
+      "start": 24.874,
+      "end": 28.805,
+      "fileDuration": 4.667,
+      "captions": [
+        {
+          "text": "ये कुँवारी दुल्हन",
+          "start": 24.874,
+          "end": 26.214
+        },
+        {
+          "text": "की बला है,",
+          "start": 26.214,
+          "end": 26.839
+        },
+        {
+          "text": "बेटा।",
+          "start": 26.839,
+          "end": 27.465
+        },
+        {
+          "text": "इसे फेरे चाहिए।",
+          "start": 27.465,
+          "end": 28.805
+        }
+      ]
+    },
+    {
+      "id": "u2-dadi2",
+      "voice": "DADI",
+      "fx": "room",
+      "scene": "dadi",
+      "file": "story5/voiceover/part2/fx/u2-dadi2.wav",
+      "overlay": false,
+      "start": 29.405,
+      "end": 33.647,
+      "fileDuration": 5.008,
+      "captions": [
+        {
+          "text": "सात फेरे",
+          "start": 29.405,
+          "end": 30.147
+        },
+        {
+          "text": "पूरे हुए…",
+          "start": 30.147,
+          "end": 31.42
+        },
+        {
+          "text": "तो तू हमेशा",
+          "start": 31.42,
+          "end": 32.374
+        },
+        {
+          "text": "के लिए इसका।",
+          "start": 32.374,
+          "end": 33.647
+        }
+      ]
+    },
+    {
+      "id": "u2-kalaai",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "wrist",
+      "file": "story5/voiceover/part2/fx/u2-kalaai.wav",
+      "overlay": false,
+      "start": 34.447,
+      "end": 39.542,
+      "fileDuration": 5.206,
+      "captions": [
+        {
+          "text": "मेरी कलाई",
+          "start": 34.447,
+          "end": 35.055
+        },
+        {
+          "text": "पर चुनरी का",
+          "start": 35.055,
+          "end": 35.74
+        },
+        {
+          "text": "निशान था।",
+          "start": 35.74,
+          "end": 36.5
+        },
+        {
+          "text": "लाल…",
+          "start": 36.5,
+          "end": 37.109
+        },
+        {
+          "text": "जैसे किसी ने",
+          "start": 37.109,
+          "end": 37.869
+        },
+        {
+          "text": "रात भर कसकर",
+          "start": 37.869,
+          "end": 38.553
+        },
+        {
+          "text": "पकड़े रखा हो।",
+          "start": 38.553,
+          "end": 39.542
+        }
+      ]
+    },
+    {
+      "id": "u2-naam",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "shard",
+      "file": "story5/voiceover/part2/fx/u2-naam.wav",
+      "overlay": false,
+      "start": 40.942,
+      "end": 45.469,
+      "fileDuration": 4.658,
+      "captions": [
+        {
+          "text": "दिन में मैं",
+          "start": 40.942,
+          "end": 41.516
+        },
+        {
+          "text": "चौराहे पर गया।",
+          "start": 41.516,
+          "end": 42.408
+        },
+        {
+          "text": "हाँडी के एक",
+          "start": 42.408,
+          "end": 42.982
+        },
+        {
+          "text": "टुकड़े के अंदर…",
+          "start": 42.982,
+          "end": 44.066
+        },
+        {
+          "text": "सिंदूर से एक",
+          "start": 44.066,
+          "end": 44.704
+        },
+        {
+          "text": "नाम लिखा था।",
+          "start": 44.704,
+          "end": 45.469
+        }
+      ]
+    },
+    {
+      "id": "u2-guddi",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "shard",
+      "file": "story5/voiceover/part2/fx/u2-guddi.wav",
+      "overlay": false,
+      "start": 47.069,
+      "end": 52.936,
+      "fileDuration": 6.043,
+      "captions": [
+        {
+          "text": "गुड्डी।",
+          "start": 47.069,
+          "end": 47.813
+        },
+        {
+          "text": "जिसकी शादी थी।",
+          "start": 47.813,
+          "end": 48.97
+        },
+        {
+          "text": "और काले धागे",
+          "start": 48.97,
+          "end": 49.796
+        },
+        {
+          "text": "में बँधा था…",
+          "start": 49.796,
+          "end": 50.953
+        },
+        {
+          "text": "एक छोटा सा",
+          "start": 50.953,
+          "end": 51.614
+        },
+        {
+          "text": "चाँदी का घुँघरू।",
+          "start": 51.614,
+          "end": 52.936
+        }
+      ]
+    },
+    {
+      "id": "u2-rassi",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "rope",
+      "file": "story5/voiceover/part2/fx/u2-rassi.wav",
+      "overlay": false,
+      "start": 54.536,
+      "end": 56.996,
+      "fileDuration": 2.598,
+      "captions": [
+        {
+          "text": "उस रात मैंने",
+          "start": 54.536,
+          "end": 55.167
+        },
+        {
+          "text": "ख़ुद को रस्सी",
+          "start": 55.167,
+          "end": 55.861
+        },
+        {
+          "text": "से खाट पर",
+          "start": 55.861,
+          "end": 56.302
+        },
+        {
+          "text": "बाँध लिया।",
+          "start": 56.302,
+          "end": 56.996
+        }
+      ]
+    },
+    {
+      "id": "u2-aangan",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "aangan",
+      "file": "story5/voiceover/part2/fx/u2-aangan.wav",
+      "overlay": false,
+      "start": 60.996,
+      "end": 66.218,
+      "fileDuration": 5.397,
+      "captions": [
+        {
+          "text": "आधी रात",
+          "start": 60.996,
+          "end": 61.444
+        },
+        {
+          "text": "के बाद…",
+          "start": 61.444,
+          "end": 62.19
+        },
+        {
+          "text": "आँगन में कोई",
+          "start": 62.19,
+          "end": 62.936
+        },
+        {
+          "text": "शादी का गीत",
+          "start": 62.936,
+          "end": 63.607
+        },
+        {
+          "text": "गुनगुना रहा था।",
+          "start": 63.607,
+          "end": 64.726
+        },
+        {
+          "text": "कई औरतें…",
+          "start": 64.726,
+          "end": 65.621
+        },
+        {
+          "text": "एक साथ।",
+          "start": 65.621,
+          "end": 66.218
+        }
+      ]
+    },
+    {
+      "id": "u2-geet",
+      "voice": "VO",
+      "fx": "far",
+      "scene": "aangan",
+      "file": "story5/voiceover/part2/fx/u2-geet.wav",
+      "overlay": true,
+      "start": 58.596,
+      "end": 64.111,
+      "fileDuration": 7.083,
+      "captions": []
+    },
+    {
+      "id": "u2-geet-b",
+      "voice": "VO",
+      "fx": "far",
+      "scene": "aangan",
+      "file": "story5/voiceover/part2/fx/u2-geet-b.wav",
+      "overlay": true,
+      "start": 58.746,
+      "end": 63.765,
+      "fileDuration": 6.577,
+      "captions": []
+    },
+    {
+      "id": "u2-geet-c",
+      "voice": "VO",
+      "fx": "far",
+      "scene": "aangan",
+      "file": "story5/voiceover/part2/fx/u2-geet-c.wav",
+      "overlay": true,
+      "start": 58.896,
+      "end": 65.018,
+      "fileDuration": 7.677,
+      "captions": []
+    },
+    {
+      "id": "u2-khaali",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "aangan",
+      "file": "story5/voiceover/part2/fx/u2-khaali.wav",
+      "overlay": false,
+      "start": 66.718,
+      "end": 70.666,
+      "fileDuration": 4.075,
+      "captions": [
+        {
+          "text": "मैंने सिर",
+          "start": 66.718,
+          "end": 67.325
+        },
+        {
+          "text": "उठाकर देखा…",
+          "start": 67.325,
+          "end": 68.388
+        },
+        {
+          "text": "आँगन ख़ाली था।",
+          "start": 68.388,
+          "end": 69.451
+        },
+        {
+          "text": "पूरा घर सो",
+          "start": 69.451,
+          "end": 70.059
+        },
+        {
+          "text": "रहा था।",
+          "start": 70.059,
+          "end": 70.666
+        }
+      ]
+    },
+    {
+      "id": "u2-kaan",
+      "voice": "VO",
+      "fx": "ear",
+      "scene": "ear",
+      "file": "story5/voiceover/part2/fx/u2-kaan.wav",
+      "overlay": false,
+      "start": 73.866,
+      "end": 76.466,
+      "fileDuration": 2.695,
+      "captions": []
+    },
+    {
+      "id": "u2-rona",
+      "voice": "VO",
+      "fx": "ear",
+      "scene": "ear",
+      "file": "story5/voiceover/part2/fx/u2-rona.wav",
+      "overlay": false,
+      "start": 76.566,
+      "end": 79.366,
+      "fileDuration": 2.823,
+      "captions": []
+    },
+    {
+      "id": "u2-hansi",
+      "voice": "VO",
+      "fx": "whisper-around",
+      "scene": "ear",
+      "file": "story5/voiceover/part2/fx/u2-hansi.wav",
+      "overlay": false,
+      "start": 79.366,
+      "end": 81.966,
+      "fileDuration": 3.1,
+      "captions": []
+    },
+    {
+      "id": "u2-subah",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "dawn",
+      "file": "story5/voiceover/part2/fx/u2-subah.wav",
+      "overlay": false,
+      "start": 84.566,
+      "end": 88.307,
+      "fileDuration": 3.866,
+      "captions": [
+        {
+          "text": "आँख खुली…",
+          "start": 84.566,
+          "end": 85.413
+        },
+        {
+          "text": "तो मैं",
+          "start": 85.413,
+          "end": 85.766
+        },
+        {
+          "text": "फिर पीपल के",
+          "start": 85.766,
+          "end": 86.401
+        },
+        {
+          "text": "नीचे था।",
+          "start": 86.401,
+          "end": 87.036
+        },
+        {
+          "text": "रस्सी टूटी",
+          "start": 87.036,
+          "end": 87.672
+        },
+        {
+          "text": "पड़ी थी।",
+          "start": 87.672,
+          "end": 88.307
+        }
+      ]
+    },
+    {
+      "id": "u2-teen",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "dawn",
+      "file": "story5/voiceover/part2/fx/u2-teen.wav",
+      "overlay": false,
+      "start": 89.107,
+      "end": 90.854,
+      "fileDuration": 1.919,
+      "captions": [
+        {
+          "text": "और इस बार…",
+          "start": 89.107,
+          "end": 90.06
+        },
+        {
+          "text": "तीन फेरे।",
+          "start": 90.06,
+          "end": 90.854
+        }
+      ]
+    },
+    {
+      "id": "u2-wapas",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "window",
+      "file": "story5/voiceover/part2/fx/u2-wapas.wav",
+      "overlay": false,
+      "start": 93.254,
+      "end": 100.234,
+      "fileDuration": 7.063,
+      "captions": [
+        {
+          "text": "मैं गाँव लौटा।",
+          "start": 93.254,
+          "end": 94.352
+        },
+        {
+          "text": "ऊपर वाली",
+          "start": 94.352,
+          "end": 94.901
+        },
+        {
+          "text": "खिड़की पर…",
+          "start": 94.901,
+          "end": 95.921
+        },
+        {
+          "text": "गुड्डी खड़ी थी।",
+          "start": 95.921,
+          "end": 97.097
+        },
+        {
+          "text": "मेहंदी लगे हाथ…",
+          "start": 97.097,
+          "end": 98.43
+        },
+        {
+          "text": "और चेहरे पर",
+          "start": 98.43,
+          "end": 99.136
+        },
+        {
+          "text": "अजीब सी शांति।",
+          "start": 99.136,
+          "end": 100.234
+        }
+      ]
+    },
+    {
+      "id": "u2-shukriya",
+      "voice": "GUDDI",
+      "fx": "outdoor",
+      "scene": "window",
+      "file": "story5/voiceover/part2/fx/u2-shukriya.wav",
+      "overlay": false,
+      "start": 101.434,
+      "end": 102.487,
+      "fileDuration": 1.299,
+      "captions": [
+        {
+          "text": "शुक्रिया भैया।",
+          "start": 101.434,
+          "end": 102.487
+        }
+      ]
+    },
+    {
+      "id": "u2-cta",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cta",
+      "file": "story5/voiceover/part2/fx/u2-cta.wav",
+      "overlay": false,
+      "start": 106.087,
+      "end": 110.25,
+      "fileDuration": 4.283,
+      "captions": [
+        {
+          "text": "गुड्डी को सब",
+          "start": 106.087,
+          "end": 106.748
+        },
+        {
+          "text": "पता था?",
+          "start": 106.748,
+          "end": 107.276
+        },
+        {
+          "text": "कमेंट करो।",
+          "start": 107.276,
+          "end": 108.003
+        },
+        {
+          "text": "Follow करो…",
+          "start": 108.003,
+          "end": 108.928
+        },
+        {
+          "text": "@hauntedtoons.horror",
+          "start": 108.928,
+          "end": 110.25
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "recap",
+      "start": 0,
+      "end": 6.417
+    },
+    {
+      "id": "hook",
+      "start": 6.417,
+      "end": 11.109
+    },
+    {
+      "id": "haldi",
+      "start": 11.109,
+      "end": 19.736
+    },
+    {
+      "id": "pillow",
+      "start": 19.736,
+      "end": 24.224
+    },
+    {
+      "id": "dadi",
+      "start": 24.224,
+      "end": 33.997
+    },
+    {
+      "id": "wrist",
+      "start": 33.997,
+      "end": 39.892
+    },
+    {
+      "id": "shard",
+      "start": 39.892,
+      "end": 53.286
+    },
+    {
+      "id": "rope",
+      "start": 53.286,
+      "end": 57.346
+    },
+    {
+      "id": "aangan",
+      "start": 57.346,
+      "end": 71.016
+    },
+    {
+      "id": "ear",
+      "start": 71.016,
+      "end": 82.316
+    },
+    {
+      "id": "dawn",
+      "start": 82.316,
+      "end": 91.204
+    },
+    {
+      "id": "window",
+      "start": 91.204,
+      "end": 102.837
+    },
+    {
+      "id": "cta",
+      "start": 102.837,
+      "end": 112.25
+    }
+  ]
+}

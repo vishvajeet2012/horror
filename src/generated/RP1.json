@@ -1,0 +1,3725 @@
+{
+  "fps": 30,
+  "duration": 621.343,
+  "durationInFrames": 18641,
+  "segments": [
+    {
+      "id": "rp1-hook",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "hook",
+      "file": "real-places/video1/voiceover/fx/rp1-hook.wav",
+      "overlay": false,
+      "start": 0.15,
+      "end": 7.44,
+      "fileDuration": 7.29,
+      "captions": [
+        {
+          "text": "आज भी गूगल",
+          "start": 0.15,
+          "end": 0.685
+        },
+        {
+          "text": "मैप्स पर एक",
+          "start": 0.685,
+          "end": 1.287
+        },
+        {
+          "text": "भारतीय रेलवे स्टेशन",
+          "start": 1.287,
+          "end": 2.424
+        },
+        {
+          "text": "दिखता है।",
+          "start": 2.424,
+          "end": 3.093
+        },
+        {
+          "text": "पर रात ग्यारह",
+          "start": 3.093,
+          "end": 3.828
+        },
+        {
+          "text": "सैंतालीस के बाद…",
+          "start": 3.828,
+          "end": 5.032
+        },
+        {
+          "text": "वहाँ सिग्नल हरा",
+          "start": 5.032,
+          "end": 5.902
+        },
+        {
+          "text": "भी दिखे तो",
+          "start": 5.902,
+          "end": 6.437
+        },
+        {
+          "text": "ट्रेन रोकना मत।",
+          "start": 6.437,
+          "end": 7.44
+        }
+      ]
+    },
+    {
+      "id": "rp1-map1",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "map",
+      "file": "real-places/video1/voiceover/fx/rp1-map1.wav",
+      "overlay": false,
+      "start": 18.84,
+      "end": 25.682,
+      "fileDuration": 6.961,
+      "captions": [
+        {
+          "text": "पश्चिम बंगाल के",
+          "start": 18.84,
+          "end": 19.776
+        },
+        {
+          "text": "पुरुलिया ज़िले में,",
+          "start": 19.776,
+          "end": 20.929
+        },
+        {
+          "text": "कोटशिला और मुरी",
+          "start": 20.929,
+          "end": 21.865
+        },
+        {
+          "text": "रेल लाइन के",
+          "start": 21.865,
+          "end": 22.513
+        },
+        {
+          "text": "बीच एक",
+          "start": 22.513,
+          "end": 22.873
+        },
+        {
+          "text": "छोटा सा ग्रामीण",
+          "start": 22.873,
+          "end": 23.809
+        },
+        {
+          "text": "स्टेशन है…",
+          "start": 23.809,
+          "end": 24.746
+        },
+        {
+          "text": "बेगुनकोदोर।",
+          "start": 24.746,
+          "end": 25.682
+        }
+      ]
+    },
+    {
+      "id": "rp1-map2",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "map",
+      "file": "real-places/video1/voiceover/fx/rp1-map2.wav",
+      "overlay": false,
+      "start": 26.782,
+      "end": 35.199,
+      "fileDuration": 8.576,
+      "captions": [
+        {
+          "text": "सन् उन्नीस सौ",
+          "start": 26.782,
+          "end": 27.609
+        },
+        {
+          "text": "साठ में राँची",
+          "start": 27.609,
+          "end": 28.435
+        },
+        {
+          "text": "रेल मंडल के",
+          "start": 28.435,
+          "end": 29.112
+        },
+        {
+          "text": "तहत यह स्टेशन",
+          "start": 29.112,
+          "end": 29.938
+        },
+        {
+          "text": "बनाया गया था।",
+          "start": 29.938,
+          "end": 30.915
+        },
+        {
+          "text": "संथाल गाँवों को",
+          "start": 30.915,
+          "end": 31.892
+        },
+        {
+          "text": "शहर से जोड़ने",
+          "start": 31.892,
+          "end": 32.719
+        },
+        {
+          "text": "के लिए पक्की",
+          "start": 32.719,
+          "end": 33.471
+        },
+        {
+          "text": "पटरी और सिग्नल",
+          "start": 33.471,
+          "end": 34.372
+        },
+        {
+          "text": "केबिन लगा।",
+          "start": 34.372,
+          "end": 35.199
+        }
+      ]
+    },
+    {
+      "id": "rp1-map3",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "map",
+      "file": "real-places/video1/voiceover/fx/rp1-map3.wav",
+      "overlay": false,
+      "start": 36.399,
+      "end": 42.015,
+      "fileDuration": 5.764,
+      "captions": [
+        {
+          "text": "पर खुलने",
+          "start": 36.399,
+          "end": 36.873
+        },
+        {
+          "text": "के सिर्फ़ सात",
+          "start": 36.873,
+          "end": 37.617
+        },
+        {
+          "text": "साल बाद…",
+          "start": 37.617,
+          "end": 38.361
+        },
+        {
+          "text": "सन् उन्नीस सौ",
+          "start": 38.361,
+          "end": 39.106
+        },
+        {
+          "text": "सड़सठ में यहाँ",
+          "start": 39.106,
+          "end": 39.917
+        },
+        {
+          "text": "की टिकट खिड़की",
+          "start": 39.917,
+          "end": 40.729
+        },
+        {
+          "text": "पर ताला जड़",
+          "start": 40.729,
+          "end": 41.338
+        },
+        {
+          "text": "दिया गया।",
+          "start": 41.338,
+          "end": 42.015
+        }
+      ]
+    },
+    {
+      "id": "rp1-map4",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "map",
+      "file": "real-places/video1/voiceover/fx/rp1-map4.wav",
+      "overlay": false,
+      "start": 43.315,
+      "end": 51.156,
+      "fileDuration": 7.933,
+      "captions": [
+        {
+          "text": "न कोई",
+          "start": 43.315,
+          "end": 43.62
+        },
+        {
+          "text": "बड़ी ट्रेन दुर्घटना",
+          "start": 43.62,
+          "end": 44.914
+        },
+        {
+          "text": "हुई थी,",
+          "start": 44.914,
+          "end": 45.294
+        },
+        {
+          "text": "न रेल पटरी",
+          "start": 45.294,
+          "end": 45.903
+        },
+        {
+          "text": "टूटी थी।",
+          "start": 45.903,
+          "end": 46.588
+        },
+        {
+          "text": "फिर भी…",
+          "start": 46.588,
+          "end": 47.35
+        },
+        {
+          "text": "पूरे बयालीस साल",
+          "start": 47.35,
+          "end": 48.339
+        },
+        {
+          "text": "तक इस स्टेशन",
+          "start": 48.339,
+          "end": 49.101
+        },
+        {
+          "text": "पर एक",
+          "start": 49.101,
+          "end": 49.405
+        },
+        {
+          "text": "भी सवारी गाड़ी",
+          "start": 49.405,
+          "end": 50.319
+        },
+        {
+          "text": "नहीं रुकी।",
+          "start": 50.319,
+          "end": 51.156
+        }
+      ]
+    },
+    {
+      "id": "rp1-map5",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "map",
+      "file": "real-places/video1/voiceover/fx/rp1-map5.wav",
+      "overlay": false,
+      "start": 52.256,
+      "end": 61.962,
+      "fileDuration": 9.838,
+      "captions": [
+        {
+          "text": "सरकारी काग़ज़ों में",
+          "start": 52.256,
+          "end": 53.487
+        },
+        {
+          "text": "लिखा था —",
+          "start": 53.487,
+          "end": 53.994
+        },
+        {
+          "text": "कर्मचारियों की अफ़वाह।",
+          "start": 53.994,
+          "end": 55.588
+        },
+        {
+          "text": "पर रात की",
+          "start": 55.588,
+          "end": 56.095
+        },
+        {
+          "text": "मालगाड़ी चलाने वाला",
+          "start": 56.095,
+          "end": 57.326
+        },
+        {
+          "text": "हर ड्राइवर सच",
+          "start": 57.326,
+          "end": 58.123
+        },
+        {
+          "text": "जानता था…",
+          "start": 58.123,
+          "end": 58.992
+        },
+        {
+          "text": "यहाँ स्पीड",
+          "start": 58.992,
+          "end": 59.644
+        },
+        {
+          "text": "कम की,",
+          "start": 59.644,
+          "end": 59.934
+        },
+        {
+          "text": "तो बाहर",
+          "start": 59.934,
+          "end": 60.368
+        },
+        {
+          "text": "कोई इंतज़ार कर",
+          "start": 60.368,
+          "end": 61.238
+        },
+        {
+          "text": "रहा होगा।",
+          "start": 61.238,
+          "end": 61.962
+        }
+      ]
+    },
+    {
+      "id": "rp1-cab1",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cab",
+      "file": "real-places/video1/voiceover/fx/rp1-cab1.wav",
+      "overlay": false,
+      "start": 64.362,
+      "end": 73.171,
+      "fileDuration": 8.915,
+      "captions": [
+        {
+          "text": "सन् दो हज़ार",
+          "start": 64.362,
+          "end": 65.102
+        },
+        {
+          "text": "नौ में जब",
+          "start": 65.102,
+          "end": 65.62
+        },
+        {
+          "text": "बयालीस साल बाद",
+          "start": 65.62,
+          "end": 66.509
+        },
+        {
+          "text": "सरकार ने बेगुनकोदोर",
+          "start": 66.509,
+          "end": 67.767
+        },
+        {
+          "text": "को दोबारा खोलने",
+          "start": 67.767,
+          "end": 68.729
+        },
+        {
+          "text": "की घोषणा की,",
+          "start": 68.729,
+          "end": 69.396
+        },
+        {
+          "text": "तब मेरी ड्यूटी",
+          "start": 69.396,
+          "end": 70.284
+        },
+        {
+          "text": "राँची डिवीज़न की",
+          "start": 70.284,
+          "end": 71.32
+        },
+        {
+          "text": "रात वाली मालगाड़ी",
+          "start": 71.32,
+          "end": 72.431
+        },
+        {
+          "text": "पर लगी थी।",
+          "start": 72.431,
+          "end": 73.171
+        }
+      ]
+    },
+    {
+      "id": "rp1-cab2",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cab",
+      "file": "real-places/video1/voiceover/fx/rp1-cab2.wav",
+      "overlay": false,
+      "start": 74.071,
+      "end": 81.282,
+      "fileDuration": 7.268,
+      "captions": [
+        {
+          "text": "डैशबोर्ड की पीली",
+          "start": 74.071,
+          "end": 75.042
+        },
+        {
+          "text": "रोशनी में मेरे",
+          "start": 75.042,
+          "end": 75.874
+        },
+        {
+          "text": "बग़ल में सीनियर",
+          "start": 75.874,
+          "end": 76.775
+        },
+        {
+          "text": "ड्राइवर शर्मा जी",
+          "start": 76.775,
+          "end": 77.746
+        },
+        {
+          "text": "बैठे थे।",
+          "start": 77.746,
+          "end": 78.37
+        },
+        {
+          "text": "अठ्ठाईस साल से",
+          "start": 78.37,
+          "end": 79.202
+        },
+        {
+          "text": "इसी अकेले ट्रैक",
+          "start": 79.202,
+          "end": 80.103
+        },
+        {
+          "text": "पर इंजन चला",
+          "start": 80.103,
+          "end": 80.727
+        },
+        {
+          "text": "रहे थे।",
+          "start": 80.727,
+          "end": 81.282
+        }
+      ]
+    },
+    {
+      "id": "rp1-sharma1",
+      "voice": "PILOT",
+      "fx": "close",
+      "scene": "cab",
+      "file": "real-places/video1/voiceover/fx/rp1-sharma1.wav",
+      "overlay": false,
+      "start": 82.782,
+      "end": 95.547,
+      "fileDuration": 12.779,
+      "captions": [
+        {
+          "text": "विक्रम,",
+          "start": 82.782,
+          "end": 83.442
+        },
+        {
+          "text": "आठ किलोमीटर आगे",
+          "start": 83.442,
+          "end": 84.873
+        },
+        {
+          "text": "बेगुनकोदोर है।",
+          "start": 84.873,
+          "end": 86.523
+        },
+        {
+          "text": "प्लेटफ़ॉर्म पर पीला",
+          "start": 86.523,
+          "end": 88.394
+        },
+        {
+          "text": "बल्ब जलेगा…",
+          "start": 88.394,
+          "end": 89.935
+        },
+        {
+          "text": "पर न",
+          "start": 89.935,
+          "end": 90.265
+        },
+        {
+          "text": "सीटी बजाना,",
+          "start": 90.265,
+          "end": 91.255
+        },
+        {
+          "text": "न गाड़ी",
+          "start": 91.255,
+          "end": 91.916
+        },
+        {
+          "text": "ढीली करना।",
+          "start": 91.916,
+          "end": 93.126
+        },
+        {
+          "text": "फुल नॉच पर",
+          "start": 93.126,
+          "end": 94.006
+        },
+        {
+          "text": "पार निकल जाना।",
+          "start": 94.006,
+          "end": 95.547
+        }
+      ]
+    },
+    {
+      "id": "rp1-cab3",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cab",
+      "file": "real-places/video1/voiceover/fx/rp1-cab3.wav",
+      "overlay": false,
+      "start": 96.447,
+      "end": 102.436,
+      "fileDuration": 6.137,
+      "captions": [
+        {
+          "text": "मैंने मुस्कुराकर पूछा,",
+          "start": 96.447,
+          "end": 97.887
+        },
+        {
+          "text": "सर,",
+          "start": 97.887,
+          "end": 98.039
+        },
+        {
+          "text": "अब तो",
+          "start": 98.039,
+          "end": 98.342
+        },
+        {
+          "text": "नया टाइम-टेबल छप",
+          "start": 98.342,
+          "end": 99.404
+        },
+        {
+          "text": "चुका है।",
+          "start": 99.404,
+          "end": 100.086
+        },
+        {
+          "text": "दिन में सवारी",
+          "start": 100.086,
+          "end": 100.92
+        },
+        {
+          "text": "ट्रेन रुकने भी",
+          "start": 100.92,
+          "end": 101.83
+        },
+        {
+          "text": "लगी है।",
+          "start": 101.83,
+          "end": 102.436
+        }
+      ]
+    },
+    {
+      "id": "rp1-sharma2",
+      "voice": "PILOT",
+      "fx": "close",
+      "scene": "cab",
+      "file": "real-places/video1/voiceover/fx/rp1-sharma2.wav",
+      "overlay": false,
+      "start": 103.536,
+      "end": 117.21,
+      "fileDuration": 13.686,
+      "captions": [
+        {
+          "text": "भीड़ सिर्फ़",
+          "start": 103.536,
+          "end": 104.549
+        },
+        {
+          "text": "सूरज रहने तक",
+          "start": 104.549,
+          "end": 105.562
+        },
+        {
+          "text": "रुकती है,",
+          "start": 105.562,
+          "end": 106.271
+        },
+        {
+          "text": "लड़के।",
+          "start": 106.271,
+          "end": 107.081
+        },
+        {
+          "text": "उन बयालीस सालों",
+          "start": 107.081,
+          "end": 108.398
+        },
+        {
+          "text": "में हम रात",
+          "start": 108.398,
+          "end": 109.208
+        },
+        {
+          "text": "के एक बजे",
+          "start": 109.208,
+          "end": 109.917
+        },
+        {
+          "text": "अस्सी की",
+          "start": 109.917,
+          "end": 110.626
+        },
+        {
+          "text": "स्पीड से इसलिए",
+          "start": 110.626,
+          "end": 111.842
+        },
+        {
+          "text": "भागते थे…",
+          "start": 111.842,
+          "end": 113.057
+        },
+        {
+          "text": "क्योंकि खाली प्लेटफ़ॉर्म",
+          "start": 113.057,
+          "end": 115.286
+        },
+        {
+          "text": "पर घंटी ख़ुद",
+          "start": 115.286,
+          "end": 116.298
+        },
+        {
+          "text": "बजती थी।",
+          "start": 116.298,
+          "end": 117.21
+        }
+      ]
+    },
+    {
+      "id": "rp1-sharma3",
+      "voice": "PILOT",
+      "fx": "close",
+      "scene": "cab",
+      "file": "real-places/video1/voiceover/fx/rp1-sharma3.wav",
+      "overlay": false,
+      "start": 118.81,
+      "end": 131.485,
+      "fileDuration": 12.687,
+      "captions": [
+        {
+          "text": "अट्ठानवे की एक",
+          "start": 118.81,
+          "end": 119.761
+        },
+        {
+          "text": "ठंडी रात मेरा",
+          "start": 119.761,
+          "end": 120.632
+        },
+        {
+          "text": "नया असिस्टेंट दाहिनी",
+          "start": 120.632,
+          "end": 122.058
+        },
+        {
+          "text": "खिड़की से बाहर",
+          "start": 122.058,
+          "end": 123.009
+        },
+        {
+          "text": "झाँक गया।",
+          "start": 123.009,
+          "end": 123.801
+        },
+        {
+          "text": "इंजन की रोशनी",
+          "start": 123.801,
+          "end": 124.672
+        },
+        {
+          "text": "में पूरा प्लेटफ़ॉर्म",
+          "start": 124.672,
+          "end": 126.098
+        },
+        {
+          "text": "ख़ाली दिखा…",
+          "start": 126.098,
+          "end": 127.207
+        },
+        {
+          "text": "पर पटरियों के",
+          "start": 127.207,
+          "end": 128.079
+        },
+        {
+          "text": "बिल्कुल बीच कोई",
+          "start": 128.079,
+          "end": 129.108
+        },
+        {
+          "text": "सफ़ेद साड़ी",
+          "start": 129.108,
+          "end": 129.901
+        },
+        {
+          "text": "में पीठ मोड़े",
+          "start": 129.901,
+          "end": 130.772
+        },
+        {
+          "text": "खड़ी थी।",
+          "start": 130.772,
+          "end": 131.485
+        }
+      ]
+    },
+    {
+      "id": "rp1-sharma4",
+      "voice": "PILOT",
+      "fx": "close",
+      "scene": "cab",
+      "file": "real-places/video1/voiceover/fx/rp1-sharma4.wav",
+      "overlay": false,
+      "start": 132.685,
+      "end": 145.249,
+      "fileDuration": 12.577,
+      "captions": [
+        {
+          "text": "हॉर्न सुनकर वह",
+          "start": 132.685,
+          "end": 133.827
+        },
+        {
+          "text": "हिली तक नहीं।",
+          "start": 133.827,
+          "end": 135.065
+        },
+        {
+          "text": "बस जैसे ही",
+          "start": 135.065,
+          "end": 135.826
+        },
+        {
+          "text": "इंजन उसके",
+          "start": 135.826,
+          "end": 136.587
+        },
+        {
+          "text": "ऊपर से गुज़रने",
+          "start": 136.587,
+          "end": 137.73
+        },
+        {
+          "text": "वाला था…",
+          "start": 137.73,
+          "end": 138.777
+        },
+        {
+          "text": "वह एक झटके",
+          "start": 138.777,
+          "end": 139.538
+        },
+        {
+          "text": "में पटरी से",
+          "start": 139.538,
+          "end": 140.395
+        },
+        {
+          "text": "गायब हो गई।",
+          "start": 140.395,
+          "end": 141.442
+        },
+        {
+          "text": "मेरा असिस्टेंट तीन",
+          "start": 141.442,
+          "end": 142.965
+        },
+        {
+          "text": "महीने ड्यूटी पर",
+          "start": 142.965,
+          "end": 144.202
+        },
+        {
+          "text": "नहीं लौटा।",
+          "start": 144.202,
+          "end": 145.249
+        }
+      ]
+    },
+    {
+      "id": "rp1-js1-react",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "cab",
+      "file": "real-places/video1/voiceover/fx/rp1-js1-react.wav",
+      "overlay": false,
+      "start": 148.649,
+      "end": 159.571,
+      "fileDuration": 10.949,
+      "captions": [
+        {
+          "text": "शर्मा जी की",
+          "start": 148.649,
+          "end": 149.332
+        },
+        {
+          "text": "बात पूरी होते",
+          "start": 149.332,
+          "end": 150.166
+        },
+        {
+          "text": "ही हेडलाइट थरथराई…",
+          "start": 150.166,
+          "end": 151.683
+        },
+        {
+          "text": "और मेरे तरफ़",
+          "start": 151.683,
+          "end": 152.441
+        },
+        {
+          "text": "वाले भारी लोहे",
+          "start": 152.441,
+          "end": 153.352
+        },
+        {
+          "text": "के शीशे पर",
+          "start": 153.352,
+          "end": 153.958
+        },
+        {
+          "text": "तेज़ थप्पड़ जैसा",
+          "start": 153.958,
+          "end": 155.02
+        },
+        {
+          "text": "धमाका हुआ।",
+          "start": 155.02,
+          "end": 155.854
+        },
+        {
+          "text": "बाहर पीला",
+          "start": 155.854,
+          "end": 156.461
+        },
+        {
+          "text": "बोर्ड पीछे छूट",
+          "start": 156.461,
+          "end": 157.371
+        },
+        {
+          "text": "रहा था…",
+          "start": 157.371,
+          "end": 158.13
+        },
+        {
+          "text": "और दूर तक",
+          "start": 158.13,
+          "end": 158.661
+        },
+        {
+          "text": "कोई नहीं था।",
+          "start": 158.661,
+          "end": 159.571
+        }
+      ]
+    },
+    {
+      "id": "rp1-tea1",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "tea",
+      "file": "real-places/video1/voiceover/fx/rp1-tea1.wav",
+      "overlay": false,
+      "start": 161.971,
+      "end": 168.636,
+      "fileDuration": 6.808,
+      "captions": [
+        {
+          "text": "अगली सुबह कोटशिला",
+          "start": 161.971,
+          "end": 163.012
+        },
+        {
+          "text": "यार्ड में चाय",
+          "start": 163.012,
+          "end": 163.776
+        },
+        {
+          "text": "पीते हुए मैंने",
+          "start": 163.776,
+          "end": 164.609
+        },
+        {
+          "text": "पुराने रिकॉर्ड बाबू",
+          "start": 164.609,
+          "end": 165.789
+        },
+        {
+          "text": "से पूछा कि",
+          "start": 165.789,
+          "end": 166.345
+        },
+        {
+          "text": "उन्नीस सौ सड़सठ",
+          "start": 166.345,
+          "end": 167.247
+        },
+        {
+          "text": "में आख़िर हुआ",
+          "start": 167.247,
+          "end": 168.011
+        },
+        {
+          "text": "क्या था।",
+          "start": 168.011,
+          "end": 168.636
+        }
+      ]
+    },
+    {
+      "id": "rp1-tea2",
+      "voice": "PILOT",
+      "fx": "close",
+      "scene": "tea",
+      "file": "real-places/video1/voiceover/fx/rp1-tea2.wav",
+      "overlay": false,
+      "start": 169.836,
+      "end": 182.482,
+      "fileDuration": 12.658,
+      "captions": [
+        {
+          "text": "आर्काइव में",
+          "start": 169.836,
+          "end": 170.873
+        },
+        {
+          "text": "मत ढूँढो,",
+          "start": 170.873,
+          "end": 171.598
+        },
+        {
+          "text": "बाबू।",
+          "start": 171.598,
+          "end": 172.324
+        },
+        {
+          "text": "असली तीन दिन",
+          "start": 172.324,
+          "end": 173.36
+        },
+        {
+          "text": "के पन्ने रिकॉर्ड",
+          "start": 173.36,
+          "end": 174.811
+        },
+        {
+          "text": "रूम के सबसे",
+          "start": 174.811,
+          "end": 175.744
+        },
+        {
+          "text": "नीचे वाले बक्से",
+          "start": 175.744,
+          "end": 177.092
+        },
+        {
+          "text": "में बंद हैं…",
+          "start": 177.092,
+          "end": 178.543
+        },
+        {
+          "text": "जब से एक",
+          "start": 178.543,
+          "end": 179.165
+        },
+        {
+          "text": "पॉइंट्समैन सुबह",
+          "start": 179.165,
+          "end": 180.616
+        },
+        {
+          "text": "तक बोल नहीं",
+          "start": 180.616,
+          "end": 181.549
+        },
+        {
+          "text": "पाया था।",
+          "start": 181.549,
+          "end": 182.482
+        }
+      ]
+    },
+    {
+      "id": "rp1-hist1",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "station67",
+      "file": "real-places/video1/voiceover/fx/rp1-hist1.wav",
+      "overlay": false,
+      "start": 184.682,
+      "end": 193.36,
+      "fileDuration": 8.822,
+      "captions": [
+        {
+          "text": "उस पुराने बक्से",
+          "start": 184.682,
+          "end": 185.585
+        },
+        {
+          "text": "में उन्नीस सौ",
+          "start": 185.585,
+          "end": 186.348
+        },
+        {
+          "text": "सड़सठ का पीला",
+          "start": 186.348,
+          "end": 187.112
+        },
+        {
+          "text": "स्टेशन रजिस्टर मिला।",
+          "start": 187.112,
+          "end": 188.5
+        },
+        {
+          "text": "कहानी शुरू होती",
+          "start": 188.5,
+          "end": 189.403
+        },
+        {
+          "text": "है अक्टूबर",
+          "start": 189.403,
+          "end": 190.028
+        },
+        {
+          "text": "उन्नीस सौ सड़सठ",
+          "start": 190.028,
+          "end": 190.93
+        },
+        {
+          "text": "की शाम,",
+          "start": 190.93,
+          "end": 191.277
+        },
+        {
+          "text": "बेगुनकोदोर के नए",
+          "start": 191.277,
+          "end": 192.249
+        },
+        {
+          "text": "प्लेटफ़ॉर्म पर।",
+          "start": 192.249,
+          "end": 193.36
+        }
+      ]
+    },
+    {
+      "id": "rp1-hist2",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "station67",
+      "file": "real-places/video1/voiceover/fx/rp1-hist2.wav",
+      "overlay": false,
+      "start": 194.46,
+      "end": 200.791,
+      "fileDuration": 6.466,
+      "captions": [
+        {
+          "text": "सीनियर स्टेशन मास्टर",
+          "start": 194.46,
+          "end": 195.712
+        },
+        {
+          "text": "रामेश्वर बाबू और",
+          "start": 195.712,
+          "end": 196.686
+        },
+        {
+          "text": "बाईस साल का",
+          "start": 196.686,
+          "end": 197.312
+        },
+        {
+          "text": "पॉइंट्समैन भोला पहली",
+          "start": 197.312,
+          "end": 198.565
+        },
+        {
+          "text": "बार यहाँ रात",
+          "start": 198.565,
+          "end": 199.26
+        },
+        {
+          "text": "की शिफ़्ट सँभालने",
+          "start": 199.26,
+          "end": 200.304
+        },
+        {
+          "text": "आए थे।",
+          "start": 200.304,
+          "end": 200.791
+        }
+      ]
+    },
+    {
+      "id": "rp1-st1",
+      "voice": "MASTER",
+      "fx": "close",
+      "scene": "station67",
+      "file": "real-places/video1/voiceover/fx/rp1-st1.wav",
+      "overlay": false,
+      "start": 202.091,
+      "end": 211.586,
+      "fileDuration": 9.495,
+      "captions": [
+        {
+          "text": "भोला,",
+          "start": 202.091,
+          "end": 202.46
+        },
+        {
+          "text": "शाम सात बजते",
+          "start": 202.46,
+          "end": 203.382
+        },
+        {
+          "text": "ही बाहर वाले",
+          "start": 203.382,
+          "end": 204.303
+        },
+        {
+          "text": "चाय ठेले समेटकर",
+          "start": 204.303,
+          "end": 205.502
+        },
+        {
+          "text": "चले गए हैं।",
+          "start": 205.502,
+          "end": 206.516
+        },
+        {
+          "text": "आठ के बाद",
+          "start": 206.516,
+          "end": 207.161
+        },
+        {
+          "text": "पूरे तीन किलोमीटर",
+          "start": 207.161,
+          "end": 208.544
+        },
+        {
+          "text": "के दायरे में",
+          "start": 208.544,
+          "end": 209.466
+        },
+        {
+          "text": "कोई लालटेन भी",
+          "start": 209.466,
+          "end": 210.48
+        },
+        {
+          "text": "नहीं जलाता।",
+          "start": 210.48,
+          "end": 211.586
+        }
+      ]
+    },
+    {
+      "id": "rp1-bh1",
+      "voice": "BHOLA",
+      "fx": "close",
+      "scene": "station67",
+      "file": "real-places/video1/voiceover/fx/rp1-bh1.wav",
+      "overlay": false,
+      "start": 212.486,
+      "end": 220.883,
+      "fileDuration": 8.411,
+      "captions": [
+        {
+          "text": "अच्छा ही",
+          "start": 212.486,
+          "end": 213.178
+        },
+        {
+          "text": "है बाबूजी।",
+          "start": 213.178,
+          "end": 214.264
+        },
+        {
+          "text": "दिन में",
+          "start": 214.264,
+          "end": 214.857
+        },
+        {
+          "text": "दो पैसेंजर,",
+          "start": 214.857,
+          "end": 215.746
+        },
+        {
+          "text": "रात में",
+          "start": 215.746,
+          "end": 216.339
+        },
+        {
+          "text": "तीन मालगाड़ी।",
+          "start": 216.339,
+          "end": 217.722
+        },
+        {
+          "text": "बिना शोर",
+          "start": 217.722,
+          "end": 218.413
+        },
+        {
+          "text": "के रजिस्टर साफ़",
+          "start": 218.413,
+          "end": 219.698
+        },
+        {
+          "text": "लिखा जाएगा।",
+          "start": 219.698,
+          "end": 220.883
+        }
+      ]
+    },
+    {
+      "id": "rp1-hist3",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "station67",
+      "file": "real-places/video1/voiceover/fx/rp1-hist3.wav",
+      "overlay": false,
+      "start": 222.283,
+      "end": 229.622,
+      "fileDuration": 7.415,
+      "captions": [
+        {
+          "text": "रात ग्यारह बजकर",
+          "start": 222.283,
+          "end": 223.209
+        },
+        {
+          "text": "पंद्रह मिनट पर",
+          "start": 223.209,
+          "end": 224.064
+        },
+        {
+          "text": "आख़िरी पैसेंजर सीटी",
+          "start": 224.064,
+          "end": 225.276
+        },
+        {
+          "text": "देकर मुरी की",
+          "start": 225.276,
+          "end": 225.988
+        },
+        {
+          "text": "ओर निकल गई।",
+          "start": 225.988,
+          "end": 226.772
+        },
+        {
+          "text": "प्लेटफ़ॉर्म पर सिर्फ़",
+          "start": 226.772,
+          "end": 228.126
+        },
+        {
+          "text": "दो पीले बल्ब",
+          "start": 228.126,
+          "end": 228.838
+        },
+        {
+          "text": "जलते रह गए।",
+          "start": 228.838,
+          "end": 229.622
+        }
+      ]
+    },
+    {
+      "id": "rp1-bh2",
+      "voice": "BHOLA",
+      "fx": "close",
+      "scene": "station67",
+      "file": "real-places/video1/voiceover/fx/rp1-bh2.wav",
+      "overlay": false,
+      "start": 231.522,
+      "end": 242.018,
+      "fileDuration": 10.51,
+      "captions": [
+        {
+          "text": "बाबूजी…",
+          "start": 231.522,
+          "end": 232.484
+        },
+        {
+          "text": "जरा टॉर्च लेकर",
+          "start": 232.484,
+          "end": 233.534
+        },
+        {
+          "text": "बाहर आइए।",
+          "start": 233.534,
+          "end": 234.408
+        },
+        {
+          "text": "पानी तो",
+          "start": 234.408,
+          "end": 234.933
+        },
+        {
+          "text": "बरसा नहीं…",
+          "start": 234.933,
+          "end": 236.07
+        },
+        {
+          "text": "पर टिकट घर",
+          "start": 236.07,
+          "end": 236.77
+        },
+        {
+          "text": "से प्लेटफ़ॉर्म के",
+          "start": 236.77,
+          "end": 238.082
+        },
+        {
+          "text": "किनारे तक गीली",
+          "start": 238.082,
+          "end": 239.132
+        },
+        {
+          "text": "मिट्टी के नंगे",
+          "start": 239.132,
+          "end": 240.181
+        },
+        {
+          "text": "पैरों के निशान",
+          "start": 240.181,
+          "end": 241.231
+        },
+        {
+          "text": "बने हैं।",
+          "start": 241.231,
+          "end": 242.018
+        }
+      ]
+    },
+    {
+      "id": "rp1-st2",
+      "voice": "MASTER",
+      "fx": "close",
+      "scene": "station67",
+      "file": "real-places/video1/voiceover/fx/rp1-st2.wav",
+      "overlay": false,
+      "start": 243.318,
+      "end": 251.945,
+      "fileDuration": 8.634,
+      "captions": [
+        {
+          "text": "नीचे देखो,",
+          "start": 243.318,
+          "end": 244.068
+        },
+        {
+          "text": "भोला…",
+          "start": 244.068,
+          "end": 244.912
+        },
+        {
+          "text": "निशान प्लेटफ़ॉर्म से",
+          "start": 244.912,
+          "end": 246.6
+        },
+        {
+          "text": "सीधे पटरी पर",
+          "start": 246.6,
+          "end": 247.538
+        },
+        {
+          "text": "उतरे हैं।",
+          "start": 247.538,
+          "end": 248.475
+        },
+        {
+          "text": "और गिट्टी पर",
+          "start": 248.475,
+          "end": 249.413
+        },
+        {
+          "text": "आगे लौटने",
+          "start": 249.413,
+          "end": 250.163
+        },
+        {
+          "text": "का कोई निशान",
+          "start": 250.163,
+          "end": 251.101
+        },
+        {
+          "text": "नहीं है।",
+          "start": 251.101,
+          "end": 251.945
+        }
+      ]
+    },
+    {
+      "id": "rp1-bh-mud",
+      "voice": "BHOLA",
+      "fx": "close",
+      "scene": "station67",
+      "file": "real-places/video1/voiceover/fx/rp1-bh-mud.wav",
+      "overlay": false,
+      "start": 253.145,
+      "end": 258.164,
+      "fileDuration": 5.019,
+      "captions": [
+        {
+          "text": "पर स्टेशन के",
+          "start": 253.145,
+          "end": 254.026
+        },
+        {
+          "text": "चारों तरफ़ काँटेदार",
+          "start": 254.026,
+          "end": 255.522
+        },
+        {
+          "text": "बाड़ है,",
+          "start": 255.522,
+          "end": 256.051
+        },
+        {
+          "text": "बाबूजी।",
+          "start": 256.051,
+          "end": 256.843
+        },
+        {
+          "text": "कोई अंदर",
+          "start": 256.843,
+          "end": 257.46
+        },
+        {
+          "text": "कब आया?",
+          "start": 257.46,
+          "end": 258.164
+        }
+      ]
+    },
+    {
+      "id": "rp1-log1",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "office",
+      "file": "real-places/video1/voiceover/fx/rp1-log1.wav",
+      "overlay": false,
+      "start": 260.564,
+      "end": 267.91,
+      "fileDuration": 7.452,
+      "captions": [
+        {
+          "text": "रामेश्वर बाबू वापस",
+          "start": 260.564,
+          "end": 261.683
+        },
+        {
+          "text": "दफ़्तर में आए",
+          "start": 261.683,
+          "end": 262.453
+        },
+        {
+          "text": "और मेज़ की",
+          "start": 262.453,
+          "end": 263.013
+        },
+        {
+          "text": "निचली दराज़ से",
+          "start": 263.013,
+          "end": 263.852
+        },
+        {
+          "text": "पिछला हाज़िरी रजिस्टर",
+          "start": 263.852,
+          "end": 265.181
+        },
+        {
+          "text": "बाहर निकाला।",
+          "start": 265.181,
+          "end": 266.091
+        },
+        {
+          "text": "आधे पन्ने",
+          "start": 266.091,
+          "end": 266.651
+        },
+        {
+          "text": "नमी से चिपक",
+          "start": 266.651,
+          "end": 267.28
+        },
+        {
+          "text": "चुके थे।",
+          "start": 267.28,
+          "end": 267.91
+        }
+      ]
+    },
+    {
+      "id": "rp1-log2",
+      "voice": "MASTER",
+      "fx": "close",
+      "scene": "office",
+      "file": "real-places/video1/voiceover/fx/rp1-log2.wav",
+      "overlay": false,
+      "start": 269.41,
+      "end": 279.765,
+      "fileDuration": 10.355,
+      "captions": [
+        {
+          "text": "बारह अक्टूबर…",
+          "start": 269.41,
+          "end": 271.019
+        },
+        {
+          "text": "तीन लाइनें काटकर",
+          "start": 271.019,
+          "end": 272.426
+        },
+        {
+          "text": "लाल स्याही से",
+          "start": 272.426,
+          "end": 273.532
+        },
+        {
+          "text": "लिखा है —",
+          "start": 273.532,
+          "end": 274.236
+        },
+        {
+          "text": "कोई पैसेंजर रात",
+          "start": 274.236,
+          "end": 275.543
+        },
+        {
+          "text": "में टिकट माँगने",
+          "start": 275.543,
+          "end": 276.85
+        },
+        {
+          "text": "खिड़की खटखटाए,",
+          "start": 276.85,
+          "end": 278.056
+        },
+        {
+          "text": "तो पर्दा",
+          "start": 278.056,
+          "end": 278.76
+        },
+        {
+          "text": "मत उठाना।",
+          "start": 278.76,
+          "end": 279.765
+        }
+      ]
+    },
+    {
+      "id": "rp1-log2b",
+      "voice": "MASTER",
+      "fx": "close",
+      "scene": "office",
+      "file": "real-places/video1/voiceover/fx/rp1-log2b.wav",
+      "overlay": false,
+      "start": 281.065,
+      "end": 292.429,
+      "fileDuration": 11.371,
+      "captions": [
+        {
+          "text": "सोलह अक्टूबर…",
+          "start": 281.065,
+          "end": 282.688
+        },
+        {
+          "text": "पिछला मास्टर बिना",
+          "start": 282.688,
+          "end": 284.21
+        },
+        {
+          "text": "सैलरी लिए तबादला",
+          "start": 284.21,
+          "end": 285.631
+        },
+        {
+          "text": "भाग गया।",
+          "start": 285.631,
+          "end": 286.544
+        },
+        {
+          "text": "नीचे लिखा है",
+          "start": 286.544,
+          "end": 287.559
+        },
+        {
+          "text": "— रात ग्यारह",
+          "start": 287.559,
+          "end": 288.573
+        },
+        {
+          "text": "सैंतालीस पर बाहर",
+          "start": 288.573,
+          "end": 289.994
+        },
+        {
+          "text": "घंटी बजे,",
+          "start": 289.994,
+          "end": 290.704
+        },
+        {
+          "text": "तो चाबी",
+          "start": 290.704,
+          "end": 291.313
+        },
+        {
+          "text": "घुमा देना।",
+          "start": 291.313,
+          "end": 292.429
+        }
+      ]
+    },
+    {
+      "id": "rp1-bh3",
+      "voice": "BHOLA",
+      "fx": "close",
+      "scene": "office",
+      "file": "real-places/video1/voiceover/fx/rp1-bh3.wav",
+      "overlay": false,
+      "start": 293.629,
+      "end": 302.222,
+      "fileDuration": 8.606,
+      "captions": [
+        {
+          "text": "गाँव के लड़के",
+          "start": 293.629,
+          "end": 294.811
+        },
+        {
+          "text": "डराने के लिए",
+          "start": 294.811,
+          "end": 295.885
+        },
+        {
+          "text": "घंटी बजाकर भाग",
+          "start": 295.885,
+          "end": 297.174
+        },
+        {
+          "text": "जाते होंगे,",
+          "start": 297.174,
+          "end": 298.14
+        },
+        {
+          "text": "बाबूजी।",
+          "start": 298.14,
+          "end": 299.107
+        },
+        {
+          "text": "मैं केबिन",
+          "start": 299.107,
+          "end": 299.966
+        },
+        {
+          "text": "तक चक्कर लगाकर",
+          "start": 299.966,
+          "end": 301.255
+        },
+        {
+          "text": "आता हूँ।",
+          "start": 301.255,
+          "end": 302.222
+        }
+      ]
+    },
+    {
+      "id": "rp1-st3",
+      "voice": "MASTER",
+      "fx": "close",
+      "scene": "office",
+      "file": "real-places/video1/voiceover/fx/rp1-st3.wav",
+      "overlay": false,
+      "start": 303.122,
+      "end": 310.248,
+      "fileDuration": 7.126,
+      "captions": [
+        {
+          "text": "हिलो मत! अगली",
+          "start": 303.122,
+          "end": 304.114
+        },
+        {
+          "text": "गाड़ी का शेड्यूल",
+          "start": 304.114,
+          "end": 305.377
+        },
+        {
+          "text": "एक बजकर दस",
+          "start": 305.377,
+          "end": 306.099
+        },
+        {
+          "text": "मिनट पर है।",
+          "start": 306.099,
+          "end": 307.091
+        },
+        {
+          "text": "अभी प्लेटफ़ॉर्म",
+          "start": 307.091,
+          "end": 308.354
+        },
+        {
+          "text": "पर कोई नहीं",
+          "start": 308.354,
+          "end": 309.166
+        },
+        {
+          "text": "होना चाहिए।",
+          "start": 309.166,
+          "end": 310.248
+        }
+      ]
+    },
+    {
+      "id": "rp1-log3",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "office",
+      "file": "real-places/video1/voiceover/fx/rp1-log3.wav",
+      "overlay": false,
+      "start": 313.248,
+      "end": 321.619,
+      "fileDuration": 8.503,
+      "captions": [
+        {
+          "text": "तभी दीवार की",
+          "start": 313.248,
+          "end": 313.97
+        },
+        {
+          "text": "बड़ी घड़ी की",
+          "start": 313.97,
+          "end": 314.691
+        },
+        {
+          "text": "सुई ग्यारह",
+          "start": 314.691,
+          "end": 315.341
+        },
+        {
+          "text": "बजकर सैंतालीस मिनट",
+          "start": 315.341,
+          "end": 316.495
+        },
+        {
+          "text": "पर अड़ी…",
+          "start": 316.495,
+          "end": 317.289
+        },
+        {
+          "text": "और बाहर लोहे",
+          "start": 317.289,
+          "end": 318.011
+        },
+        {
+          "text": "के खंभे पर",
+          "start": 318.011,
+          "end": 318.588
+        },
+        {
+          "text": "टँगी पीतल की",
+          "start": 318.588,
+          "end": 319.31
+        },
+        {
+          "text": "भारी घंटी…",
+          "start": 319.31,
+          "end": 320.248
+        },
+        {
+          "text": "ख़ुद-ब-ख़ुद बज उठी।",
+          "start": 320.248,
+          "end": 321.619
+        }
+      ]
+    },
+    {
+      "id": "rp1-js2-wait",
+      "voice": "MASTER",
+      "fx": "close",
+      "scene": "office",
+      "file": "real-places/video1/voiceover/fx/rp1-js2-wait.wav",
+      "overlay": false,
+      "start": 324.019,
+      "end": 325.833,
+      "fileDuration": 1.814,
+      "captions": [
+        {
+          "text": "खिड़की की तरफ़",
+          "start": 324.019,
+          "end": 324.926
+        },
+        {
+          "text": "मत देखना…",
+          "start": 324.926,
+          "end": 325.833
+        }
+      ]
+    },
+    {
+      "id": "rp1-js2-react",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "office",
+      "file": "real-places/video1/voiceover/fx/rp1-js2-react.wav",
+      "overlay": false,
+      "start": 329.233,
+      "end": 338.749,
+      "fileDuration": 9.593,
+      "captions": [
+        {
+          "text": "तीसरी घंटी के",
+          "start": 329.233,
+          "end": 330.014
+        },
+        {
+          "text": "साथ ही बंद",
+          "start": 330.014,
+          "end": 330.582
+        },
+        {
+          "text": "लकड़ी की टिकट",
+          "start": 330.582,
+          "end": 331.363
+        },
+        {
+          "text": "खिड़की पर तेज़",
+          "start": 331.363,
+          "end": 332.216
+        },
+        {
+          "text": "दौड़ते हुए नाख़ूनों",
+          "start": 332.216,
+          "end": 333.423
+        },
+        {
+          "text": "की खुरचन गुज़री…",
+          "start": 333.423,
+          "end": 334.701
+        },
+        {
+          "text": "एक छोर से",
+          "start": 334.701,
+          "end": 335.198
+        },
+        {
+          "text": "दूसरे छोर तक,",
+          "start": 335.198,
+          "end": 335.908
+        },
+        {
+          "text": "जैसे कोई अंधेरे",
+          "start": 335.908,
+          "end": 336.832
+        },
+        {
+          "text": "में दीवार",
+          "start": 336.832,
+          "end": 337.4
+        },
+        {
+          "text": "से चिपककर भाग",
+          "start": 337.4,
+          "end": 338.181
+        },
+        {
+          "text": "रही हो।",
+          "start": 338.181,
+          "end": 338.749
+        }
+      ]
+    },
+    {
+      "id": "rp1-lev1",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cabin",
+      "file": "real-places/video1/voiceover/fx/rp1-lev1.wav",
+      "overlay": false,
+      "start": 341.349,
+      "end": 351.65,
+      "fileDuration": 10.43,
+      "captions": [
+        {
+          "text": "उस रात के",
+          "start": 341.349,
+          "end": 341.833
+        },
+        {
+          "text": "दो दिन बाद",
+          "start": 341.833,
+          "end": 342.386
+        },
+        {
+          "text": "तक दो पोर्टर",
+          "start": 342.386,
+          "end": 343.077
+        },
+        {
+          "text": "और एक क्लर्क",
+          "start": 343.077,
+          "end": 343.769
+        },
+        {
+          "text": "गाँव छोड़कर जा",
+          "start": 343.769,
+          "end": 344.598
+        },
+        {
+          "text": "चुके थे।",
+          "start": 344.598,
+          "end": 345.221
+        },
+        {
+          "text": "तीसरे दिन रामेश्वर",
+          "start": 345.221,
+          "end": 346.327
+        },
+        {
+          "text": "बाबू तेज़ बुख़ार",
+          "start": 346.327,
+          "end": 347.295
+        },
+        {
+          "text": "में थे…",
+          "start": 347.295,
+          "end": 347.986
+        },
+        {
+          "text": "इसलिए दो सौ",
+          "start": 347.986,
+          "end": 348.608
+        },
+        {
+          "text": "मीटर दूर सिग्नल",
+          "start": 348.608,
+          "end": 349.507
+        },
+        {
+          "text": "केबिन में",
+          "start": 349.507,
+          "end": 350.06
+        },
+        {
+          "text": "भोला को अकेले",
+          "start": 350.06,
+          "end": 350.82
+        },
+        {
+          "text": "बैठना पड़ा।",
+          "start": 350.82,
+          "end": 351.65
+        }
+      ]
+    },
+    {
+      "id": "rp1-lev1b",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cabin",
+      "file": "real-places/video1/voiceover/fx/rp1-lev1b.wav",
+      "overlay": false,
+      "start": 352.75,
+      "end": 360.97,
+      "fileDuration": 8.366,
+      "captions": [
+        {
+          "text": "वह ईंटों का",
+          "start": 352.75,
+          "end": 353.337
+        },
+        {
+          "text": "छोटा केबिन चारों",
+          "start": 353.337,
+          "end": 354.25
+        },
+        {
+          "text": "तरफ़ काँच",
+          "start": 354.25,
+          "end": 354.772
+        },
+        {
+          "text": "की खिड़कियों से",
+          "start": 354.772,
+          "end": 355.62
+        },
+        {
+          "text": "घिरा था।",
+          "start": 355.62,
+          "end": 356.208
+        },
+        {
+          "text": "बाहर चाँदनी में",
+          "start": 356.208,
+          "end": 357.056
+        },
+        {
+          "text": "दोनों पटरियाँ साफ़",
+          "start": 357.056,
+          "end": 358.1
+        },
+        {
+          "text": "चमक रही थीं…",
+          "start": 358.1,
+          "end": 359.013
+        },
+        {
+          "text": "हर सिग्नल का",
+          "start": 359.013,
+          "end": 359.665
+        },
+        {
+          "text": "लीवर अंदर से",
+          "start": 359.665,
+          "end": 360.318
+        },
+        {
+          "text": "दिखता था।",
+          "start": 360.318,
+          "end": 360.97
+        }
+      ]
+    },
+    {
+      "id": "rp1-bh4",
+      "voice": "BHOLA",
+      "fx": "close",
+      "scene": "cabin",
+      "file": "real-places/video1/voiceover/fx/rp1-bh4.wav",
+      "overlay": false,
+      "start": 362.57,
+      "end": 373.574,
+      "fileDuration": 11.004,
+      "captions": [
+        {
+          "text": "ग्यारह बजकर चवालीस",
+          "start": 362.57,
+          "end": 363.956
+        },
+        {
+          "text": "मिनट पर मैंने",
+          "start": 363.956,
+          "end": 364.909
+        },
+        {
+          "text": "डाउन-लाइन का लीवर",
+          "start": 364.909,
+          "end": 366.209
+        },
+        {
+          "text": "लॉक किया।",
+          "start": 366.209,
+          "end": 367.076
+        },
+        {
+          "text": "तभी लालटेन",
+          "start": 367.076,
+          "end": 367.855
+        },
+        {
+          "text": "की रोशनी से",
+          "start": 367.855,
+          "end": 368.635
+        },
+        {
+          "text": "थोड़ा आगे…",
+          "start": 368.635,
+          "end": 369.762
+        },
+        {
+          "text": "पहले वाले सिग्नल",
+          "start": 369.762,
+          "end": 370.975
+        },
+        {
+          "text": "खंभे के ठीक",
+          "start": 370.975,
+          "end": 371.754
+        },
+        {
+          "text": "नीचे किसी का",
+          "start": 371.754,
+          "end": 372.621
+        },
+        {
+          "text": "साया हिला।",
+          "start": 372.621,
+          "end": 373.574
+        }
+      ]
+    },
+    {
+      "id": "rp1-lev2",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cabin",
+      "file": "real-places/video1/voiceover/fx/rp1-lev2.wav",
+      "overlay": false,
+      "start": 375.074,
+      "end": 388.623,
+      "fileDuration": 13.616,
+      "captions": [
+        {
+          "text": "भोला ने खिड़की",
+          "start": 375.074,
+          "end": 375.987
+        },
+        {
+          "text": "का शीशा पोंछकर",
+          "start": 375.987,
+          "end": 376.901
+        },
+        {
+          "text": "ध्यान से देखा।",
+          "start": 376.901,
+          "end": 377.966
+        },
+        {
+          "text": "सफ़ेद साड़ी…",
+          "start": 377.966,
+          "end": 379.108
+        },
+        {
+          "text": "कमर तक खुले",
+          "start": 379.108,
+          "end": 379.793
+        },
+        {
+          "text": "भीगे बाल…",
+          "start": 379.793,
+          "end": 380.707
+        },
+        {
+          "text": "पर सबसे ग़लत",
+          "start": 380.707,
+          "end": 381.468
+        },
+        {
+          "text": "चीज़ उसके",
+          "start": 381.468,
+          "end": 382.077
+        },
+        {
+          "text": "खड़े होने का",
+          "start": 382.077,
+          "end": 382.838
+        },
+        {
+          "text": "तरीक़ा था।",
+          "start": 382.838,
+          "end": 383.675
+        },
+        {
+          "text": "वह केबिन",
+          "start": 383.675,
+          "end": 384.208
+        },
+        {
+          "text": "की तरफ़ मुँह",
+          "start": 384.208,
+          "end": 384.969
+        },
+        {
+          "text": "करके नहीं,",
+          "start": 384.969,
+          "end": 385.578
+        },
+        {
+          "text": "बल्कि बिल्कुल उल्टी",
+          "start": 385.578,
+          "end": 386.872
+        },
+        {
+          "text": "दिशा में पीठ",
+          "start": 386.872,
+          "end": 387.633
+        },
+        {
+          "text": "करके खड़ी थी।",
+          "start": 387.633,
+          "end": 388.623
+        }
+      ]
+    },
+    {
+      "id": "rp1-bh5",
+      "voice": "BHOLA",
+      "fx": "close",
+      "scene": "cabin",
+      "file": "real-places/video1/voiceover/fx/rp1-bh5.wav",
+      "overlay": false,
+      "start": 389.823,
+      "end": 395.044,
+      "fileDuration": 5.235,
+      "captions": [
+        {
+          "text": "ए!! कौन है",
+          "start": 389.823,
+          "end": 390.658
+        },
+        {
+          "text": "पटरी पर?! तीन",
+          "start": 390.658,
+          "end": 391.703
+        },
+        {
+          "text": "मिनट में मालगाड़ी",
+          "start": 391.703,
+          "end": 393.269
+        },
+        {
+          "text": "आ रही है,",
+          "start": 393.269,
+          "end": 393.895
+        },
+        {
+          "text": "हट जा",
+          "start": 393.895,
+          "end": 394.313
+        },
+        {
+          "text": "वहाँ से!",
+          "start": 394.313,
+          "end": 395.044
+        }
+      ]
+    },
+    {
+      "id": "rp1-lev3",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cabin",
+      "file": "real-places/video1/voiceover/fx/rp1-lev3.wav",
+      "overlay": false,
+      "start": 397.644,
+      "end": 405.123,
+      "fileDuration": 7.53,
+      "captions": [
+        {
+          "text": "आवाज़ सुनकर भी",
+          "start": 397.644,
+          "end": 398.491
+        },
+        {
+          "text": "वह मुड़ी नहीं।",
+          "start": 398.491,
+          "end": 399.478
+        },
+        {
+          "text": "उल्टा…",
+          "start": 399.478,
+          "end": 400.184
+        },
+        {
+          "text": "उसके पैर हिले",
+          "start": 400.184,
+          "end": 400.96
+        },
+        {
+          "text": "बिना ही उसकी",
+          "start": 400.96,
+          "end": 401.666
+        },
+        {
+          "text": "कमर पीछे की",
+          "start": 401.666,
+          "end": 402.301
+        },
+        {
+          "text": "तरफ़ झुककर केबिन",
+          "start": 402.301,
+          "end": 403.289
+        },
+        {
+          "text": "की सीढ़ियों तक",
+          "start": 403.289,
+          "end": 404.135
+        },
+        {
+          "text": "खिंचती चली आई।",
+          "start": 404.135,
+          "end": 405.123
+        }
+      ]
+    },
+    {
+      "id": "rp1-js3-react",
+      "voice": "BHOLA",
+      "fx": "ear",
+      "scene": "cabin",
+      "file": "real-places/video1/voiceover/fx/rp1-js3-react.wav",
+      "overlay": false,
+      "start": 408.623,
+      "end": 415.508,
+      "fileDuration": 6.885,
+      "captions": [
+        {
+          "text": "नहीं!! दरवाज़े के",
+          "start": 408.623,
+          "end": 410.316
+        },
+        {
+          "text": "नीचे से बाल",
+          "start": 410.316,
+          "end": 411.332
+        },
+        {
+          "text": "अंदर आ रहे",
+          "start": 411.332,
+          "end": 412.235
+        },
+        {
+          "text": "हैं— कोई साँकल",
+          "start": 412.235,
+          "end": 413.589
+        },
+        {
+          "text": "बाहर से खींच",
+          "start": 413.589,
+          "end": 414.718
+        },
+        {
+          "text": "रहा है!!",
+          "start": 414.718,
+          "end": 415.508
+        }
+      ]
+    },
+    {
+      "id": "rp1-boycott1",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "news",
+      "file": "real-places/video1/voiceover/fx/rp1-boycott1.wav",
+      "overlay": false,
+      "start": 418.108,
+      "end": 426.794,
+      "fileDuration": 8.761,
+      "captions": [
+        {
+          "text": "अगली सुबह साढ़े",
+          "start": 418.108,
+          "end": 419.034
+        },
+        {
+          "text": "पाँच बजे पैसेंजर",
+          "start": 419.034,
+          "end": 420.03
+        },
+        {
+          "text": "गार्ड ने भोला",
+          "start": 420.03,
+          "end": 420.813
+        },
+        {
+          "text": "को लोहे के",
+          "start": 420.813,
+          "end": 421.383
+        },
+        {
+          "text": "लीवर से लिपटा",
+          "start": 421.383,
+          "end": 422.166
+        },
+        {
+          "text": "हुआ बेहोश पाया।",
+          "start": 422.166,
+          "end": 423.234
+        },
+        {
+          "text": "उसके दोनों नाख़ून",
+          "start": 423.234,
+          "end": 424.302
+        },
+        {
+          "text": "दरवाज़े की साँकल",
+          "start": 424.302,
+          "end": 425.299
+        },
+        {
+          "text": "पकड़ते हुए टूट",
+          "start": 425.299,
+          "end": 426.153
+        },
+        {
+          "text": "चुके थे।",
+          "start": 426.153,
+          "end": 426.794
+        }
+      ]
+    },
+    {
+      "id": "rp1-boycott2",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "news",
+      "file": "real-places/video1/voiceover/fx/rp1-boycott2.wav",
+      "overlay": false,
+      "start": 427.894,
+      "end": 439.21,
+      "fileDuration": 11.464,
+      "captions": [
+        {
+          "text": "दो दिनों में",
+          "start": 427.894,
+          "end": 428.584
+        },
+        {
+          "text": "बेगुनकोदोर के एक-एक",
+          "start": 428.584,
+          "end": 429.757
+        },
+        {
+          "text": "रेल कर्मचारी ने",
+          "start": 429.757,
+          "end": 430.654
+        },
+        {
+          "text": "तबादले की अर्ज़ी",
+          "start": 430.654,
+          "end": 431.62
+        },
+        {
+          "text": "दे दी।",
+          "start": 431.62,
+          "end": 432.103
+        },
+        {
+          "text": "जब कोई नया",
+          "start": 432.103,
+          "end": 432.655
+        },
+        {
+          "text": "अफ़सर वहाँ ड्यूटी",
+          "start": 432.655,
+          "end": 433.69
+        },
+        {
+          "text": "लेने राज़ी ही",
+          "start": 433.69,
+          "end": 434.449
+        },
+        {
+          "text": "नहीं हुआ…",
+          "start": 434.449,
+          "end": 435.277
+        },
+        {
+          "text": "तो उन्नीस सौ",
+          "start": 435.277,
+          "end": 435.967
+        },
+        {
+          "text": "सड़सठ में स्टेशन",
+          "start": 435.967,
+          "end": 436.933
+        },
+        {
+          "text": "को अनिश्चित काल",
+          "start": 436.933,
+          "end": 437.83
+        },
+        {
+          "text": "के लिए बंद",
+          "start": 437.83,
+          "end": 438.382
+        },
+        {
+          "text": "कर दिया गया।",
+          "start": 438.382,
+          "end": 439.21
+        }
+      ]
+    },
+    {
+      "id": "rp1-boycott3",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "news",
+      "file": "real-places/video1/voiceover/fx/rp1-boycott3.wav",
+      "overlay": false,
+      "start": 440.41,
+      "end": 451.877,
+      "fileDuration": 11.534,
+      "captions": [
+        {
+          "text": "पूरे बयालीस साल",
+          "start": 440.41,
+          "end": 441.404
+        },
+        {
+          "text": "तक — उन्नीस",
+          "start": 441.404,
+          "end": 442.092
+        },
+        {
+          "text": "सौ सड़सठ से",
+          "start": 442.092,
+          "end": 442.78
+        },
+        {
+          "text": "दो हज़ार नौ",
+          "start": 442.78,
+          "end": 443.468
+        },
+        {
+          "text": "तक — पक्की",
+          "start": 443.468,
+          "end": 444.079
+        },
+        {
+          "text": "पटरी के बीच",
+          "start": 444.079,
+          "end": 444.767
+        },
+        {
+          "text": "यह स्टेशन एक",
+          "start": 444.767,
+          "end": 445.532
+        },
+        {
+          "text": "खंडहर की तरह",
+          "start": 445.532,
+          "end": 446.296
+        },
+        {
+          "text": "खड़ा रहा।",
+          "start": 446.296,
+          "end": 447.061
+        },
+        {
+          "text": "हर एक्सप्रेस ट्रेन",
+          "start": 447.061,
+          "end": 448.284
+        },
+        {
+          "text": "यहाँ पूरी रफ़्तार",
+          "start": 448.284,
+          "end": 449.431
+        },
+        {
+          "text": "से बिना रुके",
+          "start": 449.431,
+          "end": 450.195
+        },
+        {
+          "text": "सीटी मारकर निकल",
+          "start": 450.195,
+          "end": 451.189
+        },
+        {
+          "text": "जाती थी।",
+          "start": 451.189,
+          "end": 451.877
+        }
+      ]
+    },
+    {
+      "id": "rp1-boycott4",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "news",
+      "file": "real-places/video1/voiceover/fx/rp1-boycott4.wav",
+      "overlay": false,
+      "start": 453.177,
+      "end": 466.345,
+      "fileDuration": 13.317,
+      "captions": [
+        {
+          "text": "सन् दो",
+          "start": 453.177,
+          "end": 453.562
+        },
+        {
+          "text": "हज़ार नौ में",
+          "start": 453.562,
+          "end": 454.332
+        },
+        {
+          "text": "पेंट हुआ,",
+          "start": 454.332,
+          "end": 454.871
+        },
+        {
+          "text": "नए पीले",
+          "start": 454.871,
+          "end": 455.333
+        },
+        {
+          "text": "बोर्ड लगे,",
+          "start": 455.333,
+          "end": 455.949
+        },
+        {
+          "text": "और भारत का",
+          "start": 455.949,
+          "end": 456.565
+        },
+        {
+          "text": "सबसे चर्चित भूतहा",
+          "start": 456.565,
+          "end": 457.72
+        },
+        {
+          "text": "स्टेशन फिर से",
+          "start": 457.72,
+          "end": 458.567
+        },
+        {
+          "text": "खोल दिया गया।",
+          "start": 458.567,
+          "end": 459.568
+        },
+        {
+          "text": "सबको लगा",
+          "start": 459.568,
+          "end": 460.108
+        },
+        {
+          "text": "कहानी ख़त्म हो",
+          "start": 460.108,
+          "end": 461.032
+        },
+        {
+          "text": "चुकी थी…",
+          "start": 461.032,
+          "end": 461.879
+        },
+        {
+          "text": "जब तक मेरी",
+          "start": 461.879,
+          "end": 462.495
+        },
+        {
+          "text": "अपनी मालगाड़ी ने",
+          "start": 462.495,
+          "end": 463.573
+        },
+        {
+          "text": "ग्यारह सैंतालीस",
+          "start": 463.573,
+          "end": 464.651
+        },
+        {
+          "text": "पर वहाँ ब्रेक",
+          "start": 464.651,
+          "end": 465.498
+        },
+        {
+          "text": "नहीं मारा।",
+          "start": 465.498,
+          "end": 466.345
+        }
+      ]
+    },
+    {
+      "id": "rp1-run1",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "run2009",
+      "file": "real-places/video1/voiceover/fx/rp1-run1.wav",
+      "overlay": false,
+      "start": 468.745,
+      "end": 477.51,
+      "fileDuration": 8.851,
+      "captions": [
+        {
+          "text": "दिसंबर दो हज़ार",
+          "start": 468.745,
+          "end": 469.753
+        },
+        {
+          "text": "नौ की एक",
+          "start": 469.753,
+          "end": 470.219
+        },
+        {
+          "text": "कोहरे भरी रात।",
+          "start": 470.219,
+          "end": 471.305
+        },
+        {
+          "text": "उस दिन",
+          "start": 471.305,
+          "end": 471.693
+        },
+        {
+          "text": "शर्मा जी छुट्टी",
+          "start": 471.693,
+          "end": 472.701
+        },
+        {
+          "text": "पर थे,",
+          "start": 472.701,
+          "end": 473.011
+        },
+        {
+          "text": "और मेरी गाड़ी",
+          "start": 473.011,
+          "end": 473.864
+        },
+        {
+          "text": "कोटशिला से मुरी",
+          "start": 473.864,
+          "end": 474.873
+        },
+        {
+          "text": "की तरफ़ अकेले",
+          "start": 474.873,
+          "end": 475.726
+        },
+        {
+          "text": "लोको केबिन में",
+          "start": 475.726,
+          "end": 476.657
+        },
+        {
+          "text": "बढ़ रही थी।",
+          "start": 476.657,
+          "end": 477.51
+        }
+      ]
+    },
+    {
+      "id": "rp1-run2",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "run2009",
+      "file": "real-places/video1/voiceover/fx/rp1-run2.wav",
+      "overlay": false,
+      "start": 478.81,
+      "end": 487.399,
+      "fileDuration": 8.691,
+      "captions": [
+        {
+          "text": "रात ग्यारह बजकर",
+          "start": 478.81,
+          "end": 479.798
+        },
+        {
+          "text": "चवालीस मिनट पर,",
+          "start": 479.798,
+          "end": 480.71
+        },
+        {
+          "text": "बेगुनकोदोर के आउटर",
+          "start": 480.71,
+          "end": 481.926
+        },
+        {
+          "text": "सिग्नल से दो",
+          "start": 481.926,
+          "end": 482.686
+        },
+        {
+          "text": "किलोमीटर पहले,",
+          "start": 482.686,
+          "end": 483.599
+        },
+        {
+          "text": "केबिन का वायरलेस",
+          "start": 483.599,
+          "end": 484.663
+        },
+        {
+          "text": "सेट अचानक तेज़",
+          "start": 484.663,
+          "end": 485.575
+        },
+        {
+          "text": "चरचराहट के साथ",
+          "start": 485.575,
+          "end": 486.487
+        },
+        {
+          "text": "बंद पड़ गया।",
+          "start": 486.487,
+          "end": 487.399
+        }
+      ]
+    },
+    {
+      "id": "rp1-run2b",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "run2009",
+      "file": "real-places/video1/voiceover/fx/rp1-run2b.wav",
+      "overlay": false,
+      "start": 488.799,
+      "end": 499.961,
+      "fileDuration": 11.273,
+      "captions": [
+        {
+          "text": "रात दस बजे",
+          "start": 488.799,
+          "end": 489.361
+        },
+        {
+          "text": "के बाद स्टेशन",
+          "start": 489.361,
+          "end": 490.133
+        },
+        {
+          "text": "बंद हो चुका",
+          "start": 490.133,
+          "end": 490.765
+        },
+        {
+          "text": "था — नियम",
+          "start": 490.765,
+          "end": 491.256
+        },
+        {
+          "text": "के हिसाब से",
+          "start": 491.256,
+          "end": 491.888
+        },
+        {
+          "text": "आउटर सिग्नल लाल",
+          "start": 491.888,
+          "end": 492.8
+        },
+        {
+          "text": "रहना था।",
+          "start": 492.8,
+          "end": 493.432
+        },
+        {
+          "text": "पर ग्यारह बजकर",
+          "start": 493.432,
+          "end": 494.275
+        },
+        {
+          "text": "सैंतालीस मिनट पर…",
+          "start": 494.275,
+          "end": 495.609
+        },
+        {
+          "text": "मेरी आँखों के",
+          "start": 495.609,
+          "end": 496.381
+        },
+        {
+          "text": "सामने लोहे की",
+          "start": 496.381,
+          "end": 497.153
+        },
+        {
+          "text": "सिग्नल बांह ख़ुद-ब-ख़ुद",
+          "start": 497.153,
+          "end": 498.627
+        },
+        {
+          "text": "नीचे गिरकर हरी",
+          "start": 498.627,
+          "end": 499.47
+        },
+        {
+          "text": "हो गई।",
+          "start": 499.47,
+          "end": 499.961
+        }
+      ]
+    },
+    {
+      "id": "rp1-ghost1",
+      "voice": "GHOST",
+      "fx": "whisper-around",
+      "scene": "run2009",
+      "file": "real-places/video1/voiceover/fx/rp1-ghost1.wav",
+      "overlay": false,
+      "start": 501.761,
+      "end": 503.25,
+      "fileDuration": 1.489,
+      "captions": [
+        {
+          "text": "…ग्यारह सैंतालीस।",
+          "start": 501.761,
+          "end": 503.25
+        }
+      ]
+    },
+    {
+      "id": "rp1-run3",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "run2009",
+      "file": "real-places/video1/voiceover/fx/rp1-run3.wav",
+      "overlay": false,
+      "start": 504.75,
+      "end": 513.847,
+      "fileDuration": 9.19,
+      "captions": [
+        {
+          "text": "वायरलेस से",
+          "start": 504.75,
+          "end": 505.38
+        },
+        {
+          "text": "किसी ने फुसफुसाकर",
+          "start": 505.38,
+          "end": 506.429
+        },
+        {
+          "text": "समय दोहराया।",
+          "start": 506.429,
+          "end": 507.339
+        },
+        {
+          "text": "मेरा हाथ कंट्रोल",
+          "start": 507.339,
+          "end": 508.319
+        },
+        {
+          "text": "पर जम गया।",
+          "start": 508.319,
+          "end": 509.019
+        },
+        {
+          "text": "और जैसे ही",
+          "start": 509.019,
+          "end": 509.578
+        },
+        {
+          "text": "तीन हज़ार हॉर्सपावर",
+          "start": 509.578,
+          "end": 510.768
+        },
+        {
+          "text": "की हेडलाइट पीले",
+          "start": 510.768,
+          "end": 511.678
+        },
+        {
+          "text": "स्टेशन केबिन की",
+          "start": 511.678,
+          "end": 512.587
+        },
+        {
+          "text": "खिड़की से टकराई…",
+          "start": 512.587,
+          "end": 513.847
+        }
+      ]
+    },
+    {
+      "id": "rp1-js4-react",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "run2009",
+      "file": "real-places/video1/voiceover/fx/rp1-js4-react.wav",
+      "overlay": false,
+      "start": 517.347,
+      "end": 527.544,
+      "fileDuration": 10.273,
+      "captions": [
+        {
+          "text": "बंद कमरे के",
+          "start": 517.347,
+          "end": 518.07
+        },
+        {
+          "text": "अंदर पीला बल्ब",
+          "start": 518.07,
+          "end": 519.033
+        },
+        {
+          "text": "जल रहा",
+          "start": 519.033,
+          "end": 519.435
+        },
+        {
+          "text": "था! किसी का",
+          "start": 519.435,
+          "end": 520.157
+        },
+        {
+          "text": "बेहद लंबा,",
+          "start": 520.157,
+          "end": 520.8
+        },
+        {
+          "text": "सूखा हाथ घंटी",
+          "start": 520.8,
+          "end": 521.683
+        },
+        {
+          "text": "की रस्सी खींच",
+          "start": 521.683,
+          "end": 522.566
+        },
+        {
+          "text": "रहा था…",
+          "start": 522.566,
+          "end": 523.369
+        },
+        {
+          "text": "और खिड़की के",
+          "start": 523.369,
+          "end": 524.172
+        },
+        {
+          "text": "काँच पर पूरा",
+          "start": 524.172,
+          "end": 524.975
+        },
+        {
+          "text": "चेहरा चिपकाकर",
+          "start": 524.975,
+          "end": 525.938
+        },
+        {
+          "text": "इंजन के बराबर",
+          "start": 525.938,
+          "end": 526.821
+        },
+        {
+          "text": "भागने लगा!",
+          "start": 526.821,
+          "end": 527.544
+        }
+      ]
+    },
+    {
+      "id": "rp1-clim1",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "climax",
+      "file": "real-places/video1/voiceover/fx/rp1-clim1.wav",
+      "overlay": false,
+      "start": 529.944,
+      "end": 541.678,
+      "fileDuration": 11.919,
+      "captions": [
+        {
+          "text": "घबराहट में मेरा",
+          "start": 529.944,
+          "end": 530.868
+        },
+        {
+          "text": "हाथ इमरजेंसी ब्रेक",
+          "start": 530.868,
+          "end": 532.006
+        },
+        {
+          "text": "पर पड़ गया।",
+          "start": 532.006,
+          "end": 532.789
+        },
+        {
+          "text": "लोहे के",
+          "start": 532.789,
+          "end": 533.215
+        },
+        {
+          "text": "पहियों से चिंगारियाँ",
+          "start": 533.215,
+          "end": 534.495
+        },
+        {
+          "text": "फूट पड़ीं…",
+          "start": 534.495,
+          "end": 535.42
+        },
+        {
+          "text": "और साठ किलोमीटर",
+          "start": 535.42,
+          "end": 536.344
+        },
+        {
+          "text": "की रफ़्तार से",
+          "start": 536.344,
+          "end": 537.127
+        },
+        {
+          "text": "दौड़ती मालगाड़ी ठीक",
+          "start": 537.127,
+          "end": 538.336
+        },
+        {
+          "text": "बेगुनकोदोर के पीले",
+          "start": 538.336,
+          "end": 539.473
+        },
+        {
+          "text": "नाम-बोर्ड के",
+          "start": 539.473,
+          "end": 540.256
+        },
+        {
+          "text": "सामने आकर धीमी",
+          "start": 540.256,
+          "end": 541.109
+        },
+        {
+          "text": "पड़ गई।",
+          "start": 541.109,
+          "end": 541.678
+        }
+      ]
+    },
+    {
+      "id": "rp1-clim2",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "climax",
+      "file": "real-places/video1/voiceover/fx/rp1-clim2.wav",
+      "overlay": false,
+      "start": 543.578,
+      "end": 551.005,
+      "fileDuration": 7.617,
+      "captions": [
+        {
+          "text": "केबिन के बाहर",
+          "start": 543.578,
+          "end": 544.395
+        },
+        {
+          "text": "प्लेटफ़ॉर्म दूधिया रोशनी",
+          "start": 544.395,
+          "end": 546.029
+        },
+        {
+          "text": "में साफ़ चमक",
+          "start": 546.029,
+          "end": 546.772
+        },
+        {
+          "text": "रहा था।",
+          "start": 546.772,
+          "end": 547.366
+        },
+        {
+          "text": "बेंच ख़ाली थी।",
+          "start": 547.366,
+          "end": 548.406
+        },
+        {
+          "text": "पीतल की घंटी",
+          "start": 548.406,
+          "end": 549.148
+        },
+        {
+          "text": "ख़ाली थी।",
+          "start": 549.148,
+          "end": 549.891
+        },
+        {
+          "text": "कोई औरत",
+          "start": 549.891,
+          "end": 550.337
+        },
+        {
+          "text": "नहीं थी।",
+          "start": 550.337,
+          "end": 551.005
+        }
+      ]
+    },
+    {
+      "id": "rp1-clim3",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "climax",
+      "file": "real-places/video1/voiceover/fx/rp1-clim3.wav",
+      "overlay": false,
+      "start": 552.705,
+      "end": 562.115,
+      "fileDuration": 9.478,
+      "captions": [
+        {
+          "text": "पर तभी मैंने",
+          "start": 552.705,
+          "end": 553.402
+        },
+        {
+          "text": "साइड मिरर देखा…",
+          "start": 553.402,
+          "end": 554.587
+        },
+        {
+          "text": "और मेरी साँस",
+          "start": 554.587,
+          "end": 555.284
+        },
+        {
+          "text": "थम गई।",
+          "start": 555.284,
+          "end": 555.772
+        },
+        {
+          "text": "पटरी के दोनों",
+          "start": 555.772,
+          "end": 556.539
+        },
+        {
+          "text": "किनारों पर,",
+          "start": 556.539,
+          "end": 557.166
+        },
+        {
+          "text": "प्लेटफ़ॉर्म की टीन",
+          "start": 557.166,
+          "end": 558.281
+        },
+        {
+          "text": "की छत से",
+          "start": 558.281,
+          "end": 558.7
+        },
+        {
+          "text": "भी ऊँची दो",
+          "start": 558.7,
+          "end": 559.257
+        },
+        {
+          "text": "काली परछाइयाँ इंजन",
+          "start": 559.257,
+          "end": 560.372
+        },
+        {
+          "text": "के बिल्कुल बराबर",
+          "start": 560.372,
+          "end": 561.348
+        },
+        {
+          "text": "चल रही थीं।",
+          "start": 561.348,
+          "end": 562.115
+        }
+      ]
+    },
+    {
+      "id": "rp1-clim3b",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "climax",
+      "file": "real-places/video1/voiceover/fx/rp1-clim3b.wav",
+      "overlay": false,
+      "start": 563.515,
+      "end": 573.119,
+      "fileDuration": 9.766,
+      "captions": [
+        {
+          "text": "उनका कोई सफ़ेद",
+          "start": 563.515,
+          "end": 564.388
+        },
+        {
+          "text": "कपड़ा नहीं था…",
+          "start": 564.388,
+          "end": 565.552
+        },
+        {
+          "text": "न कोई आवाज़।",
+          "start": 565.552,
+          "end": 566.425
+        },
+        {
+          "text": "बस दोनों परछाइयाँ",
+          "start": 566.425,
+          "end": 567.517
+        },
+        {
+          "text": "केबिन के दोनों",
+          "start": 567.517,
+          "end": 568.39
+        },
+        {
+          "text": "तरफ़ छत पर",
+          "start": 568.39,
+          "end": 568.972
+        },
+        {
+          "text": "झुककर गाड़ी के",
+          "start": 568.972,
+          "end": 569.845
+        },
+        {
+          "text": "अंदर झाँक रही",
+          "start": 569.845,
+          "end": 570.645
+        },
+        {
+          "text": "थीं — जैसे",
+          "start": 570.645,
+          "end": 571.227
+        },
+        {
+          "text": "देख रही हों",
+          "start": 571.227,
+          "end": 571.882
+        },
+        {
+          "text": "कि अंदर कौन",
+          "start": 571.882,
+          "end": 572.537
+        },
+        {
+          "text": "डरा है।",
+          "start": 572.537,
+          "end": 573.119
+        }
+      ]
+    },
+    {
+      "id": "rp1-js5-react",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "climax",
+      "file": "real-places/video1/voiceover/fx/rp1-js5-react.wav",
+      "overlay": false,
+      "start": 576.719,
+      "end": 586.46,
+      "fileDuration": 9.741,
+      "captions": [
+        {
+          "text": "मैंने चीखते हुए",
+          "start": 576.719,
+          "end": 577.664
+        },
+        {
+          "text": "ब्रेक छोड़ा और",
+          "start": 577.664,
+          "end": 578.536
+        },
+        {
+          "text": "थ्रॉटल आठवें नॉच",
+          "start": 578.536,
+          "end": 579.554
+        },
+        {
+          "text": "पर पटक दिया!",
+          "start": 579.554,
+          "end": 580.281
+        },
+        {
+          "text": "इंजन दहाड़ते ही",
+          "start": 580.281,
+          "end": 581.226
+        },
+        {
+          "text": "दोनों परछाइयाँ",
+          "start": 581.226,
+          "end": 582.171
+        },
+        {
+          "text": "एक साथ पटरियों",
+          "start": 582.171,
+          "end": 583.043
+        },
+        {
+          "text": "पर गिरीं…",
+          "start": 583.043,
+          "end": 583.916
+        },
+        {
+          "text": "और जानवरों की",
+          "start": 583.916,
+          "end": 584.715
+        },
+        {
+          "text": "तरह गाड़ी के",
+          "start": 584.715,
+          "end": 585.442
+        },
+        {
+          "text": "पीछे दौड़ पड़ीं!",
+          "start": 585.442,
+          "end": 586.46
+        }
+      ]
+    },
+    {
+      "id": "rp1-clim4",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "climax",
+      "file": "real-places/video1/voiceover/fx/rp1-clim4.wav",
+      "overlay": false,
+      "start": 588.76,
+      "end": 599.842,
+      "fileDuration": 11.204,
+      "captions": [
+        {
+          "text": "दो किलोमीटर",
+          "start": 588.76,
+          "end": 589.494
+        },
+        {
+          "text": "बाद जब मैंने",
+          "start": 589.494,
+          "end": 590.228
+        },
+        {
+          "text": "पीछे देखा,",
+          "start": 590.228,
+          "end": 590.815
+        },
+        {
+          "text": "तो लाल टेल-लैंप",
+          "start": 590.815,
+          "end": 591.769
+        },
+        {
+          "text": "की रोशनी में",
+          "start": 591.769,
+          "end": 592.503
+        },
+        {
+          "text": "पूरा बेगुनकोदोर स्टेशन",
+          "start": 592.503,
+          "end": 593.971
+        },
+        {
+          "text": "चाँदनी में",
+          "start": 593.971,
+          "end": 594.631
+        },
+        {
+          "text": "बिल्कुल शांत चमक",
+          "start": 594.631,
+          "end": 595.659
+        },
+        {
+          "text": "रहा था…",
+          "start": 595.659,
+          "end": 596.393
+        },
+        {
+          "text": "और दूर खाली",
+          "start": 596.393,
+          "end": 597.053
+        },
+        {
+          "text": "खंभे पर टँगी",
+          "start": 597.053,
+          "end": 597.787
+        },
+        {
+          "text": "घंटी अब",
+          "start": 597.787,
+          "end": 598.227
+        },
+        {
+          "text": "भी धीरे-धीरे हिल",
+          "start": 598.227,
+          "end": 599.255
+        },
+        {
+          "text": "रही थी।",
+          "start": 599.255,
+          "end": 599.842
+        }
+      ]
+    },
+    {
+      "id": "rp1-outro1",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "closing",
+      "file": "real-places/video1/voiceover/fx/rp1-outro1.wav",
+      "overlay": false,
+      "start": 602.042,
+      "end": 609.328,
+      "fileDuration": 7.409,
+      "captions": [
+        {
+          "text": "आज भी बेगुनकोदोर",
+          "start": 602.042,
+          "end": 603.004
+        },
+        {
+          "text": "गूगल मैप्स पर",
+          "start": 603.004,
+          "end": 603.76
+        },
+        {
+          "text": "एक चलता हुआ",
+          "start": 603.76,
+          "end": 604.379
+        },
+        {
+          "text": "स्टेशन है।",
+          "start": 604.379,
+          "end": 605.135
+        },
+        {
+          "text": "दिन के उजाले",
+          "start": 605.135,
+          "end": 605.822
+        },
+        {
+          "text": "में यात्री सेल्फ़ी",
+          "start": 605.822,
+          "end": 606.922
+        },
+        {
+          "text": "लेते हैं,",
+          "start": 606.922,
+          "end": 607.403
+        },
+        {
+          "text": "और चाय",
+          "start": 607.403,
+          "end": 607.747
+        },
+        {
+          "text": "की दुकानें खुली",
+          "start": 607.747,
+          "end": 608.641
+        },
+        {
+          "text": "रहती हैं।",
+          "start": 608.641,
+          "end": 609.328
+        }
+      ]
+    },
+    {
+      "id": "rp1-outro2",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "closing",
+      "file": "real-places/video1/voiceover/fx/rp1-outro2.wav",
+      "overlay": false,
+      "start": 610.728,
+      "end": 621.343,
+      "fileDuration": 10.688,
+      "captions": [
+        {
+          "text": "पर पुरुलिया–मुरी लाइन",
+          "start": 610.728,
+          "end": 611.965
+        },
+        {
+          "text": "के पुराने ड्राइवर",
+          "start": 611.965,
+          "end": 612.942
+        },
+        {
+          "text": "आज भी रात",
+          "start": 612.942,
+          "end": 613.398
+        },
+        {
+          "text": "ग्यारह बजकर चवालीस",
+          "start": 613.398,
+          "end": 614.44
+        },
+        {
+          "text": "मिनट पर अपनी",
+          "start": 614.44,
+          "end": 615.091
+        },
+        {
+          "text": "केबिन लाइट बंद",
+          "start": 615.091,
+          "end": 615.873
+        },
+        {
+          "text": "कर देते हैं…",
+          "start": 615.873,
+          "end": 616.784
+        },
+        {
+          "text": "क्योंकि ग्यारह सैंतालीस",
+          "start": 616.784,
+          "end": 618.152
+        },
+        {
+          "text": "पर वहाँ कोई",
+          "start": 618.152,
+          "end": 618.738
+        },
+        {
+          "text": "आज भी सिर्फ़",
+          "start": 618.738,
+          "end": 619.389
+        },
+        {
+          "text": "एक ट्रेन",
+          "start": 619.389,
+          "end": 619.845
+        },
+        {
+          "text": "रुकने का इंतज़ार",
+          "start": 619.845,
+          "end": 620.757
+        },
+        {
+          "text": "करता है।",
+          "start": 620.757,
+          "end": 621.343
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 7.79
+    },
+    {
+      "id": "map",
+      "start": 7.79,
+      "end": 62.312
+    },
+    {
+      "id": "cab",
+      "start": 62.312,
+      "end": 159.921
+    },
+    {
+      "id": "tea",
+      "start": 159.921,
+      "end": 182.832
+    },
+    {
+      "id": "station67",
+      "start": 182.832,
+      "end": 258.514
+    },
+    {
+      "id": "office",
+      "start": 258.514,
+      "end": 339.099
+    },
+    {
+      "id": "cabin",
+      "start": 339.099,
+      "end": 415.858
+    },
+    {
+      "id": "news",
+      "start": 415.858,
+      "end": 466.695
+    },
+    {
+      "id": "run2009",
+      "start": 466.695,
+      "end": 527.894
+    },
+    {
+      "id": "climax",
+      "start": 527.894,
+      "end": 600.192
+    },
+    {
+      "id": "closing",
+      "start": 600.192,
+      "end": 621.343
+    }
+  ]
+}

@@ -1,0 +1,835 @@
+{
+  "fps": 30,
+  "duration": 167.917,
+  "durationInFrames": 5038,
+  "segments": [
+    {
+      "id": "s3p1-chinu0",
+      "voice": "CHINU",
+      "fx": "room",
+      "scene": "cold",
+      "file": "story3/voiceover/part1/fx/s3p1-chinu0.wav",
+      "overlay": false,
+      "start": 0.6,
+      "end": 4.596,
+      "fileDuration": 4.808,
+      "captions": [
+        {
+          "text": "दादाजी…",
+          "start": 0.6,
+          "end": 2.291
+        },
+        {
+          "text": "आप तो मर",
+          "start": 2.291,
+          "end": 3.213
+        },
+        {
+          "text": "गए थे ना?",
+          "start": 3.213,
+          "end": 4.596
+        }
+      ]
+    },
+    {
+      "id": "s3p1-mitti",
+      "voice": "CHINU",
+      "fx": "room",
+      "scene": "cold",
+      "file": "story3/voiceover/part1/fx/s3p1-mitti.wav",
+      "overlay": false,
+      "start": 7.596,
+      "end": 9.664,
+      "fileDuration": 2.872,
+      "captions": [
+        {
+          "text": "फिर आप",
+          "start": 7.596,
+          "end": 7.965
+        },
+        {
+          "text": "मिट्टी में क्यों",
+          "start": 7.965,
+          "end": 8.999
+        },
+        {
+          "text": "खड़े हो?",
+          "start": 8.999,
+          "end": 9.664
+        }
+      ]
+    },
+    {
+      "id": "s3p1-hook",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cold",
+      "file": "story3/voiceover/part1/fx/s3p1-hook.wav",
+      "overlay": false,
+      "start": 10.864,
+      "end": 17.138,
+      "fileDuration": 6.392,
+      "captions": [
+        {
+          "text": "कहते हैं…",
+          "start": 10.864,
+          "end": 11.71
+        },
+        {
+          "text": "मरने के बाद",
+          "start": 11.71,
+          "end": 12.344
+        },
+        {
+          "text": "आत्मा तेरह",
+          "start": 12.344,
+          "end": 12.979
+        },
+        {
+          "text": "दिन तक घर",
+          "start": 12.979,
+          "end": 13.472
+        },
+        {
+          "text": "नहीं छोड़ती।",
+          "start": 13.472,
+          "end": 14.389
+        },
+        {
+          "text": "लेकिन अगर मौत…",
+          "start": 14.389,
+          "end": 15.517
+        },
+        {
+          "text": "किसी अपने के",
+          "start": 15.517,
+          "end": 16.222
+        },
+        {
+          "text": "हाथों हुई हो?",
+          "start": 16.222,
+          "end": 17.138
+        }
+      ]
+    },
+    {
+      "id": "s3p1-vasiyat",
+      "voice": "BABUJI",
+      "fx": "room",
+      "scene": "dinner",
+      "file": "story3/voiceover/part1/fx/s3p1-vasiyat.wav",
+      "overlay": false,
+      "start": 21.638,
+      "end": 26.751,
+      "fileDuration": 5.877,
+      "captions": [
+        {
+          "text": "कल वकील आएगा।",
+          "start": 21.638,
+          "end": 22.916
+        },
+        {
+          "text": "वसीयत बदलेगी।",
+          "start": 22.916,
+          "end": 24.293
+        },
+        {
+          "text": "अब इस",
+          "start": 24.293,
+          "end": 24.686
+        },
+        {
+          "text": "घर में सबका",
+          "start": 24.686,
+          "end": 25.571
+        },
+        {
+          "text": "हिसाब होगा।",
+          "start": 25.571,
+          "end": 26.751
+        }
+      ]
+    },
+    {
+      "id": "s3p1-neend",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "dinner",
+      "file": "story3/voiceover/part1/fx/s3p1-neend.wav",
+      "overlay": false,
+      "start": 30.751,
+      "end": 35.061,
+      "fileDuration": 4.436,
+      "captions": [
+        {
+          "text": "उस रात",
+          "start": 30.751,
+          "end": 31.116
+        },
+        {
+          "text": "किसी को नींद",
+          "start": 31.116,
+          "end": 31.847
+        },
+        {
+          "text": "नहीं आई।",
+          "start": 31.847,
+          "end": 32.504
+        },
+        {
+          "text": "और सुबह…",
+          "start": 32.504,
+          "end": 33.308
+        },
+        {
+          "text": "मास्टर दीनदयाल मर",
+          "start": 33.308,
+          "end": 34.404
+        },
+        {
+          "text": "चुके थे।",
+          "start": 34.404,
+          "end": 35.061
+        }
+      ]
+    },
+    {
+      "id": "s3p1-chai",
+      "voice": "SUNITA",
+      "fx": "room",
+      "scene": "room",
+      "file": "story3/voiceover/part1/fx/s3p1-chai.wav",
+      "overlay": false,
+      "start": 36.661,
+      "end": 39.589,
+      "fileDuration": 3.439,
+      "captions": [
+        {
+          "text": "बाबूजी…",
+          "start": 36.661,
+          "end": 38.271
+        },
+        {
+          "text": "उठ जाइए।",
+          "start": 38.271,
+          "end": 39.589
+        }
+      ]
+    },
+    {
+      "id": "s3p1-aaine",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "body",
+      "file": "story3/voiceover/part1/fx/s3p1-aaine.wav",
+      "overlay": false,
+      "start": 55.589,
+      "end": 61.129,
+      "fileDuration": 5.667,
+      "captions": [
+        {
+          "text": "घर के",
+          "start": 55.589,
+          "end": 55.893
+        },
+        {
+          "text": "सारे आईने ढक",
+          "start": 55.893,
+          "end": 56.651
+        },
+        {
+          "text": "दिए गए।",
+          "start": 56.651,
+          "end": 57.259
+        },
+        {
+          "text": "माना जाता था…",
+          "start": 57.259,
+          "end": 58.397
+        },
+        {
+          "text": "आत्मा अपना चेहरा",
+          "start": 58.397,
+          "end": 59.459
+        },
+        {
+          "text": "देखकर घर में",
+          "start": 59.459,
+          "end": 60.218
+        },
+        {
+          "text": "अटक सकती है।",
+          "start": 60.218,
+          "end": 61.129
+        }
+      ]
+    },
+    {
+      "id": "s3p1-wail",
+      "voice": "AMMA",
+      "fx": "room",
+      "scene": "body",
+      "file": "story3/voiceover/part1/fx/s3p1-wail.wav",
+      "overlay": true,
+      "start": 52.389,
+      "end": 56.596,
+      "fileDuration": 4.775,
+      "captions": []
+    },
+    {
+      "id": "s3p1-chaar",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "suspects",
+      "file": "story3/voiceover/part1/fx/s3p1-chaar.wav",
+      "overlay": false,
+      "start": 65.629,
+      "end": 70.311,
+      "fileDuration": 4.748,
+      "captions": [
+        {
+          "text": "वसीयत बदलने",
+          "start": 65.629,
+          "end": 66.372
+        },
+        {
+          "text": "वाली थी…",
+          "start": 66.372,
+          "end": 67.19
+        },
+        {
+          "text": "और चार लोगों",
+          "start": 67.19,
+          "end": 67.933
+        },
+        {
+          "text": "के पास बाबूजी",
+          "start": 67.933,
+          "end": 68.75
+        },
+        {
+          "text": "से नफ़रत करने",
+          "start": 68.75,
+          "end": 69.568
+        },
+        {
+          "text": "की वजह थी।",
+          "start": 69.568,
+          "end": 70.311
+        }
+      ]
+    },
+    {
+      "id": "s3p1-ramesh-n",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "suspects",
+      "file": "story3/voiceover/part1/fx/s3p1-ramesh-n.wav",
+      "overlay": false,
+      "start": 71.511,
+      "end": 73.829,
+      "fileDuration": 2.449,
+      "captions": [
+        {
+          "text": "रमेश…",
+          "start": 71.511,
+          "end": 72.284
+        },
+        {
+          "text": "बारह लाख",
+          "start": 72.284,
+          "end": 72.885
+        },
+        {
+          "text": "का क़र्ज़।",
+          "start": 72.885,
+          "end": 73.829
+        }
+      ]
+    },
+    {
+      "id": "s3p1-ramesh",
+      "voice": "RAMESH",
+      "fx": "room",
+      "scene": "suspects",
+      "file": "story3/voiceover/part1/fx/s3p1-ramesh.wav",
+      "overlay": false,
+      "start": 74.229,
+      "end": 76.686,
+      "fileDuration": 3.252,
+      "captions": [
+        {
+          "text": "मकान नहीं बेचा",
+          "start": 74.229,
+          "end": 75.15
+        },
+        {
+          "text": "तो मैं बर्बाद",
+          "start": 75.15,
+          "end": 75.995
+        },
+        {
+          "text": "हो जाऊँगा!",
+          "start": 75.995,
+          "end": 76.686
+        }
+      ]
+    },
+    {
+      "id": "s3p1-sunita-n",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "suspects",
+      "file": "story3/voiceover/part1/fx/s3p1-sunita-n.wav",
+      "overlay": false,
+      "start": 77.886,
+      "end": 82.047,
+      "fileDuration": 4.313,
+      "captions": [
+        {
+          "text": "सुनीता…",
+          "start": 77.886,
+          "end": 78.734
+        },
+        {
+          "text": "दस साल",
+          "start": 78.734,
+          "end": 79.119
+        },
+        {
+          "text": "का अपमान।",
+          "start": 79.119,
+          "end": 79.889
+        },
+        {
+          "text": "आख़िरी दूध…",
+          "start": 79.889,
+          "end": 80.968
+        },
+        {
+          "text": "उसी ने",
+          "start": 80.968,
+          "end": 81.353
+        },
+        {
+          "text": "दिया था।",
+          "start": 81.353,
+          "end": 82.047
+        }
+      ]
+    },
+    {
+      "id": "s3p1-sunita",
+      "voice": "SUNITA",
+      "fx": "room",
+      "scene": "suspects",
+      "file": "story3/voiceover/part1/fx/s3p1-sunita.wav",
+      "overlay": false,
+      "start": 82.447,
+      "end": 84.31,
+      "fileDuration": 2.436,
+      "captions": [
+        {
+          "text": "कभी तो इससे",
+          "start": 82.447,
+          "end": 83.068
+        },
+        {
+          "text": "छुटकारा मिलेगा…",
+          "start": 83.068,
+          "end": 84.31
+        }
+      ]
+    },
+    {
+      "id": "s3p1-kamla-n",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "suspects",
+      "file": "story3/voiceover/part1/fx/s3p1-kamla-n.wav",
+      "overlay": false,
+      "start": 85.51,
+      "end": 88.028,
+      "fileDuration": 2.638,
+      "captions": [
+        {
+          "text": "कमला…",
+          "start": 85.51,
+          "end": 86.265
+        },
+        {
+          "text": "पाँच साल बाद",
+          "start": 86.265,
+          "end": 87.105
+        },
+        {
+          "text": "लौटी बेटी।",
+          "start": 87.105,
+          "end": 88.028
+        }
+      ]
+    },
+    {
+      "id": "s3p1-kamla",
+      "voice": "KAMLA",
+      "fx": "room",
+      "scene": "suspects",
+      "file": "story3/voiceover/part1/fx/s3p1-kamla.wav",
+      "overlay": false,
+      "start": 88.428,
+      "end": 91.088,
+      "fileDuration": 3.441,
+      "captions": [
+        {
+          "text": "बेटी हूँ…",
+          "start": 88.428,
+          "end": 89.34
+        },
+        {
+          "text": "तो क्या मेरा",
+          "start": 89.34,
+          "end": 90.1
+        },
+        {
+          "text": "कोई हक़ नहीं?",
+          "start": 90.1,
+          "end": 91.088
+        }
+      ]
+    },
+    {
+      "id": "s3p1-chinu-n",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "suspects",
+      "file": "story3/voiceover/part1/fx/s3p1-chinu-n.wav",
+      "overlay": false,
+      "start": 92.288,
+      "end": 97.309,
+      "fileDuration": 5.067,
+      "captions": [
+        {
+          "text": "और चिनू…",
+          "start": 92.288,
+          "end": 93.165
+        },
+        {
+          "text": "सात साल",
+          "start": 93.165,
+          "end": 93.643
+        },
+        {
+          "text": "की बच्ची…",
+          "start": 93.643,
+          "end": 94.599
+        },
+        {
+          "text": "जो रात को",
+          "start": 94.599,
+          "end": 95.157
+        },
+        {
+          "text": "बंद दरवाज़े",
+          "start": 95.157,
+          "end": 95.954
+        },
+        {
+          "text": "से बातें कर",
+          "start": 95.954,
+          "end": 96.671
+        },
+        {
+          "text": "रही थी।",
+          "start": 96.671,
+          "end": 97.309
+        }
+      ]
+    },
+    {
+      "id": "s3p1-darwaza",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "suspects",
+      "file": "story3/voiceover/part1/fx/s3p1-darwaza.wav",
+      "overlay": false,
+      "start": 98.309,
+      "end": 100.839,
+      "fileDuration": 2.714,
+      "captions": [
+        {
+          "text": "लेकिन दरवाज़े के",
+          "start": 98.309,
+          "end": 99.293
+        },
+        {
+          "text": "दूसरी तरफ़…",
+          "start": 99.293,
+          "end": 100.277
+        },
+        {
+          "text": "कौन था?",
+          "start": 100.277,
+          "end": 100.839
+        }
+      ]
+    },
+    {
+      "id": "s3p1-pandit",
+      "voice": "PANDIT",
+      "fx": "room",
+      "scene": "crows",
+      "file": "story3/voiceover/part1/fx/s3p1-pandit.wav",
+      "overlay": false,
+      "start": 105.339,
+      "end": 107.251,
+      "fileDuration": 2.357,
+      "captions": [
+        {
+          "text": "आत्मा की कोई",
+          "start": 105.339,
+          "end": 106.104
+        },
+        {
+          "text": "इच्छा अधूरी है।",
+          "start": 106.104,
+          "end": 107.251
+        }
+      ]
+    },
+    {
+      "id": "s3p1-amma",
+      "voice": "AMMA",
+      "fx": "room",
+      "scene": "crows",
+      "file": "story3/voiceover/part1/fx/s3p1-amma.wav",
+      "overlay": false,
+      "start": 108.451,
+      "end": 110.815,
+      "fileDuration": 2.987,
+      "captions": [
+        {
+          "text": "इच्छा नहीं,",
+          "start": 108.451,
+          "end": 109.185
+        },
+        {
+          "text": "पंडित जी…",
+          "start": 109.185,
+          "end": 110.163
+        },
+        {
+          "text": "हिसाब।",
+          "start": 110.163,
+          "end": 110.815
+        }
+      ]
+    },
+    {
+      "id": "s3p1-sir",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "night",
+      "file": "story3/voiceover/part1/fx/s3p1-sir.wav",
+      "overlay": false,
+      "start": 120.315,
+      "end": 123.685,
+      "fileDuration": 3.486,
+      "captions": [
+        {
+          "text": "कहते हैं…",
+          "start": 120.315,
+          "end": 121.194
+        },
+        {
+          "text": "पहले दिन के",
+          "start": 121.194,
+          "end": 121.853
+        },
+        {
+          "text": "पिंड से",
+          "start": 121.853,
+          "end": 122.293
+        },
+        {
+          "text": "आत्मा का सिर",
+          "start": 122.293,
+          "end": 123.026
+        },
+        {
+          "text": "बनता है।",
+          "start": 123.026,
+          "end": 123.685
+        }
+      ]
+    },
+    {
+      "id": "s3p1-mirror",
+      "voice": "BABUJI",
+      "fx": "whisper-around",
+      "scene": "night",
+      "file": "story3/voiceover/part1/fx/s3p1-mirror.wav",
+      "overlay": false,
+      "start": 137.685,
+      "end": 138.709,
+      "fileDuration": 1.024,
+      "captions": [
+        {
+          "text": "तू भी जाग",
+          "start": 137.685,
+          "end": 138.163
+        },
+        {
+          "text": "रही है…?",
+          "start": 138.163,
+          "end": 138.709
+        }
+      ]
+    },
+    {
+      "id": "s3p1-chinu",
+      "voice": "CHINU",
+      "fx": "room",
+      "scene": "morning",
+      "file": "story3/voiceover/part1/fx/s3p1-chinu.wav",
+      "overlay": false,
+      "start": 145.709,
+      "end": 149.687,
+      "fileDuration": 4.665,
+      "captions": [
+        {
+          "text": "दादाजी कह",
+          "start": 145.709,
+          "end": 146.569
+        },
+        {
+          "text": "रहे हैं…",
+          "start": 146.569,
+          "end": 147.752
+        },
+        {
+          "text": "उन्हें मारा",
+          "start": 147.752,
+          "end": 148.827
+        },
+        {
+          "text": "गया है।",
+          "start": 148.827,
+          "end": 149.687
+        }
+      ]
+    },
+    {
+      "id": "s3p1-chinu2",
+      "voice": "CHINU",
+      "fx": "room",
+      "scene": "morning",
+      "file": "story3/voiceover/part1/fx/s3p1-chinu2.wav",
+      "overlay": false,
+      "start": 151.687,
+      "end": 156.297,
+      "fileDuration": 5.342,
+      "captions": [
+        {
+          "text": "और जिसने",
+          "start": 151.687,
+          "end": 152.42
+        },
+        {
+          "text": "मारा है…",
+          "start": 152.42,
+          "end": 153.573
+        },
+        {
+          "text": "उसे दादाजी",
+          "start": 153.573,
+          "end": 154.516
+        },
+        {
+          "text": "ने रात को",
+          "start": 154.516,
+          "end": 155.249
+        },
+        {
+          "text": "देख लिया।",
+          "start": 155.249,
+          "end": 156.297
+        }
+      ]
+    },
+    {
+      "id": "s3p1-end",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "end",
+      "file": "story3/voiceover/part1/fx/s3p1-end.wav",
+      "overlay": false,
+      "start": 161.797,
+      "end": 164.417,
+      "fileDuration": 2.744,
+      "captions": [
+        {
+          "text": "क़ातिल कौन है?",
+          "start": 161.797,
+          "end": 162.816
+        },
+        {
+          "text": "और अम्मा क्या",
+          "start": 162.816,
+          "end": 163.616
+        },
+        {
+          "text": "जानती हैं?",
+          "start": 163.616,
+          "end": 164.417
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "cold",
+      "start": 0,
+      "end": 17.488
+    },
+    {
+      "id": "dinner",
+      "start": 17.488,
+      "end": 35.411
+    },
+    {
+      "id": "room",
+      "start": 35.411,
+      "end": 39.939
+    },
+    {
+      "id": "body",
+      "start": 39.939,
+      "end": 61.479
+    },
+    {
+      "id": "suspects",
+      "start": 61.479,
+      "end": 101.189
+    },
+    {
+      "id": "crows",
+      "start": 101.189,
+      "end": 111.165
+    },
+    {
+      "id": "night",
+      "start": 111.165,
+      "end": 139.059
+    },
+    {
+      "id": "morning",
+      "start": 139.059,
+      "end": 156.647
+    },
+    {
+      "id": "end",
+      "start": 156.647,
+      "end": 167.917
+    }
+  ]
+}

@@ -1,0 +1,864 @@
+{
+  "fps": 30,
+  "duration": 124.124,
+  "durationInFrames": 3724,
+  "segments": [
+    {
+      "id": "u1-hook",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "hook",
+      "file": "story5/voiceover/part1/fx/u1-hook.wav",
+      "overlay": false,
+      "start": 0.15,
+      "end": 4.628,
+      "fileDuration": 4.604,
+      "captions": [
+        {
+          "text": "आपकी दादी-नानी ने",
+          "start": 0.15,
+          "end": 1.153
+        },
+        {
+          "text": "भी कहा होगा…",
+          "start": 1.153,
+          "end": 2.088
+        },
+        {
+          "text": "चौराहे पर पड़ी",
+          "start": 2.088,
+          "end": 2.89
+        },
+        {
+          "text": "कोई चीज़…",
+          "start": 2.89,
+          "end": 3.692
+        },
+        {
+          "text": "कभी मत लाँघना।",
+          "start": 3.692,
+          "end": 4.628
+        }
+      ]
+    },
+    {
+      "id": "u1-maine",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "hook",
+      "file": "story5/voiceover/part1/fx/u1-maine.wav",
+      "overlay": false,
+      "start": 5.828,
+      "end": 10.632,
+      "fileDuration": 4.866,
+      "captions": [
+        {
+          "text": "मैंने लाँघी थी।",
+          "start": 5.828,
+          "end": 6.92
+        },
+        {
+          "text": "और उस",
+          "start": 6.92,
+          "end": 7.211
+        },
+        {
+          "text": "रात से…",
+          "start": 7.211,
+          "end": 7.939
+        },
+        {
+          "text": "मैं हर रात",
+          "start": 7.939,
+          "end": 8.521
+        },
+        {
+          "text": "किसी के साथ…",
+          "start": 8.521,
+          "end": 9.54
+        },
+        {
+          "text": "फेरे ले",
+          "start": 9.54,
+          "end": 9.977
+        },
+        {
+          "text": "रहा हूँ।",
+          "start": 9.977,
+          "end": 10.632
+        }
+      ]
+    },
+    {
+      "id": "u1-shaadi",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "day",
+      "file": "story5/voiceover/part1/fx/u1-shaadi.wav",
+      "overlay": false,
+      "start": 12.832,
+      "end": 16.052,
+      "fileDuration": 3.476,
+      "captions": [
+        {
+          "text": "बुआ की",
+          "start": 12.832,
+          "end": 13.167
+        },
+        {
+          "text": "बेटी गुड्डी की",
+          "start": 13.167,
+          "end": 13.972
+        },
+        {
+          "text": "शादी थी।",
+          "start": 13.972,
+          "end": 14.576
+        },
+        {
+          "text": "बुआ ने फ़ोन",
+          "start": 14.576,
+          "end": 15.18
+        },
+        {
+          "text": "पर ज़िद की…",
+          "start": 15.18,
+          "end": 16.052
+        }
+      ]
+    },
+    {
+      "id": "u1-bua",
+      "voice": "BUA",
+      "fx": "phone",
+      "scene": "day",
+      "file": "story5/voiceover/part1/fx/u1-bua.wav",
+      "overlay": false,
+      "start": 16.352,
+      "end": 22.764,
+      "fileDuration": 6.412,
+      "captions": [
+        {
+          "text": "अंकित,",
+          "start": 16.352,
+          "end": 16.946
+        },
+        {
+          "text": "आज ही",
+          "start": 16.946,
+          "end": 17.421
+        },
+        {
+          "text": "आ जा…",
+          "start": 17.421,
+          "end": 18.371
+        },
+        {
+          "text": "आख़िरी बस से।",
+          "start": 18.371,
+          "end": 19.914
+        },
+        {
+          "text": "सब तेरा इंतज़ार",
+          "start": 19.914,
+          "end": 21.458
+        },
+        {
+          "text": "कर रहे हैं।",
+          "start": 21.458,
+          "end": 22.764
+        }
+      ]
+    },
+    {
+      "id": "u1-bus",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "highway",
+      "file": "story5/voiceover/part1/fx/u1-bus.wav",
+      "overlay": false,
+      "start": 23.564,
+      "end": 30.572,
+      "fileDuration": 7.085,
+      "captions": [
+        {
+          "text": "बस ने मुझे",
+          "start": 23.564,
+          "end": 24.18
+        },
+        {
+          "text": "रात पौने",
+          "start": 24.18,
+          "end": 24.719
+        },
+        {
+          "text": "बारह बजे हाईवे",
+          "start": 24.719,
+          "end": 25.643
+        },
+        {
+          "text": "पर उतारा।",
+          "start": 25.643,
+          "end": 26.413
+        },
+        {
+          "text": "गाँव तीन",
+          "start": 26.413,
+          "end": 26.952
+        },
+        {
+          "text": "किलोमीटर था।",
+          "start": 26.952,
+          "end": 27.954
+        },
+        {
+          "text": "बीच में सरसों",
+          "start": 27.954,
+          "end": 28.801
+        },
+        {
+          "text": "के खेत…",
+          "start": 28.801,
+          "end": 29.571
+        },
+        {
+          "text": "और एक चौराहा।",
+          "start": 29.571,
+          "end": 30.572
+        }
+      ]
+    },
+    {
+      "id": "u1-ghanti",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "peepal",
+      "file": "story5/voiceover/part1/fx/u1-ghanti.wav",
+      "overlay": false,
+      "start": 32.372,
+      "end": 36.951,
+      "fileDuration": 4.699,
+      "captions": [
+        {
+          "text": "चौराहे पर पुराना",
+          "start": 32.372,
+          "end": 33.288
+        },
+        {
+          "text": "पीपल था।",
+          "start": 33.288,
+          "end": 33.877
+        },
+        {
+          "text": "हवा बिल्कुल नहीं",
+          "start": 33.877,
+          "end": 34.792
+        },
+        {
+          "text": "चल रही थी…",
+          "start": 34.792,
+          "end": 35.577
+        },
+        {
+          "text": "फिर भी उसकी",
+          "start": 35.577,
+          "end": 36.166
+        },
+        {
+          "text": "एक घंटी बजी।",
+          "start": 36.166,
+          "end": 36.951
+        }
+      ]
+    },
+    {
+      "id": "u1-utaara",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "utaara",
+      "file": "story5/voiceover/part1/fx/u1-utaara.wav",
+      "overlay": false,
+      "start": 37.951,
+      "end": 45.671,
+      "fileDuration": 7.83,
+      "captions": [
+        {
+          "text": "पीपल के नीचे…",
+          "start": 37.951,
+          "end": 39.313
+        },
+        {
+          "text": "उतारा रखा था।",
+          "start": 39.313,
+          "end": 40.494
+        },
+        {
+          "text": "सिंदूर,",
+          "start": 40.494,
+          "end": 41.039
+        },
+        {
+          "text": "नींबू,",
+          "start": 41.039,
+          "end": 41.493
+        },
+        {
+          "text": "सुइयाँ…",
+          "start": 41.493,
+          "end": 42.492
+        },
+        {
+          "text": "और एक गुड़िया।",
+          "start": 42.492,
+          "end": 43.764
+        },
+        {
+          "text": "उसके बाल…",
+          "start": 43.764,
+          "end": 44.854
+        },
+        {
+          "text": "असली थे।",
+          "start": 44.854,
+          "end": 45.671
+        }
+      ]
+    },
+    {
+      "id": "u1-phone",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "utaara",
+      "file": "story5/voiceover/part1/fx/u1-phone.wav",
+      "overlay": false,
+      "start": 46.471,
+      "end": 49.232,
+      "fileDuration": 2.93,
+      "captions": [
+        {
+          "text": "मैं किनारे",
+          "start": 46.471,
+          "end": 47.036
+        },
+        {
+          "text": "से निकल ही",
+          "start": 47.036,
+          "end": 47.538
+        },
+        {
+          "text": "रहा था…",
+          "start": 47.538,
+          "end": 48.165
+        },
+        {
+          "text": "कि माँ का",
+          "start": 48.165,
+          "end": 48.604
+        },
+        {
+          "text": "फ़ोन बजा।",
+          "start": 48.604,
+          "end": 49.232
+        }
+      ]
+    },
+    {
+      "id": "u1-hansi",
+      "voice": "VO",
+      "fx": "above",
+      "scene": "dark",
+      "file": "story5/voiceover/part1/fx/u1-hansi.wav",
+      "overlay": false,
+      "start": 53.432,
+      "end": 56.632,
+      "fileDuration": 3.798,
+      "captions": []
+    },
+    {
+      "id": "u1-chup",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "dark",
+      "file": "story5/voiceover/part1/fx/u1-chup.wav",
+      "overlay": false,
+      "start": 57.232,
+      "end": 61.511,
+      "fileDuration": 4.34,
+      "captions": [
+        {
+          "text": "झींगुर एक साथ",
+          "start": 57.232,
+          "end": 58.193
+        },
+        {
+          "text": "चुप हो गए।",
+          "start": 58.193,
+          "end": 59.066
+        },
+        {
+          "text": "और पीपल के",
+          "start": 59.066,
+          "end": 59.764
+        },
+        {
+          "text": "ऊपर से…",
+          "start": 59.764,
+          "end": 60.638
+        },
+        {
+          "text": "कोई हँसी।",
+          "start": 60.638,
+          "end": 61.511
+        }
+      ]
+    },
+    {
+      "id": "u1-payal",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "path",
+      "file": "story5/voiceover/part1/fx/u1-payal.wav",
+      "overlay": false,
+      "start": 63.111,
+      "end": 67.433,
+      "fileDuration": 4.496,
+      "captions": [
+        {
+          "text": "मैं तेज़",
+          "start": 63.111,
+          "end": 63.633
+        },
+        {
+          "text": "चलने लगा।",
+          "start": 63.633,
+          "end": 64.378
+        },
+        {
+          "text": "और मेरे हर",
+          "start": 64.378,
+          "end": 64.974
+        },
+        {
+          "text": "क़दम के साथ…",
+          "start": 64.974,
+          "end": 66.017
+        },
+        {
+          "text": "पीछे से एक",
+          "start": 66.017,
+          "end": 66.613
+        },
+        {
+          "text": "पायल बजती।",
+          "start": 66.613,
+          "end": 67.433
+        }
+      ]
+    },
+    {
+      "id": "u1-ruka",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "path",
+      "file": "story5/voiceover/part1/fx/u1-ruka.wav",
+      "overlay": false,
+      "start": 69.633,
+      "end": 71.94,
+      "fileDuration": 2.445,
+      "captions": [
+        {
+          "text": "मैं रुका…",
+          "start": 69.633,
+          "end": 70.402
+        },
+        {
+          "text": "तो पीछे",
+          "start": 70.402,
+          "end": 70.787
+        },
+        {
+          "text": "वाले क़दम भी",
+          "start": 70.787,
+          "end": 71.427
+        },
+        {
+          "text": "रुक गए।",
+          "start": 71.427,
+          "end": 71.94
+        }
+      ]
+    },
+    {
+      "id": "u1-ghar",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "home",
+      "file": "story5/voiceover/part1/fx/u1-ghar.wav",
+      "overlay": false,
+      "start": 75.34,
+      "end": 80.73,
+      "fileDuration": 5.456,
+      "captions": [
+        {
+          "text": "घर पहुँचा",
+          "start": 75.34,
+          "end": 75.915
+        },
+        {
+          "text": "तो बिजली गई",
+          "start": 75.915,
+          "end": 76.562
+        },
+        {
+          "text": "हुई थी।",
+          "start": 76.562,
+          "end": 77.137
+        },
+        {
+          "text": "दादी लालटेन लिए",
+          "start": 77.137,
+          "end": 78.071
+        },
+        {
+          "text": "खड़ी थीं…",
+          "start": 78.071,
+          "end": 78.933
+        },
+        {
+          "text": "और मेरे",
+          "start": 78.933,
+          "end": 79.365
+        },
+        {
+          "text": "पैरों को घूर",
+          "start": 79.365,
+          "end": 80.083
+        },
+        {
+          "text": "रही थीं।",
+          "start": 80.083,
+          "end": 80.73
+        }
+      ]
+    },
+    {
+      "id": "u1-dadi",
+      "voice": "DADI",
+      "fx": "room",
+      "scene": "home",
+      "file": "story5/voiceover/part1/fx/u1-dadi.wav",
+      "overlay": false,
+      "start": 81.53,
+      "end": 84.289,
+      "fileDuration": 3.441,
+      "captions": [
+        {
+          "text": "ये सिंदूर…",
+          "start": 81.53,
+          "end": 82.726
+        },
+        {
+          "text": "तूने उतारा लाँघा?",
+          "start": 82.726,
+          "end": 84.289
+        }
+      ]
+    },
+    {
+      "id": "u1-raat",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "night",
+      "file": "story5/voiceover/part1/fx/u1-raat.wav",
+      "overlay": false,
+      "start": 86.289,
+      "end": 89.98,
+      "fileDuration": 3.815,
+      "captions": [
+        {
+          "text": "उस रात…",
+          "start": 86.289,
+          "end": 86.999
+        },
+        {
+          "text": "दूर कहीं",
+          "start": 86.999,
+          "end": 87.496
+        },
+        {
+          "text": "कोई औरत…",
+          "start": 87.496,
+          "end": 88.276
+        },
+        {
+          "text": "शादी का गीत",
+          "start": 88.276,
+          "end": 88.915
+        },
+        {
+          "text": "गुनगुना रही थी।",
+          "start": 88.915,
+          "end": 89.98
+        }
+      ]
+    },
+    {
+      "id": "u1-gun",
+      "voice": "VO",
+      "fx": "far",
+      "scene": "night",
+      "file": "story5/voiceover/part1/fx/u1-gun.wav",
+      "overlay": false,
+      "start": 90.38,
+      "end": 93.01,
+      "fileDuration": 4.225,
+      "captions": []
+    },
+    {
+      "id": "u1-aankh",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "peepal2",
+      "file": "story5/voiceover/part1/fx/u1-aankh.wav",
+      "overlay": false,
+      "start": 94.41,
+      "end": 97.627,
+      "fileDuration": 3.391,
+      "captions": [
+        {
+          "text": "मेरी आँख खुली…",
+          "start": 94.41,
+          "end": 95.58
+        },
+        {
+          "text": "तो मैं चौराहे",
+          "start": 95.58,
+          "end": 96.384
+        },
+        {
+          "text": "पर था।",
+          "start": 96.384,
+          "end": 96.896
+        },
+        {
+          "text": "नंगे पैर।",
+          "start": 96.896,
+          "end": 97.627
+        }
+      ]
+    },
+    {
+      "id": "u1-chunri",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "peepal2",
+      "file": "story5/voiceover/part1/fx/u1-chunri.wav",
+      "overlay": false,
+      "start": 98.627,
+      "end": 104.014,
+      "fileDuration": 5.535,
+      "captions": [
+        {
+          "text": "मेरी कलाई पर",
+          "start": 98.627,
+          "end": 99.365
+        },
+        {
+          "text": "एक लाल चुनरी",
+          "start": 99.365,
+          "end": 100.103
+        },
+        {
+          "text": "बँधी थी।",
+          "start": 100.103,
+          "end": 100.767
+        },
+        {
+          "text": "और उसका",
+          "start": 100.767,
+          "end": 101.21
+        },
+        {
+          "text": "दूसरा सिरा…",
+          "start": 101.21,
+          "end": 102.243
+        },
+        {
+          "text": "अँधेरे में कोई",
+          "start": 102.243,
+          "end": 103.128
+        },
+        {
+          "text": "थामे हुए था।",
+          "start": 103.128,
+          "end": 104.014
+        }
+      ]
+    },
+    {
+      "id": "u1-nishaan",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "peepal2",
+      "file": "story5/voiceover/part1/fx/u1-nishaan.wav",
+      "overlay": false,
+      "start": 105.214,
+      "end": 111.494,
+      "fileDuration": 6.408,
+      "captions": [
+        {
+          "text": "मिट्टी में पीपल",
+          "start": 105.214,
+          "end": 106.174
+        },
+        {
+          "text": "के चारों तरफ़…",
+          "start": 106.174,
+          "end": 107.357
+        },
+        {
+          "text": "पैरों के",
+          "start": 107.357,
+          "end": 107.874
+        },
+        {
+          "text": "निशान थे।",
+          "start": 107.874,
+          "end": 108.613
+        },
+        {
+          "text": "मेरे…",
+          "start": 108.613,
+          "end": 109.278
+        },
+        {
+          "text": "और किसी",
+          "start": 109.278,
+          "end": 109.721
+        },
+        {
+          "text": "के छोटे-छोटे,",
+          "start": 109.721,
+          "end": 110.534
+        },
+        {
+          "text": "आलता लगे पैर।",
+          "start": 110.534,
+          "end": 111.494
+        }
+      ]
+    },
+    {
+      "id": "u1-hansi2",
+      "voice": "VO",
+      "fx": "whisper-around",
+      "scene": "peepal2",
+      "file": "story5/voiceover/part1/fx/u1-hansi2.wav",
+      "overlay": true,
+      "start": 113.694,
+      "end": 116.094,
+      "fileDuration": 2.891,
+      "captions": []
+    },
+    {
+      "id": "u1-cta",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cta",
+      "file": "story5/voiceover/part1/fx/u1-cta.wav",
+      "overlay": false,
+      "start": 116.894,
+      "end": 122.124,
+      "fileDuration": 5.354,
+      "captions": [
+        {
+          "text": "आपके गाँव में",
+          "start": 116.894,
+          "end": 117.641
+        },
+        {
+          "text": "उतारे को क्या",
+          "start": 117.641,
+          "end": 118.388
+        },
+        {
+          "text": "कहते हैं?",
+          "start": 118.388,
+          "end": 119.068
+        },
+        {
+          "text": "कमेंट करो।",
+          "start": 119.068,
+          "end": 119.815
+        },
+        {
+          "text": "Follow करो…",
+          "start": 119.815,
+          "end": 120.766
+        },
+        {
+          "text": "@hauntedtoons.horror",
+          "start": 120.766,
+          "end": 122.124
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 10.982
+    },
+    {
+      "id": "day",
+      "start": 10.982,
+      "end": 23.114
+    },
+    {
+      "id": "highway",
+      "start": 23.114,
+      "end": 30.922
+    },
+    {
+      "id": "peepal",
+      "start": 30.922,
+      "end": 37.301
+    },
+    {
+      "id": "utaara",
+      "start": 37.301,
+      "end": 49.582
+    },
+    {
+      "id": "dark",
+      "start": 49.582,
+      "end": 61.861
+    },
+    {
+      "id": "path",
+      "start": 61.861,
+      "end": 72.29
+    },
+    {
+      "id": "home",
+      "start": 72.29,
+      "end": 84.639
+    },
+    {
+      "id": "night",
+      "start": 84.639,
+      "end": 93.36
+    },
+    {
+      "id": "peepal2",
+      "start": 93.36,
+      "end": 111.844
+    },
+    {
+      "id": "cta",
+      "start": 111.844,
+      "end": 124.124
+    }
+  ]
+}

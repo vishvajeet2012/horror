@@ -1,0 +1,1406 @@
+{
+  "fps": 30,
+  "duration": 174.528,
+  "durationInFrames": 5236,
+  "segments": [
+    {
+      "id": "p2-hook-call",
+      "voice": "NARRATOR",
+      "fx": "far",
+      "scene": "hook",
+      "file": "story1/voiceover/part2/fx/p2-hook-call.wav",
+      "overlay": false,
+      "start": 0.4,
+      "end": 2.587,
+      "fileDuration": 3.566,
+      "captions": [
+        {
+          "text": "माँ…",
+          "start": 0.4,
+          "end": 1.129
+        },
+        {
+          "text": "दरवाज़ा खोलो…",
+          "start": 1.129,
+          "end": 2.587
+        }
+      ]
+    },
+    {
+      "id": "p2-hook-line",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "hook",
+      "file": "story1/voiceover/part2/fx/p2-hook-line.wav",
+      "overlay": false,
+      "start": 3.287,
+      "end": 6.203,
+      "fileDuration": 3.136,
+      "captions": [
+        {
+          "text": "उस रात",
+          "start": 3.287,
+          "end": 3.692
+        },
+        {
+          "text": "आँगन से जो",
+          "start": 3.692,
+          "end": 4.34
+        },
+        {
+          "text": "आवाज़ आई…",
+          "start": 4.34,
+          "end": 5.312
+        },
+        {
+          "text": "वो मेरी थी।",
+          "start": 5.312,
+          "end": 6.203
+        }
+      ]
+    },
+    {
+      "id": "p2-recap-1",
+      "voice": "MAA",
+      "fx": "far",
+      "scene": "recap",
+      "file": "story1/voiceover/part2/fx/p2-recap-1.wav",
+      "overlay": false,
+      "start": 8.703,
+      "end": 9.71,
+      "fileDuration": 2.579,
+      "captions": [
+        {
+          "text": "आरू…",
+          "start": 8.703,
+          "end": 9.71
+        }
+      ]
+    },
+    {
+      "id": "p2-recap-2",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "recap",
+      "file": "story1/voiceover/part2/fx/p2-recap-2.wav",
+      "overlay": false,
+      "start": 10.21,
+      "end": 10.784,
+      "fileDuration": 0.718,
+      "captions": [
+        {
+          "text": "हाँ माँ?",
+          "start": 10.21,
+          "end": 10.784
+        }
+      ]
+    },
+    {
+      "id": "p2-recap-4",
+      "voice": "NANI",
+      "fx": "whisper-around",
+      "scene": "recapEyes",
+      "file": "story1/voiceover/part2/fx/p2-recap-4.wav",
+      "overlay": false,
+      "start": 11.384,
+      "end": 14.648,
+      "fileDuration": 3.264,
+      "captions": [
+        {
+          "text": "मैंने तुझे",
+          "start": 11.384,
+          "end": 12.2
+        },
+        {
+          "text": "आधा ही नियम",
+          "start": 12.2,
+          "end": 13.016
+        },
+        {
+          "text": "बताया था…",
+          "start": 13.016,
+          "end": 14.104
+        },
+        {
+          "text": "आरू।",
+          "start": 14.104,
+          "end": 14.648
+        }
+      ]
+    },
+    {
+      "id": "p2-corner-1",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "corner",
+      "file": "story1/voiceover/part2/fx/p2-corner-1.wav",
+      "overlay": false,
+      "start": 15.948,
+      "end": 20.63,
+      "fileDuration": 4.769,
+      "captions": [
+        {
+          "text": "मैंने पलटकर देखा।",
+          "start": 15.948,
+          "end": 17.173
+        },
+        {
+          "text": "माँ अब",
+          "start": 17.173,
+          "end": 17.533
+        },
+        {
+          "text": "भी कोने में",
+          "start": 17.533,
+          "end": 18.181
+        },
+        {
+          "text": "बैठी थीं…",
+          "start": 18.181,
+          "end": 19.045
+        },
+        {
+          "text": "दीवार की तरफ़",
+          "start": 19.045,
+          "end": 19.838
+        },
+        {
+          "text": "मुँह करके।",
+          "start": 19.838,
+          "end": 20.63
+        }
+      ]
+    },
+    {
+      "id": "p2-corner-2",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "corner",
+      "file": "story1/voiceover/part2/fx/p2-corner-2.wav",
+      "overlay": false,
+      "start": 23.03,
+      "end": 26.897,
+      "fileDuration": 3.982,
+      "captions": [
+        {
+          "text": "और वो आवाज़…",
+          "start": 23.03,
+          "end": 24.014
+        },
+        {
+          "text": "उनका माथा…",
+          "start": 24.014,
+          "end": 24.928
+        },
+        {
+          "text": "धीरे-धीरे दीवार से",
+          "start": 24.928,
+          "end": 26.053
+        },
+        {
+          "text": "टकरा रहा था।",
+          "start": 26.053,
+          "end": 26.897
+        }
+      ]
+    },
+    {
+      "id": "p2-corner-3",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "corner",
+      "file": "story1/voiceover/part2/fx/p2-corner-3.wav",
+      "overlay": false,
+      "start": 27.797,
+      "end": 31.228,
+      "fileDuration": 3.664,
+      "captions": [
+        {
+          "text": "मैंने काँपते हाथों",
+          "start": 27.797,
+          "end": 28.965
+        },
+        {
+          "text": "से कुंडी लगाई…",
+          "start": 28.965,
+          "end": 30.133
+        },
+        {
+          "text": "और धीरे",
+          "start": 30.133,
+          "end": 30.571
+        },
+        {
+          "text": "से पुकारा—",
+          "start": 30.571,
+          "end": 31.228
+        }
+      ]
+    },
+    {
+      "id": "p2-corner-maa",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "corner",
+      "file": "story1/voiceover/part2/fx/p2-corner-maa.wav",
+      "overlay": false,
+      "start": 31.828,
+      "end": 32.367,
+      "fileDuration": 0.715,
+      "captions": [
+        {
+          "text": "माँ…?",
+          "start": 31.828,
+          "end": 32.367
+        }
+      ]
+    },
+    {
+      "id": "p2-corner-4",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cornerEyes",
+      "file": "story1/voiceover/part2/fx/p2-corner-4.wav",
+      "overlay": false,
+      "start": 33.967,
+      "end": 40.919,
+      "fileDuration": 7.207,
+      "captions": [
+        {
+          "text": "माँ उठीं…",
+          "start": 33.967,
+          "end": 35.05
+        },
+        {
+          "text": "और अपनी खाट",
+          "start": 35.05,
+          "end": 35.863
+        },
+        {
+          "text": "पर लेट गईं।",
+          "start": 35.863,
+          "end": 36.856
+        },
+        {
+          "text": "आँखें खुली हुई।",
+          "start": 36.856,
+          "end": 38.21
+        },
+        {
+          "text": "फिर छत को",
+          "start": 38.21,
+          "end": 38.842
+        },
+        {
+          "text": "घूरते हुए…",
+          "start": 38.842,
+          "end": 40.016
+        },
+        {
+          "text": "फुसफुसाईं—",
+          "start": 40.016,
+          "end": 40.919
+        }
+      ]
+    },
+    {
+      "id": "p2-corner-trance",
+      "voice": "MAA",
+      "fx": "close",
+      "scene": "cornerEyes",
+      "file": "story1/voiceover/part2/fx/p2-corner-trance.wav",
+      "overlay": false,
+      "start": 41.619,
+      "end": 44.775,
+      "fileDuration": 3.156,
+      "captions": [
+        {
+          "text": "वो…",
+          "start": 41.619,
+          "end": 42.58
+        },
+        {
+          "text": "अभी गई",
+          "start": 42.58,
+          "end": 43.266
+        },
+        {
+          "text": "नहीं है…",
+          "start": 43.266,
+          "end": 44.775
+        }
+      ]
+    },
+    {
+      "id": "p2-subah-1",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "morningMaa",
+      "file": "story1/voiceover/part2/fx/p2-subah-1.wav",
+      "overlay": false,
+      "start": 45.975,
+      "end": 47.603,
+      "fileDuration": 1.792,
+      "captions": [
+        {
+          "text": "सुबह माँ को",
+          "start": 45.975,
+          "end": 46.539
+        },
+        {
+          "text": "कुछ भी याद",
+          "start": 46.539,
+          "end": 47.039
+        },
+        {
+          "text": "नहीं था।",
+          "start": 47.039,
+          "end": 47.603
+        }
+      ]
+    },
+    {
+      "id": "p2-subah-maa",
+      "voice": "MAA",
+      "fx": "close",
+      "scene": "morningMaa",
+      "file": "story1/voiceover/part2/fx/p2-subah-maa.wav",
+      "overlay": false,
+      "start": 48.103,
+      "end": 53.043,
+      "fileDuration": 4.954,
+      "captions": [
+        {
+          "text": "मैं तो रात",
+          "start": 48.103,
+          "end": 48.835
+        },
+        {
+          "text": "भर सोई थी,",
+          "start": 48.835,
+          "end": 49.475
+        },
+        {
+          "text": "आरू…",
+          "start": 49.475,
+          "end": 50.207
+        },
+        {
+          "text": "तूने ज़रूर",
+          "start": 50.207,
+          "end": 51.03
+        },
+        {
+          "text": "कोई बुरा सपना",
+          "start": 51.03,
+          "end": 52.037
+        },
+        {
+          "text": "देखा होगा।",
+          "start": 52.037,
+          "end": 53.043
+        }
+      ]
+    },
+    {
+      "id": "p2-subah-2",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "morningMaa",
+      "file": "story1/voiceover/part2/fx/p2-subah-2.wav",
+      "overlay": false,
+      "start": 53.743,
+      "end": 56.307,
+      "fileDuration": 2.736,
+      "captions": [
+        {
+          "text": "पर उनके",
+          "start": 53.743,
+          "end": 54.209
+        },
+        {
+          "text": "माथे पर…",
+          "start": 54.209,
+          "end": 55.064
+        },
+        {
+          "text": "एक नीला",
+          "start": 55.064,
+          "end": 55.53
+        },
+        {
+          "text": "निशान था।",
+          "start": 55.53,
+          "end": 56.307
+        }
+      ]
+    },
+    {
+      "id": "p2-subah-3",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "footprints",
+      "file": "story1/voiceover/part2/fx/p2-subah-3.wav",
+      "overlay": false,
+      "start": 57.207,
+      "end": 66.508,
+      "fileDuration": 9.424,
+      "captions": [
+        {
+          "text": "और आँगन में…",
+          "start": 57.207,
+          "end": 58.24
+        },
+        {
+          "text": "गीली मिट्टी",
+          "start": 58.24,
+          "end": 58.979
+        },
+        {
+          "text": "में पैरों के",
+          "start": 58.979,
+          "end": 59.717
+        },
+        {
+          "text": "निशान थे।",
+          "start": 59.717,
+          "end": 60.455
+        },
+        {
+          "text": "उल्टे।",
+          "start": 60.455,
+          "end": 61.046
+        },
+        {
+          "text": "एड़ियाँ आगे…",
+          "start": 61.046,
+          "end": 62.153
+        },
+        {
+          "text": "उँगलियाँ पीछे।",
+          "start": 62.153,
+          "end": 63.26
+        },
+        {
+          "text": "कुएँ से",
+          "start": 63.26,
+          "end": 63.703
+        },
+        {
+          "text": "आते हुए…",
+          "start": 63.703,
+          "end": 64.515
+        },
+        {
+          "text": "और ठीक हमारे",
+          "start": 64.515,
+          "end": 65.253
+        },
+        {
+          "text": "दरवाज़े पर ख़त्म।",
+          "start": 65.253,
+          "end": 66.508
+        }
+      ]
+    },
+    {
+      "id": "p2-subah-4",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "tulsi",
+      "file": "story1/voiceover/part2/fx/p2-subah-4.wav",
+      "overlay": false,
+      "start": 67.308,
+      "end": 70.87,
+      "fileDuration": 3.64,
+      "captions": [
+        {
+          "text": "नानी की",
+          "start": 67.308,
+          "end": 67.744
+        },
+        {
+          "text": "लगाई तुलसी…",
+          "start": 67.744,
+          "end": 68.762
+        },
+        {
+          "text": "एक ही रात",
+          "start": 68.762,
+          "end": 69.271
+        },
+        {
+          "text": "में सूखकर काली",
+          "start": 69.271,
+          "end": 70.143
+        },
+        {
+          "text": "पड़ गई थी।",
+          "start": 70.143,
+          "end": 70.87
+        }
+      ]
+    },
+    {
+      "id": "p2-cas-1",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cassette",
+      "file": "story1/voiceover/part2/fx/p2-cas-1.wav",
+      "overlay": false,
+      "start": 71.87,
+      "end": 76.55,
+      "fileDuration": 4.816,
+      "captions": [
+        {
+          "text": "नानी के संदूक",
+          "start": 71.87,
+          "end": 72.638
+        },
+        {
+          "text": "में एक टेप",
+          "start": 72.638,
+          "end": 73.197
+        },
+        {
+          "text": "रिकॉर्डर मिला।",
+          "start": 73.197,
+          "end": 74.245
+        },
+        {
+          "text": "कैसेट पर नानी",
+          "start": 74.245,
+          "end": 75.013
+        },
+        {
+          "text": "की लिखावट थी—",
+          "start": 75.013,
+          "end": 75.782
+        },
+        {
+          "text": "आरू के लिए।",
+          "start": 75.782,
+          "end": 76.55
+        }
+      ]
+    },
+    {
+      "id": "p2-cas-nani-1",
+      "voice": "NANI",
+      "fx": "cassette",
+      "scene": "cassette",
+      "file": "story1/voiceover/part2/fx/p2-cas-nani-1.wav",
+      "overlay": false,
+      "start": 77.95,
+      "end": 85.243,
+      "fileDuration": 7.693,
+      "captions": [
+        {
+          "text": "आरू…",
+          "start": 77.95,
+          "end": 78.662
+        },
+        {
+          "text": "अगर तू ये",
+          "start": 78.662,
+          "end": 79.284
+        },
+        {
+          "text": "सुन रहा है…",
+          "start": 79.284,
+          "end": 80.44
+        },
+        {
+          "text": "तो तूने",
+          "start": 80.44,
+          "end": 80.974
+        },
+        {
+          "text": "वो गलती कर",
+          "start": 80.974,
+          "end": 81.685
+        },
+        {
+          "text": "दी है…",
+          "start": 81.685,
+          "end": 82.486
+        },
+        {
+          "text": "जिससे मैं",
+          "start": 82.486,
+          "end": 83.197
+        },
+        {
+          "text": "तुझे सारी उम्र",
+          "start": 83.197,
+          "end": 84.265
+        },
+        {
+          "text": "बचाती रही।",
+          "start": 84.265,
+          "end": 85.243
+        }
+      ]
+    },
+    {
+      "id": "p2-cas-nani-2",
+      "voice": "NANI",
+      "fx": "cassette",
+      "scene": "cassette",
+      "file": "story1/voiceover/part2/fx/p2-cas-nani-2.wav",
+      "overlay": false,
+      "start": 85.843,
+      "end": 94.806,
+      "fileDuration": 9.363,
+      "captions": [
+        {
+          "text": "नियम का दूसरा",
+          "start": 85.843,
+          "end": 86.8
+        },
+        {
+          "text": "आधा सुन।",
+          "start": 86.8,
+          "end": 87.583
+        },
+        {
+          "text": "तेरहवीं की रात…",
+          "start": 87.583,
+          "end": 89.063
+        },
+        {
+          "text": "वो तीसरी",
+          "start": 89.063,
+          "end": 89.672
+        },
+        {
+          "text": "बार भी बुला",
+          "start": 89.672,
+          "end": 90.455
+        },
+        {
+          "text": "सकती है।",
+          "start": 90.455,
+          "end": 91.238
+        },
+        {
+          "text": "जो जवाब",
+          "start": 91.238,
+          "end": 91.76
+        },
+        {
+          "text": "देता है…",
+          "start": 91.76,
+          "end": 92.718
+        },
+        {
+          "text": "उसकी आवाज़ उसकी",
+          "start": 92.718,
+          "end": 93.849
+        },
+        {
+          "text": "हो जाती है।",
+          "start": 93.849,
+          "end": 94.806
+        }
+      ]
+    },
+    {
+      "id": "p2-cas-nani-3",
+      "voice": "NANI",
+      "fx": "cassette",
+      "scene": "cassette",
+      "file": "story1/voiceover/part2/fx/p2-cas-nani-3.wav",
+      "overlay": false,
+      "start": 95.306,
+      "end": 101.395,
+      "fileDuration": 6.489,
+      "captions": [
+        {
+          "text": "तीन रातों तक",
+          "start": 95.306,
+          "end": 96.118
+        },
+        {
+          "text": "वो उसी आवाज़",
+          "start": 96.118,
+          "end": 96.93
+        },
+        {
+          "text": "में तेरे अपनों",
+          "start": 96.93,
+          "end": 97.904
+        },
+        {
+          "text": "को बुलाएगी…",
+          "start": 97.904,
+          "end": 99.041
+        },
+        {
+          "text": "और तीसरी रात…",
+          "start": 99.041,
+          "end": 100.258
+        },
+        {
+          "text": "तुझे ले जाएगी।",
+          "start": 100.258,
+          "end": 101.395
+        }
+      ]
+    },
+    {
+      "id": "p2-cas-nani-4",
+      "voice": "NANI",
+      "fx": "cassette",
+      "scene": "cassette",
+      "file": "story1/voiceover/part2/fx/p2-cas-nani-4.wav",
+      "overlay": false,
+      "start": 102.095,
+      "end": 107.963,
+      "fileDuration": 6.268,
+      "captions": [
+        {
+          "text": "और अगर कोई",
+          "start": 102.095,
+          "end": 102.738
+        },
+        {
+          "text": "दीवार की",
+          "start": 102.738,
+          "end": 103.301
+        },
+        {
+          "text": "तरफ़ मुँह करके",
+          "start": 103.301,
+          "end": 104.265
+        },
+        {
+          "text": "बैठा मिले…",
+          "start": 104.265,
+          "end": 105.31
+        },
+        {
+          "text": "तो समझ लेना…",
+          "start": 105.31,
+          "end": 106.436
+        },
+        {
+          "text": "वो उसे भी",
+          "start": 106.436,
+          "end": 106.998
+        },
+        {
+          "text": "बुला रही है।",
+          "start": 106.998,
+          "end": 107.963
+        }
+      ]
+    },
+    {
+      "id": "p2-cas-cry-a",
+      "voice": "MAA",
+      "fx": "cassette",
+      "scene": "cassette",
+      "file": "story1/voiceover/part2/fx/p2-cas-cry-a.wav",
+      "overlay": true,
+      "start": 103.295,
+      "end": 110.572,
+      "fileDuration": 7.677,
+      "captions": []
+    },
+    {
+      "id": "p2-cas-cry-b",
+      "voice": "NANI",
+      "fx": "cassette",
+      "scene": "cassette",
+      "file": "story1/voiceover/part2/fx/p2-cas-cry-b.wav",
+      "overlay": true,
+      "start": 104.095,
+      "end": 112.792,
+      "fileDuration": 9.097,
+      "captions": []
+    },
+    {
+      "id": "p2-cas-2",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cassette",
+      "file": "story1/voiceover/part2/fx/p2-cas-2.wav",
+      "overlay": false,
+      "start": 109.463,
+      "end": 114.487,
+      "fileDuration": 5.183,
+      "captions": [
+        {
+          "text": "कैसेट के",
+          "start": 109.463,
+          "end": 109.951
+        },
+        {
+          "text": "आख़िर में…",
+          "start": 109.951,
+          "end": 110.859
+        },
+        {
+          "text": "नानी की आवाज़",
+          "start": 110.859,
+          "end": 111.626
+        },
+        {
+          "text": "के पीछे…",
+          "start": 111.626,
+          "end": 112.394
+        },
+        {
+          "text": "कोई और",
+          "start": 112.394,
+          "end": 112.743
+        },
+        {
+          "text": "भी था।",
+          "start": 112.743,
+          "end": 113.231
+        },
+        {
+          "text": "कोई…",
+          "start": 113.231,
+          "end": 113.789
+        },
+        {
+          "text": "रो रहा था।",
+          "start": 113.789,
+          "end": 114.487
+        }
+      ]
+    },
+    {
+      "id": "p2-raat-1",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "night2",
+      "file": "story1/voiceover/part2/fx/p2-raat-1.wav",
+      "overlay": false,
+      "start": 116.287,
+      "end": 120.039,
+      "fileDuration": 3.9,
+      "captions": [
+        {
+          "text": "दूसरी रात।",
+          "start": 116.287,
+          "end": 117.096
+        },
+        {
+          "text": "मैं दरवाज़े के",
+          "start": 117.096,
+          "end": 117.979
+        },
+        {
+          "text": "सामने बैठा…",
+          "start": 117.979,
+          "end": 119.009
+        },
+        {
+          "text": "उसे घूरता रहा।",
+          "start": 119.009,
+          "end": 120.039
+        }
+      ]
+    },
+    {
+      "id": "p2-raat-2",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "night2",
+      "file": "story1/voiceover/part2/fx/p2-raat-2.wav",
+      "overlay": false,
+      "start": 120.939,
+      "end": 126.8,
+      "fileDuration": 6.03,
+      "captions": [
+        {
+          "text": "तीन बजकर",
+          "start": 120.939,
+          "end": 121.479
+        },
+        {
+          "text": "तीन मिनट।",
+          "start": 121.479,
+          "end": 122.25
+        },
+        {
+          "text": "झींगुर फिर चुप",
+          "start": 122.25,
+          "end": 123.175
+        },
+        {
+          "text": "हो गए…",
+          "start": 123.175,
+          "end": 123.869
+        },
+        {
+          "text": "और गाँव के",
+          "start": 123.869,
+          "end": 124.486
+        },
+        {
+          "text": "सारे कुत्ते…",
+          "start": 124.486,
+          "end": 125.643
+        },
+        {
+          "text": "एक साथ",
+          "start": 125.643,
+          "end": 126.029
+        },
+        {
+          "text": "रोने लगे।",
+          "start": 126.029,
+          "end": 126.8
+        }
+      ]
+    },
+    {
+      "id": "p2-call1",
+      "voice": "NARRATOR",
+      "fx": "far",
+      "scene": "night2",
+      "file": "story1/voiceover/part2/fx/p2-call1.wav",
+      "overlay": false,
+      "start": 129.6,
+      "end": 130.259,
+      "fileDuration": 1.939,
+      "captions": [
+        {
+          "text": "माँ…",
+          "start": 129.6,
+          "end": 130.259
+        }
+      ]
+    },
+    {
+      "id": "p2-meri",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "night2",
+      "file": "story1/voiceover/part2/fx/p2-meri.wav",
+      "overlay": false,
+      "start": 131.159,
+      "end": 132.949,
+      "fileDuration": 1.958,
+      "captions": [
+        {
+          "text": "वो आवाज़…",
+          "start": 131.159,
+          "end": 132.182
+        },
+        {
+          "text": "मेरी थी।",
+          "start": 132.182,
+          "end": 132.949
+        }
+      ]
+    },
+    {
+      "id": "p2-call2",
+      "voice": "NARRATOR",
+      "fx": "door",
+      "scene": "bang",
+      "file": "story1/voiceover/part2/fx/p2-call2.wav",
+      "overlay": false,
+      "start": 135.349,
+      "end": 138.51,
+      "fileDuration": 3.409,
+      "captions": [
+        {
+          "text": "माँ! दरवाज़ा खोलो!",
+          "start": 135.349,
+          "end": 137.294
+        },
+        {
+          "text": "मैं हूँ,",
+          "start": 137.294,
+          "end": 138.024
+        },
+        {
+          "text": "आरू!",
+          "start": 138.024,
+          "end": 138.51
+        }
+      ]
+    },
+    {
+      "id": "p2-maa-wake",
+      "voice": "MAA",
+      "fx": "close",
+      "scene": "bang",
+      "file": "story1/voiceover/part2/fx/p2-maa-wake.wav",
+      "overlay": false,
+      "start": 140.01,
+      "end": 142.948,
+      "fileDuration": 2.952,
+      "captions": [
+        {
+          "text": "आरू?",
+          "start": 140.01,
+          "end": 140.688
+        },
+        {
+          "text": "तू बाहर क्या",
+          "start": 140.688,
+          "end": 141.818
+        },
+        {
+          "text": "कर रहा है?",
+          "start": 141.818,
+          "end": 142.948
+        }
+      ]
+    },
+    {
+      "id": "p2-maa-walk",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "maaDoor",
+      "file": "story1/voiceover/part2/fx/p2-maa-walk.wav",
+      "overlay": false,
+      "start": 143.548,
+      "end": 146.765,
+      "fileDuration": 3.423,
+      "captions": [
+        {
+          "text": "माँ ने",
+          "start": 143.548,
+          "end": 143.851
+        },
+        {
+          "text": "मेरी तरफ़ देखा",
+          "start": 143.851,
+          "end": 144.58
+        },
+        {
+          "text": "तक नहीं।",
+          "start": 144.58,
+          "end": 145.126
+        },
+        {
+          "text": "वो सीधे दरवाज़े",
+          "start": 145.126,
+          "end": 145.915
+        },
+        {
+          "text": "की तरफ़ बढ़ीं।",
+          "start": 145.915,
+          "end": 146.765
+        }
+      ]
+    },
+    {
+      "id": "p2-call3",
+      "voice": "NARRATOR",
+      "fx": "door",
+      "scene": "maaDoor",
+      "file": "story1/voiceover/part2/fx/p2-call3.wav",
+      "overlay": false,
+      "start": 147.565,
+      "end": 150.999,
+      "fileDuration": 3.633,
+      "captions": [
+        {
+          "text": "माँ…",
+          "start": 147.565,
+          "end": 148.252
+        },
+        {
+          "text": "जल्दी खोलो…",
+          "start": 148.252,
+          "end": 149.454
+        },
+        {
+          "text": "बाहर बहुत",
+          "start": 149.454,
+          "end": 150.141
+        },
+        {
+          "text": "ठंड है…",
+          "start": 150.141,
+          "end": 150.999
+        }
+      ]
+    },
+    {
+      "id": "p2-cliff-1",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cliff",
+      "file": "story1/voiceover/part2/fx/p2-cliff-1.wav",
+      "overlay": false,
+      "start": 151.699,
+      "end": 154.261,
+      "fileDuration": 2.75,
+      "captions": [
+        {
+          "text": "मैंने माँ की",
+          "start": 151.699,
+          "end": 152.431
+        },
+        {
+          "text": "कलाई पकड़ी…",
+          "start": 152.431,
+          "end": 153.456
+        },
+        {
+          "text": "और चिल्लाया—",
+          "start": 153.456,
+          "end": 154.261
+        }
+      ]
+    },
+    {
+      "id": "p2-cliff-shout",
+      "voice": "NARRATOR",
+      "fx": "close",
+      "scene": "cliff",
+      "file": "story1/voiceover/part2/fx/p2-cliff-shout.wav",
+      "overlay": false,
+      "start": 154.561,
+      "end": 155.977,
+      "fileDuration": 1.419,
+      "captions": [
+        {
+          "text": "माँ,",
+          "start": 154.561,
+          "end": 154.947
+        },
+        {
+          "text": "मत खोलना!",
+          "start": 154.947,
+          "end": 155.977
+        }
+      ]
+    },
+    {
+      "id": "p2-cliff-shout-out",
+      "voice": "NARRATOR",
+      "fx": "door",
+      "scene": "cliff",
+      "file": "story1/voiceover/part2/fx/p2-cliff-shout-out.wav",
+      "overlay": true,
+      "start": 154.581,
+      "end": 155.997,
+      "fileDuration": 1.648,
+      "captions": []
+    },
+    {
+      "id": "p2-cliff-2",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cliff",
+      "file": "story1/voiceover/part2/fx/p2-cliff-2.wav",
+      "overlay": false,
+      "start": 157.277,
+      "end": 159.244,
+      "fileDuration": 2.11,
+      "captions": [
+        {
+          "text": "दोनों आवाज़ें…",
+          "start": 157.277,
+          "end": 158.43
+        },
+        {
+          "text": "एक जैसी थीं।",
+          "start": 158.43,
+          "end": 159.244
+        }
+      ]
+    },
+    {
+      "id": "p2-cliff-maa",
+      "voice": "MAA",
+      "fx": "close",
+      "scene": "cliffMaa",
+      "file": "story1/voiceover/part2/fx/p2-cliff-maa.wav",
+      "overlay": false,
+      "start": 160.044,
+      "end": 163.334,
+      "fileDuration": 3.29,
+      "captions": [
+        {
+          "text": "तुम दोनों",
+          "start": 160.044,
+          "end": 160.842
+        },
+        {
+          "text": "में से…",
+          "start": 160.842,
+          "end": 161.839
+        },
+        {
+          "text": "मेरा आरू",
+          "start": 161.839,
+          "end": 162.536
+        },
+        {
+          "text": "कौन है?",
+          "start": 162.536,
+          "end": 163.334
+        }
+      ]
+    },
+    {
+      "id": "p2-giggle",
+      "voice": "NARRATOR",
+      "fx": "door",
+      "scene": "cliffMaa",
+      "file": "story1/voiceover/part2/fx/p2-giggle.wav",
+      "overlay": false,
+      "start": 164.234,
+      "end": 166.104,
+      "fileDuration": 2.094,
+      "captions": [
+        {
+          "text": "ही…",
+          "start": 164.234,
+          "end": 164.857
+        },
+        {
+          "text": "ही…",
+          "start": 164.857,
+          "end": 165.481
+        },
+        {
+          "text": "ही…",
+          "start": 165.481,
+          "end": 166.104
+        }
+      ]
+    },
+    {
+      "id": "p2-cta",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cta",
+      "file": "story1/voiceover/part2/fx/p2-cta.wav",
+      "overlay": false,
+      "start": 168.004,
+      "end": 171.429,
+      "fileDuration": 3.63,
+      "captions": [
+        {
+          "text": "भाग 3…",
+          "start": 168.004,
+          "end": 168.756
+        },
+        {
+          "text": "ठीक यहीं से",
+          "start": 168.756,
+          "end": 169.508
+        },
+        {
+          "text": "शुरू होगा।",
+          "start": 169.508,
+          "end": 170.427
+        },
+        {
+          "text": "फ़ॉलो कर लो।",
+          "start": 170.427,
+          "end": 171.429
+        }
+      ]
+    },
+    {
+      "id": "p2-loop",
+      "voice": "NARRATOR",
+      "fx": "far",
+      "scene": "cta",
+      "file": "story1/voiceover/part2/fx/p2-loop.wav",
+      "overlay": false,
+      "start": 172.429,
+      "end": 173.328,
+      "fileDuration": 2.425,
+      "captions": [
+        {
+          "text": "माँ…",
+          "start": 172.429,
+          "end": 173.328
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 6.553
+    },
+    {
+      "id": "recap",
+      "start": 6.553,
+      "end": 11.084
+    },
+    {
+      "id": "recapEyes",
+      "start": 11.084,
+      "end": 14.998
+    },
+    {
+      "id": "corner",
+      "start": 14.998,
+      "end": 32.717
+    },
+    {
+      "id": "cornerEyes",
+      "start": 32.717,
+      "end": 45.125
+    },
+    {
+      "id": "morningMaa",
+      "start": 45.125,
+      "end": 56.657
+    },
+    {
+      "id": "footprints",
+      "start": 56.657,
+      "end": 66.858
+    },
+    {
+      "id": "tulsi",
+      "start": 66.858,
+      "end": 71.22
+    },
+    {
+      "id": "cassette",
+      "start": 71.22,
+      "end": 114.837
+    },
+    {
+      "id": "night2",
+      "start": 114.837,
+      "end": 133.299
+    },
+    {
+      "id": "bang",
+      "start": 133.299,
+      "end": 143.248
+    },
+    {
+      "id": "maaDoor",
+      "start": 143.248,
+      "end": 151.349
+    },
+    {
+      "id": "cliff",
+      "start": 151.349,
+      "end": 159.594
+    },
+    {
+      "id": "cliffMaa",
+      "start": 159.594,
+      "end": 166.454
+    },
+    {
+      "id": "cta",
+      "start": 166.454,
+      "end": 174.528
+    }
+  ]
+}

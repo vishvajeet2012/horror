@@ -1,0 +1,1017 @@
+{
+  "fps": 30,
+  "duration": 146.397,
+  "durationInFrames": 4392,
+  "segments": [
+    {
+      "id": "s2p3-hook",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "hook",
+      "file": "story2/voiceover/part3/fx/s2p3-hook.wav",
+      "overlay": false,
+      "start": 0.3,
+      "end": 3.043,
+      "fileDuration": 2.909,
+      "captions": [
+        {
+          "text": "उस रात मैंने",
+          "start": 0.3,
+          "end": 0.969
+        },
+        {
+          "text": "नाचना सीखा।",
+          "start": 0.969,
+          "end": 1.772
+        },
+        {
+          "text": "अपनी मर्ज़ी",
+          "start": 1.772,
+          "end": 2.441
+        },
+        {
+          "text": "के बिना।",
+          "start": 2.441,
+          "end": 3.043
+        }
+      ]
+    },
+    {
+      "id": "s2p3-recap",
+      "voice": "SUTRADHAR",
+      "fx": "boli-ceiling",
+      "scene": "recap",
+      "file": "story2/voiceover/part3/fx/s2p3-recap.wav",
+      "overlay": false,
+      "start": 5.443,
+      "end": 9.028,
+      "fileDuration": 4.668,
+      "captions": [
+        {
+          "text": "अ…",
+          "start": 5.443,
+          "end": 6.638
+        },
+        {
+          "text": "भ…",
+          "start": 6.638,
+          "end": 7.833
+        },
+        {
+          "text": "य…",
+          "start": 7.833,
+          "end": 9.028
+        }
+      ]
+    },
+    {
+      "id": "s2p3-dance-1",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "dance",
+      "file": "story2/voiceover/part3/fx/s2p3-dance-1.wav",
+      "overlay": false,
+      "start": 10.228,
+      "end": 17.415,
+      "fileDuration": 7.299,
+      "captions": [
+        {
+          "text": "मेरी गर्दन एक",
+          "start": 10.228,
+          "end": 11.069
+        },
+        {
+          "text": "तरफ़ झुकी…",
+          "start": 11.069,
+          "end": 12.063
+        },
+        {
+          "text": "और एक पैर",
+          "start": 12.063,
+          "end": 12.598
+        },
+        {
+          "text": "ज़मीन से उठा।",
+          "start": 12.598,
+          "end": 13.592
+        },
+        {
+          "text": "और पहली बार…",
+          "start": 13.592,
+          "end": 14.663
+        },
+        {
+          "text": "घुँघरू की आवाज़…",
+          "start": 14.663,
+          "end": 16.039
+        },
+        {
+          "text": "मेरे अपने पैर",
+          "start": 16.039,
+          "end": 16.88
+        },
+        {
+          "text": "से आई।",
+          "start": 16.88,
+          "end": 17.415
+        }
+      ]
+    },
+    {
+      "id": "s2p3-dance-2",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "joints",
+      "file": "story2/voiceover/part3/fx/s2p3-dance-2.wav",
+      "overlay": false,
+      "start": 18.415,
+      "end": 23.956,
+      "fileDuration": 5.678,
+      "captions": [
+        {
+          "text": "हर झटके पर",
+          "start": 18.415,
+          "end": 19.014
+        },
+        {
+          "text": "मेरे जोड़ों से",
+          "start": 19.014,
+          "end": 19.913
+        },
+        {
+          "text": "आवाज़ आती— करक।",
+          "start": 19.913,
+          "end": 21.036
+        },
+        {
+          "text": "जैसे हड्डी नहीं…",
+          "start": 21.036,
+          "end": 22.384
+        },
+        {
+          "text": "सूखी लकड़ी मुड़",
+          "start": 22.384,
+          "end": 23.357
+        },
+        {
+          "text": "रही हो।",
+          "start": 23.357,
+          "end": 23.956
+        }
+      ]
+    },
+    {
+      "id": "s2p3-munia",
+      "voice": "MUNIA",
+      "fx": "ear",
+      "scene": "munia",
+      "file": "story2/voiceover/part3/fx/s2p3-munia.wav",
+      "overlay": false,
+      "start": 24.556,
+      "end": 31.485,
+      "fileDuration": 6.96,
+      "captions": [
+        {
+          "text": "भैया! पैर मत",
+          "start": 24.556,
+          "end": 26.288
+        },
+        {
+          "text": "उठाना! नाचोगे…",
+          "start": 26.288,
+          "end": 29.233
+        },
+        {
+          "text": "तो डोर",
+          "start": 29.233,
+          "end": 30.099
+        },
+        {
+          "text": "और कसेगी!",
+          "start": 30.099,
+          "end": 31.485
+        }
+      ]
+    },
+    {
+      "id": "s2p3-resist",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "resist",
+      "file": "story2/voiceover/part3/fx/s2p3-resist.wav",
+      "overlay": false,
+      "start": 32.285,
+      "end": 36.597,
+      "fileDuration": 4.446,
+      "captions": [
+        {
+          "text": "मैंने पैर ज़मीन",
+          "start": 32.285,
+          "end": 33.286
+        },
+        {
+          "text": "में गड़ा दिए।",
+          "start": 33.286,
+          "end": 34.287
+        },
+        {
+          "text": "ऊपर से डोर",
+          "start": 34.287,
+          "end": 34.903
+        },
+        {
+          "text": "खिंचती रही…",
+          "start": 34.903,
+          "end": 35.981
+        },
+        {
+          "text": "घंटों।",
+          "start": 35.981,
+          "end": 36.597
+        }
+      ]
+    },
+    {
+      "id": "s2p3-aarti",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "aarti",
+      "file": "story2/voiceover/part3/fx/s2p3-aarti.wav",
+      "overlay": false,
+      "start": 37.797,
+      "end": 42.975,
+      "fileDuration": 5.373,
+      "captions": [
+        {
+          "text": "फिर गोविंद",
+          "start": 37.797,
+          "end": 38.444
+        },
+        {
+          "text": "देव जी के",
+          "start": 38.444,
+          "end": 38.948
+        },
+        {
+          "text": "मंदिर से…",
+          "start": 38.948,
+          "end": 39.811
+        },
+        {
+          "text": "मंगला आरती की",
+          "start": 39.811,
+          "end": 40.602
+        },
+        {
+          "text": "घंटियाँ बजीं…",
+          "start": 40.602,
+          "end": 41.752
+        },
+        {
+          "text": "और डोर ढीली",
+          "start": 41.752,
+          "end": 42.4
+        },
+        {
+          "text": "पड़ गई।",
+          "start": 42.4,
+          "end": 42.975
+        }
+      ]
+    },
+    {
+      "id": "s2p3-morning",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "morning",
+      "file": "story2/voiceover/part3/fx/s2p3-morning.wav",
+      "overlay": false,
+      "start": 44.375,
+      "end": 50.131,
+      "fileDuration": 5.908,
+      "captions": [
+        {
+          "text": "सुबह मेरे",
+          "start": 44.375,
+          "end": 45.042
+        },
+        {
+          "text": "टख़ने में…",
+          "start": 45.042,
+          "end": 46.127
+        },
+        {
+          "text": "काले धागे पर…",
+          "start": 46.127,
+          "end": 47.378
+        },
+        {
+          "text": "दो घुँघरू",
+          "start": 47.378,
+          "end": 48.045
+        },
+        {
+          "text": "बँधे थे।",
+          "start": 48.045,
+          "end": 48.796
+        },
+        {
+          "text": "चमड़ी के",
+          "start": 48.796,
+          "end": 49.38
+        },
+        {
+          "text": "अंदर तक।",
+          "start": 49.38,
+          "end": 50.131
+        }
+      ]
+    },
+    {
+      "id": "s2p3-shop",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "shop",
+      "file": "story2/voiceover/part3/fx/s2p3-shop.wav",
+      "overlay": false,
+      "start": 51.331,
+      "end": 56.409,
+      "fileDuration": 5.253,
+      "captions": [
+        {
+          "text": "त्रिपोलिया बाज़ार में",
+          "start": 51.331,
+          "end": 52.493
+        },
+        {
+          "text": "एक बूढ़े",
+          "start": 52.493,
+          "end": 52.922
+        },
+        {
+          "text": "कठपुतलीवाले ने मेरा",
+          "start": 52.922,
+          "end": 53.962
+        },
+        {
+          "text": "टख़ना देखा…",
+          "start": 53.962,
+          "end": 54.818
+        },
+        {
+          "text": "और उसके",
+          "start": 54.818,
+          "end": 55.185
+        },
+        {
+          "text": "हाथ से कठपुतली",
+          "start": 55.185,
+          "end": 55.92
+        },
+        {
+          "text": "छूट गई।",
+          "start": 55.92,
+          "end": 56.409
+        }
+      ]
+    },
+    {
+      "id": "s2p3-g1",
+      "voice": "GANGARAM",
+      "fx": "room",
+      "scene": "gangaram",
+      "file": "story2/voiceover/part3/fx/s2p3-g1.wav",
+      "overlay": false,
+      "start": 57.209,
+      "end": 62.719,
+      "fileDuration": 6.008,
+      "captions": [
+        {
+          "text": "केसर बाई?",
+          "start": 57.209,
+          "end": 58.159
+        },
+        {
+          "text": "वो तो उन्नीस",
+          "start": 58.159,
+          "end": 59.109
+        },
+        {
+          "text": "सौ बासठ में…",
+          "start": 59.109,
+          "end": 60.439
+        },
+        {
+          "text": "उसी हवेली में",
+          "start": 60.439,
+          "end": 61.484
+        },
+        {
+          "text": "ग़ायब होई थी।",
+          "start": 61.484,
+          "end": 62.719
+        }
+      ]
+    },
+    {
+      "id": "s2p3-g2",
+      "voice": "GANGARAM",
+      "fx": "room",
+      "scene": "darbar",
+      "file": "story2/voiceover/part3/fx/s2p3-g2.wav",
+      "overlay": false,
+      "start": 63.519,
+      "end": 74.229,
+      "fileDuration": 11.234,
+      "captions": [
+        {
+          "text": "भँवर लाल भाट",
+          "start": 63.519,
+          "end": 64.579
+        },
+        {
+          "text": "ने कसम खाई",
+          "start": 64.579,
+          "end": 65.428
+        },
+        {
+          "text": "थी— म्हारी",
+          "start": 65.428,
+          "end": 66.382
+        },
+        {
+          "text": "कठपुतली बिना डोर",
+          "start": 66.382,
+          "end": 67.867
+        },
+        {
+          "text": "के नाचेगी।",
+          "start": 67.867,
+          "end": 69.033
+        },
+        {
+          "text": "अर फेर…",
+          "start": 69.033,
+          "end": 70.093
+        },
+        {
+          "text": "उसने इंसानों को",
+          "start": 70.093,
+          "end": 71.472
+        },
+        {
+          "text": "लकड़ी में उतारणो",
+          "start": 71.472,
+          "end": 72.957
+        },
+        {
+          "text": "शुरू कर्यो।",
+          "start": 72.957,
+          "end": 74.229
+        }
+      ]
+    },
+    {
+      "id": "s2p3-g3",
+      "voice": "GANGARAM",
+      "fx": "room",
+      "scene": "rule5",
+      "file": "story2/voiceover/part3/fx/s2p3-g3.wav",
+      "overlay": false,
+      "start": 75.029,
+      "end": 86.755,
+      "fileDuration": 12.256,
+      "captions": [
+        {
+          "text": "जिसकी कलाई पे",
+          "start": 75.029,
+          "end": 76.234
+        },
+        {
+          "text": "उसकी डोर चढ़े…",
+          "start": 76.234,
+          "end": 77.988
+        },
+        {
+          "text": "हर रात एक",
+          "start": 77.988,
+          "end": 78.755
+        },
+        {
+          "text": "घुँघरू उगे।",
+          "start": 78.755,
+          "end": 80.07
+        },
+        {
+          "text": "सातवें पे…",
+          "start": 80.07,
+          "end": 81.495
+        },
+        {
+          "text": "तू लकड़ी…",
+          "start": 81.495,
+          "end": 82.81
+        },
+        {
+          "text": "अर थारो पुतलो…",
+          "start": 82.81,
+          "end": 84.563
+        },
+        {
+          "text": "तू बणके",
+          "start": 84.563,
+          "end": 85.221
+        },
+        {
+          "text": "बाहर निकलेगो।",
+          "start": 85.221,
+          "end": 86.755
+        }
+      ]
+    },
+    {
+      "id": "s2p3-g4",
+      "voice": "GANGARAM",
+      "fx": "room",
+      "scene": "boli",
+      "file": "story2/voiceover/part3/fx/s2p3-g4.wav",
+      "overlay": false,
+      "start": 87.355,
+      "end": 94.057,
+      "fileDuration": 7.202,
+      "captions": [
+        {
+          "text": "डोर काटणी है…",
+          "start": 87.355,
+          "end": 89.15
+        },
+        {
+          "text": "तो उसकी",
+          "start": 89.15,
+          "end": 89.868
+        },
+        {
+          "text": "बोली तोड़।",
+          "start": 89.868,
+          "end": 91.185
+        },
+        {
+          "text": "वो सीटी…",
+          "start": 91.185,
+          "end": 92.501
+        },
+        {
+          "text": "उसकी साँस है।",
+          "start": 92.501,
+          "end": 94.057
+        }
+      ]
+    },
+    {
+      "id": "s2p3-face",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "face",
+      "file": "story2/voiceover/part3/fx/s2p3-face.wav",
+      "overlay": false,
+      "start": 96.257,
+      "end": 101.222,
+      "fileDuration": 5.117,
+      "captions": [
+        {
+          "text": "उनमें एक कठपुतली…",
+          "start": 96.257,
+          "end": 97.665
+        },
+        {
+          "text": "मेरे चेहरे",
+          "start": 97.665,
+          "end": 98.332
+        },
+        {
+          "text": "वाली थी।",
+          "start": 98.332,
+          "end": 98.999
+        },
+        {
+          "text": "जो एक",
+          "start": 98.999,
+          "end": 99.295
+        },
+        {
+          "text": "मिनट पहले…",
+          "start": 99.295,
+          "end": 100.259
+        },
+        {
+          "text": "वहाँ नहीं थी।",
+          "start": 100.259,
+          "end": 101.222
+        }
+      ]
+    },
+    {
+      "id": "s2p3-evening",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "evening",
+      "file": "story2/voiceover/part3/fx/s2p3-evening.wav",
+      "overlay": false,
+      "start": 102.422,
+      "end": 110.702,
+      "fileDuration": 8.333,
+      "captions": [
+        {
+          "text": "शाम होते ही",
+          "start": 102.422,
+          "end": 103.07
+        },
+        {
+          "text": "मेरे पैर ख़ुद",
+          "start": 103.07,
+          "end": 103.862
+        },
+        {
+          "text": "चलने लगे।",
+          "start": 103.862,
+          "end": 104.582
+        },
+        {
+          "text": "वापस उसी हवेली",
+          "start": 104.582,
+          "end": 105.446
+        },
+        {
+          "text": "की तरफ़।",
+          "start": 105.446,
+          "end": 106.094
+        },
+        {
+          "text": "और हर दुकान",
+          "start": 106.094,
+          "end": 106.742
+        },
+        {
+          "text": "की कठपुतलियाँ…",
+          "start": 106.742,
+          "end": 107.966
+        },
+        {
+          "text": "मेरे गुज़रते ही…",
+          "start": 107.966,
+          "end": 109.262
+        },
+        {
+          "text": "मेरी तरफ़",
+          "start": 109.262,
+          "end": 109.838
+        },
+        {
+          "text": "मुड़ जातीं।",
+          "start": 109.838,
+          "end": 110.702
+        }
+      ]
+    },
+    {
+      "id": "s2p3-kesar",
+      "voice": "KESAR",
+      "fx": "room",
+      "scene": "door",
+      "file": "story2/voiceover/part3/fx/s2p3-kesar.wav",
+      "overlay": false,
+      "start": 111.502,
+      "end": 113.703,
+      "fileDuration": 2.63,
+      "captions": [
+        {
+          "text": "पधारो सा।",
+          "start": 111.502,
+          "end": 113.703
+        }
+      ]
+    },
+    {
+      "id": "s2p3-belt",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "belt",
+      "file": "story2/voiceover/part3/fx/s2p3-belt.wav",
+      "overlay": false,
+      "start": 115.103,
+      "end": 121.542,
+      "fileDuration": 6.549,
+      "captions": [
+        {
+          "text": "उस रात मैंने",
+          "start": 115.103,
+          "end": 115.811
+        },
+        {
+          "text": "अपने पैर बेल्ट",
+          "start": 115.811,
+          "end": 116.66
+        },
+        {
+          "text": "से पलंग में",
+          "start": 116.66,
+          "end": 117.297
+        },
+        {
+          "text": "बाँध दिए।",
+          "start": 117.297,
+          "end": 118.004
+        },
+        {
+          "text": "बारह चालीस पर",
+          "start": 118.004,
+          "end": 118.782
+        },
+        {
+          "text": "सीटी बजी…",
+          "start": 118.782,
+          "end": 119.632
+        },
+        {
+          "text": "और फिर…",
+          "start": 119.632,
+          "end": 120.339
+        },
+        {
+          "text": "मुझे कुछ",
+          "start": 120.339,
+          "end": 120.834
+        },
+        {
+          "text": "याद नहीं।",
+          "start": 120.834,
+          "end": 121.542
+        }
+      ]
+    },
+    {
+      "id": "s2p3-mirror-1",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "mirror",
+      "file": "story2/voiceover/part3/fx/s2p3-mirror-1.wav",
+      "overlay": false,
+      "start": 123.142,
+      "end": 131.301,
+      "fileDuration": 8.257,
+      "captions": [
+        {
+          "text": "आँख खुली…",
+          "start": 123.142,
+          "end": 124.049
+        },
+        {
+          "text": "तो मैं",
+          "start": 124.049,
+          "end": 124.426
+        },
+        {
+          "text": "आईने के सामने",
+          "start": 124.426,
+          "end": 125.257
+        },
+        {
+          "text": "खड़ा था।",
+          "start": 125.257,
+          "end": 125.937
+        },
+        {
+          "text": "मेरा चेहरा रंगा",
+          "start": 125.937,
+          "end": 126.919
+        },
+        {
+          "text": "हुआ था…",
+          "start": 126.919,
+          "end": 127.675
+        },
+        {
+          "text": "लाल गाल…",
+          "start": 127.675,
+          "end": 128.506
+        },
+        {
+          "text": "काजल…",
+          "start": 128.506,
+          "end": 129.186
+        },
+        {
+          "text": "और एक चौड़ी,",
+          "start": 129.186,
+          "end": 129.866
+        },
+        {
+          "text": "पेंट की",
+          "start": 129.866,
+          "end": 130.319
+        },
+        {
+          "text": "हुई मुस्कान।",
+          "start": 130.319,
+          "end": 131.301
+        }
+      ]
+    },
+    {
+      "id": "s2p3-mirror-2",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "smile",
+      "file": "story2/voiceover/part3/fx/s2p3-mirror-2.wav",
+      "overlay": false,
+      "start": 131.901,
+      "end": 135.487,
+      "fileDuration": 3.726,
+      "captions": [
+        {
+          "text": "मैं चीख़",
+          "start": 131.901,
+          "end": 132.375
+        },
+        {
+          "text": "रहा था।",
+          "start": 132.375,
+          "end": 132.916
+        },
+        {
+          "text": "पर आईने में",
+          "start": 132.916,
+          "end": 133.525
+        },
+        {
+          "text": "मेरा अक्स…",
+          "start": 133.525,
+          "end": 134.404
+        },
+        {
+          "text": "मुस्कुरा रहा था।",
+          "start": 134.404,
+          "end": 135.487
+        }
+      ]
+    },
+    {
+      "id": "s2p3-putla",
+      "voice": "NARRATOR",
+      "fx": "boli",
+      "scene": "putla",
+      "file": "story2/voiceover/part3/fx/s2p3-putla.wav",
+      "overlay": false,
+      "start": 136.687,
+      "end": 138.337,
+      "fileDuration": 1.737,
+      "captions": [
+        {
+          "text": "चार घुँघरू और…",
+          "start": 136.687,
+          "end": 138.337
+        }
+      ]
+    },
+    {
+      "id": "s2p3-cta",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cta",
+      "file": "story2/voiceover/part3/fx/s2p3-cta.wav",
+      "overlay": false,
+      "start": 141.137,
+      "end": 144.997,
+      "fileDuration": 3.946,
+      "captions": [
+        {
+          "text": "आईने वाला अभय…",
+          "start": 141.137,
+          "end": 142.48
+        },
+        {
+          "text": "असली है?",
+          "start": 142.48,
+          "end": 143.235
+        },
+        {
+          "text": "या पुतला?",
+          "start": 143.235,
+          "end": 144.074
+        },
+        {
+          "text": "भाग 4 जल्द।",
+          "start": 144.074,
+          "end": 144.997
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 3.393
+    },
+    {
+      "id": "recap",
+      "start": 3.393,
+      "end": 9.378
+    },
+    {
+      "id": "dance",
+      "start": 9.378,
+      "end": 17.765
+    },
+    {
+      "id": "joints",
+      "start": 17.765,
+      "end": 24.256
+    },
+    {
+      "id": "munia",
+      "start": 24.256,
+      "end": 31.835
+    },
+    {
+      "id": "resist",
+      "start": 31.835,
+      "end": 36.947
+    },
+    {
+      "id": "aarti",
+      "start": 36.947,
+      "end": 43.325
+    },
+    {
+      "id": "morning",
+      "start": 43.325,
+      "end": 50.481
+    },
+    {
+      "id": "shop",
+      "start": 50.481,
+      "end": 56.759
+    },
+    {
+      "id": "gangaram",
+      "start": 56.759,
+      "end": 63.069
+    },
+    {
+      "id": "darbar",
+      "start": 63.069,
+      "end": 74.579
+    },
+    {
+      "id": "rule5",
+      "start": 74.579,
+      "end": 87.055
+    },
+    {
+      "id": "boli",
+      "start": 87.055,
+      "end": 94.407
+    },
+    {
+      "id": "face",
+      "start": 94.407,
+      "end": 101.572
+    },
+    {
+      "id": "evening",
+      "start": 101.572,
+      "end": 111.052
+    },
+    {
+      "id": "door",
+      "start": 111.052,
+      "end": 114.053
+    },
+    {
+      "id": "belt",
+      "start": 114.053,
+      "end": 121.892
+    },
+    {
+      "id": "mirror",
+      "start": 121.892,
+      "end": 131.601
+    },
+    {
+      "id": "smile",
+      "start": 131.601,
+      "end": 135.837
+    },
+    {
+      "id": "putla",
+      "start": 135.837,
+      "end": 138.687
+    },
+    {
+      "id": "cta",
+      "start": 138.687,
+      "end": 146.397
+    }
+  ]
+}

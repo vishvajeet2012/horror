@@ -1,0 +1,828 @@
+{
+  "fps": 30,
+  "duration": 127.85,
+  "durationInFrames": 3836,
+  "segments": [
+    {
+      "id": "s4p3-recap",
+      "voice": "DISHU",
+      "fx": "whisper-around",
+      "scene": "recap",
+      "file": "story4/voiceover/part3/fx/s4p3-recap.wav",
+      "overlay": false,
+      "start": 0.4,
+      "end": 4.715,
+      "fileDuration": 4.315,
+      "captions": [
+        {
+          "text": "जो चीज़ अँधेरे",
+          "start": 0.4,
+          "end": 1.551
+        },
+        {
+          "text": "से बनी हो…",
+          "start": 1.551,
+          "end": 2.701
+        },
+        {
+          "text": "उसकी परछाईं",
+          "start": 2.701,
+          "end": 3.66
+        },
+        {
+          "text": "नहीं होती।",
+          "start": 3.66,
+          "end": 4.715
+        }
+      ]
+    },
+    {
+      "id": "s4p3-hook",
+      "voice": "NARRATOR",
+      "fx": "narrator-surang",
+      "scene": "taxi",
+      "file": "story4/voiceover/part3/fx/s4p3-hook.wav",
+      "overlay": false,
+      "start": 5.715,
+      "end": 12.879,
+      "fileDuration": 8.372,
+      "captions": [
+        {
+          "text": "अगली सुबह,",
+          "start": 5.715,
+          "end": 6.306
+        },
+        {
+          "text": "दिशु के जागने",
+          "start": 6.306,
+          "end": 7.118
+        },
+        {
+          "text": "से पहले…",
+          "start": 7.118,
+          "end": 7.931
+        },
+        {
+          "text": "मैं टैक्सी लेकर",
+          "start": 7.931,
+          "end": 8.891
+        },
+        {
+          "text": "बड़ोग पहुँच गया।",
+          "start": 8.891,
+          "end": 10.072
+        },
+        {
+          "text": "ट्रेन वाले वो",
+          "start": 10.072,
+          "end": 10.885
+        },
+        {
+          "text": "बूढ़े अंकल…",
+          "start": 10.885,
+          "end": 11.919
+        },
+        {
+          "text": "वहीं उतरे थे।",
+          "start": 11.919,
+          "end": 12.879
+        }
+      ]
+    },
+    {
+      "id": "s4p3-quarter",
+      "voice": "NARRATOR",
+      "fx": "narrator-surang",
+      "scene": "quarter",
+      "file": "story4/voiceover/part3/fx/s4p3-quarter.wav",
+      "overlay": false,
+      "start": 15.879,
+      "end": 21.544,
+      "fileDuration": 6.961,
+      "captions": [
+        {
+          "text": "रेलवे क्वार्टर के",
+          "start": 15.879,
+          "end": 16.997
+        },
+        {
+          "text": "बाहर वही अंकल",
+          "start": 16.997,
+          "end": 17.817
+        },
+        {
+          "text": "बैठे थे।",
+          "start": 17.817,
+          "end": 18.488
+        },
+        {
+          "text": "धनीराम।",
+          "start": 18.488,
+          "end": 19.159
+        },
+        {
+          "text": "चालीस साल",
+          "start": 19.159,
+          "end": 19.755
+        },
+        {
+          "text": "इसी सुरंग में",
+          "start": 19.755,
+          "end": 20.575
+        },
+        {
+          "text": "गैंगमैन रहे।",
+          "start": 20.575,
+          "end": 21.544
+        }
+      ]
+    },
+    {
+      "id": "s4p3-diya",
+      "voice": "DHANIRAM",
+      "fx": "outdoor",
+      "scene": "uncle",
+      "file": "story4/voiceover/part3/fx/s4p3-diya.wav",
+      "overlay": false,
+      "start": 22.544,
+      "end": 24.228,
+      "fileDuration": 1.93,
+      "captions": [
+        {
+          "text": "तूने हाथ दे",
+          "start": 22.544,
+          "end": 23.386
+        },
+        {
+          "text": "दिया ना?",
+          "start": 23.386,
+          "end": 24.228
+        }
+      ]
+    },
+    {
+      "id": "s4p3-andar",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "scene": "uncle",
+      "file": "story4/voiceover/part3/fx/s4p3-andar.wav",
+      "overlay": false,
+      "start": 24.928,
+      "end": 28.205,
+      "fileDuration": 3.549,
+      "captions": [
+        {
+          "text": "वो दिशु",
+          "start": 24.928,
+          "end": 25.355
+        },
+        {
+          "text": "नहीं है,",
+          "start": 25.355,
+          "end": 25.783
+        },
+        {
+          "text": "अंकल।",
+          "start": 25.783,
+          "end": 26.282
+        },
+        {
+          "text": "असली दिशु…",
+          "start": 26.282,
+          "end": 27.208
+        },
+        {
+          "text": "अभी भी",
+          "start": 27.208,
+          "end": 27.564
+        },
+        {
+          "text": "अंदर है।",
+          "start": 27.564,
+          "end": 28.205
+        }
+      ]
+    },
+    {
+      "id": "s4p3-barog",
+      "voice": "DHANIRAM",
+      "fx": "outdoor",
+      "scene": "legend",
+      "file": "story4/voiceover/part3/fx/s4p3-barog.wav",
+      "overlay": false,
+      "start": 29.205,
+      "end": 37.073,
+      "fileDuration": 8.098,
+      "captions": [
+        {
+          "text": "कहते हैं,",
+          "start": 29.205,
+          "end": 29.817
+        },
+        {
+          "text": "अंग्रेज़ इंजीनियर बड़ोग",
+          "start": 29.817,
+          "end": 31.653
+        },
+        {
+          "text": "ने इसी पहाड़",
+          "start": 31.653,
+          "end": 32.527
+        },
+        {
+          "text": "पर ख़ुद",
+          "start": 32.527,
+          "end": 33.052
+        },
+        {
+          "text": "को गोली मार",
+          "start": 33.052,
+          "end": 33.838
+        },
+        {
+          "text": "ली थी।",
+          "start": 33.838,
+          "end": 34.45
+        },
+        {
+          "text": "तब से ये",
+          "start": 34.45,
+          "end": 34.975
+        },
+        {
+          "text": "सुरंग कभी ख़ाली",
+          "start": 34.975,
+          "end": 36.111
+        },
+        {
+          "text": "नहीं रहती।",
+          "start": 36.111,
+          "end": 37.073
+        }
+      ]
+    },
+    {
+      "id": "s4p3-maangti",
+      "voice": "DHANIRAM",
+      "fx": "outdoor",
+      "scene": "uncle2",
+      "file": "story4/voiceover/part3/fx/s4p3-maangti.wav",
+      "overlay": false,
+      "start": 38.273,
+      "end": 44.544,
+      "fileDuration": 6.51,
+      "captions": [
+        {
+          "text": "सर्दियों में",
+          "start": 38.273,
+          "end": 39.258
+        },
+        {
+          "text": "अँधेरे में हाथ",
+          "start": 39.258,
+          "end": 40.333
+        },
+        {
+          "text": "माँगती है।",
+          "start": 40.333,
+          "end": 41.319
+        },
+        {
+          "text": "जो हाथ दे…",
+          "start": 41.319,
+          "end": 42.394
+        },
+        {
+          "text": "उसके साथ",
+          "start": 42.394,
+          "end": 43.021
+        },
+        {
+          "text": "कोई और बाहर",
+          "start": 43.021,
+          "end": 43.827
+        },
+        {
+          "text": "आता है।",
+          "start": 43.827,
+          "end": 44.544
+        }
+      ]
+    },
+    {
+      "id": "s4p3-paanch",
+      "voice": "DHANIRAM",
+      "fx": "outdoor",
+      "scene": "rules",
+      "file": "story4/voiceover/part3/fx/s4p3-paanch.wav",
+      "overlay": false,
+      "start": 45.444,
+      "end": 53.916,
+      "fileDuration": 8.718,
+      "captions": [
+        {
+          "text": "पाँच रातें।",
+          "start": 45.444,
+          "end": 46.514
+        },
+        {
+          "text": "पाँचवीं रात तीन",
+          "start": 46.514,
+          "end": 47.673
+        },
+        {
+          "text": "बजकर तैंतीस मिनट",
+          "start": 47.673,
+          "end": 48.922
+        },
+        {
+          "text": "तक असली को",
+          "start": 48.922,
+          "end": 49.635
+        },
+        {
+          "text": "वापस नहीं लाया…",
+          "start": 49.635,
+          "end": 51.151
+        },
+        {
+          "text": "तो वो हमेशा",
+          "start": 51.151,
+          "end": 51.954
+        },
+        {
+          "text": "के लिए सुरंग",
+          "start": 51.954,
+          "end": 52.846
+        },
+        {
+          "text": "की हो जाएगी।",
+          "start": 52.846,
+          "end": 53.916
+        }
+      ]
+    },
+    {
+      "id": "s4p3-wapas",
+      "voice": "DHANIRAM",
+      "fx": "outdoor",
+      "scene": "walkin",
+      "file": "story4/voiceover/part3/fx/s4p3-wapas.wav",
+      "overlay": false,
+      "start": 54.816,
+      "end": 63.36,
+      "fileDuration": 8.794,
+      "captions": [
+        {
+          "text": "वापस लाना है,",
+          "start": 54.816,
+          "end": 55.821
+        },
+        {
+          "text": "तो नकली को",
+          "start": 55.821,
+          "end": 56.625
+        },
+        {
+          "text": "साथ लेकर पैदल",
+          "start": 56.625,
+          "end": 57.731
+        },
+        {
+          "text": "अंदर जाना।",
+          "start": 57.731,
+          "end": 58.837
+        },
+        {
+          "text": "अँधेरे में दोनों",
+          "start": 58.837,
+          "end": 60.244
+        },
+        {
+          "text": "हाथ माँगेंगी…",
+          "start": 60.244,
+          "end": 61.852
+        },
+        {
+          "text": "सही हाथ पकड़ना।",
+          "start": 61.852,
+          "end": 63.36
+        }
+      ]
+    },
+    {
+      "id": "s4p3-ek",
+      "voice": "DHANIRAM",
+      "fx": "outdoor",
+      "scene": "oneout",
+      "file": "story4/voiceover/part3/fx/s4p3-ek.wav",
+      "overlay": false,
+      "start": 64.56,
+      "end": 69.062,
+      "fileDuration": 4.751,
+      "captions": [
+        {
+          "text": "और याद रख…",
+          "start": 64.56,
+          "end": 65.816
+        },
+        {
+          "text": "एक बाहर आएगी…",
+          "start": 65.816,
+          "end": 67.387
+        },
+        {
+          "text": "तो एक",
+          "start": 67.387,
+          "end": 67.806
+        },
+        {
+          "text": "अंदर रहेगा।",
+          "start": 67.806,
+          "end": 69.062
+        }
+      ]
+    },
+    {
+      "id": "s4p3-kaise",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "scene": "uncle3",
+      "file": "story4/voiceover/part3/fx/s4p3-kaise.wav",
+      "overlay": false,
+      "start": 70.662,
+      "end": 72.116,
+      "fileDuration": 1.72,
+      "captions": [
+        {
+          "text": "आपको ये सब",
+          "start": 70.662,
+          "end": 71.308
+        },
+        {
+          "text": "कैसे पता?",
+          "start": 71.308,
+          "end": 72.116
+        }
+      ]
+    },
+    {
+      "id": "s4p3-bhai",
+      "voice": "DHANIRAM",
+      "fx": "outdoor",
+      "scene": "uncle3",
+      "file": "story4/voiceover/part3/fx/s4p3-bhai.wav",
+      "overlay": false,
+      "start": 73.116,
+      "end": 78.961,
+      "fileDuration": 6.091,
+      "captions": [
+        {
+          "text": "चालीस साल पहले…",
+          "start": 73.116,
+          "end": 74.535
+        },
+        {
+          "text": "मेरा छोटा भाई",
+          "start": 74.535,
+          "end": 75.454
+        },
+        {
+          "text": "मेरे साथ था।",
+          "start": 75.454,
+          "end": 76.456
+        },
+        {
+          "text": "सुरंग में",
+          "start": 76.456,
+          "end": 77.124
+        },
+        {
+          "text": "मैंने उसका हाथ",
+          "start": 77.124,
+          "end": 78.126
+        },
+        {
+          "text": "पकड़ा था।",
+          "start": 78.126,
+          "end": 78.961
+        }
+      ]
+    },
+    {
+      "id": "s4p3-chaubis",
+      "voice": "DHANIRAM",
+      "fx": "outdoor",
+      "scene": "brother",
+      "file": "story4/voiceover/part3/fx/s4p3-chaubis.wav",
+      "overlay": false,
+      "start": 82.161,
+      "end": 85.744,
+      "fileDuration": 3.816,
+      "captions": [
+        {
+          "text": "चालीस साल",
+          "start": 82.161,
+          "end": 82.98
+        },
+        {
+          "text": "हो गए…",
+          "start": 82.98,
+          "end": 83.901
+        },
+        {
+          "text": "वो आज भी",
+          "start": 83.901,
+          "end": 84.516
+        },
+        {
+          "text": "चौबीस का है।",
+          "start": 84.516,
+          "end": 85.744
+        }
+      ]
+    },
+    {
+      "id": "s4p3-himmat",
+      "voice": "DHANIRAM",
+      "fx": "outdoor",
+      "scene": "uncle4",
+      "file": "story4/voiceover/part3/fx/s4p3-himmat.wav",
+      "overlay": false,
+      "start": 88.744,
+      "end": 94.97,
+      "fileDuration": 6.47,
+      "captions": [
+        {
+          "text": "मैं उसे वापस",
+          "start": 88.744,
+          "end": 89.673
+        },
+        {
+          "text": "नहीं ला पाया।",
+          "start": 89.673,
+          "end": 90.881
+        },
+        {
+          "text": "क्योंकि अंदर रुकने",
+          "start": 90.881,
+          "end": 92.368
+        },
+        {
+          "text": "की हिम्मत…",
+          "start": 92.368,
+          "end": 93.576
+        },
+        {
+          "text": "मुझमें नहीं थी।",
+          "start": 93.576,
+          "end": 94.97
+        }
+      ]
+    },
+    {
+      "id": "s4p3-wapsi",
+      "voice": "NARRATOR",
+      "fx": "narrator-surang",
+      "scene": "road",
+      "file": "story4/voiceover/part3/fx/s4p3-wapsi.wav",
+      "overlay": false,
+      "start": 96.97,
+      "end": 99.481,
+      "fileDuration": 3.905,
+      "captions": [
+        {
+          "text": "वापसी में टैक्सी",
+          "start": 96.97,
+          "end": 97.788
+        },
+        {
+          "text": "सुरंग के",
+          "start": 97.788,
+          "end": 98.196
+        },
+        {
+          "text": "ऊपर वाली सड़क",
+          "start": 98.196,
+          "end": 98.839
+        },
+        {
+          "text": "से गुज़री।",
+          "start": 98.839,
+          "end": 99.481
+        }
+      ]
+    },
+    {
+      "id": "s4p3-bata",
+      "voice": "DISHU",
+      "fx": "whisper-around",
+      "scene": "mirror",
+      "file": "story4/voiceover/part3/fx/s4p3-bata.wav",
+      "overlay": false,
+      "start": 101.681,
+      "end": 111.658,
+      "fileDuration": 9.977,
+      "captions": [
+        {
+          "text": "धनीराम अंकल",
+          "start": 101.681,
+          "end": 103.029
+        },
+        {
+          "text": "ने सब बता",
+          "start": 103.029,
+          "end": 103.973
+        },
+        {
+          "text": "दिया ना?",
+          "start": 103.973,
+          "end": 105.186
+        },
+        {
+          "text": "तो सोच लो,",
+          "start": 105.186,
+          "end": 106.13
+        },
+        {
+          "text": "अपवर्ग…",
+          "start": 106.13,
+          "end": 107.613
+        },
+        {
+          "text": "अंदर कौन रहेगा?",
+          "start": 107.613,
+          "end": 109.636
+        },
+        {
+          "text": "वो…",
+          "start": 109.636,
+          "end": 110.579
+        },
+        {
+          "text": "या तुम?",
+          "start": 110.579,
+          "end": 111.658
+        }
+      ]
+    },
+    {
+      "id": "s4p3-khaali",
+      "voice": "NARRATOR",
+      "fx": "narrator-surang",
+      "scene": "seat",
+      "file": "story4/voiceover/part3/fx/s4p3-khaali.wav",
+      "overlay": false,
+      "start": 113.058,
+      "end": 115.849,
+      "fileDuration": 4.044,
+      "captions": [
+        {
+          "text": "मैंने पलटकर देखा।",
+          "start": 113.058,
+          "end": 114.414
+        },
+        {
+          "text": "पिछली सीट",
+          "start": 114.414,
+          "end": 115.052
+        },
+        {
+          "text": "ख़ाली थी।",
+          "start": 115.052,
+          "end": 115.849
+        }
+      ]
+    },
+    {
+      "id": "s4p3-cta",
+      "voice": "NARRATOR",
+      "fx": "narrator-surang",
+      "scene": "cta",
+      "file": "story4/voiceover/part3/fx/s4p3-cta.wav",
+      "overlay": false,
+      "start": 119.449,
+      "end": 126.05,
+      "fileDuration": 7.993,
+      "captions": [
+        {
+          "text": "आप अपवर्ग की",
+          "start": 119.449,
+          "end": 120.217
+        },
+        {
+          "text": "जगह होते…",
+          "start": 120.217,
+          "end": 121.138
+        },
+        {
+          "text": "तो किसे",
+          "start": 121.138,
+          "end": 121.598
+        },
+        {
+          "text": "अंदर छोड़ते?",
+          "start": 121.598,
+          "end": 122.596
+        },
+        {
+          "text": "कमेंट करो।",
+          "start": 122.596,
+          "end": 123.44
+        },
+        {
+          "text": "Follow करो…",
+          "start": 123.44,
+          "end": 124.515
+        },
+        {
+          "text": "@hauntedtoons.horror",
+          "start": 124.515,
+          "end": 126.05
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "recap",
+      "start": 0,
+      "end": 5.065
+    },
+    {
+      "id": "taxi",
+      "start": 5.065,
+      "end": 13.229
+    },
+    {
+      "id": "quarter",
+      "start": 13.229,
+      "end": 21.894
+    },
+    {
+      "id": "uncle",
+      "start": 21.894,
+      "end": 28.555
+    },
+    {
+      "id": "legend",
+      "start": 28.555,
+      "end": 37.423
+    },
+    {
+      "id": "uncle2",
+      "start": 37.423,
+      "end": 44.894
+    },
+    {
+      "id": "rules",
+      "start": 44.894,
+      "end": 54.266
+    },
+    {
+      "id": "walkin",
+      "start": 54.266,
+      "end": 63.71
+    },
+    {
+      "id": "oneout",
+      "start": 63.71,
+      "end": 69.412
+    },
+    {
+      "id": "uncle3",
+      "start": 69.412,
+      "end": 79.311
+    },
+    {
+      "id": "brother",
+      "start": 79.311,
+      "end": 86.094
+    },
+    {
+      "id": "uncle4",
+      "start": 86.094,
+      "end": 95.32
+    },
+    {
+      "id": "road",
+      "start": 95.32,
+      "end": 99.831
+    },
+    {
+      "id": "mirror",
+      "start": 99.831,
+      "end": 112.008
+    },
+    {
+      "id": "seat",
+      "start": 112.008,
+      "end": 116.199
+    },
+    {
+      "id": "cta",
+      "start": 116.199,
+      "end": 127.85
+    }
+  ]
+}

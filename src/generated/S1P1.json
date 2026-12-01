@@ -1,0 +1,1067 @@
+{
+  "fps": 30,
+  "duration": 141.176,
+  "durationInFrames": 4236,
+  "segments": [
+    {
+      "id": "s00-hook-call",
+      "voice": "MAA",
+      "fx": "far",
+      "scene": "hook",
+      "file": "story1/voiceover/part1/fx/s00-hook-call.wav",
+      "overlay": false,
+      "start": 0.4,
+      "end": 1.398,
+      "fileDuration": 2.462,
+      "captions": [
+        {
+          "text": "आरू…",
+          "start": 0.4,
+          "end": 1.398
+        }
+      ]
+    },
+    {
+      "id": "s00-hook-rule",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "hook",
+      "file": "story1/voiceover/part1/fx/s00-hook-rule.wav",
+      "overlay": false,
+      "start": 1.898,
+      "end": 6.048,
+      "fileDuration": 4.299,
+      "captions": [
+        {
+          "text": "अगर रात",
+          "start": 1.898,
+          "end": 2.327
+        },
+        {
+          "text": "को कोई आपका",
+          "start": 2.327,
+          "end": 2.971
+        },
+        {
+          "text": "नाम पुकारे…",
+          "start": 2.971,
+          "end": 3.973
+        },
+        {
+          "text": "तो पहली",
+          "start": 3.973,
+          "end": 4.402
+        },
+        {
+          "text": "दो बार…",
+          "start": 4.402,
+          "end": 5.118
+        },
+        {
+          "text": "जवाब मत देना।",
+          "start": 5.118,
+          "end": 6.048
+        }
+      ]
+    },
+    {
+      "id": "s00-hook-half",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "hook",
+      "file": "story1/voiceover/part1/fx/s00-hook-half.wav",
+      "overlay": false,
+      "start": 6.948,
+      "end": 9.802,
+      "fileDuration": 3.043,
+      "captions": [
+        {
+          "text": "ये नियम",
+          "start": 6.948,
+          "end": 7.366
+        },
+        {
+          "text": "मेरी नानी ने",
+          "start": 7.366,
+          "end": 8.062
+        },
+        {
+          "text": "बताया था…",
+          "start": 8.062,
+          "end": 8.897
+        },
+        {
+          "text": "पर पूरा नहीं।",
+          "start": 8.897,
+          "end": 9.802
+        }
+      ]
+    },
+    {
+      "id": "s02-gaon",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "gaon",
+      "file": "story1/voiceover/part1/fx/s02-gaon.wav",
+      "overlay": false,
+      "start": 12.802,
+      "end": 23.439,
+      "fileDuration": 10.75,
+      "captions": [
+        {
+          "text": "नानी को",
+          "start": 12.802,
+          "end": 13.239
+        },
+        {
+          "text": "गुज़रे बारह दिन",
+          "start": 13.239,
+          "end": 14.186
+        },
+        {
+          "text": "हुए थे।",
+          "start": 14.186,
+          "end": 14.769
+        },
+        {
+          "text": "तेरहवीं के लिए",
+          "start": 14.769,
+          "end": 15.643
+        },
+        {
+          "text": "मैं और माँ",
+          "start": 15.643,
+          "end": 16.226
+        },
+        {
+          "text": "उनके गाँव पहुँचे…",
+          "start": 16.226,
+          "end": 17.611
+        },
+        {
+          "text": "वो गाँव,",
+          "start": 17.611,
+          "end": 18.048
+        },
+        {
+          "text": "जहाँ रात ग्यारह",
+          "start": 18.048,
+          "end": 18.995
+        },
+        {
+          "text": "बजते ही बिजली",
+          "start": 18.995,
+          "end": 19.796
+        },
+        {
+          "text": "चली जाती है…",
+          "start": 19.796,
+          "end": 20.816
+        },
+        {
+          "text": "और हर घर",
+          "start": 20.816,
+          "end": 21.253
+        },
+        {
+          "text": "अपने दरवाज़े",
+          "start": 21.253,
+          "end": 22.055
+        },
+        {
+          "text": "की कुंडी लगा",
+          "start": 22.055,
+          "end": 22.783
+        },
+        {
+          "text": "लेता है।",
+          "start": 22.783,
+          "end": 23.439
+        }
+      ]
+    },
+    {
+      "id": "s03-niyam-intro",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "niyam",
+      "file": "story1/voiceover/part1/fx/s03-niyam-intro.wav",
+      "overlay": false,
+      "start": 24.239,
+      "end": 28.551,
+      "fileDuration": 4.483,
+      "captions": [
+        {
+          "text": "बचपन में नानी",
+          "start": 24.239,
+          "end": 24.992
+        },
+        {
+          "text": "हर रात कुंडी",
+          "start": 24.992,
+          "end": 25.676
+        },
+        {
+          "text": "लगाते हुए…",
+          "start": 25.676,
+          "end": 26.566
+        },
+        {
+          "text": "मेरे कान में",
+          "start": 26.566,
+          "end": 27.251
+        },
+        {
+          "text": "एक ही बात",
+          "start": 27.251,
+          "end": 27.73
+        },
+        {
+          "text": "कहती थीं…",
+          "start": 27.73,
+          "end": 28.551
+        }
+      ]
+    },
+    {
+      "id": "s03-niyam-nani",
+      "voice": "NANI",
+      "fx": "memory",
+      "scene": "niyam",
+      "file": "story1/voiceover/part1/fx/s03-niyam-nani.wav",
+      "overlay": false,
+      "start": 29.051,
+      "end": 38.32,
+      "fileDuration": 9.725,
+      "captions": [
+        {
+          "text": "बारह बजे के",
+          "start": 29.051,
+          "end": 29.831
+        },
+        {
+          "text": "बाद कोई नाम",
+          "start": 29.831,
+          "end": 30.61
+        },
+        {
+          "text": "लेकर बुलाए…",
+          "start": 30.61,
+          "end": 31.823
+        },
+        {
+          "text": "तो पहली दो",
+          "start": 31.823,
+          "end": 32.516
+        },
+        {
+          "text": "बार चुप रहना।",
+          "start": 32.516,
+          "end": 33.642
+        },
+        {
+          "text": "वो सिर्फ़ दो",
+          "start": 33.642,
+          "end": 34.508
+        },
+        {
+          "text": "बार बुलाती है।",
+          "start": 34.508,
+          "end": 35.721
+        },
+        {
+          "text": "तीसरी बार बुलाए…",
+          "start": 35.721,
+          "end": 37.28
+        },
+        {
+          "text": "तो इंसान है।",
+          "start": 37.28,
+          "end": 38.32
+        }
+      ]
+    },
+    {
+      "id": "s03-niyam-ruk",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "niyam",
+      "file": "story1/voiceover/part1/fx/s03-niyam-ruk.wav",
+      "overlay": false,
+      "start": 38.92,
+      "end": 42.505,
+      "fileDuration": 3.676,
+      "captions": [
+        {
+          "text": "और हर बार…",
+          "start": 38.92,
+          "end": 39.816
+        },
+        {
+          "text": "वो कुछ और",
+          "start": 39.816,
+          "end": 40.339
+        },
+        {
+          "text": "कहने को होतीं…",
+          "start": 40.339,
+          "end": 41.534
+        },
+        {
+          "text": "और रुक जातीं।",
+          "start": 41.534,
+          "end": 42.505
+        }
+      ]
+    },
+    {
+      "id": "s04-raat",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "raat",
+      "file": "story1/voiceover/part1/fx/s04-raat.wav",
+      "overlay": false,
+      "start": 43.805,
+      "end": 51.723,
+      "fileDuration": 8.014,
+      "captions": [
+        {
+          "text": "तेरहवीं की रात।",
+          "start": 43.805,
+          "end": 44.895
+        },
+        {
+          "text": "कमरे में घुप्प",
+          "start": 44.895,
+          "end": 45.766
+        },
+        {
+          "text": "अँधेरा था।",
+          "start": 45.766,
+          "end": 46.565
+        },
+        {
+          "text": "रस्सी वाली खाट…",
+          "start": 46.565,
+          "end": 47.8
+        },
+        {
+          "text": "मिट्टी की",
+          "start": 47.8,
+          "end": 48.381
+        },
+        {
+          "text": "ठंडी ज़मीन…",
+          "start": 48.381,
+          "end": 49.398
+        },
+        {
+          "text": "और बगल वाली",
+          "start": 49.398,
+          "end": 50.052
+        },
+        {
+          "text": "खाट पर माँ",
+          "start": 50.052,
+          "end": 50.633
+        },
+        {
+          "text": "की धीमी साँसें।",
+          "start": 50.633,
+          "end": 51.723
+        }
+      ]
+    },
+    {
+      "id": "s04-aangan",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "aangan",
+      "file": "story1/voiceover/part1/fx/s04-aangan.wav",
+      "overlay": false,
+      "start": 52.323,
+      "end": 58.611,
+      "fileDuration": 6.398,
+      "captions": [
+        {
+          "text": "दरवाज़े की दरार",
+          "start": 52.323,
+          "end": 53.285
+        },
+        {
+          "text": "से आँगन दिख",
+          "start": 53.285,
+          "end": 53.95
+        },
+        {
+          "text": "रहा था।",
+          "start": 53.95,
+          "end": 54.542
+        },
+        {
+          "text": "नानी की तस्वीर…",
+          "start": 54.542,
+          "end": 55.8
+        },
+        {
+          "text": "गेंदे की माला…",
+          "start": 55.8,
+          "end": 56.984
+        },
+        {
+          "text": "और उसके आगे",
+          "start": 56.984,
+          "end": 57.649
+        },
+        {
+          "text": "जलता एक दीया।",
+          "start": 57.649,
+          "end": 58.611
+        }
+      ]
+    },
+    {
+      "id": "s04-3am",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "clock",
+      "file": "story1/voiceover/part1/fx/s04-3am.wav",
+      "overlay": false,
+      "start": 59.411,
+      "end": 63.466,
+      "fileDuration": 4.166,
+      "captions": [
+        {
+          "text": "रात के ठीक",
+          "start": 59.411,
+          "end": 59.961
+        },
+        {
+          "text": "तीन बजकर तीन",
+          "start": 59.961,
+          "end": 60.648
+        },
+        {
+          "text": "मिनट पर…",
+          "start": 60.648,
+          "end": 61.404
+        },
+        {
+          "text": "झींगुरों की",
+          "start": 61.404,
+          "end": 62.091
+        },
+        {
+          "text": "आवाज़ अचानक बंद",
+          "start": 62.091,
+          "end": 62.985
+        },
+        {
+          "text": "हो गई।",
+          "start": 62.985,
+          "end": 63.466
+        }
+      ]
+    },
+    {
+      "id": "s04-phir",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "clock",
+      "file": "story1/voiceover/part1/fx/s04-phir.wav",
+      "overlay": false,
+      "start": 65.066,
+      "end": 66.986,
+      "fileDuration": 1.992,
+      "captions": [
+        {
+          "text": "और फिर…",
+          "start": 65.066,
+          "end": 65.804
+        },
+        {
+          "text": "आँगन से",
+          "start": 65.804,
+          "end": 66.248
+        },
+        {
+          "text": "आवाज़ आई।",
+          "start": 66.248,
+          "end": 66.986
+        }
+      ]
+    },
+    {
+      "id": "s05-call1",
+      "voice": "MAA",
+      "fx": "far",
+      "scene": "call1",
+      "file": "story1/voiceover/part1/fx/s05-call1.wav",
+      "overlay": false,
+      "start": 67.886,
+      "end": 68.893,
+      "fileDuration": 2.579,
+      "captions": [
+        {
+          "text": "आरू…",
+          "start": 67.886,
+          "end": 68.893
+        }
+      ]
+    },
+    {
+      "id": "s05-maa-awaaz",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "call1",
+      "file": "story1/voiceover/part1/fx/s05-maa-awaaz.wav",
+      "overlay": false,
+      "start": 69.793,
+      "end": 75.596,
+      "fileDuration": 5.991,
+      "captions": [
+        {
+          "text": "माँ की आवाज़।",
+          "start": 69.793,
+          "end": 70.871
+        },
+        {
+          "text": "वही आवाज़…",
+          "start": 70.871,
+          "end": 71.948
+        },
+        {
+          "text": "जो बचपन",
+          "start": 71.948,
+          "end": 72.446
+        },
+        {
+          "text": "से मुझे उठाती",
+          "start": 72.446,
+          "end": 73.358
+        },
+        {
+          "text": "आई थी।",
+          "start": 73.358,
+          "end": 73.938
+        },
+        {
+          "text": "मैंने बगल",
+          "start": 73.938,
+          "end": 74.601
+        },
+        {
+          "text": "में देखा…",
+          "start": 74.601,
+          "end": 75.596
+        }
+      ]
+    },
+    {
+      "id": "s05-khaali",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "emptyCot",
+      "file": "story1/voiceover/part1/fx/s05-khaali.wav",
+      "overlay": false,
+      "start": 76.296,
+      "end": 77.77,
+      "fileDuration": 1.569,
+      "captions": [
+        {
+          "text": "माँ की खाट",
+          "start": 76.296,
+          "end": 76.99
+        },
+        {
+          "text": "खाली थी।",
+          "start": 76.99,
+          "end": 77.77
+        }
+      ]
+    },
+    {
+      "id": "s06-call2",
+      "voice": "MAA",
+      "fx": "door",
+      "scene": "call2",
+      "file": "story1/voiceover/part1/fx/s06-call2.wav",
+      "overlay": false,
+      "start": 78.97,
+      "end": 82.048,
+      "fileDuration": 3.211,
+      "captions": [
+        {
+          "text": "आरू…",
+          "start": 78.97,
+          "end": 80.143
+        },
+        {
+          "text": "दरवाज़ा खोल।",
+          "start": 80.143,
+          "end": 82.048
+        }
+      ]
+    },
+    {
+      "id": "s06-diya",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "call2",
+      "file": "story1/voiceover/part1/fx/s06-diya.wav",
+      "overlay": false,
+      "start": 82.748,
+      "end": 88.345,
+      "fileDuration": 5.789,
+      "captions": [
+        {
+          "text": "आवाज़ अब ठीक",
+          "start": 82.748,
+          "end": 83.515
+        },
+        {
+          "text": "दरवाज़े के उस",
+          "start": 83.515,
+          "end": 84.358
+        },
+        {
+          "text": "पार थी।",
+          "start": 84.358,
+          "end": 84.971
+        },
+        {
+          "text": "और दरवाज़े के",
+          "start": 84.971,
+          "end": 85.815
+        },
+        {
+          "text": "नीचे से आती",
+          "start": 85.815,
+          "end": 86.505
+        },
+        {
+          "text": "दीये की रोशनी…",
+          "start": 86.505,
+          "end": 87.732
+        },
+        {
+          "text": "बुझ गई।",
+          "start": 87.732,
+          "end": 88.345
+        }
+      ]
+    },
+    {
+      "id": "s06-wait",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "wait",
+      "file": "story1/voiceover/part1/fx/s06-wait.wav",
+      "overlay": false,
+      "start": 89.145,
+      "end": 91.346,
+      "fileDuration": 2.352,
+      "captions": [
+        {
+          "text": "मैंने साँस रोकी…",
+          "start": 89.145,
+          "end": 90.31
+        },
+        {
+          "text": "और इंतज़ार किया।",
+          "start": 90.31,
+          "end": 91.346
+        }
+      ]
+    },
+    {
+      "id": "s07-call3",
+      "voice": "MAA",
+      "fx": "door",
+      "scene": "call3",
+      "file": "story1/voiceover/part1/fx/s07-call3.wav",
+      "overlay": false,
+      "start": 95.546,
+      "end": 101.423,
+      "fileDuration": 5.946,
+      "captions": [
+        {
+          "text": "आरू…",
+          "start": 95.546,
+          "end": 96.639
+        },
+        {
+          "text": "बेटा…",
+          "start": 96.639,
+          "end": 97.869
+        },
+        {
+          "text": "मैं हूँ…",
+          "start": 97.869,
+          "end": 99.373
+        },
+        {
+          "text": "दरवाज़ा खोल दे।",
+          "start": 99.373,
+          "end": 101.423
+        }
+      ]
+    },
+    {
+      "id": "s07-insaan",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "call3",
+      "file": "story1/voiceover/part1/fx/s07-insaan.wav",
+      "overlay": false,
+      "start": 102.223,
+      "end": 107.612,
+      "fileDuration": 5.591,
+      "captions": [
+        {
+          "text": "तीसरी बार।",
+          "start": 102.223,
+          "end": 103.095
+        },
+        {
+          "text": "नानी के",
+          "start": 103.095,
+          "end": 103.57
+        },
+        {
+          "text": "नियम से…",
+          "start": 103.57,
+          "end": 104.442
+        },
+        {
+          "text": "इंसान।",
+          "start": 104.442,
+          "end": 105.076
+        },
+        {
+          "text": "मैंने काँपते हाथों",
+          "start": 105.076,
+          "end": 106.344
+        },
+        {
+          "text": "से कुंडी खोली…",
+          "start": 106.344,
+          "end": 107.612
+        }
+      ]
+    },
+    {
+      "id": "s07-haan-maa",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "doorOpen",
+      "file": "story1/voiceover/part1/fx/s07-haan-maa.wav",
+      "overlay": false,
+      "start": 109.412,
+      "end": 109.986,
+      "fileDuration": 0.718,
+      "captions": [
+        {
+          "text": "हाँ माँ?",
+          "start": 109.412,
+          "end": 109.986
+        }
+      ]
+    },
+    {
+      "id": "s08-khaali-aangan",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "emptyCourtyard",
+      "file": "story1/voiceover/part1/fx/s08-khaali-aangan.wav",
+      "overlay": false,
+      "start": 110.986,
+      "end": 115.661,
+      "fileDuration": 4.808,
+      "captions": [
+        {
+          "text": "आँगन खाली था।",
+          "start": 110.986,
+          "end": 112.016
+        },
+        {
+          "text": "दीया बुझा",
+          "start": 112.016,
+          "end": 112.65
+        },
+        {
+          "text": "पड़ा था…",
+          "start": 112.65,
+          "end": 113.522
+        },
+        {
+          "text": "और उसमें से",
+          "start": 113.522,
+          "end": 114.235
+        },
+        {
+          "text": "अब भी धुआँ",
+          "start": 114.235,
+          "end": 114.869
+        },
+        {
+          "text": "उठ रहा था।",
+          "start": 114.869,
+          "end": 115.661
+        }
+      ]
+    },
+    {
+      "id": "s08-maa-peeche",
+      "voice": "MAA",
+      "fx": "close",
+      "scene": "behind",
+      "file": "story1/voiceover/part1/fx/s08-maa-peeche.wav",
+      "overlay": false,
+      "start": 117.161,
+      "end": 121.415,
+      "fileDuration": 4.268,
+      "captions": [
+        {
+          "text": "आरू?",
+          "start": 117.161,
+          "end": 117.833
+        },
+        {
+          "text": "इतनी रात को…",
+          "start": 117.833,
+          "end": 119.4
+        },
+        {
+          "text": "किससे बात कर",
+          "start": 119.4,
+          "end": 120.519
+        },
+        {
+          "text": "रहा है?",
+          "start": 120.519,
+          "end": 121.415
+        }
+      ]
+    },
+    {
+      "id": "s08-peeche-se",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "behind",
+      "file": "story1/voiceover/part1/fx/s08-peeche-se.wav",
+      "overlay": false,
+      "start": 122.415,
+      "end": 125.741,
+      "fileDuration": 3.457,
+      "captions": [
+        {
+          "text": "ये आवाज़…",
+          "start": 122.415,
+          "end": 123.322
+        },
+        {
+          "text": "मेरे पीछे से",
+          "start": 123.322,
+          "end": 124.078
+        },
+        {
+          "text": "आई थी।",
+          "start": 124.078,
+          "end": 124.607
+        },
+        {
+          "text": "कमरे के",
+          "start": 124.607,
+          "end": 125.061
+        },
+        {
+          "text": "अंदर से।",
+          "start": 125.061,
+          "end": 125.741
+        }
+      ]
+    },
+    {
+      "id": "s09-aadha-niyam",
+      "voice": "NANI",
+      "fx": "whisper-around",
+      "scene": "cliff",
+      "file": "story1/voiceover/part1/fx/s09-aadha-niyam.wav",
+      "overlay": false,
+      "start": 126.941,
+      "end": 130.205,
+      "fileDuration": 3.264,
+      "captions": [
+        {
+          "text": "मैंने तुझे",
+          "start": 126.941,
+          "end": 127.757
+        },
+        {
+          "text": "आधा ही नियम",
+          "start": 127.757,
+          "end": 128.573
+        },
+        {
+          "text": "बताया था…",
+          "start": 128.573,
+          "end": 129.661
+        },
+        {
+          "text": "आरू।",
+          "start": 129.661,
+          "end": 130.205
+        }
+      ]
+    },
+    {
+      "id": "s10-cta",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cta",
+      "file": "story1/voiceover/part1/fx/s10-cta.wav",
+      "overlay": false,
+      "start": 132.005,
+      "end": 137.705,
+      "fileDuration": 5.858,
+      "captions": [
+        {
+          "text": "नियम का",
+          "start": 132.005,
+          "end": 132.515
+        },
+        {
+          "text": "दूसरा आधा…",
+          "start": 132.515,
+          "end": 133.621
+        },
+        {
+          "text": "भाग 2 में।",
+          "start": 133.621,
+          "end": 134.472
+        },
+        {
+          "text": "फ़ॉलो कर लो…",
+          "start": 134.472,
+          "end": 135.663
+        },
+        {
+          "text": "इससे पहले",
+          "start": 135.663,
+          "end": 136.344
+        },
+        {
+          "text": "कि वो आपका",
+          "start": 136.344,
+          "end": 137.024
+        },
+        {
+          "text": "नाम ले।",
+          "start": 137.024,
+          "end": 137.705
+        }
+      ]
+    },
+    {
+      "id": "s10-loop-call",
+      "voice": "MAA",
+      "fx": "far",
+      "scene": "cta",
+      "file": "story1/voiceover/part1/fx/s10-loop-call.wav",
+      "overlay": false,
+      "start": 138.705,
+      "end": 139.976,
+      "fileDuration": 2.623,
+      "captions": [
+        {
+          "text": "आरू…",
+          "start": 138.705,
+          "end": 139.976
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 10.152
+    },
+    {
+      "id": "gaon",
+      "start": 10.152,
+      "end": 23.789
+    },
+    {
+      "id": "niyam",
+      "start": 23.789,
+      "end": 42.855
+    },
+    {
+      "id": "raat",
+      "start": 42.855,
+      "end": 52.023
+    },
+    {
+      "id": "aangan",
+      "start": 52.023,
+      "end": 58.961
+    },
+    {
+      "id": "clock",
+      "start": 58.961,
+      "end": 67.336
+    },
+    {
+      "id": "call1",
+      "start": 67.336,
+      "end": 75.946
+    },
+    {
+      "id": "emptyCot",
+      "start": 75.946,
+      "end": 78.12
+    },
+    {
+      "id": "call2",
+      "start": 78.12,
+      "end": 88.695
+    },
+    {
+      "id": "wait",
+      "start": 88.695,
+      "end": 91.696
+    },
+    {
+      "id": "call3",
+      "start": 91.696,
+      "end": 107.962
+    },
+    {
+      "id": "doorOpen",
+      "start": 107.962,
+      "end": 110.336
+    },
+    {
+      "id": "emptyCourtyard",
+      "start": 110.336,
+      "end": 116.011
+    },
+    {
+      "id": "behind",
+      "start": 116.011,
+      "end": 126.091
+    },
+    {
+      "id": "cliff",
+      "start": 126.091,
+      "end": 130.555
+    },
+    {
+      "id": "cta",
+      "start": 130.555,
+      "end": 141.176
+    }
+  ]
+}

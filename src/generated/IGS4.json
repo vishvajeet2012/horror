@@ -1,0 +1,123 @@
+{
+  "fps": 30,
+  "duration": 15.075,
+  "durationInFrames": 453,
+  "segments": [
+    {
+      "id": "igs4-cold",
+      "voice": "DISHU",
+      "fx": "tunnel",
+      "scene": "cold",
+      "file": "story4/voiceover/ig-story/fx/igs4-cold.wav",
+      "overlay": false,
+      "start": 0.2,
+      "end": 3.017,
+      "fileDuration": 4.328,
+      "captions": [
+        {
+          "text": "अपवर्ग…",
+          "start": 0.2,
+          "end": 1.348
+        },
+        {
+          "text": "मेरा हाथ पकड़…",
+          "start": 1.348,
+          "end": 3.017
+        }
+      ]
+    },
+    {
+      "id": "igs4-hook",
+      "voice": "NARRATOR",
+      "fx": "narrator-surang",
+      "scene": "tunnel",
+      "file": "story4/voiceover/ig-story/fx/igs4-hook.wav",
+      "overlay": false,
+      "start": 3.217,
+      "end": 8.547,
+      "fileDuration": 6.276,
+      "captions": [
+        {
+          "text": "कालका-शिमला टॉय ट्रेन",
+          "start": 3.217,
+          "end": 4.452
+        },
+        {
+          "text": "जब सुरंग",
+          "start": 4.452,
+          "end": 4.907
+        },
+        {
+          "text": "नंबर तैंतीस में",
+          "start": 4.907,
+          "end": 5.752
+        },
+        {
+          "text": "घुसती है…",
+          "start": 5.752,
+          "end": 6.532
+        },
+        {
+          "text": "तो ढाई मिनट",
+          "start": 6.532,
+          "end": 7.117
+        },
+        {
+          "text": "तक घुप्प अँधेरा",
+          "start": 7.117,
+          "end": 7.962
+        },
+        {
+          "text": "रहता है।",
+          "start": 7.962,
+          "end": 8.547
+        }
+      ]
+    },
+    {
+      "id": "igs4-badal",
+      "voice": "NARRATOR",
+      "fx": "narrator-surang",
+      "scene": "copy",
+      "file": "story4/voiceover/ig-story/fx/igs4-badal.wav",
+      "overlay": false,
+      "start": 8.747,
+      "end": 11.275,
+      "fileDuration": 3.574,
+      "captions": [
+        {
+          "text": "उन ढाई",
+          "start": 8.747,
+          "end": 9.155
+        },
+        {
+          "text": "मिनटों में…",
+          "start": 9.155,
+          "end": 10.296
+        },
+        {
+          "text": "दिशु बदल गई।",
+          "start": 10.296,
+          "end": 11.275
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "cold",
+      "start": 0,
+      "end": 3.117
+    },
+    {
+      "id": "tunnel",
+      "start": 3.117,
+      "end": 8.647
+    },
+    {
+      "id": "copy",
+      "start": 8.647,
+      "end": 15.075
+    }
+  ]
+}

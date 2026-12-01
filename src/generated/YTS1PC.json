@@ -1,0 +1,37 @@
+{
+  "fps": 30,
+  "duration": 2.913,
+  "durationInFrames": 88,
+  "segments": [
+    {
+      "id": "pc-nani",
+      "voice": "NANI",
+      "fx": "cassette",
+      "scene": "tape",
+      "file": "story1/voiceover/youtube-postcredit/fx/pc-nani.wav",
+      "overlay": false,
+      "start": 0.2,
+      "end": 2.313,
+      "fileDuration": 2.513,
+      "captions": [
+        {
+          "text": "कमला…",
+          "start": 0.2,
+          "end": 1.064
+        },
+        {
+          "text": "पहली नहीं थी।",
+          "start": 1.064,
+          "end": 2.313
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "tape",
+      "start": 0,
+      "end": 2.913
+    }
+  ]
+}

@@ -1,0 +1,967 @@
+{
+  "fps": 30,
+  "duration": 148.274,
+  "durationInFrames": 4449,
+  "segments": [
+    {
+      "id": "s7p1-hook1",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "hook",
+      "file": "story7/voiceover/part1/fx/s7p1-hook1.wav",
+      "overlay": false,
+      "start": 0.15,
+      "end": 3.744,
+      "fileDuration": 3.673,
+      "captions": [
+        {
+          "text": "आज रात बत्ती",
+          "start": 0.15,
+          "end": 0.841
+        },
+        {
+          "text": "बुझाने से पहले…",
+          "start": 0.841,
+          "end": 2.016
+        },
+        {
+          "text": "दीवार पर परछाइयाँ",
+          "start": 2.016,
+          "end": 3.053
+        },
+        {
+          "text": "गिन लेना।",
+          "start": 3.053,
+          "end": 3.744
+        }
+      ]
+    },
+    {
+      "id": "s7p1-hook2",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "hook",
+      "file": "story7/voiceover/part1/fx/s7p1-hook2.wav",
+      "overlay": false,
+      "start": 4.244,
+      "end": 8.764,
+      "fileDuration": 4.656,
+      "captions": [
+        {
+          "text": "जितने लोग…",
+          "start": 4.244,
+          "end": 5.162
+        },
+        {
+          "text": "उतनी परछाइयाँ।",
+          "start": 5.162,
+          "end": 6.221
+        },
+        {
+          "text": "एक भी",
+          "start": 6.221,
+          "end": 6.504
+        },
+        {
+          "text": "ज़्यादा हो…",
+          "start": 6.504,
+          "end": 7.493
+        },
+        {
+          "text": "तो बत्ती",
+          "start": 7.493,
+          "end": 7.987
+        },
+        {
+          "text": "मत बुझाना।",
+          "start": 7.987,
+          "end": 8.764
+        }
+      ]
+    },
+    {
+      "id": "s7p1-dhani",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "dhani",
+      "file": "story7/voiceover/part1/fx/s7p1-dhani.wav",
+      "overlay": false,
+      "start": 10.464,
+      "end": 14.262,
+      "fileDuration": 3.906,
+      "captions": [
+        {
+          "text": "थार की",
+          "start": 10.464,
+          "end": 10.786
+        },
+        {
+          "text": "एक ढाणी।",
+          "start": 10.786,
+          "end": 11.365
+        },
+        {
+          "text": "सर्दी में हम",
+          "start": 11.365,
+          "end": 12.009
+        },
+        {
+          "text": "छह लोग…",
+          "start": 12.009,
+          "end": 12.653
+        },
+        {
+          "text": "एक ही",
+          "start": 12.653,
+          "end": 12.91
+        },
+        {
+          "text": "कच्चे कमरे में",
+          "start": 12.91,
+          "end": 13.683
+        },
+        {
+          "text": "सोते थे।",
+          "start": 13.683,
+          "end": 14.262
+        }
+      ]
+    },
+    {
+      "id": "s7p1-haath",
+      "voice": "MUNNI",
+      "fx": "room",
+      "scene": "room",
+      "file": "story7/voiceover/part1/fx/s7p1-haath.wav",
+      "overlay": false,
+      "start": 14.612,
+      "end": 19.472,
+      "fileDuration": 5.357,
+      "captions": [
+        {
+          "text": "भैया…",
+          "start": 14.612,
+          "end": 15.606
+        },
+        {
+          "text": "हाथ पकड़",
+          "start": 15.606,
+          "end": 16.379
+        },
+        {
+          "text": "के सोऊँ?",
+          "start": 16.379,
+          "end": 17.373
+        },
+        {
+          "text": "अँधेरे से डर",
+          "start": 17.373,
+          "end": 18.478
+        },
+        {
+          "text": "लगता है।",
+          "start": 18.478,
+          "end": 19.472
+        }
+      ]
+    },
+    {
+      "id": "s7p1-niyam",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "room",
+      "file": "story7/voiceover/part1/fx/s7p1-niyam.wav",
+      "overlay": false,
+      "start": 19.772,
+      "end": 23.877,
+      "fileDuration": 4.287,
+      "captions": [
+        {
+          "text": "बिजली नहीं थी।",
+          "start": 19.772,
+          "end": 21.021
+        },
+        {
+          "text": "बस एक लालटेन…",
+          "start": 21.021,
+          "end": 22.36
+        },
+        {
+          "text": "और दादी का",
+          "start": 22.36,
+          "end": 23.074
+        },
+        {
+          "text": "एक नियम।",
+          "start": 23.074,
+          "end": 23.877
+        }
+      ]
+    },
+    {
+      "id": "s7p1-count",
+      "voice": "DADI",
+      "fx": "room",
+      "scene": "count",
+      "file": "story7/voiceover/part1/fx/s7p1-count.wav",
+      "overlay": false,
+      "start": 24.277,
+      "end": 29.447,
+      "fileDuration": 5.846,
+      "captions": [
+        {
+          "text": "एक…",
+          "start": 24.277,
+          "end": 25.064
+        },
+        {
+          "text": "दो…",
+          "start": 25.064,
+          "end": 25.85
+        },
+        {
+          "text": "तीन…",
+          "start": 25.85,
+          "end": 26.75
+        },
+        {
+          "text": "चार…",
+          "start": 26.75,
+          "end": 27.649
+        },
+        {
+          "text": "पाँच…",
+          "start": 27.649,
+          "end": 28.66
+        },
+        {
+          "text": "छह…",
+          "start": 28.66,
+          "end": 29.447
+        }
+      ]
+    },
+    {
+      "id": "s7p1-echo",
+      "voice": "BADKI",
+      "fx": "whisper-around",
+      "scene": "count",
+      "file": "story7/voiceover/part1/fx/s7p1-echo.wav",
+      "overlay": true,
+      "start": 28.177,
+      "end": 29.892,
+      "fileDuration": 1.715,
+      "captions": []
+    },
+    {
+      "id": "s7p1-saat",
+      "voice": "DADI",
+      "fx": "room",
+      "scene": "count",
+      "file": "story7/voiceover/part1/fx/s7p1-saat.wav",
+      "overlay": false,
+      "start": 30.397,
+      "end": 32.214,
+      "fileDuration": 2.245,
+      "captions": [
+        {
+          "text": "…सात।",
+          "start": 30.397,
+          "end": 32.214
+        }
+      ]
+    },
+    {
+      "id": "s7p1-rule",
+      "voice": "DADI",
+      "fx": "close",
+      "scene": "grip",
+      "file": "story7/voiceover/part1/fx/s7p1-rule.wav",
+      "overlay": false,
+      "start": 33.214,
+      "end": 38.514,
+      "fileDuration": 5.314,
+      "captions": [
+        {
+          "text": "बत्ती मत बुझाना,",
+          "start": 33.214,
+          "end": 34.467
+        },
+        {
+          "text": "दीपू।",
+          "start": 34.467,
+          "end": 35.141
+        },
+        {
+          "text": "और अँधेरा",
+          "start": 35.141,
+          "end": 35.912
+        },
+        {
+          "text": "हो जाए…",
+          "start": 35.912,
+          "end": 36.876
+        },
+        {
+          "text": "तो फ़ौरन",
+          "start": 36.876,
+          "end": 37.55
+        },
+        {
+          "text": "तीली जलाना!",
+          "start": 37.55,
+          "end": 38.514
+        }
+      ]
+    },
+    {
+      "id": "s7p1-saatvi",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "night",
+      "file": "story7/voiceover/part1/fx/s7p1-saatvi.wav",
+      "overlay": false,
+      "start": 40.014,
+      "end": 45.926,
+      "fileDuration": 6.048,
+      "captions": [
+        {
+          "text": "वो सातवीं परछाईं…",
+          "start": 40.014,
+          "end": 41.512
+        },
+        {
+          "text": "किसी के साथ",
+          "start": 41.512,
+          "end": 42.221
+        },
+        {
+          "text": "नहीं हिलती थी।",
+          "start": 42.221,
+          "end": 43.325
+        },
+        {
+          "text": "बस…",
+          "start": 43.325,
+          "end": 43.877
+        },
+        {
+          "text": "लालटेन की तरफ़",
+          "start": 43.877,
+          "end": 44.822
+        },
+        {
+          "text": "हाथ बढ़ाती थी।",
+          "start": 44.822,
+          "end": 45.926
+        }
+      ]
+    },
+    {
+      "id": "s7p1-nazar",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "night",
+      "file": "story7/voiceover/part1/fx/s7p1-nazar.wav",
+      "overlay": false,
+      "start": 48.526,
+      "end": 50.656,
+      "fileDuration": 2.211,
+      "captions": [
+        {
+          "text": "मैंने एक पल",
+          "start": 48.526,
+          "end": 49.165
+        },
+        {
+          "text": "के लिए…",
+          "start": 49.165,
+          "end": 49.875
+        },
+        {
+          "text": "नज़र हटाई।",
+          "start": 49.875,
+          "end": 50.656
+        }
+      ]
+    },
+    {
+      "id": "s7p1-phirdoor",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "night",
+      "file": "story7/voiceover/part1/fx/s7p1-phirdoor.wav",
+      "overlay": false,
+      "start": 53.956,
+      "end": 57.811,
+      "fileDuration": 4.005,
+      "captions": [
+        {
+          "text": "और अगले",
+          "start": 53.956,
+          "end": 54.392
+        },
+        {
+          "text": "ही पल…",
+          "start": 54.392,
+          "end": 55.047
+        },
+        {
+          "text": "वो फिर दरवाज़े",
+          "start": 55.047,
+          "end": 55.92
+        },
+        {
+          "text": "के पास थी।",
+          "start": 55.92,
+          "end": 56.647
+        },
+        {
+          "text": "जैसे हिली ही",
+          "start": 56.647,
+          "end": 57.375
+        },
+        {
+          "text": "न हो।",
+          "start": 57.375,
+          "end": 57.811
+        }
+      ]
+    },
+    {
+      "id": "s7p1-teenbaje",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "night",
+      "file": "story7/voiceover/part1/fx/s7p1-teenbaje.wav",
+      "overlay": false,
+      "start": 60.211,
+      "end": 64.893,
+      "fileDuration": 4.818,
+      "captions": [
+        {
+          "text": "रात के तीन",
+          "start": 60.211,
+          "end": 60.835
+        },
+        {
+          "text": "बजे दादी की",
+          "start": 60.835,
+          "end": 61.538
+        },
+        {
+          "text": "आँख लग गई।",
+          "start": 61.538,
+          "end": 62.318
+        },
+        {
+          "text": "और लालटेन",
+          "start": 62.318,
+          "end": 62.942
+        },
+        {
+          "text": "का तेल…",
+          "start": 62.942,
+          "end": 63.722
+        },
+        {
+          "text": "ख़त्म होने लगा।",
+          "start": 63.722,
+          "end": 64.893
+        }
+      ]
+    },
+    {
+      "id": "s7p1-mat",
+      "voice": "BADKI",
+      "fx": "whisper-around",
+      "scene": "dark",
+      "file": "story7/voiceover/part1/fx/s7p1-mat.wav",
+      "overlay": false,
+      "start": 68.693,
+      "end": 69.246,
+      "fileDuration": 0.553,
+      "captions": []
+    },
+    {
+      "id": "s7p1-kaan",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "dark",
+      "file": "story7/voiceover/part1/fx/s7p1-kaan.wav",
+      "overlay": false,
+      "start": 70.646,
+      "end": 73.006,
+      "fileDuration": 2.491,
+      "captions": [
+        {
+          "text": "किसी ने कान",
+          "start": 70.646,
+          "end": 71.164
+        },
+        {
+          "text": "में कुछ कहा…",
+          "start": 71.164,
+          "end": 71.97
+        },
+        {
+          "text": "पूरा सुन",
+          "start": 71.97,
+          "end": 72.373
+        },
+        {
+          "text": "नहीं पाया।",
+          "start": 72.373,
+          "end": 73.006
+        }
+      ]
+    },
+    {
+      "id": "s7p1-pair",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "dark",
+      "file": "story7/voiceover/part1/fx/s7p1-pair.wav",
+      "overlay": false,
+      "start": 77.406,
+      "end": 81.721,
+      "fileDuration": 4.497,
+      "captions": [
+        {
+          "text": "अँधेरे में कोई…",
+          "start": 77.406,
+          "end": 78.629
+        },
+        {
+          "text": "नंगे पैर चल",
+          "start": 78.629,
+          "end": 79.276
+        },
+        {
+          "text": "रहा था।",
+          "start": 79.276,
+          "end": 79.851
+        },
+        {
+          "text": "सोते हुए लोगों",
+          "start": 79.851,
+          "end": 80.714
+        },
+        {
+          "text": "के चारों तरफ़।",
+          "start": 80.714,
+          "end": 81.721
+        }
+      ]
+    },
+    {
+      "id": "s7p1-jala",
+      "voice": "DADI",
+      "fx": "room",
+      "scene": "dark",
+      "file": "story7/voiceover/part1/fx/s7p1-jala.wav",
+      "overlay": false,
+      "start": 85.021,
+      "end": 87.589,
+      "fileDuration": 3.382,
+      "captions": [
+        {
+          "text": "दीपू…",
+          "start": 85.021,
+          "end": 86.026
+        },
+        {
+          "text": "लालटेन जला…",
+          "start": 86.026,
+          "end": 87.589
+        }
+      ]
+    },
+    {
+      "id": "s7p1-chhoda",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "dark",
+      "file": "story7/voiceover/part1/fx/s7p1-chhoda.wav",
+      "overlay": false,
+      "start": 88.789,
+      "end": 91.639,
+      "fileDuration": 2.99,
+      "captions": [
+        {
+          "text": "माचिस ढूँढने",
+          "start": 88.789,
+          "end": 89.486
+        },
+        {
+          "text": "के लिए…",
+          "start": 89.486,
+          "end": 90.119
+        },
+        {
+          "text": "मैंने मुन्नी का",
+          "start": 90.119,
+          "end": 90.942
+        },
+        {
+          "text": "हाथ छोड़ा।",
+          "start": 90.942,
+          "end": 91.639
+        }
+      ]
+    },
+    {
+      "id": "s7p1-teeli1",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "match",
+      "file": "story7/voiceover/part1/fx/s7p1-teeli1.wav",
+      "overlay": false,
+      "start": 94.039,
+      "end": 96.08,
+      "fileDuration": 2.256,
+      "captions": [
+        {
+          "text": "मैंने माचिस निकाली।",
+          "start": 94.039,
+          "end": 95.251
+        },
+        {
+          "text": "पहली तीली…",
+          "start": 95.251,
+          "end": 96.08
+        }
+      ]
+    },
+    {
+      "id": "s7p1-teeli2",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "match",
+      "file": "story7/voiceover/part1/fx/s7p1-teeli2.wav",
+      "overlay": false,
+      "start": 98.68,
+      "end": 100.255,
+      "fileDuration": 1.817,
+      "captions": [
+        {
+          "text": "बुझ गई।",
+          "start": 98.68,
+          "end": 99.38
+        },
+        {
+          "text": "दूसरी…",
+          "start": 99.38,
+          "end": 100.255
+        }
+      ]
+    },
+    {
+      "id": "s7p1-chehra",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "match",
+      "file": "story7/voiceover/part1/fx/s7p1-chehra.wav",
+      "overlay": false,
+      "start": 104.255,
+      "end": 107.893,
+      "fileDuration": 3.713,
+      "captions": [
+        {
+          "text": "उसकी परछाईं…",
+          "start": 104.255,
+          "end": 105.416
+        },
+        {
+          "text": "दीवार पर",
+          "start": 105.416,
+          "end": 105.958
+        },
+        {
+          "text": "नहीं थी।",
+          "start": 105.958,
+          "end": 106.655
+        },
+        {
+          "text": "मेरे चेहरे",
+          "start": 106.655,
+          "end": 107.351
+        },
+        {
+          "text": "पर थी।",
+          "start": 107.351,
+          "end": 107.893
+        }
+      ]
+    },
+    {
+      "id": "s7p1-teeli3",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "relit",
+      "file": "story7/voiceover/part1/fx/s7p1-teeli3.wav",
+      "overlay": false,
+      "start": 109.893,
+      "end": 112.25,
+      "fileDuration": 2.479,
+      "captions": [
+        {
+          "text": "तीसरी तीली से…",
+          "start": 109.893,
+          "end": 111.24
+        },
+        {
+          "text": "लालटेन जली।",
+          "start": 111.24,
+          "end": 112.25
+        }
+      ]
+    },
+    {
+      "id": "s7p1-gina",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "count2",
+      "file": "story7/voiceover/part1/fx/s7p1-gina.wav",
+      "overlay": false,
+      "start": 116.55,
+      "end": 121.022,
+      "fileDuration": 4.62,
+      "captions": [
+        {
+          "text": "मैंने गिना।",
+          "start": 116.55,
+          "end": 117.508
+        },
+        {
+          "text": "एक…",
+          "start": 117.508,
+          "end": 118.067
+        },
+        {
+          "text": "दो…",
+          "start": 118.067,
+          "end": 118.626
+        },
+        {
+          "text": "तीन…",
+          "start": 118.626,
+          "end": 119.265
+        },
+        {
+          "text": "चार…",
+          "start": 119.265,
+          "end": 119.904
+        },
+        {
+          "text": "पाँच…",
+          "start": 119.904,
+          "end": 120.623
+        },
+        {
+          "text": "छह।",
+          "start": 120.623,
+          "end": 121.022
+        }
+      ]
+    },
+    {
+      "id": "s7p1-poori",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "count2",
+      "file": "story7/voiceover/part1/fx/s7p1-poori.wav",
+      "overlay": false,
+      "start": 121.722,
+      "end": 122.796,
+      "fileDuration": 1.128,
+      "captions": [
+        {
+          "text": "गिनती पूरी थी।",
+          "start": 121.722,
+          "end": 122.796
+        }
+      ]
+    },
+    {
+      "id": "s7p1-peeche",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "empty",
+      "file": "story7/voiceover/part1/fx/s7p1-peeche.wav",
+      "overlay": false,
+      "start": 125.596,
+      "end": 129.285,
+      "fileDuration": 3.843,
+      "captions": [
+        {
+          "text": "फिर मैंने देखा…",
+          "start": 125.596,
+          "end": 126.779
+        },
+        {
+          "text": "मुन्नी के पीछे",
+          "start": 126.779,
+          "end": 127.615
+        },
+        {
+          "text": "दीवार पर…",
+          "start": 127.615,
+          "end": 128.45
+        },
+        {
+          "text": "कुछ नहीं था।",
+          "start": 128.45,
+          "end": 129.285
+        }
+      ]
+    },
+    {
+      "id": "s7p1-munni",
+      "voice": "MUNNI",
+      "fx": "room",
+      "scene": "munni",
+      "file": "story7/voiceover/part1/fx/s7p1-munni.wav",
+      "overlay": false,
+      "start": 135.285,
+      "end": 139.66,
+      "fileDuration": 4.926,
+      "captions": [
+        {
+          "text": "भैया…",
+          "start": 135.285,
+          "end": 136.86
+        },
+        {
+          "text": "बत्ती मत बुझाना।",
+          "start": 136.86,
+          "end": 139.66
+        }
+      ]
+    },
+    {
+      "id": "s7p1-munni-old",
+      "voice": "DADI",
+      "fx": "room",
+      "scene": "munni",
+      "file": "story7/voiceover/part1/fx/s7p1-munni-old.wav",
+      "overlay": true,
+      "start": 135.335,
+      "end": 136.567,
+      "fileDuration": 1.867,
+      "captions": []
+    },
+    {
+      "id": "s7p1-munni-old2",
+      "voice": "DADI",
+      "fx": "room",
+      "scene": "munni",
+      "file": "story7/voiceover/part1/fx/s7p1-munni-old2.wav",
+      "overlay": true,
+      "start": 137.335,
+      "end": 139.768,
+      "fileDuration": 3.18,
+      "captions": []
+    },
+    {
+      "id": "s7p1-cta",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cta",
+      "file": "story7/voiceover/part1/fx/s7p1-cta.wav",
+      "overlay": false,
+      "start": 143.26,
+      "end": 146.274,
+      "fileDuration": 3.112,
+      "captions": [
+        {
+          "text": "भाग 2…",
+          "start": 143.26,
+          "end": 143.906
+        },
+        {
+          "text": "ठीक यहीं से",
+          "start": 143.906,
+          "end": 144.552
+        },
+        {
+          "text": "शुरू होगा।",
+          "start": 144.552,
+          "end": 145.341
+        },
+        {
+          "text": "Follow कर लो।",
+          "start": 145.341,
+          "end": 146.274
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 9.114
+    },
+    {
+      "id": "dhani",
+      "start": 9.114,
+      "end": 14.437
+    },
+    {
+      "id": "room",
+      "start": 14.437,
+      "end": 24.077
+    },
+    {
+      "id": "count",
+      "start": 24.077,
+      "end": 32.564
+    },
+    {
+      "id": "grip",
+      "start": 32.564,
+      "end": 38.864
+    },
+    {
+      "id": "night",
+      "start": 38.864,
+      "end": 65.243
+    },
+    {
+      "id": "dark",
+      "start": 65.243,
+      "end": 91.989
+    },
+    {
+      "id": "match",
+      "start": 91.989,
+      "end": 108.243
+    },
+    {
+      "id": "relit",
+      "start": 108.243,
+      "end": 112.6
+    },
+    {
+      "id": "count2",
+      "start": 112.6,
+      "end": 123.146
+    },
+    {
+      "id": "empty",
+      "start": 123.146,
+      "end": 129.635
+    },
+    {
+      "id": "munni",
+      "start": 129.635,
+      "end": 140.01
+    },
+    {
+      "id": "cta",
+      "start": 140.01,
+      "end": 148.274
+    }
+  ]
+}

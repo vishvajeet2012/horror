@@ -1,0 +1,802 @@
+{
+  "fps": 30,
+  "duration": 116.404,
+  "durationInFrames": 3493,
+  "segments": [
+    {
+      "id": "u5-recap1",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "recap",
+      "file": "story5/voiceover/part5/fx/u5-recap1.wav",
+      "overlay": false,
+      "start": 0.15,
+      "end": 2.06,
+      "fileDuration": 1.972,
+      "captions": [
+        {
+          "text": "वो मेरे पैरों",
+          "start": 0.15,
+          "end": 0.874
+        },
+        {
+          "text": "में आलता लगा",
+          "start": 0.874,
+          "end": 1.533
+        },
+        {
+          "text": "रही थी।",
+          "start": 1.533,
+          "end": 2.06
+        }
+      ]
+    },
+    {
+      "id": "u5-recap2",
+      "voice": "VO",
+      "fx": "narrator",
+      "scene": "recap",
+      "file": "story5/voiceover/part5/fx/u5-recap2.wav",
+      "overlay": false,
+      "start": 2.46,
+      "end": 4.86,
+      "fileDuration": 2.891,
+      "captions": []
+    },
+    {
+      "id": "u5-hook",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "hook",
+      "file": "story5/voiceover/part5/fx/u5-hook.wav",
+      "overlay": false,
+      "start": 5.86,
+      "end": 8.712,
+      "fileDuration": 2.996,
+      "captions": [
+        {
+          "text": "आज सातवाँ",
+          "start": 5.86,
+          "end": 6.391
+        },
+        {
+          "text": "फेरा है।",
+          "start": 6.391,
+          "end": 6.988
+        },
+        {
+          "text": "गुड्डी का भी…",
+          "start": 6.988,
+          "end": 7.982
+        },
+        {
+          "text": "और मेरा भी।",
+          "start": 7.982,
+          "end": 8.712
+        }
+      ]
+    },
+    {
+      "id": "u5-hosh",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "temple",
+      "file": "story5/voiceover/part5/fx/u5-hosh.wav",
+      "overlay": false,
+      "start": 10.912,
+      "end": 16.61,
+      "fileDuration": 5.822,
+      "captions": [
+        {
+          "text": "शाम को",
+          "start": 10.912,
+          "end": 11.313
+        },
+        {
+          "text": "ओझा बाबा को",
+          "start": 11.313,
+          "end": 12.036
+        },
+        {
+          "text": "होश आया।",
+          "start": 12.036,
+          "end": 12.758
+        },
+        {
+          "text": "उन्होंने मेरा",
+          "start": 12.758,
+          "end": 13.721
+        },
+        {
+          "text": "हाथ पकड़ा…",
+          "start": 13.721,
+          "end": 14.764
+        },
+        {
+          "text": "और अपनी अधूरी",
+          "start": 14.764,
+          "end": 15.647
+        },
+        {
+          "text": "बात पूरी की।",
+          "start": 15.647,
+          "end": 16.61
+        }
+      ]
+    },
+    {
+      "id": "u5-ojha",
+      "voice": "OJHA",
+      "fx": "room",
+      "scene": "ojha",
+      "file": "story5/voiceover/part5/fx/u5-ojha.wav",
+      "overlay": false,
+      "start": 17.41,
+      "end": 25.699,
+      "fileDuration": 8.99,
+      "captions": [
+        {
+          "text": "बला वहीं",
+          "start": 17.41,
+          "end": 18.216
+        },
+        {
+          "text": "लौटती है…",
+          "start": 18.216,
+          "end": 19.597
+        },
+        {
+          "text": "जहाँ से",
+          "start": 19.597,
+          "end": 20.288
+        },
+        {
+          "text": "उतारी गई।",
+          "start": 20.288,
+          "end": 21.439
+        },
+        {
+          "text": "जिन हाथों",
+          "start": 21.439,
+          "end": 22.36
+        },
+        {
+          "text": "ने उतारी…",
+          "start": 22.36,
+          "end": 23.742
+        },
+        {
+          "text": "उन्हीं हाथों में।",
+          "start": 23.742,
+          "end": 25.699
+        }
+      ]
+    },
+    {
+      "id": "u5-haath",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "hands",
+      "file": "story5/voiceover/part5/fx/u5-haath.wav",
+      "overlay": false,
+      "start": 26.899,
+      "end": 30.486,
+      "fileDuration": 3.754,
+      "captions": [
+        {
+          "text": "गुड्डी के",
+          "start": 26.899,
+          "end": 27.462
+        },
+        {
+          "text": "पास नहीं।",
+          "start": 27.462,
+          "end": 28.165
+        },
+        {
+          "text": "जिन हाथों ने",
+          "start": 28.165,
+          "end": 28.868
+        },
+        {
+          "text": "उतारा था…",
+          "start": 28.868,
+          "end": 29.712
+        },
+        {
+          "text": "बुआ के हाथ।",
+          "start": 29.712,
+          "end": 30.486
+        }
+      ]
+    },
+    {
+      "id": "u5-pair",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "mandap",
+      "file": "story5/voiceover/part5/fx/u5-pair.wav",
+      "overlay": false,
+      "start": 34.086,
+      "end": 36.451,
+      "fileDuration": 2.441,
+      "captions": [
+        {
+          "text": "मेरे पैर अपने",
+          "start": 34.086,
+          "end": 34.789
+        },
+        {
+          "text": "आप चौराहे की",
+          "start": 34.789,
+          "end": 35.428
+        },
+        {
+          "text": "तरफ़ मुड़ने लगे।",
+          "start": 35.428,
+          "end": 36.451
+        }
+      ]
+    },
+    {
+      "id": "u5-mantra",
+      "voice": "PANDIT",
+      "fx": "outdoor",
+      "scene": "mandap",
+      "file": "story5/voiceover/part5/fx/u5-mantra.wav",
+      "overlay": true,
+      "start": 30.886,
+      "end": 44.99,
+      "fileDuration": 14.329,
+      "captions": []
+    },
+    {
+      "id": "u5-gun",
+      "voice": "VO",
+      "fx": "ear",
+      "scene": "mandap",
+      "file": "story5/voiceover/part5/fx/u5-gun.wav",
+      "overlay": false,
+      "start": 36.851,
+      "end": 40.051,
+      "fileDuration": 3.273,
+      "captions": []
+    },
+    {
+      "id": "u5-khamba",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "pull",
+      "file": "story5/voiceover/part5/fx/u5-khamba.wav",
+      "overlay": false,
+      "start": 40.451,
+      "end": 44.247,
+      "fileDuration": 3.991,
+      "captions": [
+        {
+          "text": "चुनरी मुझे खींच",
+          "start": 40.451,
+          "end": 41.287
+        },
+        {
+          "text": "रही थी।",
+          "start": 41.287,
+          "end": 41.802
+        },
+        {
+          "text": "मैंने मंडप का",
+          "start": 41.802,
+          "end": 42.51
+        },
+        {
+          "text": "खंभा पकड़ा…",
+          "start": 42.51,
+          "end": 43.411
+        },
+        {
+          "text": "हाथ फिसल गया।",
+          "start": 43.411,
+          "end": 44.247
+        }
+      ]
+    },
+    {
+      "id": "u5-guddi1",
+      "voice": "GUDDI",
+      "fx": "outdoor",
+      "scene": "guddi",
+      "file": "story5/voiceover/part5/fx/u5-guddi1.wav",
+      "overlay": false,
+      "start": 47.047,
+      "end": 48.959,
+      "fileDuration": 2.162,
+      "captions": [
+        {
+          "text": "भैया,",
+          "start": 47.047,
+          "end": 47.635
+        },
+        {
+          "text": "मत छोड़ना!",
+          "start": 47.635,
+          "end": 48.959
+        }
+      ]
+    },
+    {
+      "id": "u5-nahi",
+      "voice": "BUA",
+      "fx": "outdoor",
+      "scene": "bua",
+      "file": "story5/voiceover/part5/fx/u5-nahi.wav",
+      "overlay": false,
+      "start": 51.559,
+      "end": 54.127,
+      "fileDuration": 2.788,
+      "captions": [
+        {
+          "text": "नहीं…",
+          "start": 51.559,
+          "end": 52.843
+        },
+        {
+          "text": "नहीं…",
+          "start": 52.843,
+          "end": 54.127
+        }
+      ]
+    },
+    {
+      "id": "u5-guddi2",
+      "voice": "GUDDI",
+      "fx": "outdoor",
+      "scene": "bua",
+      "file": "story5/voiceover/part5/fx/u5-guddi2.wav",
+      "overlay": false,
+      "start": 54.727,
+      "end": 56.694,
+      "fileDuration": 2.236,
+      "captions": [
+        {
+          "text": "माँ…",
+          "start": 54.727,
+          "end": 55.442
+        },
+        {
+          "text": "अपने हाथ खोलो।",
+          "start": 55.442,
+          "end": 56.694
+        }
+      ]
+    },
+    {
+      "id": "u5-ungli",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "fingers",
+      "file": "story5/voiceover/part5/fx/u5-ungli.wav",
+      "overlay": false,
+      "start": 57.294,
+      "end": 60.142,
+      "fileDuration": 2.939,
+      "captions": [
+        {
+          "text": "मैंने बुआ",
+          "start": 57.294,
+          "end": 57.864
+        },
+        {
+          "text": "की उँगलियाँ…",
+          "start": 57.864,
+          "end": 58.932
+        },
+        {
+          "text": "एक-एक करके खोलीं।",
+          "start": 58.932,
+          "end": 60.142
+        }
+      ]
+    },
+    {
+      "id": "u5-kya",
+      "voice": "BUA",
+      "fx": "outdoor",
+      "scene": "doll",
+      "file": "story5/voiceover/part5/fx/u5-kya.wav",
+      "overlay": false,
+      "start": 64.342,
+      "end": 67.036,
+      "fileDuration": 2.933,
+      "captions": [
+        {
+          "text": "अंकित…",
+          "start": 64.342,
+          "end": 65.271
+        },
+        {
+          "text": "ये तूने",
+          "start": 65.271,
+          "end": 65.828
+        },
+        {
+          "text": "क्या किया…",
+          "start": 65.828,
+          "end": 67.036
+        }
+      ]
+    },
+    {
+      "id": "u5-chunri",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "swap",
+      "file": "story5/voiceover/part5/fx/u5-chunri.wav",
+      "overlay": false,
+      "start": 67.836,
+      "end": 71.263,
+      "fileDuration": 3.593,
+      "captions": [
+        {
+          "text": "मेरी कलाई की",
+          "start": 67.836,
+          "end": 68.581
+        },
+        {
+          "text": "चुनरी खुली…",
+          "start": 68.581,
+          "end": 69.624
+        },
+        {
+          "text": "और बुआ",
+          "start": 69.624,
+          "end": 69.997
+        },
+        {
+          "text": "की कलाई पर",
+          "start": 69.997,
+          "end": 70.593
+        },
+        {
+          "text": "लिपट गई।",
+          "start": 70.593,
+          "end": 71.263
+        }
+      ]
+    },
+    {
+      "id": "u5-pandit",
+      "voice": "PANDIT",
+      "fx": "outdoor",
+      "scene": "phera7",
+      "file": "story5/voiceover/part5/fx/u5-pandit.wav",
+      "overlay": false,
+      "start": 73.263,
+      "end": 74.561,
+      "fileDuration": 1.542,
+      "captions": [
+        {
+          "text": "सातवाँ फेरा…",
+          "start": 73.263,
+          "end": 74.561
+        }
+      ]
+    },
+    {
+      "id": "u5-uska",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "phera7",
+      "file": "story5/voiceover/part5/fx/u5-uska.wav",
+      "overlay": false,
+      "start": 75.361,
+      "end": 78.226,
+      "fileDuration": 3.053,
+      "captions": [
+        {
+          "text": "इस बार",
+          "start": 75.361,
+          "end": 75.728
+        },
+        {
+          "text": "सातवाँ फेरा…",
+          "start": 75.728,
+          "end": 76.83
+        },
+        {
+          "text": "सिर्फ़ गुड्डी",
+          "start": 76.83,
+          "end": 77.712
+        },
+        {
+          "text": "का था।",
+          "start": 77.712,
+          "end": 78.226
+        }
+      ]
+    },
+    {
+      "id": "u5-shukriya",
+      "voice": "GUDDI",
+      "fx": "outdoor",
+      "scene": "vidaai",
+      "file": "story5/voiceover/part5/fx/u5-shukriya.wav",
+      "overlay": false,
+      "start": 81.226,
+      "end": 82.158,
+      "fileDuration": 1.174,
+      "captions": [
+        {
+          "text": "शुक्रिया भैया।",
+          "start": 81.226,
+          "end": 82.158
+        }
+      ]
+    },
+    {
+      "id": "u5-sach",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "vidaai",
+      "file": "story5/voiceover/part5/fx/u5-sach.wav",
+      "overlay": false,
+      "start": 83.158,
+      "end": 85.184,
+      "fileDuration": 2.117,
+      "captions": [
+        {
+          "text": "इस बार…",
+          "start": 83.158,
+          "end": 83.882
+        },
+        {
+          "text": "ये सच में",
+          "start": 83.882,
+          "end": 84.388
+        },
+        {
+          "text": "गुड्डी थी।",
+          "start": 84.388,
+          "end": 85.184
+        }
+      ]
+    },
+    {
+      "id": "u5-nishaan",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "after",
+      "file": "story5/voiceover/part5/fx/u5-nishaan.wav",
+      "overlay": false,
+      "start": 86.384,
+      "end": 90.489,
+      "fileDuration": 4.244,
+      "captions": [
+        {
+          "text": "मेरी कलाई",
+          "start": 86.384,
+          "end": 86.95
+        },
+        {
+          "text": "का निशान…",
+          "start": 86.95,
+          "end": 87.8
+        },
+        {
+          "text": "सुबह तक",
+          "start": 87.8,
+          "end": 88.224
+        },
+        {
+          "text": "मिट गया।",
+          "start": 88.224,
+          "end": 88.861
+        },
+        {
+          "text": "पर बुआ…",
+          "start": 88.861,
+          "end": 89.569
+        },
+        {
+          "text": "कहीं नहीं थी।",
+          "start": 89.569,
+          "end": 90.489
+        }
+      ]
+    },
+    {
+      "id": "u5-lauti",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cross",
+      "file": "story5/voiceover/part5/fx/u5-lauti.wav",
+      "overlay": false,
+      "start": 94.089,
+      "end": 97.05,
+      "fileDuration": 3.043,
+      "captions": [
+        {
+          "text": "बला वहीं लौट",
+          "start": 94.089,
+          "end": 94.889
+        },
+        {
+          "text": "गई थी…",
+          "start": 94.889,
+          "end": 95.61
+        },
+        {
+          "text": "जहाँ से उतारी",
+          "start": 95.61,
+          "end": 96.49
+        },
+        {
+          "text": "गई थी।",
+          "start": 96.49,
+          "end": 97.05
+        }
+      ]
+    },
+    {
+      "id": "u5-hansi",
+      "voice": "VO",
+      "fx": "whisper-around",
+      "scene": "twins",
+      "file": "story5/voiceover/part5/fx/u5-hansi.wav",
+      "overlay": false,
+      "start": 99.65,
+      "end": 102.05,
+      "fileDuration": 2.891,
+      "captions": []
+    },
+    {
+      "id": "u5-cta",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "end",
+      "file": "story5/voiceover/part5/fx/u5-cta.wav",
+      "overlay": false,
+      "start": 106.45,
+      "end": 112.204,
+      "fileDuration": 5.894,
+      "captions": [
+        {
+          "text": "अगली बार",
+          "start": 106.45,
+          "end": 106.908
+        },
+        {
+          "text": "चौराहे पर कुछ",
+          "start": 106.908,
+          "end": 107.627
+        },
+        {
+          "text": "पड़ा दिखे…",
+          "start": 107.627,
+          "end": 108.477
+        },
+        {
+          "text": "तो सोचना।",
+          "start": 108.477,
+          "end": 109.131
+        },
+        {
+          "text": "उतारा कभी ख़त्म",
+          "start": 109.131,
+          "end": 109.981
+        },
+        {
+          "text": "नहीं होता…",
+          "start": 109.981,
+          "end": 110.831
+        },
+        {
+          "text": "बस किसी",
+          "start": 110.831,
+          "end": 111.223
+        },
+        {
+          "text": "और का हो",
+          "start": 111.223,
+          "end": 111.616
+        },
+        {
+          "text": "जाता है।",
+          "start": 111.616,
+          "end": 112.204
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "recap",
+      "start": 0,
+      "end": 5.21
+    },
+    {
+      "id": "hook",
+      "start": 5.21,
+      "end": 9.062
+    },
+    {
+      "id": "temple",
+      "start": 9.062,
+      "end": 16.96
+    },
+    {
+      "id": "ojha",
+      "start": 16.96,
+      "end": 26.049
+    },
+    {
+      "id": "hands",
+      "start": 26.049,
+      "end": 30.836
+    },
+    {
+      "id": "mandap",
+      "start": 30.836,
+      "end": 40.251
+    },
+    {
+      "id": "pull",
+      "start": 40.251,
+      "end": 44.597
+    },
+    {
+      "id": "guddi",
+      "start": 44.597,
+      "end": 49.309
+    },
+    {
+      "id": "bua",
+      "start": 49.309,
+      "end": 56.994
+    },
+    {
+      "id": "fingers",
+      "start": 56.994,
+      "end": 60.492
+    },
+    {
+      "id": "doll",
+      "start": 60.492,
+      "end": 67.386
+    },
+    {
+      "id": "swap",
+      "start": 67.386,
+      "end": 71.613
+    },
+    {
+      "id": "phera7",
+      "start": 71.613,
+      "end": 78.576
+    },
+    {
+      "id": "vidaai",
+      "start": 78.576,
+      "end": 85.534
+    },
+    {
+      "id": "after",
+      "start": 85.534,
+      "end": 90.839
+    },
+    {
+      "id": "cross",
+      "start": 90.839,
+      "end": 97.4
+    },
+    {
+      "id": "twins",
+      "start": 97.4,
+      "end": 102.4
+    },
+    {
+      "id": "end",
+      "start": 102.4,
+      "end": 116.404
+    }
+  ]
+}

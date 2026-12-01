@@ -1,0 +1,839 @@
+{
+  "fps": 30,
+  "duration": 118.461,
+  "durationInFrames": 3554,
+  "segments": [
+    {
+      "id": "s4p2-recap1",
+      "voice": "DISHU",
+      "fx": "phone-tunnel",
+      "scene": "recap",
+      "file": "story4/voiceover/part2/fx/s4p2-recap1.wav",
+      "overlay": false,
+      "start": 0.4,
+      "end": 5.906,
+      "fileDuration": 6.839,
+      "captions": [
+        {
+          "text": "अपवर्ग…",
+          "start": 0.4,
+          "end": 1.482
+        },
+        {
+          "text": "मैं अभी भी",
+          "start": 1.482,
+          "end": 2.268
+        },
+        {
+          "text": "सुरंग में हूँ…",
+          "start": 2.268,
+          "end": 3.841
+        },
+        {
+          "text": "यहाँ बहुत",
+          "start": 3.841,
+          "end": 4.628
+        },
+        {
+          "text": "अँधेरा है…",
+          "start": 4.628,
+          "end": 5.906
+        }
+      ]
+    },
+    {
+      "id": "s4p2-recap2",
+      "voice": "DISHU",
+      "fx": "whisper-around",
+      "scene": "recap2",
+      "file": "story4/voiceover/part2/fx/s4p2-recap2.wav",
+      "overlay": false,
+      "start": 6.306,
+      "end": 10.757,
+      "fileDuration": 4.451,
+      "captions": [
+        {
+          "text": "फ़ोन रख दो,",
+          "start": 6.306,
+          "end": 7.419
+        },
+        {
+          "text": "अपवर्ग।",
+          "start": 7.419,
+          "end": 8.671
+        },
+        {
+          "text": "वो मैं",
+          "start": 8.671,
+          "end": 9.366
+        },
+        {
+          "text": "नहीं हूँ।",
+          "start": 9.366,
+          "end": 10.757
+        }
+      ]
+    },
+    {
+      "id": "s4p2-hook",
+      "voice": "NARRATOR",
+      "fx": "narrator-surang",
+      "scene": "dawn",
+      "file": "story4/voiceover/part2/fx/s4p2-hook.wav",
+      "overlay": false,
+      "start": 11.757,
+      "end": 16.437,
+      "fileDuration": 6.026,
+      "captions": [
+        {
+          "text": "उस रात मैं",
+          "start": 11.757,
+          "end": 12.333
+        },
+        {
+          "text": "सो नहीं पाया।",
+          "start": 12.333,
+          "end": 13.269
+        },
+        {
+          "text": "सुबह मैंने",
+          "start": 13.269,
+          "end": 13.917
+        },
+        {
+          "text": "तय किया…",
+          "start": 13.917,
+          "end": 14.709
+        },
+        {
+          "text": "आज दिशु को",
+          "start": 14.709,
+          "end": 15.285
+        },
+        {
+          "text": "ग़ौर से देखूँगा।",
+          "start": 15.285,
+          "end": 16.437
+        }
+      ]
+    },
+    {
+      "id": "s4p2-maggi",
+      "voice": "NARRATOR",
+      "fx": "narrator-surang",
+      "scene": "maggi",
+      "file": "story4/voiceover/part2/fx/s4p2-maggi.wav",
+      "overlay": false,
+      "start": 19.437,
+      "end": 22.853,
+      "fileDuration": 4.579,
+      "captions": [
+        {
+          "text": "दिशु को मैगी",
+          "start": 19.437,
+          "end": 20.107
+        },
+        {
+          "text": "से प्यार था।",
+          "start": 20.107,
+          "end": 20.911
+        },
+        {
+          "text": "उस सुबह उसने",
+          "start": 20.911,
+          "end": 21.58
+        },
+        {
+          "text": "प्लेट को छुआ",
+          "start": 21.58,
+          "end": 22.25
+        },
+        {
+          "text": "तक नहीं।",
+          "start": 22.25,
+          "end": 22.853
+        }
+      ]
+    },
+    {
+      "id": "s4p2-kutte",
+      "voice": "NARRATOR",
+      "fx": "narrator-surang",
+      "scene": "dogs",
+      "file": "story4/voiceover/part2/fx/s4p2-kutte.wav",
+      "overlay": false,
+      "start": 23.653,
+      "end": 28.334,
+      "fileDuration": 5.807,
+      "captions": [
+        {
+          "text": "दिशु कुत्तों से",
+          "start": 23.653,
+          "end": 24.548
+        },
+        {
+          "text": "डरती थी।",
+          "start": 24.548,
+          "end": 25.167
+        },
+        {
+          "text": "मॉल रोड पर",
+          "start": 25.167,
+          "end": 25.718
+        },
+        {
+          "text": "पहाड़ी कुत्ते उसे",
+          "start": 25.718,
+          "end": 26.751
+        },
+        {
+          "text": "देखकर रोते हुए",
+          "start": 26.751,
+          "end": 27.577
+        },
+        {
+          "text": "पीछे हट गए।",
+          "start": 27.577,
+          "end": 28.334
+        }
+      ]
+    },
+    {
+      "id": "s4p2-gandh",
+      "voice": "NARRATOR",
+      "fx": "narrator-surang",
+      "scene": "smell",
+      "file": "story4/voiceover/part2/fx/s4p2-gandh.wav",
+      "overlay": false,
+      "start": 29.534,
+      "end": 32.56,
+      "fileDuration": 4.147,
+      "captions": [
+        {
+          "text": "उसके पास से",
+          "start": 29.534,
+          "end": 30.153
+        },
+        {
+          "text": "गीले पत्थर और",
+          "start": 30.153,
+          "end": 30.909
+        },
+        {
+          "text": "कोयले के",
+          "start": 30.909,
+          "end": 31.391
+        },
+        {
+          "text": "धुएँ की गंध",
+          "start": 31.391,
+          "end": 32.01
+        },
+        {
+          "text": "आती थी।",
+          "start": 32.01,
+          "end": 32.56
+        }
+      ]
+    },
+    {
+      "id": "s4p2-theek",
+      "voice": "NARRATOR",
+      "fx": "cabin",
+      "scene": "okay",
+      "file": "story4/voiceover/part2/fx/s4p2-theek.wav",
+      "overlay": false,
+      "start": 33.46,
+      "end": 34.846,
+      "fileDuration": 1.483,
+      "captions": [
+        {
+          "text": "दिशु…",
+          "start": 33.46,
+          "end": 34.117
+        },
+        {
+          "text": "तू ठीक है?",
+          "start": 34.117,
+          "end": 34.846
+        }
+      ]
+    },
+    {
+      "id": "s4p2-haan",
+      "voice": "DISHU",
+      "fx": "cabin",
+      "scene": "okay",
+      "file": "story4/voiceover/part2/fx/s4p2-haan.wav",
+      "overlay": false,
+      "start": 35.646,
+      "end": 38.635,
+      "fileDuration": 2.989,
+      "captions": [
+        {
+          "text": "हाँ अपवर्ग।",
+          "start": 35.646,
+          "end": 36.803
+        },
+        {
+          "text": "मैं बिल्कुल",
+          "start": 36.803,
+          "end": 37.767
+        },
+        {
+          "text": "ठीक हूँ।",
+          "start": 37.767,
+          "end": 38.635
+        }
+      ]
+    },
+    {
+      "id": "s4p2-hansi",
+      "voice": "NARRATOR",
+      "fx": "narrator-surang",
+      "scene": "laugh",
+      "file": "story4/voiceover/part2/fx/s4p2-hansi.wav",
+      "overlay": false,
+      "start": 39.535,
+      "end": 44.114,
+      "fileDuration": 5.749,
+      "captions": [
+        {
+          "text": "दिशु हमेशा नाक",
+          "start": 39.535,
+          "end": 40.38
+        },
+        {
+          "text": "से ख्र्र करके",
+          "start": 40.38,
+          "end": 41.155
+        },
+        {
+          "text": "हँसती थी।",
+          "start": 41.155,
+          "end": 41.86
+        },
+        {
+          "text": "ये दिशु…",
+          "start": 41.86,
+          "end": 42.635
+        },
+        {
+          "text": "बिना आवाज़ के",
+          "start": 42.635,
+          "end": 43.41
+        },
+        {
+          "text": "हँसती थी।",
+          "start": 43.41,
+          "end": 44.114
+        }
+      ]
+    },
+    {
+      "id": "s4p2-video",
+      "voice": "NARRATOR",
+      "fx": "narrator-surang",
+      "scene": "mall",
+      "file": "story4/voiceover/part2/fx/s4p2-video.wav",
+      "overlay": false,
+      "start": 46.314,
+      "end": 48.462,
+      "fileDuration": 3.41,
+      "captions": [
+        {
+          "text": "शाम को मैंने",
+          "start": 46.314,
+          "end": 46.946
+        },
+        {
+          "text": "चुपके से उसकी",
+          "start": 46.946,
+          "end": 47.641
+        },
+        {
+          "text": "वीडियो बनाई।",
+          "start": 47.641,
+          "end": 48.462
+        }
+      ]
+    },
+    {
+      "id": "s4p2-parchhai",
+      "voice": "NARRATOR",
+      "fx": "narrator-surang",
+      "scene": "mall",
+      "file": "story4/voiceover/part2/fx/s4p2-parchhai.wav",
+      "overlay": false,
+      "start": 50.462,
+      "end": 54.569,
+      "fileDuration": 5.415,
+      "captions": [
+        {
+          "text": "लैंप के",
+          "start": 50.462,
+          "end": 50.887
+        },
+        {
+          "text": "नीचे मेरी परछाईं",
+          "start": 50.887,
+          "end": 51.878
+        },
+        {
+          "text": "साफ़ थी।",
+          "start": 51.878,
+          "end": 52.516
+        },
+        {
+          "text": "दिशु की…",
+          "start": 52.516,
+          "end": 53.294
+        },
+        {
+          "text": "कोई परछाईं",
+          "start": 53.294,
+          "end": 53.932
+        },
+        {
+          "text": "नहीं थी।",
+          "start": 53.932,
+          "end": 54.569
+        }
+      ]
+    },
+    {
+      "id": "s4p2-333",
+      "voice": "NARRATOR",
+      "fx": "narrator-surang",
+      "scene": "night",
+      "file": "story4/voiceover/part2/fx/s4p2-333.wav",
+      "overlay": false,
+      "start": 56.969,
+      "end": 59.666,
+      "fileDuration": 4.058,
+      "captions": [
+        {
+          "text": "रात तीन बजकर",
+          "start": 56.969,
+          "end": 57.718
+        },
+        {
+          "text": "तैंतीस मिनट।",
+          "start": 57.718,
+          "end": 58.692
+        },
+        {
+          "text": "फ़ोन फिर बजा।",
+          "start": 58.692,
+          "end": 59.666
+        }
+      ]
+    },
+    {
+      "id": "s4p2-log",
+      "voice": "DISHU",
+      "fx": "phone-tunnel",
+      "scene": "people",
+      "file": "story4/voiceover/part2/fx/s4p2-log.wav",
+      "overlay": false,
+      "start": 61.666,
+      "end": 66.7,
+      "fileDuration": 6.381,
+      "captions": [
+        {
+          "text": "अपवर्ग…",
+          "start": 61.666,
+          "end": 62.691
+        },
+        {
+          "text": "यहाँ और भी",
+          "start": 62.691,
+          "end": 63.437
+        },
+        {
+          "text": "लोग हैं।",
+          "start": 63.437,
+          "end": 64.276
+        },
+        {
+          "text": "सब किसी",
+          "start": 64.276,
+          "end": 64.836
+        },
+        {
+          "text": "का इंतज़ार कर",
+          "start": 64.836,
+          "end": 65.861
+        },
+        {
+          "text": "रहे हैं।",
+          "start": 65.861,
+          "end": 66.7
+        }
+      ]
+    },
+    {
+      "id": "s4p2-paanch",
+      "voice": "DISHU",
+      "fx": "phone-tunnel",
+      "scene": "call",
+      "file": "story4/voiceover/part2/fx/s4p2-paanch.wav",
+      "overlay": false,
+      "start": 67.5,
+      "end": 73.792,
+      "fileDuration": 7.676,
+      "captions": [
+        {
+          "text": "एक अंकल",
+          "start": 67.5,
+          "end": 68.099
+        },
+        {
+          "text": "कहते हैं…",
+          "start": 68.099,
+          "end": 69.298
+        },
+        {
+          "text": "पाँचवीं रात",
+          "start": 69.298,
+          "end": 70.296
+        },
+        {
+          "text": "के बाद…",
+          "start": 70.296,
+          "end": 71.295
+        },
+        {
+          "text": "मैं भी",
+          "start": 71.295,
+          "end": 71.795
+        },
+        {
+          "text": "इनमें से एक",
+          "start": 71.795,
+          "end": 72.693
+        },
+        {
+          "text": "हो जाऊँगी।",
+          "start": 72.693,
+          "end": 73.792
+        }
+      ]
+    },
+    {
+      "id": "s4p2-battery",
+      "voice": "DISHU",
+      "fx": "phone-tunnel",
+      "scene": "battery",
+      "file": "story4/voiceover/part2/fx/s4p2-battery.wav",
+      "overlay": false,
+      "start": 74.592,
+      "end": 78.482,
+      "fileDuration": 5.037,
+      "captions": [
+        {
+          "text": "मेरे फ़ोन",
+          "start": 74.592,
+          "end": 75.351
+        },
+        {
+          "text": "में एक परसेंट",
+          "start": 75.351,
+          "end": 76.395
+        },
+        {
+          "text": "बैटरी है…",
+          "start": 76.395,
+          "end": 77.533
+        },
+        {
+          "text": "दो दिन से।",
+          "start": 77.533,
+          "end": 78.482
+        }
+      ]
+    },
+    {
+      "id": "s4p2-reel",
+      "voice": "NARRATOR",
+      "fx": "narrator-surang",
+      "scene": "reel",
+      "file": "story4/voiceover/part2/fx/s4p2-reel.wav",
+      "overlay": false,
+      "start": 80.482,
+      "end": 84.953,
+      "fileDuration": 5.696,
+      "captions": [
+        {
+          "text": "दो मिनट बाद",
+          "start": 80.482,
+          "end": 81.121
+        },
+        {
+          "text": "दिशु के",
+          "start": 81.121,
+          "end": 81.547
+        },
+        {
+          "text": "इंस्टाग्राम पर नई",
+          "start": 81.547,
+          "end": 82.611
+        },
+        {
+          "text": "रील आई।",
+          "start": 82.611,
+          "end": 83.179
+        },
+        {
+          "text": "टाइम…",
+          "start": 83.179,
+          "end": 83.818
+        },
+        {
+          "text": "तीन बजकर तैंतीस।",
+          "start": 83.818,
+          "end": 84.953
+        }
+      ]
+    },
+    {
+      "id": "s4p2-reelvoice",
+      "voice": "DISHU",
+      "fx": "tunnel",
+      "scene": "reel",
+      "file": "story4/voiceover/part2/fx/s4p2-reelvoice.wav",
+      "overlay": false,
+      "start": 86.353,
+      "end": 89.17,
+      "fileDuration": 4.328,
+      "captions": [
+        {
+          "text": "अपवर्ग…",
+          "start": 86.353,
+          "end": 87.501
+        },
+        {
+          "text": "मेरा हाथ पकड़…",
+          "start": 87.501,
+          "end": 89.17
+        }
+      ]
+    },
+    {
+      "id": "s4p2-likha",
+      "voice": "NARRATOR",
+      "fx": "narrator-surang",
+      "scene": "msg",
+      "file": "story4/voiceover/part2/fx/s4p2-likha.wav",
+      "overlay": false,
+      "start": 94.37,
+      "end": 95.839,
+      "fileDuration": 2.595,
+      "captions": [
+        {
+          "text": "स्क्रीन पर बस",
+          "start": 94.37,
+          "end": 95.043
+        },
+        {
+          "text": "इतना लिखा था।",
+          "start": 95.043,
+          "end": 95.839
+        }
+      ]
+    },
+    {
+      "id": "s4p2-mat",
+      "voice": "DISHU",
+      "fx": "whisper-around",
+      "scene": "foot",
+      "file": "story4/voiceover/part2/fx/s4p2-mat.wav",
+      "overlay": false,
+      "start": 98.439,
+      "end": 107.532,
+      "fileDuration": 9.101,
+      "captions": [
+        {
+          "text": "तुमने मॉल रोड",
+          "start": 98.439,
+          "end": 99.481
+        },
+        {
+          "text": "पर मेरी परछाईं",
+          "start": 99.481,
+          "end": 100.618
+        },
+        {
+          "text": "ढूँढी थी ना?",
+          "start": 100.618,
+          "end": 101.754
+        },
+        {
+          "text": "मत ढूँढो,",
+          "start": 101.754,
+          "end": 102.417
+        },
+        {
+          "text": "अपवर्ग।",
+          "start": 102.417,
+          "end": 103.27
+        },
+        {
+          "text": "जो चीज़ अँधेरे",
+          "start": 103.27,
+          "end": 104.406
+        },
+        {
+          "text": "से बनी हो…",
+          "start": 104.406,
+          "end": 105.543
+        },
+        {
+          "text": "उसकी परछाईं",
+          "start": 105.543,
+          "end": 106.49
+        },
+        {
+          "text": "नहीं होती।",
+          "start": 106.49,
+          "end": 107.532
+        }
+      ]
+    },
+    {
+      "id": "s4p2-cta",
+      "voice": "NARRATOR",
+      "fx": "narrator-surang",
+      "scene": "cta",
+      "file": "story4/voiceover/part2/fx/s4p2-cta.wav",
+      "overlay": false,
+      "start": 109.732,
+      "end": 116.661,
+      "fileDuration": 8.05,
+      "captions": [
+        {
+          "text": "असली दिशु",
+          "start": 109.732,
+          "end": 110.392
+        },
+        {
+          "text": "कौन है…",
+          "start": 110.392,
+          "end": 111.217
+        },
+        {
+          "text": "फ़ोन वाली,",
+          "start": 111.217,
+          "end": 111.877
+        },
+        {
+          "text": "या कमरे वाली?",
+          "start": 111.877,
+          "end": 112.949
+        },
+        {
+          "text": "कमेंट करो।",
+          "start": 112.949,
+          "end": 113.856
+        },
+        {
+          "text": "Follow करो…",
+          "start": 113.856,
+          "end": 115.011
+        },
+        {
+          "text": "@hauntedtoons.horror",
+          "start": 115.011,
+          "end": 116.661
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "recap",
+      "start": 0,
+      "end": 6.106
+    },
+    {
+      "id": "recap2",
+      "start": 6.106,
+      "end": 11.107
+    },
+    {
+      "id": "dawn",
+      "start": 11.107,
+      "end": 16.787
+    },
+    {
+      "id": "maggi",
+      "start": 16.787,
+      "end": 23.203
+    },
+    {
+      "id": "dogs",
+      "start": 23.203,
+      "end": 28.684
+    },
+    {
+      "id": "smell",
+      "start": 28.684,
+      "end": 32.91
+    },
+    {
+      "id": "okay",
+      "start": 32.91,
+      "end": 38.985
+    },
+    {
+      "id": "laugh",
+      "start": 38.985,
+      "end": 44.464
+    },
+    {
+      "id": "mall",
+      "start": 44.464,
+      "end": 54.919
+    },
+    {
+      "id": "night",
+      "start": 54.919,
+      "end": 60.016
+    },
+    {
+      "id": "people",
+      "start": 60.016,
+      "end": 67.05
+    },
+    {
+      "id": "call",
+      "start": 67.05,
+      "end": 74.142
+    },
+    {
+      "id": "battery",
+      "start": 74.142,
+      "end": 78.832
+    },
+    {
+      "id": "reel",
+      "start": 78.832,
+      "end": 89.52
+    },
+    {
+      "id": "msg",
+      "start": 89.52,
+      "end": 96.189
+    },
+    {
+      "id": "foot",
+      "start": 96.189,
+      "end": 107.882
+    },
+    {
+      "id": "cta",
+      "start": 107.882,
+      "end": 118.461
+    }
+  ]
+}

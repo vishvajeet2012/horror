@@ -1,0 +1,1040 @@
+{
+  "fps": 30,
+  "duration": 140.727,
+  "durationInFrames": 4222,
+  "segments": [
+    {
+      "id": "s6p2-recap",
+      "voice": "PAPA",
+      "fx": "close",
+      "scene": "recap",
+      "file": "story6/voiceover/part2/fx/s6p2-recap.wav",
+      "overlay": false,
+      "start": 0.15,
+      "end": 3.436,
+      "fileDuration": 3.299,
+      "captions": [
+        {
+          "text": "मनु…",
+          "start": 0.15,
+          "end": 1.293
+        },
+        {
+          "text": "दरवाज़ा खोल दे।",
+          "start": 1.293,
+          "end": 3.436
+        }
+      ]
+    },
+    {
+      "id": "s6p2-hook2",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "hook",
+      "file": "story6/voiceover/part2/fx/s6p2-hook2.wav",
+      "overlay": false,
+      "start": 3.786,
+      "end": 8.897,
+      "fileDuration": 5.172,
+      "captions": [
+        {
+          "text": "आज रात",
+          "start": 3.786,
+          "end": 4.192
+        },
+        {
+          "text": "आँख खुले…",
+          "start": 4.192,
+          "end": 5.165
+        },
+        {
+          "text": "तो एक बार",
+          "start": 5.165,
+          "end": 5.733
+        },
+        {
+          "text": "गिन लेना…",
+          "start": 5.733,
+          "end": 6.707
+        },
+        {
+          "text": "घर में सब",
+          "start": 6.707,
+          "end": 7.274
+        },
+        {
+          "text": "अपने बिस्तर पर",
+          "start": 7.274,
+          "end": 8.248
+        },
+        {
+          "text": "हैं ना?",
+          "start": 8.248,
+          "end": 8.897
+        }
+      ]
+    },
+    {
+      "id": "s6p2-khatra",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "ghisai",
+      "file": "story6/voiceover/part2/fx/s6p2-khatra.wav",
+      "overlay": false,
+      "start": 10.797,
+      "end": 16.847,
+      "fileDuration": 6.137,
+      "captions": [
+        {
+          "text": "तीन कंधों वाली",
+          "start": 10.797,
+          "end": 11.74
+        },
+        {
+          "text": "वो अर्थी लौट",
+          "start": 11.74,
+          "end": 12.526
+        },
+        {
+          "text": "गई थी…",
+          "start": 12.526,
+          "end": 13.233
+        },
+        {
+          "text": "पर उसे अब",
+          "start": 13.233,
+          "end": 13.783
+        },
+        {
+          "text": "भी चौथा कंधा",
+          "start": 13.783,
+          "end": 14.568
+        },
+        {
+          "text": "चाहिए था।",
+          "start": 14.568,
+          "end": 15.354
+        },
+        {
+          "text": "और आज…",
+          "start": 15.354,
+          "end": 16.061
+        },
+        {
+          "text": "रात दो थी।",
+          "start": 16.061,
+          "end": 16.847
+        }
+      ]
+    },
+    {
+      "id": "s6p2-maa1",
+      "voice": "MAA",
+      "fx": "room",
+      "scene": "thaali",
+      "file": "story6/voiceover/part2/fx/s6p2-maa1.wav",
+      "overlay": false,
+      "start": 18.247,
+      "end": 22.64,
+      "fileDuration": 4.908,
+      "captions": [
+        {
+          "text": "आपकी थाली रख",
+          "start": 18.247,
+          "end": 19.223
+        },
+        {
+          "text": "दी है…",
+          "start": 19.223,
+          "end": 20.102
+        },
+        {
+          "text": "ठंडी होने से",
+          "start": 20.102,
+          "end": 21.078
+        },
+        {
+          "text": "पहले खा लीजिएगा।",
+          "start": 21.078,
+          "end": 22.64
+        }
+      ]
+    },
+    {
+      "id": "s6p2-dekha",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "thaali",
+      "file": "story6/voiceover/part2/fx/s6p2-dekha.wav",
+      "overlay": false,
+      "start": 23.64,
+      "end": 27.643,
+      "fileDuration": 4.124,
+      "captions": [
+        {
+          "text": "पापा ने माँ",
+          "start": 23.64,
+          "end": 24.24
+        },
+        {
+          "text": "की तरफ़ देखा",
+          "start": 24.24,
+          "end": 24.908
+        },
+        {
+          "text": "तक नहीं।",
+          "start": 24.908,
+          "end": 25.508
+        },
+        {
+          "text": "पता नहीं…",
+          "start": 25.508,
+          "end": 26.309
+        },
+        {
+          "text": "दोनों में क्या",
+          "start": 26.309,
+          "end": 27.109
+        },
+        {
+          "text": "हुआ था।",
+          "start": 27.109,
+          "end": 27.643
+        }
+      ]
+    },
+    {
+      "id": "s6p2-papa",
+      "voice": "PAPA",
+      "fx": "close",
+      "scene": "papa",
+      "file": "story6/voiceover/part2/fx/s6p2-papa.wav",
+      "overlay": false,
+      "start": 28.443,
+      "end": 31.99,
+      "fileDuration": 3.561,
+      "captions": [
+        {
+          "text": "तेरी माँ",
+          "start": 28.443,
+          "end": 29.173
+        },
+        {
+          "text": "से कहना…",
+          "start": 29.173,
+          "end": 30.321
+        },
+        {
+          "text": "मुझे भूख",
+          "start": 30.321,
+          "end": 31.051
+        },
+        {
+          "text": "नहीं है।",
+          "start": 31.051,
+          "end": 31.99
+        }
+      ]
+    },
+    {
+      "id": "s6p2-maa2",
+      "voice": "MAA",
+      "fx": "close",
+      "scene": "maa",
+      "file": "story6/voiceover/part2/fx/s6p2-maa2.wav",
+      "overlay": false,
+      "start": 33.69,
+      "end": 40.178,
+      "fileDuration": 6.488,
+      "captions": [
+        {
+          "text": "तू बिल्कुल",
+          "start": 33.69,
+          "end": 34.771
+        },
+        {
+          "text": "अपने पापा पर",
+          "start": 34.771,
+          "end": 35.973
+        },
+        {
+          "text": "गया है,",
+          "start": 35.973,
+          "end": 36.574
+        },
+        {
+          "text": "मनु।",
+          "start": 36.574,
+          "end": 37.294
+        },
+        {
+          "text": "वही चेहरा…",
+          "start": 37.294,
+          "end": 38.856
+        },
+        {
+          "text": "वही ठोड़ी।",
+          "start": 38.856,
+          "end": 40.178
+        }
+      ]
+    },
+    {
+      "id": "s6p2-shaam",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "dukaan",
+      "file": "story6/voiceover/part2/fx/s6p2-shaam.wav",
+      "overlay": false,
+      "start": 41.178,
+      "end": 42.752,
+      "fileDuration": 1.728,
+      "captions": [
+        {
+          "text": "शाम को मैं",
+          "start": 41.178,
+          "end": 41.725
+        },
+        {
+          "text": "दूध लेने निकला।",
+          "start": 41.725,
+          "end": 42.752
+        }
+      ]
+    },
+    {
+      "id": "s6p2-dukaan",
+      "voice": "DUKAANDAAR",
+      "fx": "outdoor",
+      "scene": "dukaan",
+      "file": "story6/voiceover/part2/fx/s6p2-dukaan.wav",
+      "overlay": false,
+      "start": 43.552,
+      "end": 47.345,
+      "fileDuration": 4.04,
+      "captions": [
+        {
+          "text": "फिर आ गए,",
+          "start": 43.552,
+          "end": 44.107
+        },
+        {
+          "text": "बेटा?",
+          "start": 44.107,
+          "end": 44.755
+        },
+        {
+          "text": "नाप तो",
+          "start": 44.755,
+          "end": 45.217
+        },
+        {
+          "text": "उस दिन…",
+          "start": 45.217,
+          "end": 46.142
+        },
+        {
+          "text": "ले ही",
+          "start": 46.142,
+          "end": 46.512
+        },
+        {
+          "text": "लिया था।",
+          "start": 46.512,
+          "end": 47.345
+        }
+      ]
+    },
+    {
+      "id": "s6p2-kabhi",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "dukaan",
+      "file": "story6/voiceover/part2/fx/s6p2-kabhi.wav",
+      "overlay": false,
+      "start": 48.145,
+      "end": 50.607,
+      "fileDuration": 2.559,
+      "captions": [
+        {
+          "text": "मैं उस",
+          "start": 48.145,
+          "end": 48.487
+        },
+        {
+          "text": "दुकान पर…",
+          "start": 48.487,
+          "end": 49.308
+        },
+        {
+          "text": "पहले कभी नहीं",
+          "start": 49.308,
+          "end": 50.06
+        },
+        {
+          "text": "गया था।",
+          "start": 50.06,
+          "end": 50.607
+        }
+      ]
+    },
+    {
+      "id": "s6p2-yaad",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "js1",
+      "file": "story6/voiceover/part2/fx/s6p2-yaad.wav",
+      "overlay": false,
+      "start": 56.807,
+      "end": 61.07,
+      "fileDuration": 4.322,
+      "captions": [
+        {
+          "text": "उस दिन",
+          "start": 56.807,
+          "end": 57.209
+        },
+        {
+          "text": "दोपहर का…",
+          "start": 57.209,
+          "end": 58.174
+        },
+        {
+          "text": "मुझे कुछ",
+          "start": 58.174,
+          "end": 58.737
+        },
+        {
+          "text": "याद नहीं।",
+          "start": 58.737,
+          "end": 59.542
+        },
+        {
+          "text": "शायद सफ़र की",
+          "start": 59.542,
+          "end": 60.346
+        },
+        {
+          "text": "थकान थी।",
+          "start": 60.346,
+          "end": 61.07
+        }
+      ]
+    },
+    {
+      "id": "s6p2-raat",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "room",
+      "file": "story6/voiceover/part2/fx/s6p2-raat.wav",
+      "overlay": false,
+      "start": 62.37,
+      "end": 64.947,
+      "fileDuration": 2.718,
+      "captions": [
+        {
+          "text": "उस रात मैं",
+          "start": 62.37,
+          "end": 62.927
+        },
+        {
+          "text": "पापा की खाट",
+          "start": 62.927,
+          "end": 63.554
+        },
+        {
+          "text": "के पास जागता",
+          "start": 63.554,
+          "end": 64.251
+        },
+        {
+          "text": "बैठा रहा।",
+          "start": 64.251,
+          "end": 64.947
+        }
+      ]
+    },
+    {
+      "id": "s6p2-ulte",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "ulte",
+      "file": "story6/voiceover/part2/fx/s6p2-ulte.wav",
+      "overlay": false,
+      "start": 72.147,
+      "end": 75.681,
+      "fileDuration": 3.718,
+      "captions": [
+        {
+          "text": "मेरी आँख",
+          "start": 72.147,
+          "end": 72.685
+        },
+        {
+          "text": "बस एक पल",
+          "start": 72.685,
+          "end": 73.146
+        },
+        {
+          "text": "लगी थी…",
+          "start": 73.146,
+          "end": 73.914
+        },
+        {
+          "text": "और पापा फिर",
+          "start": 73.914,
+          "end": 74.605
+        },
+        {
+          "text": "उल्टे लेटे थे।",
+          "start": 74.605,
+          "end": 75.681
+        }
+      ]
+    },
+    {
+      "id": "s6p2-khaali",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "gone",
+      "file": "story6/voiceover/part2/fx/s6p2-khaali.wav",
+      "overlay": false,
+      "start": 79.881,
+      "end": 83.941,
+      "fileDuration": 4.154,
+      "captions": [
+        {
+          "text": "मैंने मुड़कर देखा…",
+          "start": 79.881,
+          "end": 81.331
+        },
+        {
+          "text": "माँ के",
+          "start": 81.331,
+          "end": 81.694
+        },
+        {
+          "text": "बगल में…",
+          "start": 81.694,
+          "end": 82.491
+        },
+        {
+          "text": "चुटकी की जगह",
+          "start": 82.491,
+          "end": 83.216
+        },
+        {
+          "text": "ख़ाली थी।",
+          "start": 83.216,
+          "end": 83.941
+        }
+      ]
+    },
+    {
+      "id": "s6p2-arthi",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "lane",
+      "file": "story6/voiceover/part2/fx/s6p2-arthi.wav",
+      "overlay": false,
+      "start": 86.541,
+      "end": 92.191,
+      "fileDuration": 5.827,
+      "captions": [
+        {
+          "text": "अर्थी जा",
+          "start": 86.541,
+          "end": 87.149
+        },
+        {
+          "text": "रही थी।",
+          "start": 87.149,
+          "end": 87.845
+        },
+        {
+          "text": "और चौथे कंधे",
+          "start": 87.845,
+          "end": 88.714
+        },
+        {
+          "text": "की जगह…",
+          "start": 88.714,
+          "end": 89.583
+        },
+        {
+          "text": "चुटकी थी।",
+          "start": 89.583,
+          "end": 90.453
+        },
+        {
+          "text": "आठ साल की।",
+          "start": 90.453,
+          "end": 91.322
+        },
+        {
+          "text": "नंगे पैर।",
+          "start": 91.322,
+          "end": 92.191
+        }
+      ]
+    },
+    {
+      "id": "s6p2-chant-a",
+      "voice": "PITAR",
+      "fx": "far",
+      "scene": "lane",
+      "file": "story6/voiceover/part2/fx/s6p2-chant-a.wav",
+      "overlay": true,
+      "start": 84.141,
+      "end": 90.641,
+      "fileDuration": 7.964,
+      "captions": []
+    },
+    {
+      "id": "s6p2-chant-b",
+      "voice": "PITAR2",
+      "fx": "far",
+      "scene": "lane",
+      "file": "story6/voiceover/part2/fx/s6p2-chant-b.wav",
+      "overlay": true,
+      "start": 84.291,
+      "end": 90.788,
+      "fileDuration": 8.088,
+      "captions": []
+    },
+    {
+      "id": "s6p2-chant-out-a",
+      "voice": "PITAR",
+      "fx": "outdoor",
+      "scene": "lane",
+      "file": "story6/voiceover/part2/fx/s6p2-chant-out-a.wav",
+      "overlay": true,
+      "start": 91.591,
+      "end": 98.091,
+      "fileDuration": 6.698,
+      "captions": []
+    },
+    {
+      "id": "s6p2-chant-out-b",
+      "voice": "PITAR2",
+      "fx": "outdoor",
+      "scene": "lane",
+      "file": "story6/voiceover/part2/fx/s6p2-chant-out-b.wav",
+      "overlay": true,
+      "start": 91.741,
+      "end": 98.238,
+      "fileDuration": 6.733,
+      "captions": []
+    },
+    {
+      "id": "s6p2-ro",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "chutki",
+      "file": "story6/voiceover/part2/fx/s6p2-ro.wav",
+      "overlay": false,
+      "start": 93.091,
+      "end": 95.648,
+      "fileDuration": 2.65,
+      "captions": [
+        {
+          "text": "उसकी आँखें",
+          "start": 93.091,
+          "end": 93.749
+        },
+        {
+          "text": "खुली थीं…",
+          "start": 93.749,
+          "end": 94.625
+        },
+        {
+          "text": "और वो रो",
+          "start": 94.625,
+          "end": 95.064
+        },
+        {
+          "text": "रही थी।",
+          "start": 95.064,
+          "end": 95.648
+        }
+      ]
+    },
+    {
+      "id": "s6p2-chutki1",
+      "voice": "CHUTKI",
+      "fx": "outdoor",
+      "scene": "chutki",
+      "file": "story6/voiceover/part2/fx/s6p2-chutki1.wav",
+      "overlay": false,
+      "start": 96.848,
+      "end": 100.952,
+      "fileDuration": 4.226,
+      "captions": [
+        {
+          "text": "छोड़ो भैया! किसी",
+          "start": 96.848,
+          "end": 98.829
+        },
+        {
+          "text": "को तो कंधा",
+          "start": 98.829,
+          "end": 99.961
+        },
+        {
+          "text": "देना है!",
+          "start": 99.961,
+          "end": 100.952
+        }
+      ]
+    },
+    {
+      "id": "s6p2-kheecha",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "stop",
+      "file": "story6/voiceover/part2/fx/s6p2-kheecha.wav",
+      "overlay": false,
+      "start": 104.952,
+      "end": 108.844,
+      "fileDuration": 4.027,
+      "captions": [
+        {
+          "text": "मैंने उसे",
+          "start": 104.952,
+          "end": 105.489
+        },
+        {
+          "text": "खींच लिया।",
+          "start": 105.489,
+          "end": 106.227
+        },
+        {
+          "text": "बाँस ज़मीन",
+          "start": 106.227,
+          "end": 106.831
+        },
+        {
+          "text": "पर गिरा…",
+          "start": 106.831,
+          "end": 107.569
+        },
+        {
+          "text": "और अर्थी वहीं",
+          "start": 107.569,
+          "end": 108.307
+        },
+        {
+          "text": "रुक गई।",
+          "start": 108.307,
+          "end": 108.844
+        }
+      ]
+    },
+    {
+      "id": "s6p2-cheekh",
+      "voice": "CHUTKI",
+      "fx": "outdoor",
+      "scene": "stop",
+      "file": "story6/voiceover/part2/fx/s6p2-cheekh.wav",
+      "overlay": true,
+      "start": 102.652,
+      "end": 103.243,
+      "fileDuration": 0.867,
+      "captions": []
+    },
+    {
+      "id": "s6p2-bhaaga",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "run",
+      "file": "story6/voiceover/part2/fx/s6p2-bhaaga.wav",
+      "overlay": false,
+      "start": 109.444,
+      "end": 114.604,
+      "fileDuration": 5.302,
+      "captions": [
+        {
+          "text": "मैं उसे गोद",
+          "start": 109.444,
+          "end": 110.098
+        },
+        {
+          "text": "में उठाकर भागा।",
+          "start": 110.098,
+          "end": 111.188
+        },
+        {
+          "text": "पीछे मुड़कर देखा…",
+          "start": 111.188,
+          "end": 112.569
+        },
+        {
+          "text": "वो तीनों मेरी",
+          "start": 112.569,
+          "end": 113.369
+        },
+        {
+          "text": "तरफ़ ही देख",
+          "start": 113.369,
+          "end": 114.023
+        },
+        {
+          "text": "रहे थे।",
+          "start": 114.023,
+          "end": 114.604
+        }
+      ]
+    },
+    {
+      "id": "s6p2-bache",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "home",
+      "file": "story6/voiceover/part2/fx/s6p2-bache.wav",
+      "overlay": false,
+      "start": 116.304,
+      "end": 120.242,
+      "fileDuration": 4.052,
+      "captions": [
+        {
+          "text": "कुंडी लगा दी।",
+          "start": 116.304,
+          "end": 117.417
+        },
+        {
+          "text": "चुटकी मेरी गोद",
+          "start": 117.417,
+          "end": 118.444
+        },
+        {
+          "text": "में थी…",
+          "start": 118.444,
+          "end": 119.3
+        },
+        {
+          "text": "हम बच",
+          "start": 119.3,
+          "end": 119.643
+        },
+        {
+          "text": "गए थे।",
+          "start": 119.643,
+          "end": 120.242
+        }
+      ]
+    },
+    {
+      "id": "s6p2-baans",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "pole",
+      "file": "story6/voiceover/part2/fx/s6p2-baans.wav",
+      "overlay": false,
+      "start": 124.542,
+      "end": 129.167,
+      "fileDuration": 4.77,
+      "captions": [
+        {
+          "text": "दरवाज़े की",
+          "start": 124.542,
+          "end": 125.173
+        },
+        {
+          "text": "दरार से…",
+          "start": 125.173,
+          "end": 125.944
+        },
+        {
+          "text": "बाँस का सिरा",
+          "start": 125.944,
+          "end": 126.644
+        },
+        {
+          "text": "अंदर आया…",
+          "start": 126.644,
+          "end": 127.485
+        },
+        {
+          "text": "और मेरे",
+          "start": 127.485,
+          "end": 127.906
+        },
+        {
+          "text": "कंधे पर आकर",
+          "start": 127.906,
+          "end": 128.536
+        },
+        {
+          "text": "रुक गया।",
+          "start": 128.536,
+          "end": 129.167
+        }
+      ]
+    },
+    {
+      "id": "s6p2-bulana",
+      "voice": "CHUTKI",
+      "fx": "ear",
+      "scene": "pole",
+      "file": "story6/voiceover/part2/fx/s6p2-bulana.wav",
+      "overlay": false,
+      "start": 130.667,
+      "end": 134.105,
+      "fileDuration": 3.46,
+      "captions": [
+        {
+          "text": "भैया…",
+          "start": 130.667,
+          "end": 131.665
+        },
+        {
+          "text": "वो तुम्हें बुला",
+          "start": 131.665,
+          "end": 133.107
+        },
+        {
+          "text": "रहे हैं।",
+          "start": 133.107,
+          "end": 134.105
+        }
+      ]
+    },
+    {
+      "id": "s6p2-cta2",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cta",
+      "file": "story6/voiceover/part2/fx/s6p2-cta2.wav",
+      "overlay": false,
+      "start": 135.505,
+      "end": 138.727,
+      "fileDuration": 3.382,
+      "captions": [
+        {
+          "text": "भाग 3…",
+          "start": 135.505,
+          "end": 136.195
+        },
+        {
+          "text": "ठीक यहीं से",
+          "start": 136.195,
+          "end": 136.886
+        },
+        {
+          "text": "शुरू होगा।",
+          "start": 136.886,
+          "end": 137.73
+        },
+        {
+          "text": "Follow कर लो।",
+          "start": 137.73,
+          "end": 138.727
+        }
+      ]
+    },
+    {
+      "id": "s6p2-chant-loop",
+      "voice": "PITAR",
+      "fx": "far",
+      "scene": "cta",
+      "file": "story6/voiceover/part2/fx/s6p2-chant-loop.wav",
+      "overlay": true,
+      "start": 137.977,
+      "end": 140.766,
+      "fileDuration": 4.224,
+      "captions": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "recap",
+      "start": 0,
+      "end": 3.611
+    },
+    {
+      "id": "hook",
+      "start": 3.611,
+      "end": 9.247
+    },
+    {
+      "id": "ghisai",
+      "start": 9.247,
+      "end": 17.197
+    },
+    {
+      "id": "thaali",
+      "start": 17.197,
+      "end": 27.993
+    },
+    {
+      "id": "papa",
+      "start": 27.993,
+      "end": 32.34
+    },
+    {
+      "id": "maa",
+      "start": 32.34,
+      "end": 40.528
+    },
+    {
+      "id": "dukaan",
+      "start": 40.528,
+      "end": 50.957
+    },
+    {
+      "id": "js1",
+      "start": 50.957,
+      "end": 61.42
+    },
+    {
+      "id": "room",
+      "start": 61.42,
+      "end": 65.297
+    },
+    {
+      "id": "ulte",
+      "start": 65.297,
+      "end": 76.031
+    },
+    {
+      "id": "gone",
+      "start": 76.031,
+      "end": 84.291
+    },
+    {
+      "id": "lane",
+      "start": 84.291,
+      "end": 92.541
+    },
+    {
+      "id": "chutki",
+      "start": 92.541,
+      "end": 101.302
+    },
+    {
+      "id": "stop",
+      "start": 101.302,
+      "end": 109.144
+    },
+    {
+      "id": "run",
+      "start": 109.144,
+      "end": 114.954
+    },
+    {
+      "id": "home",
+      "start": 114.954,
+      "end": 120.592
+    },
+    {
+      "id": "pole",
+      "start": 120.592,
+      "end": 134.455
+    },
+    {
+      "id": "cta",
+      "start": 134.455,
+      "end": 140.727
+    }
+  ]
+}

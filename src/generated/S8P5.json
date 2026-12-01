@@ -1,0 +1,859 @@
+{
+  "fps": 30,
+  "duration": 158.815,
+  "durationInFrames": 4765,
+  "segments": [
+    {
+      "id": "s8p5-recap",
+      "voice": "NANI",
+      "fx": "narrator",
+      "scene": "recap",
+      "file": "story8/voiceover/part5/fx/s8p5-recap.wav",
+      "overlay": false,
+      "start": 0.15,
+      "end": 3.295,
+      "fileDuration": 3.395,
+      "captions": [
+        {
+          "text": "कल अमावस है।",
+          "start": 0.15,
+          "end": 0.97
+        },
+        {
+          "text": "कल वो",
+          "start": 0.97,
+          "end": 1.244
+        },
+        {
+          "text": "आख़िरी लेने…",
+          "start": 1.244,
+          "end": 2.269
+        },
+        {
+          "text": "ख़ुद अंदर आएगी।",
+          "start": 2.269,
+          "end": 3.295
+        }
+      ]
+    },
+    {
+      "id": "s8p5-hook",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "hook",
+      "file": "story8/voiceover/part5/fx/s8p5-hook.wav",
+      "overlay": false,
+      "start": 3.645,
+      "end": 6.398,
+      "fileDuration": 2.838,
+      "captions": [
+        {
+          "text": "आज रात नाख़ून",
+          "start": 3.645,
+          "end": 4.333
+        },
+        {
+          "text": "कट जाएँ…",
+          "start": 4.333,
+          "end": 5.021
+        },
+        {
+          "text": "तो गिनकर आग",
+          "start": 5.021,
+          "end": 5.585
+        },
+        {
+          "text": "में डाल देना।",
+          "start": 5.585,
+          "end": 6.398
+        }
+      ]
+    },
+    {
+      "id": "s8p5-nani-paaya",
+      "voice": "NANI",
+      "fx": "close",
+      "scene": "amavas",
+      "file": "story8/voiceover/part5/fx/s8p5-nani-paaya.wav",
+      "overlay": false,
+      "start": 8.048,
+      "end": 14.624,
+      "fileDuration": 6.59,
+      "captions": [
+        {
+          "text": "आग के पास…",
+          "start": 8.048,
+          "end": 9.159
+        },
+        {
+          "text": "तेरे हाथ तुझे",
+          "start": 9.159,
+          "end": 10.178
+        },
+        {
+          "text": "कहीं नहीं ले",
+          "start": 10.178,
+          "end": 11.104
+        },
+        {
+          "text": "जा पाएँगे।",
+          "start": 11.104,
+          "end": 12.123
+        },
+        {
+          "text": "वो चूल्हे की",
+          "start": 12.123,
+          "end": 13.049
+        },
+        {
+          "text": "आग के पास",
+          "start": 13.049,
+          "end": 13.698
+        },
+        {
+          "text": "नहीं आती।",
+          "start": 13.698,
+          "end": 14.624
+        }
+      ]
+    },
+    {
+      "id": "s8p5-nani-potli",
+      "voice": "NANI",
+      "fx": "close",
+      "scene": "amavas",
+      "file": "story8/voiceover/part5/fx/s8p5-nani-potli.wav",
+      "overlay": false,
+      "start": 15.074,
+      "end": 22.019,
+      "fileDuration": 6.958,
+      "captions": [
+        {
+          "text": "आज वो पोटली",
+          "start": 15.074,
+          "end": 15.907
+        },
+        {
+          "text": "साथ लाएगी।",
+          "start": 15.907,
+          "end": 16.926
+        },
+        {
+          "text": "बीसवाँ उसी में",
+          "start": 16.926,
+          "end": 18.037
+        },
+        {
+          "text": "जाता है।",
+          "start": 18.037,
+          "end": 18.871
+        },
+        {
+          "text": "पोटली चूल्हे",
+          "start": 18.871,
+          "end": 19.889
+        },
+        {
+          "text": "में गई…",
+          "start": 19.889,
+          "end": 20.815
+        },
+        {
+          "text": "तो सब लौटेगा।",
+          "start": 20.815,
+          "end": 22.019
+        }
+      ]
+    },
+    {
+      "id": "s8p5-bees",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "amavas",
+      "file": "story8/voiceover/part5/fx/s8p5-bees.wav",
+      "overlay": false,
+      "start": 22.469,
+      "end": 26.107,
+      "fileDuration": 3.8,
+      "captions": [
+        {
+          "text": "और बीस",
+          "start": 22.469,
+          "end": 22.812
+        },
+        {
+          "text": "पूरे हुए…",
+          "start": 22.812,
+          "end": 23.636
+        },
+        {
+          "text": "तो वो मुझे",
+          "start": 23.636,
+          "end": 24.185
+        },
+        {
+          "text": "ले जाएगी।",
+          "start": 24.185,
+          "end": 24.871
+        },
+        {
+          "text": "उसके पास",
+          "start": 24.871,
+          "end": 25.352
+        },
+        {
+          "text": "उन्नीस थे।",
+          "start": 25.352,
+          "end": 26.107
+        }
+      ]
+    },
+    {
+      "id": "s8p5-maa-andar",
+      "voice": "MAA",
+      "fx": "close",
+      "scene": "kundi",
+      "file": "story8/voiceover/part5/fx/s8p5-maa-andar.wav",
+      "overlay": false,
+      "start": 40.507,
+      "end": 44.459,
+      "fileDuration": 3.961,
+      "captions": [
+        {
+          "text": "उसे अंदर",
+          "start": 40.507,
+          "end": 41.495
+        },
+        {
+          "text": "आने दो।",
+          "start": 41.495,
+          "end": 42.624
+        },
+        {
+          "text": "पोटली के साथ।",
+          "start": 42.624,
+          "end": 44.459
+        }
+      ]
+    },
+    {
+      "id": "s8p5-unnees",
+      "voice": "NAKHCHUNI",
+      "fx": "whisper-around",
+      "scene": "inside",
+      "file": "story8/voiceover/part5/fx/s8p5-unnees.wav",
+      "overlay": false,
+      "start": 50.659,
+      "end": 53.629,
+      "fileDuration": 2.97,
+      "captions": [
+        {
+          "text": "उन्नीस…",
+          "start": 50.659,
+          "end": 51.649
+        },
+        {
+          "text": "उन्नीस…",
+          "start": 51.649,
+          "end": 52.639
+        },
+        {
+          "text": "उन्नीस…",
+          "start": 52.639,
+          "end": 53.629
+        }
+      ]
+    },
+    {
+      "id": "s8p5-dar",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "inside",
+      "file": "story8/voiceover/part5/fx/s8p5-dar.wav",
+      "overlay": false,
+      "start": 54.429,
+      "end": 57.479,
+      "fileDuration": 3.202,
+      "captions": [
+        {
+          "text": "वो आग से",
+          "start": 54.429,
+          "end": 54.836
+        },
+        {
+          "text": "डर रही थी।",
+          "start": 54.836,
+          "end": 55.513
+        },
+        {
+          "text": "पर उसे",
+          "start": 55.513,
+          "end": 55.852
+        },
+        {
+          "text": "सिर्फ़ एक नाख़ून",
+          "start": 55.852,
+          "end": 56.801
+        },
+        {
+          "text": "चाहिए था।",
+          "start": 56.801,
+          "end": 57.479
+        }
+      ]
+    },
+    {
+      "id": "s8p5-maa-le",
+      "voice": "MAA",
+      "fx": "close",
+      "scene": "maahands",
+      "file": "story8/voiceover/part5/fx/s8p5-maa-le.wav",
+      "overlay": false,
+      "start": 58.679,
+      "end": 63.177,
+      "fileDuration": 4.511,
+      "captions": [
+        {
+          "text": "हमेशा की तरह…",
+          "start": 58.679,
+          "end": 60.455
+        },
+        {
+          "text": "मेरा ले।",
+          "start": 60.455,
+          "end": 61.52
+        },
+        {
+          "text": "आरू को",
+          "start": 61.52,
+          "end": 62.112
+        },
+        {
+          "text": "छोड़ दे।",
+          "start": 62.112,
+          "end": 63.177
+        }
+      ]
+    },
+    {
+      "id": "s8p5-twist",
+      "voice": "NANI",
+      "fx": "close",
+      "scene": "twist",
+      "file": "story8/voiceover/part5/fx/s8p5-twist.wav",
+      "overlay": false,
+      "start": 66.577,
+      "end": 74.161,
+      "fileDuration": 7.597,
+      "captions": [
+        {
+          "text": "बाईस साल से…",
+          "start": 66.577,
+          "end": 67.826
+        },
+        {
+          "text": "हर अमावस…",
+          "start": 67.826,
+          "end": 68.897
+        },
+        {
+          "text": "ये अपना एक",
+          "start": 68.897,
+          "end": 69.611
+        },
+        {
+          "text": "नाख़ून उसे दे",
+          "start": 69.611,
+          "end": 70.592
+        },
+        {
+          "text": "रही थी,",
+          "start": 70.592,
+          "end": 71.038
+        },
+        {
+          "text": "तेरे बदले।",
+          "start": 71.038,
+          "end": 72.02
+        },
+        {
+          "text": "और इन",
+          "start": 72.02,
+          "end": 72.377
+        },
+        {
+          "text": "रातों में…",
+          "start": 72.377,
+          "end": 73.536
+        },
+        {
+          "text": "रोज़।",
+          "start": 73.536,
+          "end": 74.161
+        }
+      ]
+    },
+    {
+      "id": "s8p5-kyun",
+      "voice": "NANI",
+      "fx": "close",
+      "scene": "twist",
+      "file": "story8/voiceover/part5/fx/s8p5-kyun.wav",
+      "overlay": false,
+      "start": 76.161,
+      "end": 81.517,
+      "fileDuration": 5.36,
+      "captions": [
+        {
+          "text": "उसे इस ख़ून",
+          "start": 76.161,
+          "end": 76.951
+        },
+        {
+          "text": "का एक बच्चा",
+          "start": 76.951,
+          "end": 77.741
+        },
+        {
+          "text": "चाहिए था…",
+          "start": 77.741,
+          "end": 78.795
+        },
+        {
+          "text": "माँ के नाख़ून",
+          "start": 78.795,
+          "end": 79.761
+        },
+        {
+          "text": "बस उसकी भूख",
+          "start": 79.761,
+          "end": 80.551
+        },
+        {
+          "text": "टाल रहे थे।",
+          "start": 80.551,
+          "end": 81.517
+        }
+      ]
+    },
+    {
+      "id": "s8p5-angootha",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "thumb",
+      "file": "story8/voiceover/part5/fx/s8p5-angootha.wav",
+      "overlay": false,
+      "start": 89.917,
+      "end": 92.412,
+      "fileDuration": 2.626,
+      "captions": [
+        {
+          "text": "मेरी सिर्फ़",
+          "start": 89.917,
+          "end": 90.63
+        },
+        {
+          "text": "एक उँगली…",
+          "start": 90.63,
+          "end": 91.485
+        },
+        {
+          "text": "अब भी",
+          "start": 91.485,
+          "end": 91.77
+        },
+        {
+          "text": "मेरी थी।",
+          "start": 91.77,
+          "end": 92.412
+        }
+      ]
+    },
+    {
+      "id": "s8p5-lautey",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "nateeja",
+      "file": "story8/voiceover/part5/fx/s8p5-lautey.wav",
+      "overlay": false,
+      "start": 111.912,
+      "end": 116.176,
+      "fileDuration": 4.416,
+      "captions": [
+        {
+          "text": "पोटली जली…",
+          "start": 111.912,
+          "end": 112.836
+        },
+        {
+          "text": "और उसके साथ",
+          "start": 112.836,
+          "end": 113.475
+        },
+        {
+          "text": "वो भी।",
+          "start": 113.475,
+          "end": 113.973
+        },
+        {
+          "text": "मेरे उन्नीसों नाख़ून…",
+          "start": 113.973,
+          "end": 115.607
+        },
+        {
+          "text": "लौट आए।",
+          "start": 115.607,
+          "end": 116.176
+        }
+      ]
+    },
+    {
+      "id": "s8p5-nani-ungli",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "nateeja",
+      "file": "story8/voiceover/part5/fx/s8p5-nani-ungli.wav",
+      "overlay": false,
+      "start": 116.976,
+      "end": 120.558,
+      "fileDuration": 3.782,
+      "captions": [
+        {
+          "text": "नानी की काली",
+          "start": 116.976,
+          "end": 117.738
+        },
+        {
+          "text": "उँगली भी…",
+          "start": 117.738,
+          "end": 118.653
+        },
+        {
+          "text": "साठ साल बाद…",
+          "start": 118.653,
+          "end": 119.72
+        },
+        {
+          "text": "उनकी हो गई।",
+          "start": 119.72,
+          "end": 120.558
+        }
+      ]
+    },
+    {
+      "id": "s8p5-maa-bachi",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "nateeja",
+      "file": "story8/voiceover/part5/fx/s8p5-maa-bachi.wav",
+      "overlay": false,
+      "start": 121.258,
+      "end": 126.362,
+      "fileDuration": 5.21,
+      "captions": [
+        {
+          "text": "माँ बच गईं।",
+          "start": 121.258,
+          "end": 122.038
+        },
+        {
+          "text": "पर उनके हाथ",
+          "start": 122.038,
+          "end": 122.676
+        },
+        {
+          "text": "जल गए…",
+          "start": 122.676,
+          "end": 123.314
+        },
+        {
+          "text": "और उनकी",
+          "start": 123.314,
+          "end": 123.739
+        },
+        {
+          "text": "उँगलियों पर…",
+          "start": 123.739,
+          "end": 124.802
+        },
+        {
+          "text": "फिर कभी नाख़ून",
+          "start": 124.802,
+          "end": 125.653
+        },
+        {
+          "text": "नहीं उगे।",
+          "start": 125.653,
+          "end": 126.362
+        }
+      ]
+    },
+    {
+      "id": "s8p5-so-ja",
+      "voice": "MAA",
+      "fx": "close",
+      "scene": "nateeja",
+      "file": "story8/voiceover/part5/fx/s8p5-so-ja.wav",
+      "overlay": false,
+      "start": 126.862,
+      "end": 129.58,
+      "fileDuration": 2.732,
+      "captions": [
+        {
+          "text": "सो जा,",
+          "start": 126.862,
+          "end": 127.949
+        },
+        {
+          "text": "आरू।",
+          "start": 127.949,
+          "end": 129.58
+        }
+      ]
+    },
+    {
+      "id": "s8p5-ch2-ash",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "ch2seed",
+      "file": "story8/voiceover/part5/fx/s8p5-ch2-ash.wav",
+      "overlay": false,
+      "start": 131.38,
+      "end": 137.811,
+      "fileDuration": 6.473,
+      "captions": [
+        {
+          "text": "पर जब",
+          "start": 131.38,
+          "end": 131.672
+        },
+        {
+          "text": "चूल्हे की राख",
+          "start": 131.672,
+          "end": 132.476
+        },
+        {
+          "text": "ठंडी हुई…",
+          "start": 132.476,
+          "end": 133.353
+        },
+        {
+          "text": "उन्नीस सौ चौंसठ",
+          "start": 133.353,
+          "end": 134.303
+        },
+        {
+          "text": "वाला नानी का",
+          "start": 134.303,
+          "end": 135.034
+        },
+        {
+          "text": "पहला काला नाख़ून…",
+          "start": 135.034,
+          "end": 136.422
+        },
+        {
+          "text": "आग में गला",
+          "start": 136.422,
+          "end": 137.007
+        },
+        {
+          "text": "ही नहीं था।",
+          "start": 137.007,
+          "end": 137.811
+        }
+      ]
+    },
+    {
+      "id": "s8p5-ch2-nani",
+      "voice": "NANI",
+      "fx": "close",
+      "scene": "ch2seed",
+      "file": "story8/voiceover/part5/fx/s8p5-ch2-nani.wav",
+      "overlay": false,
+      "start": 138.461,
+      "end": 144.653,
+      "fileDuration": 6.199,
+      "captions": [
+        {
+          "text": "हमने बस",
+          "start": 138.461,
+          "end": 139.024
+        },
+        {
+          "text": "उसकी एक भूख",
+          "start": 139.024,
+          "end": 139.868
+        },
+        {
+          "text": "जलाई है,",
+          "start": 139.868,
+          "end": 140.431
+        },
+        {
+          "text": "आरू…",
+          "start": 140.431,
+          "end": 141.182
+        },
+        {
+          "text": "असली नखचुनी…",
+          "start": 141.182,
+          "end": 142.589
+        },
+        {
+          "text": "अब भी गाँव",
+          "start": 142.589,
+          "end": 143.34
+        },
+        {
+          "text": "में ज़िंदा है।",
+          "start": 143.34,
+          "end": 144.653
+        }
+      ]
+    },
+    {
+      "id": "s8p5-hukm",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "hukm",
+      "file": "story8/voiceover/part5/fx/s8p5-hukm.wav",
+      "overlay": false,
+      "start": 145.853,
+      "end": 151.266,
+      "fileDuration": 5.566,
+      "captions": [
+        {
+          "text": "आज रात नाख़ून",
+          "start": 145.853,
+          "end": 146.692
+        },
+        {
+          "text": "मत काटना।",
+          "start": 146.692,
+          "end": 147.454
+        },
+        {
+          "text": "और कट जाएँ…",
+          "start": 147.454,
+          "end": 148.445
+        },
+        {
+          "text": "तो गिनकर…",
+          "start": 148.445,
+          "end": 149.36
+        },
+        {
+          "text": "सुबह से",
+          "start": 149.36,
+          "end": 149.817
+        },
+        {
+          "text": "पहले आग में",
+          "start": 149.817,
+          "end": 150.504
+        },
+        {
+          "text": "डाल देना।",
+          "start": 150.504,
+          "end": 151.266
+        }
+      ]
+    },
+    {
+      "id": "s8p5-cta",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "cta",
+      "file": "story8/voiceover/part5/fx/s8p5-cta.wav",
+      "overlay": false,
+      "start": 152.666,
+      "end": 156.815,
+      "fileDuration": 4.15,
+      "captions": [
+        {
+          "text": "Chapter 2",
+          "start": 152.666,
+          "end": 153.42
+        },
+        {
+          "text": "(भाग 6)…",
+          "start": 153.42,
+          "end": 154.458
+        },
+        {
+          "text": "ठीक यहीं से।",
+          "start": 154.458,
+          "end": 155.589
+        },
+        {
+          "text": "Follow कर लो।",
+          "start": 155.589,
+          "end": 156.815
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "recap",
+      "start": 0,
+      "end": 3.47
+    },
+    {
+      "id": "hook",
+      "start": 3.47,
+      "end": 6.748
+    },
+    {
+      "id": "amavas",
+      "start": 6.748,
+      "end": 26.457
+    },
+    {
+      "id": "kundi",
+      "start": 26.457,
+      "end": 44.809
+    },
+    {
+      "id": "inside",
+      "start": 44.809,
+      "end": 57.829
+    },
+    {
+      "id": "maahands",
+      "start": 57.829,
+      "end": 63.527
+    },
+    {
+      "id": "twist",
+      "start": 63.527,
+      "end": 81.867
+    },
+    {
+      "id": "thumb",
+      "start": 81.867,
+      "end": 92.762
+    },
+    {
+      "id": "nateeja",
+      "start": 92.762,
+      "end": 129.93
+    },
+    {
+      "id": "ch2seed",
+      "start": 129.93,
+      "end": 145.003
+    },
+    {
+      "id": "hukm",
+      "start": 145.003,
+      "end": 151.616
+    },
+    {
+      "id": "cta",
+      "start": 151.616,
+      "end": 158.815
+    }
+  ]
+}

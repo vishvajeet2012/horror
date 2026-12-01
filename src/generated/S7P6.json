@@ -1,0 +1,942 @@
+{
+  "fps": 30,
+  "duration": 160.104,
+  "durationInFrames": 4804,
+  "segments": [
+    {
+      "id": "s7p6-recap",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "recap",
+      "file": "story7/voiceover/part6/fx/s7p6-recap.wav",
+      "overlay": false,
+      "start": 0.15,
+      "end": 2.792,
+      "fileDuration": 2.787,
+      "captions": [
+        {
+          "text": "अँधेरे में…",
+          "start": 0.15,
+          "end": 1.098
+        },
+        {
+          "text": "किसी ने ग़ुस्से",
+          "start": 1.098,
+          "end": 1.979
+        },
+        {
+          "text": "से फुफकारा।",
+          "start": 1.979,
+          "end": 2.792
+        }
+      ]
+    },
+    {
+      "id": "s7p6-hook",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "hook",
+      "file": "story7/voiceover/part6/fx/s7p6-hook.wav",
+      "overlay": false,
+      "start": 3.242,
+      "end": 7.926,
+      "fileDuration": 4.754,
+      "captions": [
+        {
+          "text": "आज रात कोई",
+          "start": 3.242,
+          "end": 3.828
+        },
+        {
+          "text": "गाड़ी गुज़रे…",
+          "start": 3.828,
+          "end": 4.998
+        },
+        {
+          "text": "और रोशनी कमरे",
+          "start": 4.998,
+          "end": 5.804
+        },
+        {
+          "text": "में घूमे…",
+          "start": 5.804,
+          "end": 6.682
+        },
+        {
+          "text": "तो दीवार",
+          "start": 6.682,
+          "end": 7.194
+        },
+        {
+          "text": "मत देखना।",
+          "start": 7.194,
+          "end": 7.926
+        }
+      ]
+    },
+    {
+      "id": "s7p6-aaye",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "bapu",
+      "file": "story7/voiceover/part6/fx/s7p6-aaye.wav",
+      "overlay": false,
+      "start": 9.776,
+      "end": 14.143,
+      "fileDuration": 4.592,
+      "captions": [
+        {
+          "text": "छठी रात",
+          "start": 9.776,
+          "end": 10.206
+        },
+        {
+          "text": "बापू लौटे।",
+          "start": 10.206,
+          "end": 10.993
+        },
+        {
+          "text": "ट्रक में",
+          "start": 10.993,
+          "end": 11.494
+        },
+        {
+          "text": "तेल लेकर।",
+          "start": 11.494,
+          "end": 12.21
+        },
+        {
+          "text": "मैंने उन्हें सब",
+          "start": 12.21,
+          "end": 13.141
+        },
+        {
+          "text": "बताना चाहा…",
+          "start": 13.141,
+          "end": 14.143
+        }
+      ]
+    },
+    {
+      "id": "s7p6-ginta",
+      "voice": "BAPU",
+      "fx": "room",
+      "scene": "bapu",
+      "file": "story7/voiceover/part6/fx/s7p6-ginta.wav",
+      "overlay": false,
+      "start": 14.693,
+      "end": 21.356,
+      "fileDuration": 7.325,
+      "captions": [
+        {
+          "text": "परछाइयाँ?",
+          "start": 14.693,
+          "end": 15.771
+        },
+        {
+          "text": "चल,",
+          "start": 15.771,
+          "end": 15.967
+        },
+        {
+          "text": "मैं गिनता हूँ…",
+          "start": 15.967,
+          "end": 17.535
+        },
+        {
+          "text": "एक…",
+          "start": 17.535,
+          "end": 18.22
+        },
+        {
+          "text": "दो…",
+          "start": 18.22,
+          "end": 18.906
+        },
+        {
+          "text": "तीन…",
+          "start": 18.906,
+          "end": 19.69
+        },
+        {
+          "text": "चार…",
+          "start": 19.69,
+          "end": 20.474
+        },
+        {
+          "text": "पाँच…",
+          "start": 20.474,
+          "end": 21.356
+        }
+      ]
+    },
+    {
+      "id": "s7p6-aath",
+      "voice": "BAPU",
+      "fx": "room",
+      "scene": "bapu",
+      "file": "story7/voiceover/part6/fx/s7p6-aath.wav",
+      "overlay": false,
+      "start": 21.756,
+      "end": 25.021,
+      "fileDuration": 3.845,
+      "captions": [
+        {
+          "text": "…छह…",
+          "start": 21.756,
+          "end": 22.899
+        },
+        {
+          "text": "सात…",
+          "start": 22.899,
+          "end": 24.205
+        },
+        {
+          "text": "आठ।",
+          "start": 24.205,
+          "end": 25.021
+        }
+      ]
+    },
+    {
+      "id": "s7p6-mazak",
+      "voice": "BAPU",
+      "fx": "room",
+      "scene": "bapu",
+      "file": "story7/voiceover/part6/fx/s7p6-mazak.wav",
+      "overlay": false,
+      "start": 26.171,
+      "end": 27.864,
+      "fileDuration": 2.254,
+      "captions": [
+        {
+          "text": "अम्मा की ओढ़नी",
+          "start": 26.171,
+          "end": 26.923
+        },
+        {
+          "text": "की परछाईं होगी।",
+          "start": 26.923,
+          "end": 27.864
+        }
+      ]
+    },
+    {
+      "id": "s7p6-khatra",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "bapu",
+      "file": "story7/voiceover/part6/fx/s7p6-khatra.wav",
+      "overlay": false,
+      "start": 28.514,
+      "end": 31.216,
+      "fileDuration": 2.809,
+      "captions": [
+        {
+          "text": "कल रात…",
+          "start": 28.514,
+          "end": 29.225
+        },
+        {
+          "text": "चाची की",
+          "start": 29.225,
+          "end": 29.652
+        },
+        {
+          "text": "परछाईं आधी निकल",
+          "start": 29.652,
+          "end": 30.576
+        },
+        {
+          "text": "चुकी थी।",
+          "start": 30.576,
+          "end": 31.216
+        }
+      ]
+    },
+    {
+      "id": "s7p6-maachis",
+      "voice": "DADI",
+      "fx": "close",
+      "scene": "maachis",
+      "file": "story7/voiceover/part6/fx/s7p6-maachis.wav",
+      "overlay": false,
+      "start": 32.216,
+      "end": 38.467,
+      "fileDuration": 6.262,
+      "captions": [
+        {
+          "text": "माचिस संभाल",
+          "start": 32.216,
+          "end": 33.374
+        },
+        {
+          "text": "के रख,",
+          "start": 33.374,
+          "end": 33.837
+        },
+        {
+          "text": "दीपू…",
+          "start": 33.837,
+          "end": 34.878
+        },
+        {
+          "text": "अँधेरे में मैंने",
+          "start": 34.878,
+          "end": 36.499
+        },
+        {
+          "text": "तेरे हाथ में",
+          "start": 36.499,
+          "end": 37.657
+        },
+        {
+          "text": "दी थी।",
+          "start": 37.657,
+          "end": 38.467
+        }
+      ]
+    },
+    {
+      "id": "s7p6-bapu-out",
+      "voice": "BAPU",
+      "fx": "outdoor",
+      "scene": "maachis",
+      "file": "story7/voiceover/part6/fx/s7p6-bapu-out.wav",
+      "overlay": false,
+      "start": 39.467,
+      "end": 41.296,
+      "fileDuration": 2.069,
+      "captions": [
+        {
+          "text": "रोशनी रहेगी…",
+          "start": 39.467,
+          "end": 40.66
+        },
+        {
+          "text": "सब ठीक।",
+          "start": 40.66,
+          "end": 41.296
+        }
+      ]
+    },
+    {
+      "id": "s7p6-dadi-khush",
+      "voice": "DADI",
+      "fx": "room",
+      "scene": "maachis",
+      "file": "story7/voiceover/part6/fx/s7p6-dadi-khush.wav",
+      "overlay": false,
+      "start": 41.746,
+      "end": 44.619,
+      "fileDuration": 3.519,
+      "captions": [
+        {
+          "text": "शाबाश।",
+          "start": 41.746,
+          "end": 42.665
+        },
+        {
+          "text": "रोशनी रहनी चाहिए।",
+          "start": 42.665,
+          "end": 44.619
+        }
+      ]
+    },
+    {
+      "id": "s7p6-dargaya",
+      "voice": "BAPU",
+      "fx": "door",
+      "scene": "js1",
+      "file": "story7/voiceover/part6/fx/s7p6-dargaya.wav",
+      "overlay": false,
+      "start": 47.519,
+      "end": 48.059,
+      "fileDuration": 0.8,
+      "captions": [
+        {
+          "text": "डर गया?",
+          "start": 47.519,
+          "end": 48.059
+        }
+      ]
+    },
+    {
+      "id": "s7p6-peeth",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "js1",
+      "file": "story7/voiceover/part6/fx/s7p6-peeth.wav",
+      "overlay": false,
+      "start": 52.959,
+      "end": 57.279,
+      "fileDuration": 4.457,
+      "captions": [
+        {
+          "text": "उस एक",
+          "start": 52.959,
+          "end": 53.291
+        },
+        {
+          "text": "पल में…",
+          "start": 53.291,
+          "end": 54.122
+        },
+        {
+          "text": "बापू की परछाईं",
+          "start": 54.122,
+          "end": 55.119
+        },
+        {
+          "text": "की पीठ पर…",
+          "start": 55.119,
+          "end": 56.116
+        },
+        {
+          "text": "कोई और",
+          "start": 56.116,
+          "end": 56.531
+        },
+        {
+          "text": "चढ़ा था।",
+          "start": 56.531,
+          "end": 57.279
+        }
+      ]
+    },
+    {
+      "id": "s7p6-soja",
+      "voice": "CHACHI",
+      "fx": "room",
+      "scene": "chachi",
+      "file": "story7/voiceover/part6/fx/s7p6-soja.wav",
+      "overlay": false,
+      "start": 59.379,
+      "end": 63.297,
+      "fileDuration": 4.708,
+      "captions": [
+        {
+          "text": "दीपू…",
+          "start": 59.379,
+          "end": 60.416
+        },
+        {
+          "text": "तू भी",
+          "start": 60.416,
+          "end": 60.877
+        },
+        {
+          "text": "सो जा।",
+          "start": 60.877,
+          "end": 61.684
+        },
+        {
+          "text": "आँखें लाल हैं।",
+          "start": 61.684,
+          "end": 63.297
+        }
+      ]
+    },
+    {
+      "id": "s7p6-chacha",
+      "voice": "CHACHA",
+      "fx": "room",
+      "scene": "chachi",
+      "file": "story7/voiceover/part6/fx/s7p6-chacha.wav",
+      "overlay": false,
+      "start": 63.997,
+      "end": 67.025,
+      "fileDuration": 3.754,
+      "captions": [
+        {
+          "text": "रुकमा,",
+          "start": 63.997,
+          "end": 64.519
+        },
+        {
+          "text": "तू सो जा।",
+          "start": 64.519,
+          "end": 65.459
+        },
+        {
+          "text": "मैं जाग",
+          "start": 65.459,
+          "end": 66.085
+        },
+        {
+          "text": "रहा हूँ।",
+          "start": 66.085,
+          "end": 67.025
+        }
+      ]
+    },
+    {
+      "id": "s7p6-lambi",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "dosir",
+      "file": "story7/voiceover/part6/fx/s7p6-lambi.wav",
+      "overlay": false,
+      "start": 69.825,
+      "end": 72.836,
+      "fileDuration": 3.122,
+      "captions": [
+        {
+          "text": "ट्रक की",
+          "start": 69.825,
+          "end": 70.209
+        },
+        {
+          "text": "रोशनी में…",
+          "start": 70.209,
+          "end": 71.042
+        },
+        {
+          "text": "सबकी परछाइयाँ",
+          "start": 71.042,
+          "end": 71.811
+        },
+        {
+          "text": "छत तक लंबी",
+          "start": 71.811,
+          "end": 72.323
+        },
+        {
+          "text": "हो गईं।",
+          "start": 72.323,
+          "end": 72.836
+        }
+      ]
+    },
+    {
+      "id": "s7p6-dosir",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "dosir",
+      "file": "story7/voiceover/part6/fx/s7p6-dosir.wav",
+      "overlay": false,
+      "start": 76.836,
+      "end": 79.211,
+      "fileDuration": 2.464,
+      "captions": [
+        {
+          "text": "दादी की",
+          "start": 76.836,
+          "end": 77.327
+        },
+        {
+          "text": "परछाईं के…",
+          "start": 77.327,
+          "end": 78.392
+        },
+        {
+          "text": "दो सिर थे।",
+          "start": 78.392,
+          "end": 79.211
+        }
+      ]
+    },
+    {
+      "id": "s7p6-badki1",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "js2",
+      "file": "story7/voiceover/part6/fx/s7p6-badki1.wav",
+      "overlay": false,
+      "start": 86.811,
+      "end": 92.158,
+      "fileDuration": 5.452,
+      "captions": [
+        {
+          "text": "वही ओढ़नी…",
+          "start": 86.811,
+          "end": 88.03
+        },
+        {
+          "text": "वही चोटी।",
+          "start": 88.03,
+          "end": 88.969
+        },
+        {
+          "text": "मुन्नी ने",
+          "start": 88.969,
+          "end": 89.719
+        },
+        {
+          "text": "कहा था…",
+          "start": 89.719,
+          "end": 90.657
+        },
+        {
+          "text": "दादी जैसी लड़की।",
+          "start": 90.657,
+          "end": 92.158
+        }
+      ]
+    },
+    {
+      "id": "s7p6-badki2",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "js2",
+      "file": "story7/voiceover/part6/fx/s7p6-badki2.wav",
+      "overlay": false,
+      "start": 92.758,
+      "end": 94.909,
+      "fileDuration": 2.264,
+      "captions": [
+        {
+          "text": "दादी की",
+          "start": 92.758,
+          "end": 93.254
+        },
+        {
+          "text": "बड़ी बहन…",
+          "start": 93.254,
+          "end": 94.247
+        },
+        {
+          "text": "बड़की।",
+          "start": 94.247,
+          "end": 94.909
+        }
+      ]
+    },
+    {
+      "id": "s7p6-badki3",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "js2",
+      "file": "story7/voiceover/part6/fx/s7p6-badki3.wav",
+      "overlay": false,
+      "start": 95.609,
+      "end": 102.107,
+      "fileDuration": 6.625,
+      "captions": [
+        {
+          "text": "वो जोंक",
+          "start": 95.609,
+          "end": 96.109
+        },
+        {
+          "text": "की तरह…",
+          "start": 96.109,
+          "end": 96.942
+        },
+        {
+          "text": "दादी की परछाईं",
+          "start": 96.942,
+          "end": 97.942
+        },
+        {
+          "text": "से चिपकी थी।",
+          "start": 97.942,
+          "end": 98.941
+        },
+        {
+          "text": "कल रात…",
+          "start": 98.941,
+          "end": 99.774
+        },
+        {
+          "text": "उसी ने दादी",
+          "start": 99.774,
+          "end": 100.524
+        },
+        {
+          "text": "की परछाईं खींच",
+          "start": 100.524,
+          "end": 101.524
+        },
+        {
+          "text": "ली थी।",
+          "start": 101.524,
+          "end": 102.107
+        }
+      ]
+    },
+    {
+      "id": "s7p6-kaanp",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "battery",
+      "file": "story7/voiceover/part6/fx/s7p6-kaanp.wav",
+      "overlay": false,
+      "start": 105.507,
+      "end": 107.289,
+      "fileDuration": 1.92,
+      "captions": [
+        {
+          "text": "फिर ट्रक",
+          "start": 105.507,
+          "end": 105.909
+        },
+        {
+          "text": "की बत्ती…",
+          "start": 105.909,
+          "end": 106.599
+        },
+        {
+          "text": "काँपने लगी।",
+          "start": 106.599,
+          "end": 107.289
+        }
+      ]
+    },
+    {
+      "id": "s7p6-khinch",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "battery",
+      "file": "story7/voiceover/part6/fx/s7p6-khinch.wav",
+      "overlay": false,
+      "start": 110.289,
+      "end": 114.916,
+      "fileDuration": 4.685,
+      "captions": [
+        {
+          "text": "रोशनी काँप",
+          "start": 110.289,
+          "end": 111.007
+        },
+        {
+          "text": "रही थी…",
+          "start": 111.007,
+          "end": 111.805
+        },
+        {
+          "text": "और हर",
+          "start": 111.805,
+          "end": 112.124
+        },
+        {
+          "text": "काँप पर…",
+          "start": 112.124,
+          "end": 113.001
+        },
+        {
+          "text": "चाची की परछाईं",
+          "start": 113.001,
+          "end": 113.959
+        },
+        {
+          "text": "खिंच रही थी।",
+          "start": 113.959,
+          "end": 114.916
+        }
+      ]
+    },
+    {
+      "id": "s7p6-pagal",
+      "voice": "BAPU",
+      "fx": "close",
+      "scene": "battery",
+      "file": "story7/voiceover/part6/fx/s7p6-pagal.wav",
+      "overlay": false,
+      "start": 117.316,
+      "end": 119.829,
+      "fileDuration": 2.513,
+      "captions": [
+        {
+          "text": "पागल है?",
+          "start": 117.316,
+          "end": 118.154
+        },
+        {
+          "text": "बत्ती को हाथ",
+          "start": 118.154,
+          "end": 119.084
+        },
+        {
+          "text": "मत लगाना!",
+          "start": 119.084,
+          "end": 119.829
+        }
+      ]
+    },
+    {
+      "id": "s7p6-ishara",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cliff",
+      "file": "story7/voiceover/part6/fx/s7p6-ishara.wav",
+      "overlay": false,
+      "start": 132.429,
+      "end": 138.023,
+      "fileDuration": 5.731,
+      "captions": [
+        {
+          "text": "चाची की",
+          "start": 132.429,
+          "end": 132.871
+        },
+        {
+          "text": "परछाईं ने…",
+          "start": 132.871,
+          "end": 133.828
+        },
+        {
+          "text": "मुझे चुप रहने",
+          "start": 133.828,
+          "end": 134.637
+        },
+        {
+          "text": "का इशारा किया।",
+          "start": 134.637,
+          "end": 135.668
+        },
+        {
+          "text": "फिर…",
+          "start": 135.668,
+          "end": 136.256
+        },
+        {
+          "text": "लालटेन की तरफ़",
+          "start": 136.256,
+          "end": 137.14
+        },
+        {
+          "text": "उँगली उठाई।",
+          "start": 137.14,
+          "end": 138.023
+        }
+      ]
+    },
+    {
+      "id": "s7p6-battery",
+      "voice": "BAPU",
+      "fx": "door",
+      "scene": "cliff",
+      "file": "story7/voiceover/part6/fx/s7p6-battery.wav",
+      "overlay": false,
+      "start": 140.423,
+      "end": 141.3,
+      "fileDuration": 1.086,
+      "captions": [
+        {
+          "text": "बैटरी गई…",
+          "start": 140.423,
+          "end": 141.3
+        }
+      ]
+    },
+    {
+      "id": "s7p6-rukma",
+      "voice": "CHACHA",
+      "fx": "room",
+      "scene": "cliff",
+      "file": "story7/voiceover/part6/fx/s7p6-rukma.wav",
+      "overlay": false,
+      "start": 146.5,
+      "end": 151.096,
+      "fileDuration": 5.311,
+      "captions": [
+        {
+          "text": "रुकमा…?",
+          "start": 146.5,
+          "end": 148.099
+        },
+        {
+          "text": "रुकमा,",
+          "start": 148.099,
+          "end": 149.098
+        },
+        {
+          "text": "लेट जा…",
+          "start": 149.098,
+          "end": 151.096
+        }
+      ]
+    },
+    {
+      "id": "s7p6-cta",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cta",
+      "file": "story7/voiceover/part6/fx/s7p6-cta.wav",
+      "overlay": false,
+      "start": 155.296,
+      "end": 158.304,
+      "fileDuration": 3.138,
+      "captions": [
+        {
+          "text": "भाग 7…",
+          "start": 155.296,
+          "end": 155.941
+        },
+        {
+          "text": "ठीक यहीं से",
+          "start": 155.941,
+          "end": 156.585
+        },
+        {
+          "text": "शुरू होगा।",
+          "start": 156.585,
+          "end": 157.373
+        },
+        {
+          "text": "Follow कर लो।",
+          "start": 157.373,
+          "end": 158.304
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "recap",
+      "start": 0,
+      "end": 3.017
+    },
+    {
+      "id": "hook",
+      "start": 3.017,
+      "end": 8.276
+    },
+    {
+      "id": "bapu",
+      "start": 8.276,
+      "end": 31.566
+    },
+    {
+      "id": "maachis",
+      "start": 31.566,
+      "end": 44.969
+    },
+    {
+      "id": "js1",
+      "start": 44.969,
+      "end": 57.629
+    },
+    {
+      "id": "chachi",
+      "start": 57.629,
+      "end": 67.375
+    },
+    {
+      "id": "dosir",
+      "start": 67.375,
+      "end": 79.561
+    },
+    {
+      "id": "js2",
+      "start": 79.561,
+      "end": 102.457
+    },
+    {
+      "id": "battery",
+      "start": 102.457,
+      "end": 120.179
+    },
+    {
+      "id": "cliff",
+      "start": 120.179,
+      "end": 151.446
+    },
+    {
+      "id": "cta",
+      "start": 151.446,
+      "end": 160.104
+    }
+  ]
+}

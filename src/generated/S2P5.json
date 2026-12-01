@@ -1,0 +1,1030 @@
+{
+  "fps": 30,
+  "duration": 142.455,
+  "durationInFrames": 4274,
+  "segments": [
+    {
+      "id": "s2p5-hook",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "hook",
+      "file": "story2/voiceover/part5/fx/s2p5-hook.wav",
+      "overlay": false,
+      "start": 0.3,
+      "end": 4.092,
+      "fileDuration": 3.946,
+      "captions": [
+        {
+          "text": "सूत्रधार मेरे सामने",
+          "start": 0.3,
+          "end": 1.472
+        },
+        {
+          "text": "खड़ा था।",
+          "start": 1.472,
+          "end": 2.093
+        },
+        {
+          "text": "और मेरे",
+          "start": 2.093,
+          "end": 2.506
+        },
+        {
+          "text": "पैर में…",
+          "start": 2.506,
+          "end": 3.265
+        },
+        {
+          "text": "चार घुँघरू।",
+          "start": 3.265,
+          "end": 4.092
+        }
+      ]
+    },
+    {
+      "id": "s2p5-recap",
+      "voice": "SUTRADHAR",
+      "fx": "boli-deep",
+      "scene": "recap",
+      "file": "story2/voiceover/part5/fx/s2p5-recap.wav",
+      "overlay": false,
+      "start": 6.492,
+      "end": 8.951,
+      "fileDuration": 3.43,
+      "captions": [
+        {
+          "text": "पधारो सा…",
+          "start": 6.492,
+          "end": 8.131
+        },
+        {
+          "text": "अभय।",
+          "start": 8.131,
+          "end": 8.951
+        }
+      ]
+    },
+    {
+      "id": "s2p5-whistle",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "face-off",
+      "file": "story2/voiceover/part5/fx/s2p5-whistle.wav",
+      "overlay": false,
+      "start": 9.951,
+      "end": 13.75,
+      "fileDuration": 3.931,
+      "captions": [
+        {
+          "text": "उसके होंठों पर",
+          "start": 9.951,
+          "end": 10.863
+        },
+        {
+          "text": "एक छोटी सी",
+          "start": 10.863,
+          "end": 11.471
+        },
+        {
+          "text": "सीटी थी।",
+          "start": 11.471,
+          "end": 12.154
+        },
+        {
+          "text": "हड्डी की।",
+          "start": 12.154,
+          "end": 12.914
+        },
+        {
+          "text": "उसकी बोली।",
+          "start": 12.914,
+          "end": 13.75
+        }
+      ]
+    },
+    {
+      "id": "s2p5-s1",
+      "voice": "SUTRADHAR",
+      "fx": "boli-deep",
+      "scene": "face-off",
+      "file": "story2/voiceover/part5/fx/s2p5-s1.wav",
+      "overlay": false,
+      "start": 14.35,
+      "end": 19.785,
+      "fileDuration": 6.275,
+      "captions": [
+        {
+          "text": "डेढ़ सौ बरस…",
+          "start": 14.35,
+          "end": 15.786
+        },
+        {
+          "text": "म्हारे हाथ",
+          "start": 15.786,
+          "end": 16.709
+        },
+        {
+          "text": "थक गया।",
+          "start": 16.709,
+          "end": 17.529
+        },
+        {
+          "text": "म्हने एक",
+          "start": 17.529,
+          "end": 18.247
+        },
+        {
+          "text": "कारीगर चाहिजे।",
+          "start": 18.247,
+          "end": 19.785
+        }
+      ]
+    },
+    {
+      "id": "s2p5-jerk",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "jerk",
+      "file": "story2/voiceover/part5/fx/s2p5-jerk.wav",
+      "overlay": false,
+      "start": 20.385,
+      "end": 28.464,
+      "fileDuration": 8.232,
+      "captions": [
+        {
+          "text": "उसने डंडी झटकी।",
+          "start": 20.385,
+          "end": 21.539
+        },
+        {
+          "text": "मैंने पैर",
+          "start": 21.539,
+          "end": 22.155
+        },
+        {
+          "text": "गड़ा दिए…",
+          "start": 22.155,
+          "end": 23.078
+        },
+        {
+          "text": "पर हर",
+          "start": 23.078,
+          "end": 23.386
+        },
+        {
+          "text": "झटके पर…",
+          "start": 23.386,
+          "end": 24.232
+        },
+        {
+          "text": "एक और",
+          "start": 24.232,
+          "end": 24.54
+        },
+        {
+          "text": "घुँघरू उगा।",
+          "start": 24.54,
+          "end": 25.463
+        },
+        {
+          "text": "और मेरी",
+          "start": 25.463,
+          "end": 25.925
+        },
+        {
+          "text": "पिंडलियों पर…",
+          "start": 25.925,
+          "end": 27.156
+        },
+        {
+          "text": "लकड़ी की धारियाँ।",
+          "start": 27.156,
+          "end": 28.464
+        }
+      ]
+    },
+    {
+      "id": "s2p5-k1",
+      "voice": "KESAR",
+      "fx": "room",
+      "scene": "kesar",
+      "file": "story2/voiceover/part5/fx/s2p5-k1.wav",
+      "overlay": false,
+      "start": 29.664,
+      "end": 37.759,
+      "fileDuration": 8.674,
+      "captions": [
+        {
+          "text": "म्हें भी",
+          "start": 29.664,
+          "end": 30.301
+        },
+        {
+          "text": "किराएदार थी,",
+          "start": 30.301,
+          "end": 31.21
+        },
+        {
+          "text": "छोरा…",
+          "start": 31.21,
+          "end": 32.029
+        },
+        {
+          "text": "उन्नीस सौ",
+          "start": 32.029,
+          "end": 32.756
+        },
+        {
+          "text": "बासठ में।",
+          "start": 32.756,
+          "end": 33.666
+        },
+        {
+          "text": "सातवीं रात म्हें",
+          "start": 33.666,
+          "end": 34.939
+        },
+        {
+          "text": "लकड़ी कोनी बणी…",
+          "start": 34.939,
+          "end": 36.486
+        },
+        {
+          "text": "इसकी नौकर बणी।",
+          "start": 36.486,
+          "end": 37.759
+        }
+      ]
+    },
+    {
+      "id": "s2p5-k2",
+      "voice": "KESAR",
+      "fx": "room",
+      "scene": "kesar",
+      "file": "story2/voiceover/part5/fx/s2p5-k2.wav",
+      "overlay": false,
+      "start": 38.259,
+      "end": 44.133,
+      "fileDuration": 6.492,
+      "captions": [
+        {
+          "text": "वो नियम",
+          "start": 38.259,
+          "end": 38.827
+        },
+        {
+          "text": "म्हें बचाणे खातर",
+          "start": 38.827,
+          "end": 40.154
+        },
+        {
+          "text": "बणाया था…",
+          "start": 40.154,
+          "end": 41.291
+        },
+        {
+          "text": "पर जो",
+          "start": 41.291,
+          "end": 41.67
+        },
+        {
+          "text": "मना करो…",
+          "start": 41.67,
+          "end": 42.712
+        },
+        {
+          "text": "इंसान वो",
+          "start": 42.712,
+          "end": 43.375
+        },
+        {
+          "text": "ही करे।",
+          "start": 43.375,
+          "end": 44.133
+        }
+      ]
+    },
+    {
+      "id": "s2p5-scream",
+      "voice": "SUTRADHAR",
+      "fx": "boli",
+      "scene": "snip",
+      "file": "story2/voiceover/part5/fx/s2p5-scream.wav",
+      "overlay": false,
+      "start": 45.333,
+      "end": 47.419,
+      "fileDuration": 2.247,
+      "captions": [
+        {
+          "text": "ईईईई—!",
+          "start": 45.333,
+          "end": 47.419
+        }
+      ]
+    },
+    {
+      "id": "s2p5-k3",
+      "voice": "KESAR",
+      "fx": "room",
+      "scene": "fall",
+      "file": "story2/voiceover/part5/fx/s2p5-k3.wav",
+      "overlay": false,
+      "start": 47.919,
+      "end": 54.236,
+      "fileDuration": 6.949,
+      "captions": [
+        {
+          "text": "बोली तोड़,",
+          "start": 47.919,
+          "end": 48.651
+        },
+        {
+          "text": "छोरा…",
+          "start": 48.651,
+          "end": 49.475
+        },
+        {
+          "text": "पर याद राखजे…",
+          "start": 49.475,
+          "end": 50.849
+        },
+        {
+          "text": "डोर टूटती कोनी…",
+          "start": 50.849,
+          "end": 52.405
+        },
+        {
+          "text": "सिर्फ़ हाथ",
+          "start": 52.405,
+          "end": 53.229
+        },
+        {
+          "text": "बदलते हैं।",
+          "start": 53.229,
+          "end": 54.236
+        }
+      ]
+    },
+    {
+      "id": "s2p5-fight",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "fight",
+      "file": "story2/voiceover/part5/fx/s2p5-fight.wav",
+      "overlay": false,
+      "start": 55.636,
+      "end": 64.188,
+      "fileDuration": 8.67,
+      "captions": [
+        {
+          "text": "ऊपर पूरी हवेली",
+          "start": 55.636,
+          "end": 56.552
+        },
+        {
+          "text": "नाचने लगी।",
+          "start": 56.552,
+          "end": 57.392
+        },
+        {
+          "text": "छठा घुँघरू।",
+          "start": 57.392,
+          "end": 58.309
+        },
+        {
+          "text": "तभी मुनिया उसकी",
+          "start": 58.309,
+          "end": 59.301
+        },
+        {
+          "text": "बाँह पर चढ़ी…",
+          "start": 59.301,
+          "end": 60.447
+        },
+        {
+          "text": "और केसर बाई",
+          "start": 60.447,
+          "end": 61.134
+        },
+        {
+          "text": "की कैंची से…",
+          "start": 61.134,
+          "end": 62.203
+        },
+        {
+          "text": "मेरे दाहिने",
+          "start": 62.203,
+          "end": 62.966
+        },
+        {
+          "text": "हाथ की डोर",
+          "start": 62.966,
+          "end": 63.577
+        },
+        {
+          "text": "काट दी।",
+          "start": 63.577,
+          "end": 64.188
+        }
+      ]
+    },
+    {
+      "id": "s2p5-aah",
+      "voice": "MUNIA",
+      "fx": "ear",
+      "scene": "fight",
+      "file": "story2/voiceover/part5/fx/s2p5-aah.wav",
+      "overlay": false,
+      "start": 64.788,
+      "end": 65.915,
+      "fileDuration": 1.127,
+      "captions": [
+        {
+          "text": "आह—!",
+          "start": 64.788,
+          "end": 65.915
+        }
+      ]
+    },
+    {
+      "id": "s2p5-grab",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "grab",
+      "file": "story2/voiceover/part5/fx/s2p5-grab.wav",
+      "overlay": false,
+      "start": 66.415,
+      "end": 71.421,
+      "fileDuration": 5.098,
+      "captions": [
+        {
+          "text": "मैंने आगे झपटकर…",
+          "start": 66.415,
+          "end": 67.917
+        },
+        {
+          "text": "उसकी सीटी",
+          "start": 67.917,
+          "end": 68.584
+        },
+        {
+          "text": "खींच ली।",
+          "start": 68.584,
+          "end": 69.335
+        },
+        {
+          "text": "और तब…",
+          "start": 69.335,
+          "end": 70.086
+        },
+        {
+          "text": "उसका चेहरा देखा।",
+          "start": 70.086,
+          "end": 71.421
+        }
+      ]
+    },
+    {
+      "id": "s2p5-face",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "face",
+      "file": "story2/voiceover/part5/fx/s2p5-face.wav",
+      "overlay": false,
+      "start": 73.021,
+      "end": 78.001,
+      "fileDuration": 5.171,
+      "captions": [
+        {
+          "text": "वो चेहरा…",
+          "start": 73.021,
+          "end": 73.926
+        },
+        {
+          "text": "चेहरा नहीं था।",
+          "start": 73.926,
+          "end": 74.983
+        },
+        {
+          "text": "अधूरी पेंट की",
+          "start": 74.983,
+          "end": 75.813
+        },
+        {
+          "text": "हुई लकड़ी।",
+          "start": 75.813,
+          "end": 76.643
+        },
+        {
+          "text": "मैंने सीटी",
+          "start": 76.643,
+          "end": 77.322
+        },
+        {
+          "text": "तोड़ दी।",
+          "start": 77.322,
+          "end": 78.001
+        }
+      ]
+    },
+    {
+      "id": "s2p5-rain",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "rain",
+      "file": "story2/voiceover/part5/fx/s2p5-rain.wav",
+      "overlay": false,
+      "start": 79.601,
+      "end": 85.939,
+      "fileDuration": 6.482,
+      "captions": [
+        {
+          "text": "लाखों धागे…",
+          "start": 79.601,
+          "end": 80.71
+        },
+        {
+          "text": "बारिश की",
+          "start": 80.71,
+          "end": 81.265
+        },
+        {
+          "text": "तरह गिरे।",
+          "start": 81.265,
+          "end": 82.057
+        },
+        {
+          "text": "पूरी हवेली",
+          "start": 82.057,
+          "end": 82.77
+        },
+        {
+          "text": "की कठपुतलियाँ…",
+          "start": 82.77,
+          "end": 84.117
+        },
+        {
+          "text": "ज़मीन पर।",
+          "start": 84.117,
+          "end": 84.909
+        },
+        {
+          "text": "फिर सन्नाटा।",
+          "start": 84.909,
+          "end": 85.939
+        }
+      ]
+    },
+    {
+      "id": "s2p5-thanks",
+      "voice": "MUNIA",
+      "fx": "echo",
+      "scene": "munia",
+      "file": "story2/voiceover/part5/fx/s2p5-thanks.wav",
+      "overlay": false,
+      "start": 87.539,
+      "end": 89.939,
+      "fileDuration": 4.715,
+      "captions": [
+        {
+          "text": "हीही…",
+          "start": 87.539,
+          "end": 88.37
+        },
+        {
+          "text": "शुक्रिया भैया…",
+          "start": 88.37,
+          "end": 89.939
+        }
+      ]
+    },
+    {
+      "id": "s2p5-crawl",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "crawl",
+      "file": "story2/voiceover/part5/fx/s2p5-crawl.wav",
+      "overlay": false,
+      "start": 90.939,
+      "end": 98.931,
+      "fileDuration": 8.143,
+      "captions": [
+        {
+          "text": "पर धागे…",
+          "start": 90.939,
+          "end": 91.753
+        },
+        {
+          "text": "वापस उस",
+          "start": 91.753,
+          "end": 92.197
+        },
+        {
+          "text": "डंडी की तरफ़",
+          "start": 92.197,
+          "end": 92.937
+        },
+        {
+          "text": "रेंगने लगे…",
+          "start": 92.937,
+          "end": 93.973
+        },
+        {
+          "text": "और सूत्रधार का",
+          "start": 93.973,
+          "end": 94.861
+        },
+        {
+          "text": "शरीर हिला।",
+          "start": 94.861,
+          "end": 95.675
+        },
+        {
+          "text": "अगर ये",
+          "start": 95.675,
+          "end": 96.045
+        },
+        {
+          "text": "डंडी किसी ने",
+          "start": 96.045,
+          "end": 96.785
+        },
+        {
+          "text": "नहीं पकड़ी…",
+          "start": 96.785,
+          "end": 97.821
+        },
+        {
+          "text": "तो वो",
+          "start": 97.821,
+          "end": 98.117
+        },
+        {
+          "text": "फिर उठेगा।",
+          "start": 98.117,
+          "end": 98.931
+        }
+      ]
+    },
+    {
+      "id": "s2p5-pick",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "pick",
+      "file": "story2/voiceover/part5/fx/s2p5-pick.wav",
+      "overlay": false,
+      "start": 99.831,
+      "end": 100.938,
+      "fileDuration": 1.284,
+      "captions": [
+        {
+          "text": "मैंने डंडी",
+          "start": 99.831,
+          "end": 100.417
+        },
+        {
+          "text": "उठा ली।",
+          "start": 100.417,
+          "end": 100.938
+        }
+      ]
+    },
+    {
+      "id": "s2p5-seventh",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "seventh",
+      "file": "story2/voiceover/part5/fx/s2p5-seventh.wav",
+      "overlay": false,
+      "start": 102.338,
+      "end": 107.126,
+      "fileDuration": 4.931,
+      "captions": [
+        {
+          "text": "सातवाँ घुँघरू बजा…",
+          "start": 102.338,
+          "end": 103.668
+        },
+        {
+          "text": "पर मैं लकड़ी",
+          "start": 103.668,
+          "end": 104.333
+        },
+        {
+          "text": "नहीं बना।",
+          "start": 104.333,
+          "end": 104.998
+        },
+        {
+          "text": "क्योंकि अब…",
+          "start": 104.998,
+          "end": 105.929
+        },
+        {
+          "text": "डोर मेरे हाथ",
+          "start": 105.929,
+          "end": 106.594
+        },
+        {
+          "text": "में थी।",
+          "start": 106.594,
+          "end": 107.126
+        }
+      ]
+    },
+    {
+      "id": "s2p5-end-1",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "after",
+      "file": "story2/voiceover/part5/fx/s2p5-end-1.wav",
+      "overlay": false,
+      "start": 108.526,
+      "end": 118.356,
+      "fileDuration": 9.956,
+      "captions": [
+        {
+          "text": "सनी की",
+          "start": 108.526,
+          "end": 108.907
+        },
+        {
+          "text": "कलाई का निशान",
+          "start": 108.907,
+          "end": 109.745
+        },
+        {
+          "text": "मिट गया।",
+          "start": 109.745,
+          "end": 110.431
+        },
+        {
+          "text": "वीडियो हट गई।",
+          "start": 110.431,
+          "end": 111.422
+        },
+        {
+          "text": "और मैं…",
+          "start": 111.422,
+          "end": 112.184
+        },
+        {
+          "text": "आज भी उसी",
+          "start": 112.184,
+          "end": 112.717
+        },
+        {
+          "text": "हवेली में हूँ।",
+          "start": 112.717,
+          "end": 113.784
+        },
+        {
+          "text": "हर रात बारह",
+          "start": 113.784,
+          "end": 114.47
+        },
+        {
+          "text": "चालीस पर…",
+          "start": 114.47,
+          "end": 115.384
+        },
+        {
+          "text": "डोर कस के",
+          "start": 115.384,
+          "end": 115.918
+        },
+        {
+          "text": "पकड़ता हूँ…",
+          "start": 115.918,
+          "end": 116.984
+        },
+        {
+          "text": "ताकि कोई",
+          "start": 116.984,
+          "end": 117.518
+        },
+        {
+          "text": "नाचे नहीं।",
+          "start": 117.518,
+          "end": 118.356
+        }
+      ]
+    },
+    {
+      "id": "s2p5-end-2",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "keeper",
+      "file": "story2/voiceover/part5/fx/s2p5-end-2.wav",
+      "overlay": false,
+      "start": 119.156,
+      "end": 127.377,
+      "fileDuration": 8.305,
+      "captions": [
+        {
+          "text": "पर मेरे हाथ…",
+          "start": 119.156,
+          "end": 120.252
+        },
+        {
+          "text": "थकने लगे हैं।",
+          "start": 120.252,
+          "end": 121.27
+        },
+        {
+          "text": "कल रात",
+          "start": 121.27,
+          "end": 121.661
+        },
+        {
+          "text": "मेरी उँगलियाँ…",
+          "start": 121.661,
+          "end": 122.992
+        },
+        {
+          "text": "अपने आप…",
+          "start": 122.992,
+          "end": 123.854
+        },
+        {
+          "text": "एक नई लकड़ी",
+          "start": 123.854,
+          "end": 124.558
+        },
+        {
+          "text": "छीलने लगीं।",
+          "start": 124.558,
+          "end": 125.498
+        },
+        {
+          "text": "उस पर",
+          "start": 125.498,
+          "end": 125.811
+        },
+        {
+          "text": "एक चेहरा उभर",
+          "start": 125.811,
+          "end": 126.594
+        },
+        {
+          "text": "रहा है…",
+          "start": 126.594,
+          "end": 127.377
+        }
+      ]
+    },
+    {
+      "id": "s2p5-yours",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "yours",
+      "file": "story2/voiceover/part5/fx/s2p5-yours.wav",
+      "overlay": false,
+      "start": 128.377,
+      "end": 129.999,
+      "fileDuration": 1.778,
+      "captions": [
+        {
+          "text": "शायद…",
+          "start": 128.377,
+          "end": 129.107
+        },
+        {
+          "text": "तुम्हारा।",
+          "start": 129.107,
+          "end": 129.999
+        }
+      ]
+    },
+    {
+      "id": "s2p5-final",
+      "voice": "NARRATOR",
+      "fx": "boli-light",
+      "scene": "final",
+      "file": "story2/voiceover/part5/fx/s2p5-final.wav",
+      "overlay": false,
+      "start": 131.199,
+      "end": 134.955,
+      "fileDuration": 3.995,
+      "captions": [
+        {
+          "text": "नया किराएदार चाहिए।",
+          "start": 131.199,
+          "end": 132.626
+        },
+        {
+          "text": "पाँच सौ",
+          "start": 132.626,
+          "end": 133.077
+        },
+        {
+          "text": "रुपये महीना…",
+          "start": 133.077,
+          "end": 134.204
+        },
+        {
+          "text": "पधारो सा।",
+          "start": 134.204,
+          "end": 134.955
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 4.442
+    },
+    {
+      "id": "recap",
+      "start": 4.442,
+      "end": 9.301
+    },
+    {
+      "id": "face-off",
+      "start": 9.301,
+      "end": 20.085
+    },
+    {
+      "id": "jerk",
+      "start": 20.085,
+      "end": 28.814
+    },
+    {
+      "id": "kesar",
+      "start": 28.814,
+      "end": 44.483
+    },
+    {
+      "id": "snip",
+      "start": 44.483,
+      "end": 47.669
+    },
+    {
+      "id": "fall",
+      "start": 47.669,
+      "end": 54.586
+    },
+    {
+      "id": "fight",
+      "start": 54.586,
+      "end": 66.165
+    },
+    {
+      "id": "grab",
+      "start": 66.165,
+      "end": 71.771
+    },
+    {
+      "id": "face",
+      "start": 71.771,
+      "end": 78.351
+    },
+    {
+      "id": "rain",
+      "start": 78.351,
+      "end": 86.289
+    },
+    {
+      "id": "munia",
+      "start": 86.289,
+      "end": 90.289
+    },
+    {
+      "id": "crawl",
+      "start": 90.289,
+      "end": 99.281
+    },
+    {
+      "id": "pick",
+      "start": 99.281,
+      "end": 101.288
+    },
+    {
+      "id": "seventh",
+      "start": 101.288,
+      "end": 107.476
+    },
+    {
+      "id": "after",
+      "start": 107.476,
+      "end": 118.706
+    },
+    {
+      "id": "keeper",
+      "start": 118.706,
+      "end": 127.727
+    },
+    {
+      "id": "yours",
+      "start": 127.727,
+      "end": 130.349
+    },
+    {
+      "id": "final",
+      "start": 130.349,
+      "end": 142.455
+    }
+  ]
+}

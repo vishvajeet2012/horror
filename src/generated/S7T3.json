@@ -1,0 +1,299 @@
+{
+  "fps": 30,
+  "duration": 30.724,
+  "durationInFrames": 922,
+  "segments": [
+    {
+      "id": "t3-hook",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "hook",
+      "file": "story7/voiceover/trailer3/fx/t3-hook.wav",
+      "overlay": false,
+      "start": 0.3,
+      "end": 3.171,
+      "fileDuration": 2.963,
+      "captions": [
+        {
+          "text": "अभी…",
+          "start": 0.3,
+          "end": 0.889
+        },
+        {
+          "text": "अपने पीछे की",
+          "start": 0.889,
+          "end": 1.625
+        },
+        {
+          "text": "दीवार की तरफ़",
+          "start": 1.625,
+          "end": 2.435
+        },
+        {
+          "text": "मत देखना।",
+          "start": 2.435,
+          "end": 3.171
+        }
+      ]
+    },
+    {
+      "id": "t3-dadi1",
+      "voice": "DADI",
+      "fx": "close",
+      "scene": "dadi",
+      "file": "story7/voiceover/trailer3/fx/t3-dadi1.wav",
+      "overlay": false,
+      "start": 3.771,
+      "end": 7.679,
+      "fileDuration": 3.919,
+      "captions": [
+        {
+          "text": "छह गिने…",
+          "start": 3.771,
+          "end": 5.253
+        },
+        {
+          "text": "तो मुन्नी",
+          "start": 5.253,
+          "end": 6.331
+        },
+        {
+          "text": "लौट आएगी।",
+          "start": 6.331,
+          "end": 7.679
+        }
+      ]
+    },
+    {
+      "id": "t3-dadi2",
+      "voice": "DADI",
+      "fx": "close",
+      "scene": "dadi",
+      "file": "story7/voiceover/trailer3/fx/t3-dadi2.wav",
+      "overlay": false,
+      "start": 7.979,
+      "end": 10.127,
+      "fileDuration": 2.161,
+      "captions": [
+        {
+          "text": "पर दीवार की",
+          "start": 7.979,
+          "end": 8.82
+        },
+        {
+          "text": "तरफ़ मत देखना।",
+          "start": 8.82,
+          "end": 10.127
+        }
+      ]
+    },
+    {
+      "id": "t3-count",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "count",
+      "file": "story7/voiceover/trailer3/fx/t3-count.wav",
+      "overlay": false,
+      "start": 11.727,
+      "end": 15.569,
+      "fileDuration": 3.958,
+      "captions": [
+        {
+          "text": "एक…",
+          "start": 11.727,
+          "end": 12.312
+        },
+        {
+          "text": "दो…",
+          "start": 12.312,
+          "end": 12.896
+        },
+        {
+          "text": "तीन…",
+          "start": 12.896,
+          "end": 13.564
+        },
+        {
+          "text": "चार…",
+          "start": 13.564,
+          "end": 14.233
+        },
+        {
+          "text": "पाँच…",
+          "start": 14.233,
+          "end": 14.984
+        },
+        {
+          "text": "छह…",
+          "start": 14.984,
+          "end": 15.569
+        }
+      ]
+    },
+    {
+      "id": "t3-saat",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "saat",
+      "file": "story7/voiceover/trailer3/fx/t3-saat.wav",
+      "overlay": false,
+      "start": 16.269,
+      "end": 16.818,
+      "fileDuration": 0.717,
+      "captions": [
+        {
+          "text": "…सात?",
+          "start": 16.269,
+          "end": 16.818
+        }
+      ]
+    },
+    {
+      "id": "t3-chorus-a",
+      "voice": "MAA",
+      "fx": "whisper-around",
+      "scene": "chorus",
+      "file": "story7/voiceover/trailer3/fx/t3-chorus-a.wav",
+      "overlay": false,
+      "start": 18.018,
+      "end": 21.018,
+      "fileDuration": 3.5,
+      "captions": []
+    },
+    {
+      "id": "t3-chorus-b",
+      "voice": "CHACHI",
+      "fx": "far",
+      "scene": "chorus",
+      "file": "story7/voiceover/trailer3/fx/t3-chorus-b.wav",
+      "overlay": true,
+      "start": 18.098,
+      "end": 20.368,
+      "fileDuration": 3.708,
+      "captions": []
+    },
+    {
+      "id": "t3-chorus-c",
+      "voice": "MUNNI",
+      "fx": "far",
+      "scene": "chorus",
+      "file": "story7/voiceover/trailer3/fx/t3-chorus-c.wav",
+      "overlay": true,
+      "start": 18.168,
+      "end": 21.168,
+      "fileDuration": 4.353,
+      "captions": []
+    },
+    {
+      "id": "t3-shout",
+      "voice": "DADI",
+      "fx": "narrator",
+      "scene": "shout",
+      "file": "story7/voiceover/trailer3/fx/t3-shout.wav",
+      "overlay": false,
+      "start": 21.418,
+      "end": 23.916,
+      "fileDuration": 2.498,
+      "captions": [
+        {
+          "text": "दीवार की",
+          "start": 21.418,
+          "end": 22.117
+        },
+        {
+          "text": "तरफ़ मत देख!",
+          "start": 22.117,
+          "end": 23.117
+        },
+        {
+          "text": "गिनता रह!",
+          "start": 23.117,
+          "end": 23.916
+        }
+      ]
+    },
+    {
+      "id": "t3-munni",
+      "voice": "MUNNI",
+      "fx": "ear",
+      "scene": "munni",
+      "file": "story7/voiceover/trailer3/fx/t3-munni.wav",
+      "overlay": false,
+      "start": 25.516,
+      "end": 27.335,
+      "fileDuration": 1.906,
+      "captions": [
+        {
+          "text": "भैया…",
+          "start": 25.516,
+          "end": 27.335
+        }
+      ]
+    },
+    {
+      "id": "t3-cta",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "end",
+      "file": "story7/voiceover/trailer3/fx/t3-cta.wav",
+      "overlay": false,
+      "start": 27.835,
+      "end": 29.324,
+      "fileDuration": 1.595,
+      "captions": [
+        {
+          "text": "भाग 3…",
+          "start": 27.835,
+          "end": 28.623
+        },
+        {
+          "text": "आज रात।",
+          "start": 28.623,
+          "end": 29.324
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 3.471
+    },
+    {
+      "id": "dadi",
+      "start": 3.471,
+      "end": 10.477
+    },
+    {
+      "id": "count",
+      "start": 10.477,
+      "end": 15.919
+    },
+    {
+      "id": "saat",
+      "start": 15.919,
+      "end": 17.168
+    },
+    {
+      "id": "chorus",
+      "start": 17.168,
+      "end": 21.218
+    },
+    {
+      "id": "shout",
+      "start": 21.218,
+      "end": 24.266
+    },
+    {
+      "id": "munni",
+      "start": 24.266,
+      "end": 27.585
+    },
+    {
+      "id": "end",
+      "start": 27.585,
+      "end": 30.724
+    }
+  ]
+}

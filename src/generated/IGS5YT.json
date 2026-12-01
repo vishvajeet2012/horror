@@ -1,0 +1,258 @@
+{
+  "fps": 30,
+  "duration": 32.978,
+  "durationInFrames": 990,
+  "segments": [
+    {
+      "id": "uy-call",
+      "voice": "MAA",
+      "fx": "far",
+      "scene": "door",
+      "file": "story5/voiceover/ig-yt-story/fx/uy-call.wav",
+      "overlay": false,
+      "start": 0.1,
+      "end": 1.098,
+      "fileDuration": 2.462,
+      "captions": []
+    },
+    {
+      "id": "uy-intro",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "door",
+      "file": "story5/voiceover/ig-yt-story/fx/uy-intro.wav",
+      "overlay": false,
+      "start": 1.448,
+      "end": 6.679,
+      "fileDuration": 5.297,
+      "captions": [
+        {
+          "text": "चौथा कंधा देखकर",
+          "start": 1.448,
+          "end": 2.38
+        },
+        {
+          "text": "सो मत जाना…",
+          "start": 2.38,
+          "end": 3.311
+        },
+        {
+          "text": "आज रात बाहर",
+          "start": 3.311,
+          "end": 3.956
+        },
+        {
+          "text": "चौराहे पर सिंदूर,",
+          "start": 3.956,
+          "end": 4.959
+        },
+        {
+          "text": "नींबू और एक",
+          "start": 4.959,
+          "end": 5.604
+        },
+        {
+          "text": "गुड़िया रखी है।",
+          "start": 5.604,
+          "end": 6.679
+        }
+      ]
+    },
+    {
+      "id": "uy-upload",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "youtube",
+      "file": "story5/voiceover/ig-yt-story/fx/uy-upload.wav",
+      "overlay": false,
+      "start": 6.979,
+      "end": 15.427,
+      "fileDuration": 8.546,
+      "captions": [
+        {
+          "text": "एक लड़के ने",
+          "start": 6.979,
+          "end": 7.683
+        },
+        {
+          "text": "गलती से उसे",
+          "start": 7.683,
+          "end": 8.387
+        },
+        {
+          "text": "लाँघ दिया…",
+          "start": 8.387,
+          "end": 9.404
+        },
+        {
+          "text": "और उस",
+          "start": 9.404,
+          "end": 9.717
+        },
+        {
+          "text": "रात से कोई",
+          "start": 9.717,
+          "end": 10.343
+        },
+        {
+          "text": "हर रात…",
+          "start": 10.343,
+          "end": 11.125
+        },
+        {
+          "text": "उसके साथ सात",
+          "start": 11.125,
+          "end": 11.907
+        },
+        {
+          "text": "फेरे ले रही",
+          "start": 11.907,
+          "end": 12.611
+        },
+        {
+          "text": "है! उतारा की",
+          "start": 12.611,
+          "end": 13.393
+        },
+        {
+          "text": "पूरी कहानी",
+          "start": 13.393,
+          "end": 14.097
+        },
+        {
+          "text": "YouTube पर आ",
+          "start": 14.097,
+          "end": 14.879
+        },
+        {
+          "text": "गई है।",
+          "start": 14.879,
+          "end": 15.427
+        }
+      ]
+    },
+    {
+      "id": "uy-nani",
+      "voice": "NANI",
+      "fx": "whisper-around",
+      "scene": "photo",
+      "file": "story5/voiceover/ig-yt-story/fx/uy-nani.wav",
+      "overlay": false,
+      "start": 15.777,
+      "end": 25.363,
+      "fileDuration": 9.586,
+      "captions": [
+        {
+          "text": "पर याद रखना…",
+          "start": 15.777,
+          "end": 17.205
+        },
+        {
+          "text": "असली बला चौराहे",
+          "start": 17.205,
+          "end": 18.53
+        },
+        {
+          "text": "पर नहीं…",
+          "start": 18.53,
+          "end": 19.652
+        },
+        {
+          "text": "घर के",
+          "start": 19.652,
+          "end": 20.06
+        },
+        {
+          "text": "अंदर इंतज़ार कर",
+          "start": 20.06,
+          "end": 21.386
+        },
+        {
+          "text": "रही है।",
+          "start": 21.386,
+          "end": 22.202
+        },
+        {
+          "text": "सातवाँ फेरा…",
+          "start": 22.202,
+          "end": 23.731
+        },
+        {
+          "text": "आज रात",
+          "start": 23.731,
+          "end": 24.241
+        },
+        {
+          "text": "पूरा होगा।",
+          "start": 24.241,
+          "end": 25.363
+        }
+      ]
+    },
+    {
+      "id": "uy-cta",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "end",
+      "file": "story5/voiceover/ig-yt-story/fx/uy-cta.wav",
+      "overlay": false,
+      "start": 25.913,
+      "end": 31.378,
+      "fileDuration": 5.637,
+      "captions": [
+        {
+          "text": "सातवें फेरे से",
+          "start": 25.913,
+          "end": 26.787
+        },
+        {
+          "text": "पहले कौन मरेगा?",
+          "start": 26.787,
+          "end": 27.88
+        },
+        {
+          "text": "नीचे लिंक पर",
+          "start": 27.88,
+          "end": 28.609
+        },
+        {
+          "text": "क्लिक करो…",
+          "start": 28.609,
+          "end": 29.556
+        },
+        {
+          "text": "और YouTube पर",
+          "start": 29.556,
+          "end": 30.358
+        },
+        {
+          "text": "पूरी कहानी देखो!",
+          "start": 30.358,
+          "end": 31.378
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "door",
+      "start": 0,
+      "end": 6.829
+    },
+    {
+      "id": "youtube",
+      "start": 6.829,
+      "end": 15.602
+    },
+    {
+      "id": "photo",
+      "start": 15.602,
+      "end": 25.638
+    },
+    {
+      "id": "end",
+      "start": 25.638,
+      "end": 32.978
+    }
+  ]
+}

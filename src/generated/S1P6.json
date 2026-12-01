@@ -1,0 +1,1160 @@
+{
+  "fps": 30,
+  "duration": 173.455,
+  "durationInFrames": 5204,
+  "segments": [
+    {
+      "id": "p6-hook-call",
+      "voice": "AARU",
+      "fx": "well",
+      "scene": "hook",
+      "file": "story1/voiceover/part6/fx/p6-hook-call.wav",
+      "overlay": false,
+      "start": 0.15,
+      "end": 0.596,
+      "fileDuration": 2.845,
+      "captions": []
+    },
+    {
+      "id": "p6-hook",
+      "voice": "MAA",
+      "fx": "close",
+      "scene": "hook",
+      "file": "story1/voiceover/part6/fx/p6-hook.wav",
+      "overlay": false,
+      "start": 0.796,
+      "end": 7.025,
+      "fileDuration": 6.243,
+      "captions": [
+        {
+          "text": "आज रात…",
+          "start": 0.796,
+          "end": 1.87
+        },
+        {
+          "text": "कोई मरा",
+          "start": 1.87,
+          "end": 2.514
+        },
+        {
+          "text": "हुआ अपना…",
+          "start": 2.514,
+          "end": 3.803
+        },
+        {
+          "text": "आपको पुकारे…",
+          "start": 3.803,
+          "end": 5.414
+        },
+        {
+          "text": "तो जवाब",
+          "start": 5.414,
+          "end": 6.058
+        },
+        {
+          "text": "मत देना।",
+          "start": 6.058,
+          "end": 7.025
+        }
+      ]
+    },
+    {
+      "id": "p6-hook-2",
+      "voice": "MAA",
+      "fx": "narrator",
+      "scene": "hook",
+      "file": "story1/voiceover/part6/fx/p6-hook-2.wav",
+      "overlay": false,
+      "start": 7.375,
+      "end": 12.685,
+      "fileDuration": 5.397,
+      "captions": [
+        {
+          "text": "मेरे बेटे को",
+          "start": 7.375,
+          "end": 8.291
+        },
+        {
+          "text": "गए एक साल",
+          "start": 8.291,
+          "end": 8.931
+        },
+        {
+          "text": "हुआ था।",
+          "start": 8.931,
+          "end": 9.664
+        },
+        {
+          "text": "उस रात…",
+          "start": 9.664,
+          "end": 10.579
+        },
+        {
+          "text": "कुएँ से उसने",
+          "start": 10.579,
+          "end": 11.495
+        },
+        {
+          "text": "मुझे पुकारा।",
+          "start": 11.495,
+          "end": 12.685
+        }
+      ]
+    },
+    {
+      "id": "p6-recap-haan",
+      "voice": "AARU",
+      "fx": "narrator",
+      "scene": "recap",
+      "file": "story1/voiceover/part6/fx/p6-recap-haan.wav",
+      "overlay": false,
+      "start": 13.035,
+      "end": 13.609,
+      "fileDuration": 0.718,
+      "captions": []
+    },
+    {
+      "id": "p6-recap-cry",
+      "voice": "MAA",
+      "fx": "narrator",
+      "scene": "recap",
+      "file": "story1/voiceover/part6/fx/p6-recap-cry.wav",
+      "overlay": false,
+      "start": 15.359,
+      "end": 18.682,
+      "fileDuration": 3.323,
+      "captions": []
+    },
+    {
+      "id": "p6-tape-intro",
+      "voice": "MAA",
+      "fx": "narrator",
+      "scene": "tape",
+      "file": "story1/voiceover/part6/fx/p6-tape-intro.wav",
+      "overlay": false,
+      "start": 19.232,
+      "end": 25.971,
+      "fileDuration": 6.802,
+      "captions": [
+        {
+          "text": "आरू की नानी…",
+          "start": 19.232,
+          "end": 20.804
+        },
+        {
+          "text": "मेरी माँ…",
+          "start": 20.804,
+          "end": 22.152
+        },
+        {
+          "text": "की आख़िरी टेप।",
+          "start": 22.152,
+          "end": 23.725
+        },
+        {
+          "text": "ऊपर लिखा था",
+          "start": 23.725,
+          "end": 24.736
+        },
+        {
+          "text": "— मत सुनना।",
+          "start": 24.736,
+          "end": 25.971
+        }
+      ]
+    },
+    {
+      "id": "p6-nani-1",
+      "voice": "NANI",
+      "fx": "cassette",
+      "scene": "tape",
+      "file": "story1/voiceover/part6/fx/p6-nani-1.wav",
+      "overlay": false,
+      "start": 26.671,
+      "end": 33.275,
+      "fileDuration": 7.004,
+      "captions": [
+        {
+          "text": "बरसी की रात…",
+          "start": 26.671,
+          "end": 28.265
+        },
+        {
+          "text": "वो तीसरी बार",
+          "start": 28.265,
+          "end": 29.404
+        },
+        {
+          "text": "भी बोलती है।",
+          "start": 29.404,
+          "end": 30.77
+        },
+        {
+          "text": "तब भी…",
+          "start": 30.77,
+          "end": 31.795
+        },
+        {
+          "text": "जवाब मत देना।",
+          "start": 31.795,
+          "end": 33.275
+        }
+      ]
+    },
+    {
+      "id": "p6-nani-pc",
+      "voice": "NANI",
+      "fx": "narrator",
+      "scene": "tape",
+      "file": "story1/voiceover/part6/fx/p6-nani-pc.wav",
+      "overlay": false,
+      "start": 33.675,
+      "end": 35.788,
+      "fileDuration": 2.513,
+      "captions": [
+        {
+          "text": "कमला…",
+          "start": 33.675,
+          "end": 34.539
+        },
+        {
+          "text": "पहली नहीं थी।",
+          "start": 34.539,
+          "end": 35.788
+        }
+      ]
+    },
+    {
+      "id": "p6-nani-2",
+      "voice": "NANI",
+      "fx": "cassette",
+      "scene": "tape",
+      "file": "story1/voiceover/part6/fx/p6-nani-2.wav",
+      "overlay": false,
+      "start": 36.138,
+      "end": 42.302,
+      "fileDuration": 6.564,
+      "captions": [
+        {
+          "text": "पहली का नाम…",
+          "start": 36.138,
+          "end": 37.289
+        },
+        {
+          "text": "इस घर ने",
+          "start": 37.289,
+          "end": 37.782
+        },
+        {
+          "text": "मिटा दिया।",
+          "start": 37.782,
+          "end": 38.686
+        },
+        {
+          "text": "उसका असली नाम",
+          "start": 38.686,
+          "end": 39.59
+        },
+        {
+          "text": "कोई ले दे…",
+          "start": 39.59,
+          "end": 40.576
+        },
+        {
+          "text": "तो ये कुआँ",
+          "start": 40.576,
+          "end": 41.234
+        },
+        {
+          "text": "चुप हो जाएगा।",
+          "start": 41.234,
+          "end": 42.302
+        }
+      ]
+    },
+    {
+      "id": "p6-303",
+      "voice": "MAA",
+      "fx": "narrator",
+      "scene": "w303",
+      "file": "story1/voiceover/part6/fx/p6-303.wav",
+      "overlay": false,
+      "start": 43.002,
+      "end": 49.703,
+      "fileDuration": 6.751,
+      "captions": [
+        {
+          "text": "हर रात",
+          "start": 43.002,
+          "end": 43.437
+        },
+        {
+          "text": "तीन बजकर तीन",
+          "start": 43.437,
+          "end": 44.307
+        },
+        {
+          "text": "मिनट पर…",
+          "start": 44.307,
+          "end": 45.265
+        },
+        {
+          "text": "मैं इसी मुँडेर",
+          "start": 45.265,
+          "end": 46.309
+        },
+        {
+          "text": "पर बैठकर आरू",
+          "start": 46.309,
+          "end": 47.179
+        },
+        {
+          "text": "को पुकारती थी।",
+          "start": 47.179,
+          "end": 48.398
+        },
+        {
+          "text": "आँखें बंद करके।",
+          "start": 48.398,
+          "end": 49.703
+        }
+      ]
+    },
+    {
+      "id": "p6-aaru",
+      "voice": "MAA",
+      "fx": "close",
+      "scene": "w303",
+      "file": "story1/voiceover/part6/fx/p6-aaru.wav",
+      "overlay": false,
+      "start": 50.403,
+      "end": 51.581,
+      "fileDuration": 1.182,
+      "captions": [
+        {
+          "text": "आरू…",
+          "start": 50.403,
+          "end": 51.581
+        }
+      ]
+    },
+    {
+      "id": "p6-call1",
+      "voice": "AARU",
+      "fx": "well",
+      "scene": "call1",
+      "file": "story1/voiceover/part6/fx/p6-call1.wav",
+      "overlay": false,
+      "start": 53.481,
+      "end": 53.927,
+      "fileDuration": 2.845,
+      "captions": [
+        {
+          "text": "माँ…",
+          "start": 53.481,
+          "end": 53.927
+        }
+      ]
+    },
+    {
+      "id": "p6-pehli",
+      "voice": "MAA",
+      "fx": "narrator",
+      "scene": "call1",
+      "file": "story1/voiceover/part6/fx/p6-pehli.wav",
+      "overlay": false,
+      "start": 55.127,
+      "end": 58.741,
+      "fileDuration": 3.689,
+      "captions": [
+        {
+          "text": "एक साल में",
+          "start": 55.127,
+          "end": 55.908
+        },
+        {
+          "text": "पहली बार…",
+          "start": 55.908,
+          "end": 57.081
+        },
+        {
+          "text": "कुएँ ने",
+          "start": 57.081,
+          "end": 57.667
+        },
+        {
+          "text": "जवाब दिया।",
+          "start": 57.667,
+          "end": 58.741
+        }
+      ]
+    },
+    {
+      "id": "p6-niyam",
+      "voice": "MAA",
+      "fx": "narrator",
+      "scene": "chup",
+      "file": "story1/voiceover/part6/fx/p6-niyam.wav",
+      "overlay": false,
+      "start": 59.241,
+      "end": 66.223,
+      "fileDuration": 7.039,
+      "captions": [
+        {
+          "text": "आवाज़ आरू",
+          "start": 59.241,
+          "end": 59.939
+        },
+        {
+          "text": "की थी।",
+          "start": 59.939,
+          "end": 60.55
+        },
+        {
+          "text": "पर मेरी",
+          "start": 60.55,
+          "end": 61.074
+        },
+        {
+          "text": "माँ का नियम",
+          "start": 61.074,
+          "end": 61.859
+        },
+        {
+          "text": "याद था।",
+          "start": 61.859,
+          "end": 62.557
+        },
+        {
+          "text": "वो नक़ल",
+          "start": 62.557,
+          "end": 63.081
+        },
+        {
+          "text": "करती है…",
+          "start": 63.081,
+          "end": 64.041
+        },
+        {
+          "text": "पर नक़ल को",
+          "start": 64.041,
+          "end": 64.739
+        },
+        {
+          "text": "यादें नहीं होतीं।",
+          "start": 64.739,
+          "end": 66.223
+        }
+      ]
+    },
+    {
+      "id": "p6-saans",
+      "voice": "MAA",
+      "fx": "narrator",
+      "scene": "saans",
+      "file": "story1/voiceover/part6/fx/p6-saans.wav",
+      "overlay": false,
+      "start": 69.223,
+      "end": 72.712,
+      "fileDuration": 3.559,
+      "captions": [
+        {
+          "text": "मेरी गर्दन",
+          "start": 69.223,
+          "end": 69.989
+        },
+        {
+          "text": "के पीछे…",
+          "start": 69.989,
+          "end": 70.925
+        },
+        {
+          "text": "कोई गीली साँस",
+          "start": 70.925,
+          "end": 71.861
+        },
+        {
+          "text": "ले रहा था।",
+          "start": 71.861,
+          "end": 72.712
+        }
+      ]
+    },
+    {
+      "id": "p6-call2",
+      "voice": "AARU",
+      "fx": "door",
+      "scene": "call2",
+      "file": "story1/voiceover/part6/fx/p6-call2.wav",
+      "overlay": false,
+      "start": 73.512,
+      "end": 76.18,
+      "fileDuration": 2.878,
+      "captions": [
+        {
+          "text": "माँ…",
+          "start": 73.512,
+          "end": 74.14
+        },
+        {
+          "text": "यहाँ बहुत",
+          "start": 74.14,
+          "end": 74.768
+        },
+        {
+          "text": "ठंड है…",
+          "start": 74.768,
+          "end": 75.552
+        },
+        {
+          "text": "माँ…",
+          "start": 75.552,
+          "end": 76.18
+        }
+      ]
+    },
+    {
+      "id": "p6-dupatta",
+      "voice": "MAA",
+      "fx": "narrator",
+      "scene": "call2",
+      "file": "story1/voiceover/part6/fx/p6-dupatta.wav",
+      "overlay": false,
+      "start": 76.68,
+      "end": 78.772,
+      "fileDuration": 2.14,
+      "captions": [
+        {
+          "text": "मैंने दुपट्टा मुँह",
+          "start": 76.68,
+          "end": 77.796
+        },
+        {
+          "text": "में ठूँस लिया।",
+          "start": 77.796,
+          "end": 78.772
+        }
+      ]
+    },
+    {
+      "id": "p6-mukka",
+      "voice": "MAA",
+      "fx": "narrator",
+      "scene": "js2",
+      "file": "story1/voiceover/part6/fx/p6-mukka.wav",
+      "overlay": false,
+      "start": 81.072,
+      "end": 85.073,
+      "fileDuration": 4.009,
+      "captions": [
+        {
+          "text": "किसी ने",
+          "start": 81.072,
+          "end": 81.688
+        },
+        {
+          "text": "नीचे से…",
+          "start": 81.688,
+          "end": 82.816
+        },
+        {
+          "text": "पटिया पर मुक्का",
+          "start": 82.816,
+          "end": 84.15
+        },
+        {
+          "text": "मारा था।",
+          "start": 84.15,
+          "end": 85.073
+        }
+      ]
+    },
+    {
+      "id": "p6-taiyaar",
+      "voice": "MAA",
+      "fx": "narrator",
+      "scene": "thehrav",
+      "file": "story1/voiceover/part6/fx/p6-taiyaar.wav",
+      "overlay": false,
+      "start": 85.873,
+      "end": 94.47,
+      "fileDuration": 8.652,
+      "captions": [
+        {
+          "text": "दो पुकारें हो",
+          "start": 85.873,
+          "end": 87.026
+        },
+        {
+          "text": "चुकी थीं।",
+          "start": 87.026,
+          "end": 88.075
+        },
+        {
+          "text": "मैं जानती थी…",
+          "start": 88.075,
+          "end": 89.647
+        },
+        {
+          "text": "तीसरी आएगी।",
+          "start": 89.647,
+          "end": 90.905
+        },
+        {
+          "text": "दुपट्टा दाँतों",
+          "start": 90.905,
+          "end": 92.268
+        },
+        {
+          "text": "में था।",
+          "start": 92.268,
+          "end": 93.107
+        },
+        {
+          "text": "मैं तैयार थी।",
+          "start": 93.107,
+          "end": 94.47
+        }
+      ]
+    },
+    {
+      "id": "p6-call3",
+      "voice": "AARU",
+      "fx": "ear",
+      "scene": "call3",
+      "file": "story1/voiceover/part6/fx/p6-call3.wav",
+      "overlay": false,
+      "start": 95.37,
+      "end": 104.113,
+      "fileDuration": 8.75,
+      "captions": [
+        {
+          "text": "माँ…",
+          "start": 95.37,
+          "end": 95.995
+        },
+        {
+          "text": "आप सोचती",
+          "start": 95.995,
+          "end": 96.541
+        },
+        {
+          "text": "थीं मैं सो",
+          "start": 96.541,
+          "end": 97.165
+        },
+        {
+          "text": "जाता था…",
+          "start": 97.165,
+          "end": 98.024
+        },
+        {
+          "text": "पर मैं",
+          "start": 98.024,
+          "end": 98.414
+        },
+        {
+          "text": "जागता था।",
+          "start": 98.414,
+          "end": 99.195
+        },
+        {
+          "text": "हर रात आप",
+          "start": 99.195,
+          "end": 99.741
+        },
+        {
+          "text": "मेरे माथे पर",
+          "start": 99.741,
+          "end": 100.522
+        },
+        {
+          "text": "तीन बार हाथ",
+          "start": 100.522,
+          "end": 101.225
+        },
+        {
+          "text": "फेरती थीं…",
+          "start": 101.225,
+          "end": 102.239
+        },
+        {
+          "text": "और कहती थीं…",
+          "start": 102.239,
+          "end": 103.332
+        },
+        {
+          "text": "मेरा आरू।",
+          "start": 103.332,
+          "end": 104.113
+        }
+      ]
+    },
+    {
+      "id": "p6-baat",
+      "voice": "MAA",
+      "fx": "narrator",
+      "scene": "call3",
+      "file": "story1/voiceover/part6/fx/p6-baat.wav",
+      "overlay": false,
+      "start": 104.513,
+      "end": 108.51,
+      "fileDuration": 4.069,
+      "captions": [
+        {
+          "text": "ये बात…",
+          "start": 104.513,
+          "end": 105.593
+        },
+        {
+          "text": "मैंने कभी",
+          "start": 105.593,
+          "end": 106.457
+        },
+        {
+          "text": "किसी को नहीं",
+          "start": 106.457,
+          "end": 107.538
+        },
+        {
+          "text": "बताई थी।",
+          "start": 107.538,
+          "end": 108.51
+        }
+      ]
+    },
+    {
+      "id": "p6-tark",
+      "voice": "MAA",
+      "fx": "narrator",
+      "scene": "call3",
+      "file": "story1/voiceover/part6/fx/p6-tark.wav",
+      "overlay": false,
+      "start": 109.01,
+      "end": 115.382,
+      "fileDuration": 6.401,
+      "captions": [
+        {
+          "text": "नक़ल को यादें",
+          "start": 109.01,
+          "end": 110.072
+        },
+        {
+          "text": "नहीं होतीं।",
+          "start": 110.072,
+          "end": 111.231
+        },
+        {
+          "text": "ये बात सिर्फ़",
+          "start": 111.231,
+          "end": 112.293
+        },
+        {
+          "text": "आरू जानता था।",
+          "start": 112.293,
+          "end": 113.548
+        },
+        {
+          "text": "तो ये…",
+          "start": 113.548,
+          "end": 114.417
+        },
+        {
+          "text": "आरू ही था।",
+          "start": 114.417,
+          "end": 115.382
+        }
+      ]
+    },
+    {
+      "id": "p6-answer",
+      "voice": "MAA",
+      "fx": "close",
+      "scene": "answer",
+      "file": "story1/voiceover/part6/fx/p6-answer.wav",
+      "overlay": false,
+      "start": 118.882,
+      "end": 123.023,
+      "fileDuration": 4.141,
+      "captions": [
+        {
+          "text": "हाँ बेटा! मैं",
+          "start": 118.882,
+          "end": 121.279
+        },
+        {
+          "text": "यहीं हूँ!",
+          "start": 121.279,
+          "end": 123.023
+        }
+      ]
+    },
+    {
+      "id": "p6-answer-echo",
+      "voice": "MAA",
+      "fx": "well",
+      "scene": "answer",
+      "file": "story1/voiceover/part6/fx/p6-answer-echo.wav",
+      "overlay": true,
+      "start": 119.182,
+      "end": 123.323,
+      "fileDuration": 6.536,
+      "captions": []
+    },
+    {
+      "id": "p6-beta",
+      "voice": "MAA",
+      "fx": "narrator",
+      "scene": "rahat",
+      "file": "story1/voiceover/part6/fx/p6-beta.wav",
+      "overlay": false,
+      "start": 125.323,
+      "end": 126.474,
+      "fileDuration": 1.234,
+      "captions": [
+        {
+          "text": "मेरा बेटा…",
+          "start": 125.323,
+          "end": 126.474
+        }
+      ]
+    },
+    {
+      "id": "p6-saamne",
+      "voice": "MAA",
+      "fx": "narrator",
+      "scene": "js3",
+      "file": "story1/voiceover/part6/fx/p6-saamne.wav",
+      "overlay": false,
+      "start": 129.674,
+      "end": 134.124,
+      "fileDuration": 4.492,
+      "captions": [
+        {
+          "text": "ठीक मेरे सामने…",
+          "start": 129.674,
+          "end": 131.475
+        },
+        {
+          "text": "सफ़ेद साड़ी में",
+          "start": 131.475,
+          "end": 132.853
+        },
+        {
+          "text": "कोई खड़ी थी।",
+          "start": 132.853,
+          "end": 134.124
+        }
+      ]
+    },
+    {
+      "id": "p6-nakhoon",
+      "voice": "MAA",
+      "fx": "narrator",
+      "scene": "cliff",
+      "file": "story1/voiceover/part6/fx/p6-nakhoon.wav",
+      "overlay": false,
+      "start": 134.924,
+      "end": 138.762,
+      "fileDuration": 3.924,
+      "captions": [
+        {
+          "text": "फिर मुँडेर पर…",
+          "start": 134.924,
+          "end": 136.499
+        },
+        {
+          "text": "नाख़ून पत्थर",
+          "start": 136.499,
+          "end": 137.581
+        },
+        {
+          "text": "खुरचने लगे।",
+          "start": 137.581,
+          "end": 138.762
+        }
+      ]
+    },
+    {
+      "id": "p6-naam",
+      "voice": "MAA",
+      "fx": "narrator",
+      "scene": "cliff",
+      "file": "story1/voiceover/part6/fx/p6-naam.wav",
+      "overlay": false,
+      "start": 139.362,
+      "end": 148.378,
+      "fileDuration": 9.072,
+      "captions": [
+        {
+          "text": "इस पर उन्हीं",
+          "start": 139.362,
+          "end": 140.331
+        },
+        {
+          "text": "के नाम हैं…",
+          "start": 140.331,
+          "end": 141.592
+        },
+        {
+          "text": "जिन्हें कुआँ",
+          "start": 141.592,
+          "end": 142.658
+        },
+        {
+          "text": "ले गया।",
+          "start": 142.658,
+          "end": 143.434
+        },
+        {
+          "text": "कमला मौसी…",
+          "start": 143.434,
+          "end": 144.694
+        },
+        {
+          "text": "मेरा आरू…",
+          "start": 144.694,
+          "end": 145.857
+        },
+        {
+          "text": "और उनके नीचे…",
+          "start": 145.857,
+          "end": 147.312
+        },
+        {
+          "text": "एक नया नाम।",
+          "start": 147.312,
+          "end": 148.378
+        }
+      ]
+    },
+    {
+      "id": "p6-kiran",
+      "voice": "MAA",
+      "fx": "narrator",
+      "scene": "kiran",
+      "file": "story1/voiceover/part6/fx/p6-kiran.wav",
+      "overlay": false,
+      "start": 151.578,
+      "end": 155.418,
+      "fileDuration": 3.85,
+      "captions": [
+        {
+          "text": "वो नाम…",
+          "start": 151.578,
+          "end": 153.055
+        },
+        {
+          "text": "मेरा था।",
+          "start": 153.055,
+          "end": 154.384
+        },
+        {
+          "text": "किरण।",
+          "start": 154.384,
+          "end": 155.418
+        }
+      ]
+    },
+    {
+      "id": "p6-yaadein",
+      "voice": "MAA",
+      "fx": "narrator",
+      "scene": "kiran",
+      "file": "story1/voiceover/part6/fx/p6-yaadein.wav",
+      "overlay": false,
+      "start": 155.918,
+      "end": 167.293,
+      "fileDuration": 11.413,
+      "captions": [
+        {
+          "text": "जिसकी आवाज़ वो",
+          "start": 155.918,
+          "end": 157.115
+        },
+        {
+          "text": "छीन लेती है…",
+          "start": 157.115,
+          "end": 158.512
+        },
+        {
+          "text": "उसकी यादें",
+          "start": 158.512,
+          "end": 159.41
+        },
+        {
+          "text": "भी उसकी हो",
+          "start": 159.41,
+          "end": 160.209
+        },
+        {
+          "text": "जाती हैं।",
+          "start": 160.209,
+          "end": 161.206
+        },
+        {
+          "text": "तीन रातें…",
+          "start": 161.206,
+          "end": 162.504
+        },
+        {
+          "text": "फिर वो मुझे",
+          "start": 162.504,
+          "end": 163.402
+        },
+        {
+          "text": "ले जाएगी।",
+          "start": 163.402,
+          "end": 164.399
+        },
+        {
+          "text": "और तब तक…",
+          "start": 164.399,
+          "end": 165.497
+        },
+        {
+          "text": "मेरी आवाज़",
+          "start": 165.497,
+          "end": 166.395
+        },
+        {
+          "text": "भी उसकी।",
+          "start": 166.395,
+          "end": 167.293
+        }
+      ]
+    },
+    {
+      "id": "p6-cta",
+      "voice": "MAA",
+      "fx": "narrator",
+      "scene": "cta",
+      "file": "story1/voiceover/part6/fx/p6-cta.wav",
+      "overlay": false,
+      "start": 167.893,
+      "end": 171.809,
+      "fileDuration": 3.979,
+      "captions": [
+        {
+          "text": "भाग 7…",
+          "start": 167.893,
+          "end": 168.732
+        },
+        {
+          "text": "ठीक यहीं से",
+          "start": 168.732,
+          "end": 169.571
+        },
+        {
+          "text": "शुरू होगा।",
+          "start": 169.571,
+          "end": 170.597
+        },
+        {
+          "text": "Follow कर लो।",
+          "start": 170.597,
+          "end": 171.809
+        }
+      ]
+    },
+    {
+      "id": "p6-loop-call",
+      "voice": "AARU",
+      "fx": "well",
+      "scene": "cta",
+      "file": "story1/voiceover/part6/fx/p6-loop-call.wav",
+      "overlay": false,
+      "start": 172.409,
+      "end": 172.855,
+      "fileDuration": 2.845,
+      "captions": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 12.86
+    },
+    {
+      "id": "recap",
+      "start": 12.86,
+      "end": 18.957
+    },
+    {
+      "id": "tape",
+      "start": 18.957,
+      "end": 42.652
+    },
+    {
+      "id": "w303",
+      "start": 42.652,
+      "end": 51.931
+    },
+    {
+      "id": "call1",
+      "start": 51.931,
+      "end": 58.991
+    },
+    {
+      "id": "chup",
+      "start": 58.991,
+      "end": 66.573
+    },
+    {
+      "id": "saans",
+      "start": 66.573,
+      "end": 73.062
+    },
+    {
+      "id": "call2",
+      "start": 73.062,
+      "end": 79.122
+    },
+    {
+      "id": "js2",
+      "start": 79.122,
+      "end": 85.423
+    },
+    {
+      "id": "thehrav",
+      "start": 85.423,
+      "end": 94.82
+    },
+    {
+      "id": "call3",
+      "start": 94.82,
+      "end": 115.732
+    },
+    {
+      "id": "answer",
+      "start": 115.732,
+      "end": 123.373
+    },
+    {
+      "id": "rahat",
+      "start": 123.373,
+      "end": 126.824
+    },
+    {
+      "id": "js3",
+      "start": 126.824,
+      "end": 134.474
+    },
+    {
+      "id": "cliff",
+      "start": 134.474,
+      "end": 148.728
+    },
+    {
+      "id": "kiran",
+      "start": 148.728,
+      "end": 167.593
+    },
+    {
+      "id": "cta",
+      "start": 167.593,
+      "end": 173.455
+    }
+  ]
+}

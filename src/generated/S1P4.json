@@ -1,0 +1,1150 @@
+{
+  "fps": 30,
+  "duration": 159.242,
+  "durationInFrames": 4778,
+  "segments": [
+    {
+      "id": "p4-hook",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "hook",
+      "file": "story1/voiceover/part4/fx/p4-hook.wav",
+      "overlay": false,
+      "start": 0.4,
+      "end": 6.171,
+      "fileDuration": 5.877,
+      "captions": [
+        {
+          "text": "बाईस साल में…",
+          "start": 0.4,
+          "end": 1.482
+        },
+        {
+          "text": "किसी ने मुझे",
+          "start": 1.482,
+          "end": 2.203
+        },
+        {
+          "text": "मेरे असली नाम",
+          "start": 2.203,
+          "end": 2.997
+        },
+        {
+          "text": "से नहीं पुकारा।",
+          "start": 2.997,
+          "end": 4.079
+        },
+        {
+          "text": "आज रात…",
+          "start": 4.079,
+          "end": 4.8
+        },
+        {
+          "text": "कोई पुकारने",
+          "start": 4.8,
+          "end": 5.522
+        },
+        {
+          "text": "वाला था।",
+          "start": 5.522,
+          "end": 6.171
+        }
+      ]
+    },
+    {
+      "id": "p4-recap-maa",
+      "voice": "MAA",
+      "fx": "close",
+      "scene": "recap",
+      "file": "story1/voiceover/part4/fx/p4-recap-maa.wav",
+      "overlay": false,
+      "start": 9.071,
+      "end": 14.445,
+      "fileDuration": 5.374,
+      "captions": [
+        {
+          "text": "आरू…",
+          "start": 9.071,
+          "end": 9.914
+        },
+        {
+          "text": "ये तेरा असली",
+          "start": 9.914,
+          "end": 10.968
+        },
+        {
+          "text": "नाम है।",
+          "start": 10.968,
+          "end": 11.811
+        },
+        {
+          "text": "जो हमने तुझे",
+          "start": 11.811,
+          "end": 12.864
+        },
+        {
+          "text": "कभी नहीं बताया।",
+          "start": 12.864,
+          "end": 14.445
+        }
+      ]
+    },
+    {
+      "id": "p4-recap-cry",
+      "voice": "MAA",
+      "fx": "well",
+      "scene": "recapWell",
+      "file": "story1/voiceover/part4/fx/p4-recap-cry.wav",
+      "overlay": false,
+      "start": 14.945,
+      "end": 19.345,
+      "fileDuration": 6.605,
+      "captions": []
+    },
+    {
+      "id": "p4-pal-1",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "pal",
+      "file": "story1/voiceover/part4/fx/p4-pal-1.wav",
+      "overlay": false,
+      "start": 20.545,
+      "end": 25.175,
+      "fileDuration": 4.791,
+      "captions": [
+        {
+          "text": "मेरा असली नाम?",
+          "start": 20.545,
+          "end": 21.574
+        },
+        {
+          "text": "पर माँ ने",
+          "start": 21.574,
+          "end": 22.088
+        },
+        {
+          "text": "मेरी कलाई पकड़ी…",
+          "start": 22.088,
+          "end": 23.411
+        },
+        {
+          "text": "और कुएँ से",
+          "start": 23.411,
+          "end": 23.999
+        },
+        {
+          "text": "दूर खींचने लगीं।",
+          "start": 23.999,
+          "end": 25.175
+        }
+      ]
+    },
+    {
+      "id": "p4-pal-maa",
+      "voice": "MAA",
+      "fx": "close",
+      "scene": "palMaa",
+      "file": "story1/voiceover/part4/fx/p4-pal-maa.wav",
+      "overlay": false,
+      "start": 25.575,
+      "end": 29.579,
+      "fileDuration": 4.018,
+      "captions": [
+        {
+          "text": "यहाँ वो नाम",
+          "start": 25.575,
+          "end": 26.413
+        },
+        {
+          "text": "ज़ुबान पर भी",
+          "start": 26.413,
+          "end": 27.344
+        },
+        {
+          "text": "मत लाना…",
+          "start": 27.344,
+          "end": 28.368
+        },
+        {
+          "text": "वो सुन",
+          "start": 28.368,
+          "end": 28.834
+        },
+        {
+          "text": "रही है।",
+          "start": 28.834,
+          "end": 29.579
+        }
+      ]
+    },
+    {
+      "id": "p4-pal-2",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "palHum",
+      "file": "story1/voiceover/part4/fx/p4-pal-2.wav",
+      "overlay": false,
+      "start": 30.379,
+      "end": 32.851,
+      "fileDuration": 2.59,
+      "captions": [
+        {
+          "text": "तभी कुएँ",
+          "start": 30.379,
+          "end": 30.86
+        },
+        {
+          "text": "के अंदर…",
+          "start": 30.86,
+          "end": 31.615
+        },
+        {
+          "text": "कोई गुनगुनाने लगा।",
+          "start": 31.615,
+          "end": 32.851
+        }
+      ]
+    },
+    {
+      "id": "p4-hum",
+      "voice": "MAA",
+      "fx": "well",
+      "scene": "palHum",
+      "file": "story1/voiceover/part4/fx/p4-hum.wav",
+      "overlay": false,
+      "start": 33.251,
+      "end": 38.251,
+      "fileDuration": 7.374,
+      "captions": []
+    },
+    {
+      "id": "p4-hum-nani",
+      "voice": "NANI",
+      "fx": "well",
+      "scene": "palHum",
+      "file": "story1/voiceover/part4/fx/p4-hum-nani.wav",
+      "overlay": true,
+      "start": 33.401,
+      "end": 38.347,
+      "fileDuration": 7.246,
+      "captions": []
+    },
+    {
+      "id": "p4-pal-3",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "lane",
+      "file": "story1/voiceover/part4/fx/p4-pal-3.wav",
+      "overlay": false,
+      "start": 38.851,
+      "end": 41.864,
+      "fileDuration": 3.222,
+      "captions": [
+        {
+          "text": "घर तक…",
+          "start": 38.851,
+          "end": 39.467
+        },
+        {
+          "text": "वो गुनगुनाहट हमारे",
+          "start": 39.467,
+          "end": 40.563
+        },
+        {
+          "text": "पीछे-पीछे चलती रही।",
+          "start": 40.563,
+          "end": 41.864
+        }
+      ]
+    },
+    {
+      "id": "p4-hum-follow",
+      "voice": "MAA",
+      "fx": "whisper-around",
+      "scene": "lane",
+      "file": "story1/voiceover/part4/fx/p4-hum-follow.wav",
+      "overlay": true,
+      "start": 38.551,
+      "end": 43.551,
+      "fileDuration": 5.177,
+      "captions": []
+    },
+    {
+      "id": "p4-sach-1",
+      "voice": "MAA",
+      "fx": "close",
+      "scene": "sach",
+      "file": "story1/voiceover/part4/fx/p4-sach-1.wav",
+      "overlay": false,
+      "start": 43.464,
+      "end": 51.909,
+      "fileDuration": 8.459,
+      "captions": [
+        {
+          "text": "तू इसी",
+          "start": 43.464,
+          "end": 43.928
+        },
+        {
+          "text": "घर में पैदा",
+          "start": 43.928,
+          "end": 44.763
+        },
+        {
+          "text": "हुआ था।",
+          "start": 44.763,
+          "end": 45.506
+        },
+        {
+          "text": "छठी की रात",
+          "start": 45.506,
+          "end": 46.248
+        },
+        {
+          "text": "नानी ने तेरा",
+          "start": 46.248,
+          "end": 47.176
+        },
+        {
+          "text": "नाम रखा…",
+          "start": 47.176,
+          "end": 48.197
+        },
+        {
+          "text": "और उसी रात…",
+          "start": 48.197,
+          "end": 49.403
+        },
+        {
+          "text": "कुएँ से",
+          "start": 49.403,
+          "end": 49.96
+        },
+        {
+          "text": "किसी ने वही",
+          "start": 49.96,
+          "end": 50.795
+        },
+        {
+          "text": "नाम पुकारा।",
+          "start": 50.795,
+          "end": 51.909
+        }
+      ]
+    },
+    {
+      "id": "p4-sach-2",
+      "voice": "MAA",
+      "fx": "close",
+      "scene": "sachFace",
+      "file": "story1/voiceover/part4/fx/p4-sach-2.wav",
+      "overlay": false,
+      "start": 52.609,
+      "end": 63.82,
+      "fileDuration": 11.211,
+      "captions": [
+        {
+          "text": "उस दिन के",
+          "start": 52.609,
+          "end": 53.274
+        },
+        {
+          "text": "बाद तुझे सिर्फ़",
+          "start": 53.274,
+          "end": 54.509
+        },
+        {
+          "text": "आरू कहा गया।",
+          "start": 54.509,
+          "end": 55.649
+        },
+        {
+          "text": "नानी कहती थीं…",
+          "start": 55.649,
+          "end": 57.169
+        },
+        {
+          "text": "जिस दिन वो",
+          "start": 57.169,
+          "end": 57.929
+        },
+        {
+          "text": "तुझे असली नाम",
+          "start": 57.929,
+          "end": 58.975
+        },
+        {
+          "text": "से बुलाएगी…",
+          "start": 58.975,
+          "end": 60.305
+        },
+        {
+          "text": "और तूने",
+          "start": 60.305,
+          "end": 60.875
+        },
+        {
+          "text": "जवाब दिया…",
+          "start": 60.875,
+          "end": 62.11
+        },
+        {
+          "text": "तू लौटकर",
+          "start": 62.11,
+          "end": 62.775
+        },
+        {
+          "text": "नहीं आएगा।",
+          "start": 62.775,
+          "end": 63.82
+        }
+      ]
+    },
+    {
+      "id": "p4-tape-1",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "tape",
+      "file": "story1/voiceover/part4/fx/p4-tape-1.wav",
+      "overlay": false,
+      "start": 65.22,
+      "end": 71.517,
+      "fileDuration": 6.439,
+      "captions": [
+        {
+          "text": "रात को",
+          "start": 65.22,
+          "end": 65.57
+        },
+        {
+          "text": "मैंने उलझा टेप",
+          "start": 65.57,
+          "end": 66.409
+        },
+        {
+          "text": "ठीक किया…",
+          "start": 66.409,
+          "end": 67.249
+        },
+        {
+          "text": "और फिर चलाया।",
+          "start": 67.249,
+          "end": 68.159
+        },
+        {
+          "text": "जहाँ कल सिर्फ़",
+          "start": 68.159,
+          "end": 68.998
+        },
+        {
+          "text": "ख़ामोशी थी…",
+          "start": 68.998,
+          "end": 69.978
+        },
+        {
+          "text": "आज वहाँ नानी",
+          "start": 69.978,
+          "end": 70.677
+        },
+        {
+          "text": "की आवाज़ थी।",
+          "start": 70.677,
+          "end": 71.517
+        }
+      ]
+    },
+    {
+      "id": "p4-fake",
+      "voice": "NANI",
+      "fx": "fake-nani",
+      "scene": "tape",
+      "file": "story1/voiceover/part4/fx/p4-fake.wav",
+      "overlay": false,
+      "start": 72.717,
+      "end": 80.409,
+      "fileDuration": 8.092,
+      "captions": [
+        {
+          "text": "आरू…",
+          "start": 72.717,
+          "end": 73.477
+        },
+        {
+          "text": "उसे रोकने",
+          "start": 73.477,
+          "end": 74.236
+        },
+        {
+          "text": "का एक ही",
+          "start": 74.236,
+          "end": 74.806
+        },
+        {
+          "text": "तरीक़ा है।",
+          "start": 74.806,
+          "end": 75.851
+        },
+        {
+          "text": "कुएँ में झाँककर…",
+          "start": 75.851,
+          "end": 77.56
+        },
+        {
+          "text": "उसका असली नाम…",
+          "start": 77.56,
+          "end": 79.08
+        },
+        {
+          "text": "तीन बार पुकार।",
+          "start": 79.08,
+          "end": 80.409
+        }
+      ]
+    },
+    {
+      "id": "p4-tape-2",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "tape",
+      "file": "story1/voiceover/part4/fx/p4-tape-2.wav",
+      "overlay": false,
+      "start": 81.209,
+      "end": 86.386,
+      "fileDuration": 5.331,
+      "captions": [
+        {
+          "text": "पर जिसका नाम",
+          "start": 81.209,
+          "end": 81.982
+        },
+        {
+          "text": "नानी पचास",
+          "start": 81.982,
+          "end": 82.6
+        },
+        {
+          "text": "साल में नहीं",
+          "start": 82.6,
+          "end": 83.373
+        },
+        {
+          "text": "ढूँढ पाईं…",
+          "start": 83.373,
+          "end": 84.377
+        },
+        {
+          "text": "वो मैं",
+          "start": 84.377,
+          "end": 84.763
+        },
+        {
+          "text": "एक रात में",
+          "start": 84.763,
+          "end": 85.382
+        },
+        {
+          "text": "कैसे ढूँढता?",
+          "start": 85.382,
+          "end": 86.386
+        }
+      ]
+    },
+    {
+      "id": "p4-lori-1",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "lori",
+      "file": "story1/voiceover/part4/fx/p4-lori-1.wav",
+      "overlay": false,
+      "start": 87.686,
+      "end": 92.705,
+      "fileDuration": 5.152,
+      "captions": [
+        {
+          "text": "फिर माँ",
+          "start": 87.686,
+          "end": 88.122
+        },
+        {
+          "text": "आँगन में दीया",
+          "start": 88.122,
+          "end": 88.923
+        },
+        {
+          "text": "जलाते हुए…",
+          "start": 88.923,
+          "end": 89.868
+        },
+        {
+          "text": "वही धुन",
+          "start": 89.868,
+          "end": 90.305
+        },
+        {
+          "text": "गुनगुनाने लगीं।",
+          "start": 90.305,
+          "end": 91.468
+        },
+        {
+          "text": "जो कुएँ से",
+          "start": 91.468,
+          "end": 92.05
+        },
+        {
+          "text": "आ रही थी।",
+          "start": 92.05,
+          "end": 92.705
+        }
+      ]
+    },
+    {
+      "id": "p4-lori-maa",
+      "voice": "MAA",
+      "fx": "close",
+      "scene": "lori",
+      "file": "story1/voiceover/part4/fx/p4-lori-maa.wav",
+      "overlay": false,
+      "start": 93.305,
+      "end": 97.951,
+      "fileDuration": 4.66,
+      "captions": [
+        {
+          "text": "सो जा रे…",
+          "start": 93.305,
+          "end": 94.269
+        },
+        {
+          "text": "सो जा…",
+          "start": 94.269,
+          "end": 95.058
+        },
+        {
+          "text": "कुएँ का पानी",
+          "start": 95.058,
+          "end": 95.935
+        },
+        {
+          "text": "सो गया…",
+          "start": 95.935,
+          "end": 96.811
+        },
+        {
+          "text": "तू भी",
+          "start": 96.811,
+          "end": 97.162
+        },
+        {
+          "text": "सो जा…",
+          "start": 97.162,
+          "end": 97.951
+        }
+      ]
+    },
+    {
+      "id": "p4-lori-q",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "lori",
+      "file": "story1/voiceover/part4/fx/p4-lori-q.wav",
+      "overlay": false,
+      "start": 98.651,
+      "end": 100.064,
+      "fileDuration": 1.583,
+      "captions": [
+        {
+          "text": "ये लोरी कहाँ",
+          "start": 98.651,
+          "end": 99.293
+        },
+        {
+          "text": "से सीखी,",
+          "start": 99.293,
+          "end": 99.679
+        },
+        {
+          "text": "माँ?",
+          "start": 99.679,
+          "end": 100.064
+        }
+      ]
+    },
+    {
+      "id": "p4-lori-maa-2",
+      "voice": "MAA",
+      "fx": "close",
+      "scene": "lori",
+      "file": "story1/voiceover/part4/fx/p4-lori-maa-2.wav",
+      "overlay": false,
+      "start": 100.664,
+      "end": 107.527,
+      "fileDuration": 6.863,
+      "captions": [
+        {
+          "text": "पता नहीं…",
+          "start": 100.664,
+          "end": 101.951
+        },
+        {
+          "text": "आज अपने आप",
+          "start": 101.951,
+          "end": 102.809
+        },
+        {
+          "text": "याद आ गई।",
+          "start": 102.809,
+          "end": 103.774
+        },
+        {
+          "text": "माँ कहती थीं…",
+          "start": 103.774,
+          "end": 105.382
+        },
+        {
+          "text": "ये कमला मौसी",
+          "start": 105.382,
+          "end": 106.455
+        },
+        {
+          "text": "गाती थीं।",
+          "start": 106.455,
+          "end": 107.527
+        }
+      ]
+    },
+    {
+      "id": "p4-raat-1",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "night3",
+      "file": "story1/voiceover/part4/fx/p4-raat-1.wav",
+      "overlay": false,
+      "start": 109.127,
+      "end": 114.695,
+      "fileDuration": 5.743,
+      "captions": [
+        {
+          "text": "आख़िरी रात।",
+          "start": 109.127,
+          "end": 110.006
+        },
+        {
+          "text": "मैं माँ",
+          "start": 110.006,
+          "end": 110.446
+        },
+        {
+          "text": "का हाथ पकड़कर",
+          "start": 110.446,
+          "end": 111.252
+        },
+        {
+          "text": "बैठा रहा।",
+          "start": 111.252,
+          "end": 111.984
+        },
+        {
+          "text": "पर दो बजकर",
+          "start": 111.984,
+          "end": 112.57
+        },
+        {
+          "text": "उनसठ मिनट पर…",
+          "start": 112.57,
+          "end": 113.669
+        },
+        {
+          "text": "मेरी आँख",
+          "start": 113.669,
+          "end": 114.182
+        },
+        {
+          "text": "लग गई।",
+          "start": 114.182,
+          "end": 114.695
+        }
+      ]
+    },
+    {
+      "id": "p4-raat-2",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "wake",
+      "file": "story1/voiceover/part4/fx/p4-raat-2.wav",
+      "overlay": false,
+      "start": 116.895,
+      "end": 121.914,
+      "fileDuration": 5.13,
+      "captions": [
+        {
+          "text": "मेरी आँख खुली…",
+          "start": 116.895,
+          "end": 118.13
+        },
+        {
+          "text": "क्योंकि चेहरे",
+          "start": 118.13,
+          "end": 119.057
+        },
+        {
+          "text": "पर पानी टपक",
+          "start": 119.057,
+          "end": 119.752
+        },
+        {
+          "text": "रहा था।",
+          "start": 119.752,
+          "end": 120.37
+        },
+        {
+          "text": "ठंडा…",
+          "start": 120.37,
+          "end": 121.065
+        },
+        {
+          "text": "कुएँ जैसा।",
+          "start": 121.065,
+          "end": 121.914
+        }
+      ]
+    },
+    {
+      "id": "p4-raat-3",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "wake",
+      "file": "story1/voiceover/part4/fx/p4-raat-3.wav",
+      "overlay": false,
+      "start": 122.714,
+      "end": 123.703,
+      "fileDuration": 1.079,
+      "captions": [
+        {
+          "text": "मैंने ऊपर देखा।",
+          "start": 122.714,
+          "end": 123.703
+        }
+      ]
+    },
+    {
+      "id": "p4-jump",
+      "voice": "MAA",
+      "fx": "demon",
+      "scene": "jump",
+      "file": "story1/voiceover/part4/fx/p4-jump.wav",
+      "overlay": false,
+      "start": 125.303,
+      "end": 126.765,
+      "fileDuration": 1.521,
+      "captions": [
+        {
+          "text": "सो जा रे…",
+          "start": 125.303,
+          "end": 126.765
+        }
+      ]
+    },
+    {
+      "id": "p4-raat-4",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "backwards",
+      "file": "story1/voiceover/part4/fx/p4-raat-4.wav",
+      "overlay": false,
+      "start": 128.065,
+      "end": 133.087,
+      "fileDuration": 5.237,
+      "captions": [
+        {
+          "text": "माँ उल्टे क़दमों…",
+          "start": 128.065,
+          "end": 129.533
+        },
+        {
+          "text": "अँधेरे में",
+          "start": 129.533,
+          "end": 130.228
+        },
+        {
+          "text": "चली गईं।",
+          "start": 130.228,
+          "end": 130.924
+        },
+        {
+          "text": "दरवाज़े की कुंडी…",
+          "start": 130.924,
+          "end": 132.392
+        },
+        {
+          "text": "खुली थी।",
+          "start": 132.392,
+          "end": 133.087
+        }
+      ]
+    },
+    {
+      "id": "p4-cliff-1",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cliff",
+      "file": "story1/voiceover/part4/fx/p4-cliff-1.wav",
+      "overlay": false,
+      "start": 134.487,
+      "end": 136.776,
+      "fileDuration": 2.394,
+      "captions": [
+        {
+          "text": "तीन बजकर",
+          "start": 134.487,
+          "end": 134.973
+        },
+        {
+          "text": "तीन मिनट।",
+          "start": 134.973,
+          "end": 135.666
+        },
+        {
+          "text": "कुएँ से",
+          "start": 135.666,
+          "end": 136.082
+        },
+        {
+          "text": "आवाज़ आई।",
+          "start": 136.082,
+          "end": 136.776
+        }
+      ]
+    },
+    {
+      "id": "p4-call1",
+      "voice": "MAA",
+      "fx": "well",
+      "scene": "cliff",
+      "file": "story1/voiceover/part4/fx/p4-call1.wav",
+      "overlay": false,
+      "start": 137.776,
+      "end": 138.765,
+      "fileDuration": 3.389,
+      "captions": [
+        {
+          "text": "आरू…",
+          "start": 137.776,
+          "end": 138.765
+        }
+      ]
+    },
+    {
+      "id": "p4-call2",
+      "voice": "MAA",
+      "fx": "well",
+      "scene": "cliff",
+      "file": "story1/voiceover/part4/fx/p4-call2.wav",
+      "overlay": false,
+      "start": 139.965,
+      "end": 144.531,
+      "fileDuration": 6.966,
+      "captions": [
+        {
+          "text": "आरू…",
+          "start": 139.965,
+          "end": 140.759
+        },
+        {
+          "text": "मैं यहाँ हूँ…",
+          "start": 140.759,
+          "end": 142.248
+        },
+        {
+          "text": "नीचे…",
+          "start": 142.248,
+          "end": 143.141
+        },
+        {
+          "text": "बहुत ठंड है…",
+          "start": 143.141,
+          "end": 144.531
+        }
+      ]
+    },
+    {
+      "id": "p4-cliff-2",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cliffClock",
+      "file": "story1/voiceover/part4/fx/p4-cliff-2.wav",
+      "overlay": false,
+      "start": 145.431,
+      "end": 150.609,
+      "fileDuration": 5.267,
+      "captions": [
+        {
+          "text": "दो बार।",
+          "start": 145.431,
+          "end": 146.049
+        },
+        {
+          "text": "तीसरी पुकार आने",
+          "start": 146.049,
+          "end": 147.054
+        },
+        {
+          "text": "वाली थी…",
+          "start": 147.054,
+          "end": 147.904
+        },
+        {
+          "text": "और इस बार…",
+          "start": 147.904,
+          "end": 148.831
+        },
+        {
+          "text": "वो मुझे आरू",
+          "start": 148.831,
+          "end": 149.527
+        },
+        {
+          "text": "नहीं बुलाएगी।",
+          "start": 149.527,
+          "end": 150.609
+        }
+      ]
+    },
+    {
+      "id": "p4-cta",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cta",
+      "file": "story1/voiceover/part4/fx/p4-cta.wav",
+      "overlay": false,
+      "start": 152.609,
+      "end": 156.053,
+      "fileDuration": 3.55,
+      "captions": [
+        {
+          "text": "आख़िरी भाग…",
+          "start": 152.609,
+          "end": 153.878
+        },
+        {
+          "text": "ठीक यहीं से।",
+          "start": 153.878,
+          "end": 154.965
+        },
+        {
+          "text": "फ़ॉलो कर लो।",
+          "start": 154.965,
+          "end": 156.053
+        }
+      ]
+    },
+    {
+      "id": "p4-loop",
+      "voice": "MAA",
+      "fx": "well",
+      "scene": "cta",
+      "file": "story1/voiceover/part4/fx/p4-loop.wav",
+      "overlay": false,
+      "start": 157.053,
+      "end": 158.042,
+      "fileDuration": 3.389,
+      "captions": [
+        {
+          "text": "आरू…",
+          "start": 157.053,
+          "end": 158.042
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 6.521
+    },
+    {
+      "id": "recap",
+      "start": 6.521,
+      "end": 14.695
+    },
+    {
+      "id": "recapWell",
+      "start": 14.695,
+      "end": 19.695
+    },
+    {
+      "id": "pal",
+      "start": 19.695,
+      "end": 25.375
+    },
+    {
+      "id": "palMaa",
+      "start": 25.375,
+      "end": 29.929
+    },
+    {
+      "id": "palHum",
+      "start": 29.929,
+      "end": 38.551
+    },
+    {
+      "id": "lane",
+      "start": 38.551,
+      "end": 42.214
+    },
+    {
+      "id": "sach",
+      "start": 42.214,
+      "end": 52.259
+    },
+    {
+      "id": "sachFace",
+      "start": 52.259,
+      "end": 64.17
+    },
+    {
+      "id": "tape",
+      "start": 64.17,
+      "end": 86.736
+    },
+    {
+      "id": "lori",
+      "start": 86.736,
+      "end": 107.877
+    },
+    {
+      "id": "night3",
+      "start": 107.877,
+      "end": 115.045
+    },
+    {
+      "id": "wake",
+      "start": 115.045,
+      "end": 124.053
+    },
+    {
+      "id": "jump",
+      "start": 124.053,
+      "end": 127.115
+    },
+    {
+      "id": "backwards",
+      "start": 127.115,
+      "end": 133.437
+    },
+    {
+      "id": "cliff",
+      "start": 133.437,
+      "end": 144.881
+    },
+    {
+      "id": "cliffClock",
+      "start": 144.881,
+      "end": 150.959
+    },
+    {
+      "id": "cta",
+      "start": 150.959,
+      "end": 159.242
+    }
+  ]
+}

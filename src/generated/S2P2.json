@@ -1,0 +1,1038 @@
+{
+  "fps": 30,
+  "duration": 138.541,
+  "durationInFrames": 4157,
+  "segments": [
+    {
+      "id": "s2p2-hook",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "hook",
+      "file": "story2/voiceover/part2/fx/s2p2-hook.wav",
+      "overlay": false,
+      "start": 0.3,
+      "end": 6.059,
+      "fileDuration": 5.882,
+      "captions": [
+        {
+          "text": "उस सुबह मेरी",
+          "start": 0.3,
+          "end": 1.068
+        },
+        {
+          "text": "कलाई पर…",
+          "start": 1.068,
+          "end": 1.913
+        },
+        {
+          "text": "एक पतला लाल",
+          "start": 1.913,
+          "end": 2.604
+        },
+        {
+          "text": "निशान था।",
+          "start": 2.604,
+          "end": 3.371
+        },
+        {
+          "text": "जैसे धागा…",
+          "start": 3.371,
+          "end": 4.37
+        },
+        {
+          "text": "चमड़ी के अंदर",
+          "start": 4.37,
+          "end": 5.214
+        },
+        {
+          "text": "तक बँधा हो।",
+          "start": 5.214,
+          "end": 6.059
+        }
+      ]
+    },
+    {
+      "id": "s2p2-recap",
+      "voice": "NARRATOR",
+      "fx": "boli",
+      "scene": "recap",
+      "file": "story2/voiceover/part2/fx/s2p2-recap.wav",
+      "overlay": false,
+      "start": 8.659,
+      "end": 9.875,
+      "fileDuration": 1.328,
+      "captions": [
+        {
+          "text": "पधारो सा…",
+          "start": 8.659,
+          "end": 9.875
+        }
+      ]
+    },
+    {
+      "id": "s2p2-marks",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "marks",
+      "file": "story2/voiceover/part2/fx/s2p2-marks.wav",
+      "overlay": false,
+      "start": 11.275,
+      "end": 18.469,
+      "fileDuration": 7.357,
+      "captions": [
+        {
+          "text": "दोनों कलाइयों पर…",
+          "start": 11.275,
+          "end": 12.777
+        },
+        {
+          "text": "और दोनों",
+          "start": 12.777,
+          "end": 13.33
+        },
+        {
+          "text": "टख़नों पर।",
+          "start": 13.33,
+          "end": 14.2
+        },
+        {
+          "text": "तीसरा नियम—",
+          "start": 14.2,
+          "end": 14.991
+        },
+        {
+          "text": "सूरज से पहले",
+          "start": 14.991,
+          "end": 15.781
+        },
+        {
+          "text": "भाग जाना।",
+          "start": 15.781,
+          "end": 16.572
+        },
+        {
+          "text": "सूरज…",
+          "start": 16.572,
+          "end": 17.283
+        },
+        {
+          "text": "कब का उग",
+          "start": 17.283,
+          "end": 17.758
+        },
+        {
+          "text": "चुका था।",
+          "start": 17.758,
+          "end": 18.469
+        }
+      ]
+    },
+    {
+      "id": "s2p2-run",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "run",
+      "file": "story2/voiceover/part2/fx/s2p2-run.wav",
+      "overlay": false,
+      "start": 19.069,
+      "end": 24.774,
+      "fileDuration": 5.857,
+      "captions": [
+        {
+          "text": "मैं बैग",
+          "start": 19.069,
+          "end": 19.481
+        },
+        {
+          "text": "उठाकर भागा।",
+          "start": 19.481,
+          "end": 20.306
+        },
+        {
+          "text": "केसर बाई आँगन",
+          "start": 20.306,
+          "end": 21.062
+        },
+        {
+          "text": "में लाल धागे",
+          "start": 21.062,
+          "end": 21.75
+        },
+        {
+          "text": "में सुई पिरो",
+          "start": 21.75,
+          "end": 22.437
+        },
+        {
+          "text": "रही थीं।",
+          "start": 22.437,
+          "end": 23.056
+        },
+        {
+          "text": "उन्होंने मुझे रोका",
+          "start": 23.056,
+          "end": 24.155
+        },
+        {
+          "text": "तक नहीं।",
+          "start": 24.155,
+          "end": 24.774
+        }
+      ]
+    },
+    {
+      "id": "s2p2-kesar",
+      "voice": "KESAR",
+      "fx": "room",
+      "scene": "kesar",
+      "file": "story2/voiceover/part2/fx/s2p2-kesar.wav",
+      "overlay": false,
+      "start": 25.374,
+      "end": 28.43,
+      "fileDuration": 3.617,
+      "captions": [
+        {
+          "text": "जाओ सा…",
+          "start": 25.374,
+          "end": 26.465
+        },
+        {
+          "text": "जठे तक डोर",
+          "start": 26.465,
+          "end": 27.339
+        },
+        {
+          "text": "जाण देवे।",
+          "start": 27.339,
+          "end": 28.43
+        }
+      ]
+    },
+    {
+      "id": "s2p2-lanes",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "lanes",
+      "file": "story2/voiceover/part2/fx/s2p2-lanes.wav",
+      "overlay": false,
+      "start": 29.43,
+      "end": 35.707,
+      "fileDuration": 6.394,
+      "captions": [
+        {
+          "text": "मैंने बाएँ",
+          "start": 29.43,
+          "end": 30.044
+        },
+        {
+          "text": "मोड़ लिया…",
+          "start": 30.044,
+          "end": 30.931
+        },
+        {
+          "text": "फिर दाएँ…",
+          "start": 30.931,
+          "end": 31.75
+        },
+        {
+          "text": "फिर सीधा।",
+          "start": 31.75,
+          "end": 32.432
+        },
+        {
+          "text": "पाँच मिनट बाद…",
+          "start": 32.432,
+          "end": 33.524
+        },
+        {
+          "text": "मैं फिर उसी",
+          "start": 33.524,
+          "end": 34.138
+        },
+        {
+          "text": "दरवाज़े के सामने",
+          "start": 34.138,
+          "end": 35.093
+        },
+        {
+          "text": "खड़ा था।",
+          "start": 35.093,
+          "end": 35.707
+        }
+      ]
+    },
+    {
+      "id": "s2p2-again",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "gates",
+      "file": "story2/voiceover/part2/fx/s2p2-again.wav",
+      "overlay": false,
+      "start": 36.407,
+      "end": 38.888,
+      "fileDuration": 2.633,
+      "captions": [
+        {
+          "text": "दूसरी बार…",
+          "start": 36.407,
+          "end": 37.256
+        },
+        {
+          "text": "तीसरी…",
+          "start": 37.256,
+          "end": 37.909
+        },
+        {
+          "text": "पाँचवीं बार…",
+          "start": 37.909,
+          "end": 38.888
+        }
+      ]
+    },
+    {
+      "id": "s2p2-chai-1",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "chai",
+      "file": "story2/voiceover/part2/fx/s2p2-chai-1.wav",
+      "overlay": false,
+      "start": 39.888,
+      "end": 44.094,
+      "fileDuration": 4.339,
+      "captions": [
+        {
+          "text": "चाय वाले से",
+          "start": 39.888,
+          "end": 40.645
+        },
+        {
+          "text": "पूछा— केसर बाई",
+          "start": 40.645,
+          "end": 41.655
+        },
+        {
+          "text": "की हवेली?",
+          "start": 41.655,
+          "end": 42.496
+        },
+        {
+          "text": "उसने कप नीचे",
+          "start": 42.496,
+          "end": 43.337
+        },
+        {
+          "text": "रख दिया।",
+          "start": 43.337,
+          "end": 44.094
+        }
+      ]
+    },
+    {
+      "id": "s2p2-chai-2",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "chai",
+      "file": "story2/voiceover/part2/fx/s2p2-chai-2.wav",
+      "overlay": false,
+      "start": 44.694,
+      "end": 48.335,
+      "fileDuration": 3.782,
+      "captions": [
+        {
+          "text": "बोला— साहब…",
+          "start": 44.694,
+          "end": 45.937
+        },
+        {
+          "text": "वो हवेली तो",
+          "start": 45.937,
+          "end": 46.737
+        },
+        {
+          "text": "बीस साल से",
+          "start": 46.737,
+          "end": 47.447
+        },
+        {
+          "text": "ख़ाली है।",
+          "start": 47.447,
+          "end": 48.335
+        }
+      ]
+    },
+    {
+      "id": "s2p2-sunny-1",
+      "voice": "SUNNY",
+      "fx": "phone",
+      "scene": "sunny",
+      "file": "story2/voiceover/part2/fx/s2p2-sunny-1.wav",
+      "overlay": false,
+      "start": 49.935,
+      "end": 59.135,
+      "fileDuration": 9.256,
+      "captions": [
+        {
+          "text": "भाई…",
+          "start": 49.935,
+          "end": 50.538
+        },
+        {
+          "text": "ऊपर वाली",
+          "start": 50.538,
+          "end": 51.066
+        },
+        {
+          "text": "फुटेज देख।",
+          "start": 51.066,
+          "end": 51.896
+        },
+        {
+          "text": "जब तू भागा…",
+          "start": 51.896,
+          "end": 52.876
+        },
+        {
+          "text": "सारी कठपुतलियों",
+          "start": 52.876,
+          "end": 53.932
+        },
+        {
+          "text": "की गर्दन…",
+          "start": 53.932,
+          "end": 54.837
+        },
+        {
+          "text": "तेरी तरफ़",
+          "start": 54.837,
+          "end": 55.44
+        },
+        {
+          "text": "मुड़ी थी।",
+          "start": 55.44,
+          "end": 56.194
+        },
+        {
+          "text": "और हरे",
+          "start": 56.194,
+          "end": 56.571
+        },
+        {
+          "text": "लहँगे वाली…",
+          "start": 56.571,
+          "end": 57.627
+        },
+        {
+          "text": "वो अपनी जगह",
+          "start": 57.627,
+          "end": 58.305
+        },
+        {
+          "text": "पर नहीं है।",
+          "start": 58.305,
+          "end": 59.135
+        }
+      ]
+    },
+    {
+      "id": "s2p2-sunny-2",
+      "voice": "SUNNY",
+      "fx": "phone",
+      "scene": "paper",
+      "file": "story2/voiceover/part2/fx/s2p2-sunny-2.wav",
+      "overlay": false,
+      "start": 59.935,
+      "end": 67.377,
+      "fileDuration": 7.528,
+      "captions": [
+        {
+          "text": "उन्नीस सौ निन्यानवे…",
+          "start": 59.935,
+          "end": 61.623
+        },
+        {
+          "text": "एक बच्ची ग़ायब",
+          "start": 61.623,
+          "end": 62.544
+        },
+        {
+          "text": "हुई थी।",
+          "start": 62.544,
+          "end": 63.157
+        },
+        {
+          "text": "मुनिया।",
+          "start": 63.157,
+          "end": 63.848
+        },
+        {
+          "text": "हरा लहँगा।",
+          "start": 63.848,
+          "end": 64.692
+        },
+        {
+          "text": "और कमरे",
+          "start": 64.692,
+          "end": 65.152
+        },
+        {
+          "text": "में मिले…",
+          "start": 65.152,
+          "end": 66.073
+        },
+        {
+          "text": "बस इक्कीस घुँघरू।",
+          "start": 66.073,
+          "end": 67.377
+        }
+      ]
+    },
+    {
+      "id": "s2p2-night",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "night",
+      "file": "story2/voiceover/part2/fx/s2p2-night.wav",
+      "overlay": false,
+      "start": 69.177,
+      "end": 75.404,
+      "fileDuration": 6.337,
+      "captions": [
+        {
+          "text": "बारह बजकर",
+          "start": 69.177,
+          "end": 69.785
+        },
+        {
+          "text": "चालीस मिनट।",
+          "start": 69.785,
+          "end": 70.696
+        },
+        {
+          "text": "इस बार घुँघरू…",
+          "start": 70.696,
+          "end": 71.911
+        },
+        {
+          "text": "नीचे आँगन",
+          "start": 71.911,
+          "end": 72.518
+        },
+        {
+          "text": "में थे।",
+          "start": 72.518,
+          "end": 73.126
+        },
+        {
+          "text": "और साथ में…",
+          "start": 73.126,
+          "end": 74.113
+        },
+        {
+          "text": "एक बच्ची",
+          "start": 74.113,
+          "end": 74.645
+        },
+        {
+          "text": "की आवाज़।",
+          "start": 74.645,
+          "end": 75.404
+        }
+      ]
+    },
+    {
+      "id": "s2p2-song",
+      "voice": "MUNIA",
+      "fx": "far",
+      "scene": "song",
+      "file": "story2/voiceover/part2/fx/s2p2-song.wav",
+      "overlay": false,
+      "start": 76.204,
+      "end": 80.21,
+      "fileDuration": 5.601,
+      "captions": [
+        {
+          "text": "नाच री कठपुतली…",
+          "start": 76.204,
+          "end": 78.207
+        },
+        {
+          "text": "डोर म्हारे हाथ…",
+          "start": 78.207,
+          "end": 80.21
+        }
+      ]
+    },
+    {
+      "id": "s2p2-ghoomar",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "ghoomar",
+      "file": "story2/voiceover/part2/fx/s2p2-ghoomar.wav",
+      "overlay": false,
+      "start": 81.11,
+      "end": 91.886,
+      "fileDuration": 10.887,
+      "captions": [
+        {
+          "text": "जाली से झाँका।",
+          "start": 81.11,
+          "end": 82.188
+        },
+        {
+          "text": "आँगन में केसर",
+          "start": 82.188,
+          "end": 83.034
+        },
+        {
+          "text": "बाई घूमर नाच",
+          "start": 83.034,
+          "end": 83.804
+        },
+        {
+          "text": "रही थीं…",
+          "start": 83.804,
+          "end": 84.651
+        },
+        {
+          "text": "उनके पैर ज़मीन",
+          "start": 84.651,
+          "end": 85.574
+        },
+        {
+          "text": "को छू ही",
+          "start": 85.574,
+          "end": 86.036
+        },
+        {
+          "text": "नहीं रहे थे।",
+          "start": 86.036,
+          "end": 86.96
+        },
+        {
+          "text": "और चाँदनी में…",
+          "start": 86.96,
+          "end": 88.191
+        },
+        {
+          "text": "उनकी कलाइयों से…",
+          "start": 88.191,
+          "end": 89.577
+        },
+        {
+          "text": "पतले धागे ऊपर",
+          "start": 89.577,
+          "end": 90.424
+        },
+        {
+          "text": "अँधेरे में जा",
+          "start": 90.424,
+          "end": 91.27
+        },
+        {
+          "text": "रहे थे।",
+          "start": 91.27,
+          "end": 91.886
+        }
+      ]
+    },
+    {
+      "id": "s2p2-crawl",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "crawl",
+      "file": "story2/voiceover/part2/fx/s2p2-crawl.wav",
+      "overlay": false,
+      "start": 92.686,
+      "end": 98.063,
+      "fileDuration": 5.528,
+      "captions": [
+        {
+          "text": "और उन धागों",
+          "start": 92.686,
+          "end": 93.358
+        },
+        {
+          "text": "में से एक…",
+          "start": 93.358,
+          "end": 94.254
+        },
+        {
+          "text": "मुड़ा…",
+          "start": 94.254,
+          "end": 95.001
+        },
+        {
+          "text": "और जाली के",
+          "start": 95.001,
+          "end": 95.599
+        },
+        {
+          "text": "छेद से…",
+          "start": 95.599,
+          "end": 96.345
+        },
+        {
+          "text": "मेरे कमरे में",
+          "start": 96.345,
+          "end": 97.167
+        },
+        {
+          "text": "रेंगने लगा।",
+          "start": 97.167,
+          "end": 98.063
+        }
+      ]
+    },
+    {
+      "id": "s2p2-turn",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "turn",
+      "file": "story2/voiceover/part2/fx/s2p2-turn.wav",
+      "overlay": false,
+      "start": 98.863,
+      "end": 102.657,
+      "fileDuration": 4.016,
+      "captions": [
+        {
+          "text": "फिर उनका सिर…",
+          "start": 98.863,
+          "end": 99.979
+        },
+        {
+          "text": "मेरी तरफ़ घूमा।",
+          "start": 99.979,
+          "end": 101.095
+        },
+        {
+          "text": "टक…",
+          "start": 101.095,
+          "end": 101.616
+        },
+        {
+          "text": "टक…",
+          "start": 101.616,
+          "end": 102.136
+        },
+        {
+          "text": "टक…",
+          "start": 102.136,
+          "end": 102.657
+        }
+      ]
+    },
+    {
+      "id": "s2p2-laugh",
+      "voice": "KESAR",
+      "fx": "room",
+      "scene": "turn",
+      "file": "story2/voiceover/part2/fx/s2p2-laugh.wav",
+      "overlay": false,
+      "start": 103.157,
+      "end": 105.655,
+      "fileDuration": 3.165,
+      "captions": [
+        {
+          "text": "ही…",
+          "start": 103.157,
+          "end": 103.99
+        },
+        {
+          "text": "ही…",
+          "start": 103.99,
+          "end": 104.822
+        },
+        {
+          "text": "ही…",
+          "start": 104.822,
+          "end": 105.655
+        }
+      ]
+    },
+    {
+      "id": "s2p2-bhaiya",
+      "voice": "MUNIA",
+      "fx": "ear",
+      "scene": "bed",
+      "file": "story2/voiceover/part2/fx/s2p2-bhaiya.wav",
+      "overlay": false,
+      "start": 108.055,
+      "end": 109.114,
+      "fileDuration": 1.173,
+      "captions": [
+        {
+          "text": "भैया…",
+          "start": 108.055,
+          "end": 109.114
+        }
+      ]
+    },
+    {
+      "id": "s2p2-cry",
+      "voice": "MUNIA",
+      "fx": "ear",
+      "scene": "cry",
+      "file": "story2/voiceover/part2/fx/s2p2-cry.wav",
+      "overlay": false,
+      "start": 110.714,
+      "end": 114.827,
+      "fileDuration": 4.113,
+      "captions": [
+        {
+          "text": "मेरी डोर",
+          "start": 110.714,
+          "end": 111.514
+        },
+        {
+          "text": "काट दो…",
+          "start": 111.514,
+          "end": 112.656
+        },
+        {
+          "text": "बहुत दर्द",
+          "start": 112.656,
+          "end": 113.57
+        },
+        {
+          "text": "होता है…",
+          "start": 113.57,
+          "end": 114.827
+        }
+      ]
+    },
+    {
+      "id": "s2p2-abhay",
+      "voice": "SUTRADHAR",
+      "fx": "boli-ceiling",
+      "scene": "dark",
+      "file": "story2/voiceover/part2/fx/s2p2-abhay.wav",
+      "overlay": false,
+      "start": 117.227,
+      "end": 120.812,
+      "fileDuration": 4.668,
+      "captions": [
+        {
+          "text": "अ…",
+          "start": 117.227,
+          "end": 118.422
+        },
+        {
+          "text": "भ…",
+          "start": 118.422,
+          "end": 119.617
+        },
+        {
+          "text": "य…",
+          "start": 119.617,
+          "end": 120.812
+        }
+      ]
+    },
+    {
+      "id": "s2p2-scream",
+      "voice": "MUNIA",
+      "fx": "ear",
+      "scene": "dark",
+      "file": "story2/voiceover/part2/fx/s2p2-scream.wav",
+      "overlay": false,
+      "start": 121.312,
+      "end": 122.274,
+      "fileDuration": 1.017,
+      "captions": [
+        {
+          "text": "वो आ गया!",
+          "start": 121.312,
+          "end": 122.274
+        }
+      ]
+    },
+    {
+      "id": "s2p2-hands",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "hands",
+      "file": "story2/voiceover/part2/fx/s2p2-hands.wav",
+      "overlay": false,
+      "start": 123.074,
+      "end": 130.367,
+      "fileDuration": 7.459,
+      "captions": [
+        {
+          "text": "मेरी उँगलियाँ अपने",
+          "start": 123.074,
+          "end": 124.29
+        },
+        {
+          "text": "आप मुड़ीं…",
+          "start": 124.29,
+          "end": 125.277
+        },
+        {
+          "text": "और फिर मेरे",
+          "start": 125.277,
+          "end": 125.961
+        },
+        {
+          "text": "दोनों हाथ…",
+          "start": 125.961,
+          "end": 126.948
+        },
+        {
+          "text": "ऊपर उठने लगे।",
+          "start": 126.948,
+          "end": 127.936
+        },
+        {
+          "text": "जैसे छत से…",
+          "start": 127.936,
+          "end": 128.924
+        },
+        {
+          "text": "किसी ने डोर",
+          "start": 128.924,
+          "end": 129.607
+        },
+        {
+          "text": "खींची हो।",
+          "start": 129.607,
+          "end": 130.367
+        }
+      ]
+    },
+    {
+      "id": "s2p2-cta",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "cta",
+      "file": "story2/voiceover/part2/fx/s2p2-cta.wav",
+      "overlay": false,
+      "start": 132.967,
+      "end": 137.141,
+      "fileDuration": 4.228,
+      "captions": [
+        {
+          "text": "केसर बाई…",
+          "start": 132.967,
+          "end": 134.056
+        },
+        {
+          "text": "इंसान हैं?",
+          "start": 134.056,
+          "end": 135.054
+        },
+        {
+          "text": "या कठपुतली?",
+          "start": 135.054,
+          "end": 136.143
+        },
+        {
+          "text": "भाग 3 जल्द।",
+          "start": 136.143,
+          "end": 137.141
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 6.409
+    },
+    {
+      "id": "recap",
+      "start": 6.409,
+      "end": 10.225
+    },
+    {
+      "id": "marks",
+      "start": 10.225,
+      "end": 18.769
+    },
+    {
+      "id": "run",
+      "start": 18.769,
+      "end": 25.074
+    },
+    {
+      "id": "kesar",
+      "start": 25.074,
+      "end": 28.78
+    },
+    {
+      "id": "lanes",
+      "start": 28.78,
+      "end": 36.057
+    },
+    {
+      "id": "gates",
+      "start": 36.057,
+      "end": 39.238
+    },
+    {
+      "id": "chai",
+      "start": 39.238,
+      "end": 48.685
+    },
+    {
+      "id": "sunny",
+      "start": 48.685,
+      "end": 59.485
+    },
+    {
+      "id": "paper",
+      "start": 59.485,
+      "end": 67.727
+    },
+    {
+      "id": "night",
+      "start": 67.727,
+      "end": 75.754
+    },
+    {
+      "id": "song",
+      "start": 75.754,
+      "end": 80.56
+    },
+    {
+      "id": "ghoomar",
+      "start": 80.56,
+      "end": 92.236
+    },
+    {
+      "id": "crawl",
+      "start": 92.236,
+      "end": 98.413
+    },
+    {
+      "id": "turn",
+      "start": 98.413,
+      "end": 106.005
+    },
+    {
+      "id": "bed",
+      "start": 106.005,
+      "end": 109.464
+    },
+    {
+      "id": "cry",
+      "start": 109.464,
+      "end": 115.177
+    },
+    {
+      "id": "dark",
+      "start": 115.177,
+      "end": 122.624
+    },
+    {
+      "id": "hands",
+      "start": 122.624,
+      "end": 130.717
+    },
+    {
+      "id": "cta",
+      "start": 130.717,
+      "end": 138.541
+    }
+  ]
+}

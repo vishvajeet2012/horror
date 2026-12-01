@@ -1,0 +1,24 @@
+node_modules/
+*.log
+.server/
+.env
+.env.*
+*.key
+*.pem
+
+# Videos & generated preview/output files (STRICT: never push videos to GitHub)
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+out/
+public/
+story*/video/
+story*/stills/
+real-*/**/stills/
+story6/covers/
+*-cover.png
+*thumbnail*.png
+*thumbnail*.jpg
+Talaash Muskaanein Jhooti Hai Full Video Song*.mp3

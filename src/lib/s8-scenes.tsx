@@ -1,0 +1,1233 @@
+// Story 8 ("नाख़ून मत काटना") Scene Compositions across Parts 1–5.
+// Built on s8-art.tsx & props.tsx primitives. Low-key charcoal/indigo night palette,
+// warm lantern amber (#E8A33D), blazing hearth (#ff7626), eerie blue nail flame (#3b8fff),
+// and sharp crimson (#B3121B) strictly on threats and nail-count beats.
+import React from 'react';
+import { noise2D } from '@remotion/noise';
+import { Diya, OldWomanSilhouette, Smoke, Village } from './props';
+import { Fog } from './effects';
+import {
+  Lantern,
+  NakhchuniSilhouette,
+  NailState,
+  S8_AMBER,
+  S8_RED,
+  S8Chulha,
+  S8Cot,
+  S8Foot,
+  S8Hand,
+  S8Potli,
+  S8Room,
+} from './s8-art';
+
+type FiveNails = [NailState, NailState, NailState, NailState, NailState];
+const nTuple = (a: NailState, b: NailState, c: NailState, d: NailState, e: NailState): FiveNails => [a, b, c, d, e];
+const nz = (k: string, t: number) => noise2D(k, t, 0);
+
+// Hanging nail-chimes / red threads used in P3 atari bells + P4 low potli
+const RedThreadBells: React.FC<{ t: number; count: number; sway?: number; yTop?: number }> = ({
+  t,
+  count,
+  sway = 1,
+  yTop = 0,
+}) => (
+  <g>
+    {Array.from({ length: count }).map((_, i) => {
+      const x = 110 + ((i * 860) / Math.max(1, count - 1));
+      const len = 290 + ((i * 137) % 340);
+      const ang = Math.sin(t * (2.4 + (i % 5) * 0.4) + i * 1.1) * (5 + sway * 9);
+      return (
+        <g key={i} transform={`translate(${x} ${yTop}) rotate(${ang})`}>
+          <line x1={0} y1={0} x2={0} y2={len} stroke="#7d121a" strokeWidth={2.5} opacity={0.82} />
+          <path
+            d={`M -6 ${len} Q 0 ${len + 26} 6 ${len} L 3 ${len - 8} H -3 Z`}
+            fill="#d9cdb8"
+            stroke="#54493c"
+            strokeWidth={1.2}
+          />
+        </g>
+      );
+    })}
+  </g>
+);
+
+// Cracked ceiling timber rafters with creeping shadow stain ("dhabba") for P2
+const CeilingRafters: React.FC<{ t: number; smearSpread?: number; dropAmount?: number }> = ({
+  t,
+  smearSpread = 0.25,
+  dropAmount = 0,
+}) => (
+  <g>
+    <rect width={1080} height={640} fill="#060508" />
+    {[140, 340, 560, 780, 960].map((bx, i) => (
+      <g key={i}>
+        <rect x={bx - 30} y={0} width={60} height={660} fill="#140e0a" />
+        <line x1={bx - 24} y1={0} x2={bx - 24} y2={660} stroke="#2a1b11" strokeWidth={3} opacity={0.55} />
+      </g>
+    ))}
+    {/* Wet pitch-black creeping stain between center rafters */}
+    <ellipse
+      cx={540}
+      cy={270 + dropAmount * 180}
+      rx={110 + smearSpread * 170}
+      ry={55 + smearSpread * 95 + dropAmount * 140}
+      fill="#020204"
+      stroke="#1e0609"
+      strokeWidth={dropAmount > 0.2 ? 3 : 0}
+    />
+    {/* Upside-down clinging creature silhouette peeling off rafters on JS2 with long claw reach */}
+    {dropAmount > 0.05 && (
+      <g transform={`translate(540 ${-80 + dropAmount * 430}) scale(${0.75 + dropAmount * 0.6})`} opacity={Math.min(1, dropAmount * 2.5)}>
+        {/* Hung torso & matted hanging hair locks dropping from rafters */}
+        <path d="M -95 -260 Q -120 -110 -55 -25 L 55 -25 Q 120 -110 95 -260 Z" fill="#060609" stroke="#241316" strokeWidth={3} />
+        <path d="M -52 -45 C -68 55 -62 125 -32 175 Q 0 135 32 175 C 62 125 68 55 52 -45 Z" fill="#030306" />
+        {/* Crooked bony arms reaching down with long curved talons */}
+        {[-1, 1].map((sd) => {
+          const rx = sd * (88 + nz(`rx${sd}`, t * 7) * 6);
+          return (
+            <g key={sd}>
+              <path d={`M ${sd * 48} -155 Q ${rx * 1.35} -25 ${rx * 0.72} 145`} stroke="#141318" strokeWidth={20} strokeLinecap="round" fill="none" />
+              {[-18, -6, 6, 18].map((dx, j) => (
+                <path
+                  key={j}
+                  d={`M ${rx * 0.72 + dx * 0.6} 145 Q ${rx * 0.72 + dx} 195 ${rx * 0.72 + dx * 1.15} 238`}
+                  stroke="#020204"
+                  strokeWidth={4.5}
+                  strokeLinecap="round"
+                  fill="none"
+                />
+              ))}
+            </g>
+          );
+        })}
+      </g>
+    )}
+  </g>
+);
+
+// ---------- 1. Part 1 Frame 0 & Loop Seam: Charpai Rope + Pinky Nail + Brass Cutter ----------
+
+export const S8HookCutScene: React.FC<{
+  t: number;
+  redPulse?: number;
+  snagPull?: number;
+  cutterClose?: number;
+}> = ({ t, redPulse = 0, snagPull = 0, cutterClose = 0 }) => (
+  <g>
+    <rect width={1080} height={1920} fill="#040508" />
+    {/* Dim night mud wall & lantern glow from left corner */}
+    <rect width={1080} height={1260} fill="#0c0806" opacity={0.85} />
+    <Lantern x={175} y={620} t={t} id="s8hk" s={0.95} lit={0.82} glow={0.95} />
+    {/* Woven charpai ropes slanting diagonally underneath */}
+    <g transform="translate(0 920) rotate(-6)">
+      <rect x={-120} y={80} width={1320} height={960} fill="#140d09" />
+      {Array.from({ length: 13 }).map((_, i) => (
+        <line
+          key={`rh${i}`}
+          x1={-100}
+          y1={120 + i * 74}
+          x2={1200}
+          y2={120 + i * 74}
+          stroke="#463220"
+          strokeWidth={14}
+          opacity={0.78}
+        />
+      ))}
+      {Array.from({ length: 10 }).map((_, i) => (
+        <line
+          key={`rv${i}`}
+          x1={40 + i * 118}
+          y1={80}
+          x2={40 + i * 118}
+          y2={1040}
+          stroke="#3b2919"
+          strokeWidth={12}
+          opacity={0.72}
+        />
+      ))}
+    </g>
+    {/* Caught fray rope thread pulling pinky nail upward subtly */}
+    <path
+      d={`M 365 1350 Q 430 ${1305 - snagPull * 18} 488 1245`}
+      stroke="#785838"
+      strokeWidth={4}
+      fill="none"
+    />
+    {/* Threat crimson wash as hook tightens */}
+    {redPulse > 0 && (
+      <rect width={1080} height={1920} fill={S8_RED} opacity={redPulse * 0.16} />
+    )}
+    {/* Foreground human hand + brass nail cutter poised over pinky fingernail */}
+    <S8Hand
+      x={580}
+      y={1440}
+      t={t}
+      s={1.55}
+      rot={-16}
+      nails={nTuple(cutterClose > 0.7 ? 'halfblack' : 'pink', 'pink', 'pink', 'pink', 'pink')}
+      cutterAt={0}
+    />
+  </g>
+);
+
+// ---------- 2. Part 1 Village Blackout + Nani Sweeping + 60-yr Long Nails & Black Pinky ----------
+
+export const S8VillageSweepScene: React.FC<{
+  t: number;
+  phase: 'village' | 'sweep' | 'nani-nails';
+  blackout?: number;
+  sweepProg?: number;
+}> = ({ t, phase, blackout = 0, sweepProg = 0 }) => {
+  if (phase === 'village') {
+    const winThresholds = [0.15, 0.28, 0.42, 0.56, 0.72, 0.86];
+    const windowsOff = winThresholds.map((w, i) => (blackout > w ? i : -1)).filter((i) => i >= 0);
+    return (
+      <g>
+        <Village t={t} powerOff={blackout} windowsOff={windowsOff} />
+        <Fog t={t} opacity={0.28} y={1280} />
+      </g>
+    );
+  }
+  if (phase === 'sweep') {
+    const broomSway = Math.sin(t * 4.5 + sweepProg * 6) * 28;
+    return (
+      <g>
+        <S8Room t={t} id="swp" lit={0.78} hearthGlow={0.22} />
+        <Lantern x={240} y={480} t={t} id="s8swl" s={0.8} lit={0.86} glow={0.9} />
+        <S8Cot x={790} y={1420} t={t} occupant="empty" />
+        {/* Nani crouched with straw jhaadu sweeping dark floor corners */}
+        <g transform={`translate(${430 + Math.sin(t * 1.4) * 24} 1270)`}>
+          <OldWomanSilhouette x={0} y={0} s={0.92} fill="#090709" rim="#7a542d" />
+          {/* Broomstick + splayed straw bristles sweeping dust */}
+          <path
+            d={`M -35 -120 L ${-155 + broomSway} 150`}
+            stroke="#5a4024"
+            strokeWidth={11}
+            strokeLinecap="round"
+          />
+          <path
+            d={`M ${-155 + broomSway} 150 L ${-210 + broomSway} 225 L ${-120 + broomSway} 230 Z`}
+            fill="#8b6d3c"
+            opacity={0.85}
+          />
+        </g>
+        <Smoke x={300 + broomSway * 0.5} y={1485} t={t} amount={0.35} id="swp-dust" s={0.8} />
+      </g>
+    );
+  }
+  // phase === 'nani-nails': Nani's gnarled wrinkled palm with curved 60-yr old nails + pitch-black pinky
+  return (
+    <g>
+      <S8Room t={t} id="nnl" lit={0.62} />
+      <Diya x={210} y={1360} t={t} id="s8nnd" lit={0.92} s={1.15} glow={1.1} />
+      {/* Aged dark forearm sleeve edge */}
+      <rect x={440} y={1340} width={220} height={600} rx={36} fill="#36221b" />
+      <S8Hand
+        x={550}
+        y={1320}
+        t={t}
+        s={1.55}
+        rot={-8}
+        nails={nTuple('black', 'cut', 'cut', 'cut', 'cut')}
+        dripBlack={1}
+      />
+    </g>
+  );
+};
+
+// ---------- 3. Part 1 Cut 1..10, JS1 Fingers Under Cot, 4% Phone, Sleep Maa, Paper ----------
+
+export const S8CotCutAndUnderBedScene: React.FC<{
+  t: number;
+  mode: 'cut' | 'underbed' | 'phone' | 'maa' | 'kaagaz';
+  cutCount?: number;
+  jsReach?: number;
+  phoneDark?: number;
+}> = ({ t, mode, cutCount = 5, jsReach = 0, phoneDark = 0 }) => {
+  if (mode === 'cut') {
+    const kCut = nTuple(
+      cutCount >= 1 ? 'missing' : 'pink',
+      cutCount >= 3 ? 'missing' : 'pink',
+      cutCount >= 6 ? 'missing' : 'pink',
+      cutCount >= 8 ? 'missing' : 'pink',
+      cutCount >= 10 ? 'missing' : 'pink',
+    );
+    const clipTotal = Math.min(9, cutCount);
+    return (
+      <g>
+        <S8Room t={t} id="ct1" lit={0.55} />
+        <S8Cot x={540} y={1440} t={t} occupant="empty" />
+        {/* Anatomically Cupped Left Hand + Thumb Fold cradling clipped crescents (stops at 9 — pinky missing!) */}
+        <g transform="translate(275 1300)">
+          {/* Wrist & cupped open palm silhouette */}
+          <path d="M -52 195 L -62 65 C -92 28 -98 -35 -68 -68 L -42 -96 L -28 -68 L -14 -105 L 4 -72 L 24 -104 L 38 -66 L 64 -84 L 82 -18 C 88 26 76 62 52 78 L 44 195 Z" fill="#5e3622" stroke="#1c0e07" strokeWidth={4} />
+          {/* Curved inner cupped thumb rim & palm hollow shadow */}
+          <path d="M 62 -16 Q 92 -42 108 -18 Q 102 18 66 36" fill="#6b3e28" stroke="#1c0e07" strokeWidth={3.5} />
+          <ellipse cx={-2} cy={14} rx={52} ry={34} fill="#462516" opacity={0.75} />
+          {Array.from({ length: clipTotal }).map((_, i) => (
+            <path
+              key={i}
+              d={`M ${-34 + (i % 3) * 24} ${4 + Math.floor(i / 3) * 14} Q ${-24 + (i % 3) * 24} ${-5 + Math.floor(i / 3) * 14} ${-12 + (i % 3) * 24} ${4 + Math.floor(i / 3) * 14}`}
+              stroke="#efe2cc"
+              strokeWidth={4}
+              fill="none"
+            />
+          ))}
+        </g>
+        <S8Hand
+          x={680}
+          y={1360}
+          t={t}
+          s={1.38}
+          rot={-18}
+          nails={kCut}
+          cutterAt={Math.min(4, Math.floor(cutCount / 2.2))}
+        />
+      </g>
+    );
+  }
+
+  if (mode === 'underbed') {
+    // Low floor POV under wooden charpai: 10–12 absurdly long ash-grey fingers sliding out from void
+    const reach = clamp01(jsReach);
+    return (
+      <g>
+        <rect width={1080} height={1920} fill="#020204" />
+        {/* Upper cot wooden frame & torn striped razai hanging over top */}
+        <rect x={0} y={0} width={1080} height={660} fill="#160f0b" />
+        <path d="M -20 560 Q 260 690 540 610 T 1100 660 L 1100 0 H -20 Z" fill="#231615" stroke="#080405" strokeWidth={6} />
+        <rect x={80} y={540} width={78} height={960} fill="#26170e" />
+        <rect x={922} y={540} width={78} height={960} fill="#26170e" />
+        {/* Eerie crimson glow + emerging crooked shadow palms under mattress */}
+        <ellipse cx={540} cy={1260} rx={500} ry={290} fill={S8_RED} opacity={0.16 + reach * 0.34} />
+        <ellipse cx={330} cy={920 + reach * 60} rx={165} ry={125} fill="#0e0c10" />
+        <ellipse cx={750} cy={920 + reach * 60} rx={165} ry={125} fill="#0e0c10" />
+        {Array.from({ length: 12 }).map((_, i) => {
+          const baseX = i < 6 ? 190 + i * 54 : 580 + (i - 6) * 54;
+          const fanDeg = (i < 6 ? i - 2.5 : i - 8.5) * 4.5;
+          const len = 210 + (i % 3) * 55 + reach * 310 + Math.sin(t * 5 + i) * 14;
+          const isTappingPinky = i === 0 || i === 11;
+          return (
+            <g key={i} transform={`translate(${baseX} 920) rotate(${fanDeg})`}>
+              {/* Bony jointed finger widening subtly at knuckle */}
+              <path
+                d={`M -11 0 L -9 ${len * 0.52} L -12 ${len * 0.58} L -8 ${len} Q 0 ${len + 22} 8 ${len} L 12 ${len * 0.58} L 9 ${len * 0.52} L 11 0 Z`}
+                fill="#57565e"
+                stroke="#16151a"
+                strokeWidth={3}
+              />
+              {/* Knuckle creases */}
+              <line x1={-7} y1={len * 0.54} x2={7} y2={len * 0.54} stroke="#2a2830" strokeWidth={2.5} />
+              {/* Razor long curved grey/black claw */}
+              <path
+                d={`M -8 ${len - 2} Q 2 ${len + 68} 8 ${len - 2} Z`}
+                fill={isTappingPinky ? '#020204' : '#cfc7bd'}
+                stroke={isTappingPinky ? S8_RED : '#3a3530'}
+                strokeWidth={2}
+              />
+            </g>
+          );
+        })}
+        {/* Mud floor plane at bottom */}
+        <rect x={0} y={1490} width={1080} height={430} fill="#0c0806" />
+      </g>
+    );
+  }
+
+  if (mode === 'phone') {
+    const screenLit = Math.max(0.05, 1 - phoneDark);
+    return (
+      <g>
+        <rect width={1080} height={1920} fill="#020305" />
+        {/* Faint empty floor lit strictly by cool blue smartphone LED */}
+        <ellipse cx={540} cy={1380} rx={360 * screenLit} ry={220 * screenLit} fill="#50709e" opacity={0.18 * screenLit} />
+        {/* Hand clutching dark smartphone showing red 4% battery bar */}
+        <g transform="translate(540 1040)" opacity={screenLit}>
+          <rect x={-130} y={-230} width={260} height={460} rx={32} fill="#0c0f16" stroke="#2f3a4d" strokeWidth={5} />
+          <rect x={-110} y={-200} width={220} height={390} rx={16} fill="#101a28" />
+          {/* Low battery 4% warning badge */}
+          <rect x={-52} y={-35} width={96} height={46} rx={6} fill="none" stroke={S8_RED} strokeWidth={5} />
+          <rect x={44} y={-20} width={10} height={16} fill={S8_RED} />
+          <rect x={-46} y={-29} width={14} height={34} fill={S8_RED} />
+          <text
+            x={0}
+            y={56}
+            textAnchor="middle"
+            fill="#ff5c66"
+            fontSize={38}
+            fontWeight={800}
+            fontFamily="sans-serif"
+          >
+            4%
+          </text>
+        </g>
+      </g>
+    );
+  }
+
+  if (mode === 'maa') {
+    return (
+      <g>
+        <S8Room t={t} id="maa-s" lit={0.45} />
+        <S8Cot x={540} y={1340} t={t} occupant="maa" bandagedHandOut />
+      </g>
+    );
+  }
+
+  // mode === 'kaagaz': Crumpled brown paper packet clasped tightly inside fist
+  return (
+    <g>
+      <rect width={1080} height={1920} fill="#050507" />
+      <g transform="translate(540 1160)">
+        <ellipse cx={0} cy={60} rx={170} ry={130} fill="#7d4c35" stroke="#1e100a" strokeWidth={6} />
+        {/* Folded crumpled paper corner peeking out between clenched knuckles */}
+        <polygon points="-70,-60 75,-80 95,20 -55,40" fill="#8b7a5f" stroke="#2c2419" strokeWidth={4} />
+        {[-90, -30, 30, 90].map((kx, i) => (
+          <rect key={i} x={kx - 24} y={-35} width={48} height={95} rx={22} fill="#8c573d" stroke="#24140d" strokeWidth={4} />
+        ))}
+      </g>
+    </g>
+  );
+};
+
+// ---------- 4. Part 1 Fist -> Regrown Pitch-Black Pinky -> Self-Moving Line `|` -> Throat JS3 ----------
+
+export const S8FistPaperAndLineScene: React.FC<{
+  t: number;
+  mode: 'regrow' | 'scratch' | 'nani-match' | 'throat';
+  burstPaper?: number;
+  lineLen?: number;
+  lunge?: number;
+}> = ({ t, mode, burstPaper = 0, lineLen = 0, lunge = 0 }) => {
+  if (mode === 'regrow') {
+    return (
+      <g>
+        <S8Room t={t} id="rgr" lit={0.5} />
+        <ellipse cx={540} cy={1350} rx={300} ry={180} fill={S8_RED} opacity={0.12} />
+        <S8Hand
+          x={560}
+          y={1320}
+          t={t}
+          s={1.55}
+          rot={-6}
+          nails={nTuple('black', 'pink', 'pink', 'pink', 'pink')}
+          dripBlack={1}
+        />
+      </g>
+    );
+  }
+
+  if (mode === 'scratch') {
+    const bp = clamp01(burstPaper);
+    const l = clamp01(lineLen);
+    return (
+      <g>
+        <rect width={1080} height={1920} fill="#050406" />
+        <rect x={0} y={1020} width={1080} height={900} fill="#140f0c" />
+        {/* JS2 paper blast fluttering shards */}
+        {bp > 0 &&
+          Array.from({ length: 10 }).map((_, i) => (
+            <polygon
+              key={i}
+              points="0,0 44,-18 28,36 -18,22"
+              fill="#b8a586"
+              opacity={1 - bp * 0.85}
+              transform={`translate(${540 + (i - 4.5) * 95 * (1 + bp)} ${880 - bp * (220 + (i % 3) * 140)}) rotate(${i * 42 + bp * 260})`}
+            />
+          ))}
+        {/* Wet black vertical scratch line dragging straight down floor */}
+        <path
+          d={`M 380 1220 L 380 ${1220 + l * 420}`}
+          stroke="#020203"
+          strokeWidth={18}
+          strokeLinecap="round"
+        />
+        <path
+          d={`M 380 1220 L 380 ${1220 + l * 420}`}
+          stroke={S8_RED}
+          strokeWidth={4}
+          strokeLinecap="round"
+          opacity={0.75}
+        />
+        {/* Hand held down at right — pinky twitching far outward leaving the wet mark */}
+        <S8Hand
+          x={560}
+          y={1280 + l * 210}
+          t={t}
+          s={1.45}
+          rot={-10}
+          nails={nTuple('black', 'pink', 'pink', 'pink', 'pink')}
+          dripBlack={1}
+        />
+      </g>
+    );
+  }
+
+  if (mode === 'nani-match') {
+    return (
+      <g>
+        <rect width={1080} height={1920} fill="#040406" />
+        <S8Hand x={330} y={1320} t={t} s={1.2} rot={12} nails={nTuple('black', 'cut', 'cut', 'cut', 'cut')} dripBlack={1} />
+        <S8Hand
+          x={760}
+          y={1320}
+          t={t}
+          s={1.25}
+          rot={-12}
+          flipX
+          nails={nTuple('black', 'pink', 'pink', 'pink', 'pink')}
+          dripBlack={1}
+        />
+        <line x1={540} y1={850} x2={540} y2={1550} stroke={S8_RED} strokeWidth={3} opacity={0.35} />
+      </g>
+    );
+  }
+
+  // mode === 'throat': JS3 crimson-lit black clawed pinky lunging diagonally up toward contoured throat & jaw!
+  const k = clamp01(lunge);
+  return (
+    <g>
+      <rect width={1080} height={1920} fill="#030204" />
+      <ellipse cx={540} cy={900} rx={460} ry={420} fill={S8_RED} opacity={0.18 + k * 0.36} />
+      {/* Contoured silhouetted jaw, chin & vulnerable arched throat */}
+      <path
+        d="M 180 0 H 860 L 790 420 C 760 540 660 615 565 655 L 545 840 C 570 905 645 965 730 1015 H 350 C 415 955 445 875 435 765 C 425 655 340 595 255 510 Z"
+        fill="#08060a"
+        stroke="#4f171d"
+        strokeWidth={4.5}
+      />
+      {/* Bony crooked darkened hand & razor pinky claw lunging diagonally straight at carotid throat */}
+      <g transform={`translate(${660 - k * 145} ${1640 - k * 660}) rotate(${-22 + k * 14}) scale(${1.15 + k * 0.3})`}>
+        <path d="M -52 160 L -44 -20 C -58 -85 -46 -135 0 -150 C 46 -135 58 -85 44 -20 L 52 160 Z" fill="#181214" stroke="#36191f" strokeWidth={4} />
+        <path d="M -22 -140 L -18 -385 Q 0 -415 18 -385 L 22 -140 Z" fill="#141013" stroke="#3f1a21" strokeWidth={3.5} />
+        {/* Glistening obsidian pointed claw */}
+        <path d="M -15 -382 Q 2 -530 15 -382 Q 0 -362 -15 -382 Z" fill="#020203" stroke={S8_RED} strokeWidth={2.5} />
+      </g>
+    </g>
+  );
+};
+
+// ---------- 5. Shared Recap Frame for P2, P3, P4, P5 ----------
+
+export const S8RecapScene: React.FC<{ t: number; part: 2 | 3 | 4 | 5 }> = ({ t, part }) => {
+  const pulse = 0.28 + 0.08 * Math.sin(t * 7);
+  return (
+    <g>
+      <rect width={1080} height={1920} fill="#040509" />
+      <ellipse cx={540} cy={920} rx={460} ry={460} fill={S8_RED} opacity={pulse} />
+      {part === 2 && (
+        <S8Hand x={540} y={1240} t={t} s={1.4} rot={-6} nails={nTuple('black', 'pink', 'pink', 'pink', 'pink')} dripBlack={1} />
+      )}
+      {part === 3 && (
+        <>
+          <S8Chulha x={540} y={1420} t={t} fire={0.18} blue={0.5} />
+          <NakhchuniSilhouette x={540} y={1280} t={t} crouched={1} s={0.95} />
+        </>
+      )}
+      {part === 4 && (
+        <>
+          <Fog t={t} opacity={0.48} y={1280} color="140,165,200" />
+          <NakhchuniSilhouette x={540} y={1360} t={t} s={1.2} />
+        </>
+      )}
+      {part === 5 && (
+        <>
+          <S8Room t={t} id="rc5" lit={0.4} doorOpen={0.4} />
+          <S8Hand x={540} y={1280} t={t} s={1.45} nails={nTuple('black', 'black', 'black', 'black', 'halfblack')} />
+        </>
+      )}
+      <rect width={1080} height={1920} fill="#05070e" opacity={0.35} />
+    </g>
+  );
+};
+
+// ---------- 6. Part 2 Flashback (1964), Blue Nail Fire, Bandaged Maa, Ceiling Dhabba, Raakh JS3 ----------
+
+export const S8FlashbackBurnAndDhabbaScene: React.FC<{
+  t: number;
+  mode: 'sepia1964' | 'chulha-burn' | 'maa-bandages' | 'dhabba' | 'maa-misdirect' | 'raakh-cliff';
+  progress?: number;
+  blueFlare?: number;
+  dropAmount?: number;
+  cutStage?: number;
+}> = ({ t, mode, progress = 0, blueFlare = 0, dropAmount = 0, cutStage = 0 }) => {
+  if (mode === 'sepia1964') {
+    return (
+      <g>
+        <S8Room t={t} id="sep64" lit={0.62} hearthGlow={0.85} blueFire={blueFlare} />
+        <S8Chulha x={540} y={1440} t={t} fire={0.9} blue={blueFlare} flare={blueFlare * 0.4} />
+        <OldWomanSilhouette x={280} y={1320} s={0.92} fill="#140d08" rim="#7a512a" />
+        <S8Hand
+          x={740}
+          y={1280}
+          t={t}
+          s={1.1}
+          rot={16}
+          nails={nTuple('black', 'missing', 'missing', 'missing', 'missing')}
+        />
+      </g>
+    );
+  }
+
+  if (mode === 'chulha-burn') {
+    const jerk = clamp01(blueFlare);
+    return (
+      <g>
+        <S8Room t={t} id="cb2" lit={0.55} hearthGlow={0.95} blueFire={0.55 + jerk * 0.45} />
+        <S8Chulha x={540} y={1450} t={t} fire={1} blue={0.6 + jerk * 0.4} flare={jerk} s={1.15} />
+        <S8Hand
+          x={560 + jerk * 165}
+          y={1140 - jerk * 95}
+          t={t}
+          s={1.25}
+          rot={-12 + jerk * 24}
+          nails={nTuple('black', 'missing', 'missing', 'missing', 'missing')}
+          dripBlack={1}
+        />
+      </g>
+    );
+  }
+
+  if (mode === 'maa-bandages') {
+    const tuck = clamp01(progress);
+    return (
+      <g>
+        <S8Room t={t} id="mbd" lit={0.55} hearthGlow={0.45} />
+        {/* Deep maroon saree anchal edge pulling across wrist */}
+        <path d="M 100 1920 Q 320 1320 620 1920 Z" fill="#3a1218" stroke="#180608" strokeWidth={6} />
+        <S8Hand
+          x={560 - tuck * 170}
+          y={1280 + tuck * 140}
+          t={t}
+          s={1.42}
+          rot={-14}
+          nails={nTuple('bandaged', 'bandaged', 'bandaged', 'bandaged', 'bandaged')}
+        />
+      </g>
+    );
+  }
+
+  if (mode === 'dhabba') {
+    return (
+      <g>
+        <rect width={1080} height={1920} fill="#040508" />
+        <CeilingRafters t={t} smearSpread={0.3 + progress * 0.55} dropAmount={dropAmount} />
+        {/* Faint sleeper cot + red kalawa knot lowered cleanly below "चार।" caption */}
+        <g transform="translate(0 880)">
+          <S8Cot x={540} y={840} t={t} occupant="empty" />
+          <line
+            x1={290}
+            y1={790}
+            x2={dropAmount > 0.7 ? 380 : 490}
+            y2={dropAmount > 0.7 ? 740 : 810}
+            stroke={S8_RED}
+            strokeWidth={7}
+          />
+          <S8Hand
+            x={540}
+            y={760}
+            t={t}
+            s={1.08}
+            nails={nTuple(
+              'black',
+              cutStage >= 2 ? 'black' : 'pink',
+              cutStage >= 3 ? 'black' : 'pink',
+              cutStage >= 4 ? 'black' : 'pink',
+              'pink',
+            )}
+          />
+        </g>
+      </g>
+    );
+  }
+
+  if (mode === 'maa-misdirect') {
+    return (
+      <g>
+        <S8Room t={t} id="mmd" lit={0.55} doorOpen={1} boltOpen={1} hearthGlow={0.22} />
+        {/* Moonlit back door frame framing draped Maa standing with her own bandaged arm gripping the brass cutter! */}
+        <g transform="translate(760 1110)">
+          {/* Maroon cotton saree silhouette + pallu over head + rim highlight */}
+          <path d="M -95 270 L -82 -40 C -85 -150 -48 -215 0 -225 C 48 -215 84 -150 86 -40 L 105 270 Z" fill="#1c0d11" stroke="#7d5347" strokeWidth={3.5} />
+          <circle cx={0} cy={-268} r={46} fill="#140b0d" stroke="#7d5347" strokeWidth={3} />
+          <path d="M -46 -275 C -46 -325 46 -325 46 -275 L 62 -175 L -62 -175 Z" fill="#2b1218" stroke="#855a4c" strokeWidth={3} />
+          {/* Pale haunted eyes staring silently at Aaru */}
+          <circle cx={-16} cy={-262} r={4} fill="#d6c5b4" />
+          <circle cx={14} cy={-262} r={4} fill="#d6c5b4" />
+          {/* Maa's attached forearm extending forward in gauze bandages holding brass nail cutter */}
+          <path d="M -68 -85 L -165 -25" stroke="#2b1218" strokeWidth={36} strokeLinecap="round" fill="none" />
+          <rect x={-215} y={-52} width={68} height={46} rx={12} fill="#d6cbb8" stroke="#6e5a46" strokeWidth={3} />
+          <rect x={-278} y={-44} width={72} height={18} rx={5} fill="#c4943a" stroke="#4f350b" strokeWidth={2.5} />
+        </g>
+        {/* Foreground torn red kalawa on empty cot corner */}
+        <S8Cot x={310} y={1450} t={t} occupant="empty" />
+        <path d="M 190 1440 Q 250 1495 310 1560" stroke={S8_RED} strokeWidth={8} fill="none" strokeDasharray="24 10" />
+      </g>
+    );
+  }
+
+  // mode === 'raakh-cliff': Cold grey ash + hunched entity digging + 5th cut on bare foot ("…पाँच।")
+  const rev = clamp01(progress);
+  return (
+    <g>
+      <S8Room t={t} id="rkh" lit={0.35} hearthGlow={0.18} blueFire={0.4} />
+      <S8Chulha x={540} y={1420} t={t} fire={0.1} blue={0.55} />
+      <NakhchuniSilhouette x={520} y={1390} t={t} crouched={1} s={0.95 + rev * 0.15} />
+      {rev > 0.35 && (
+        <S8Foot
+          x={540}
+          y={1560}
+          t={t}
+          s={1.08 + rev * 0.12}
+          nails={nTuple('black', 'pink', 'pink', 'pink', 'pink')}
+          bleedIdx={0}
+        />
+      )}
+    </g>
+  );
+};
+
+// ---------- 7. Part 3 Straw Loft Bells, Henna Nails Wall, Lantern Shatter, Field Cliffhanger ----------
+
+export const S8AtariBellsAndFieldScene: React.FC<{
+  t: number;
+  mode: 'atari-climb' | 'bells-wall' | 'blind-fall' | 'hay-fall' | 'field-cliff';
+  progress?: number;
+  cutCount?: number;
+}> = ({ t, mode, progress = 0, cutCount = 5 }) => {
+  if (mode === 'atari-climb') {
+    const p = clamp01(progress);
+    return (
+      <g>
+        <rect width={1080} height={1920} fill="#04060b" />
+        <Fog t={t} opacity={0.32} y={1420} />
+        {/* Straw loft dark plank facade + high wooden door */}
+        <rect x={160} y={240} width={760} height={1260} fill="#140e0a" stroke="#2c1d12" strokeWidth={8} />
+        <rect x={430} y={420} width={220} height={380} fill="#080608" stroke="#3c2617" strokeWidth={6} />
+        {/* Stacked hay bundles at bottom right */}
+        <ellipse cx={860} cy={1460} rx={210} ry={130} fill="#3d2f18" stroke="#181209" strokeWidth={5} />
+        {/* Bamboo ladder leaning steeply upward */}
+        <line x1={380} y1={1540} x2={480} y2={480} stroke="#4e3820" strokeWidth={18} />
+        <line x1={520} y1={1540} x2={610} y2={480} stroke="#4e3820" strokeWidth={18} />
+        {Array.from({ length: 8 }).map((_, i) => (
+          <line
+            key={i}
+            x1={390 + i * 12}
+            y1={1420 - i * 125}
+            x2={530 + i * 11}
+            y2={1420 - i * 125}
+            stroke="#654929"
+            strokeWidth={11}
+          />
+        ))}
+        {/* Ascending amber lantern */}
+        <Lantern x={540} y={1280 - p * 680} t={t} id="atrl" s={0.78} lit={0.9} glow={1.05} />
+      </g>
+    );
+  }
+
+  if (mode === 'bells-wall') {
+    const p = clamp01(progress);
+    return (
+      <g>
+        <rect width={1080} height={1920} fill="#080607" />
+        {/* Mud plaster wall embedded organically with 42 clustered curved henna-stained nails behind potli */}
+        <rect x={90} y={240} width={900} height={1240} fill="#17110d" stroke="#2a1d14" strokeWidth={6} />
+        {Array.from({ length: 42 }).map((_, i) => {
+          const clusterX = 240 + ((i % 5) * 145) + nz(`cx${i}`, 1) * 65;
+          const clusterY = 740 + (Math.floor(i / 5) * 72) + nz(`cy${i}`, 2) * 42;
+          const ang = nz(`ca${i}`, 3) * 58;
+          return (
+            <path
+              key={i}
+              d="M 0 0 Q 11 -22 3 -40 Q -7 -20 0 0 Z"
+              fill={i < 4 ? '#141013' : i % 3 === 0 ? '#872920' : '#a84735'}
+              stroke="#3a120d"
+              strokeWidth={1.6}
+              transform={`translate(${clusterX} ${clusterY}) rotate(${ang}) scale(${0.8 + (i % 3) * 0.22})`}
+            />
+          );
+        })}
+        {/* Hanging red potli center */}
+        <S8Potli x={540} y={540} t={t} s={1.15} glow={0.45 + p * 0.45} />
+        {/* 14 visible swaying crimson threads weighted with clinking fingernails across ceiling */}
+        <RedThreadBells t={t} count={14} sway={0.8 + p} yTop={80} />
+        <Lantern x={240} y={1180} t={t} id="blw" s={0.72} lit={0.85} glow={0.95} />
+      </g>
+    );
+  }
+
+  if (mode === 'blind-fall') {
+    const p = clamp01(progress);
+    const lanternGone = p > 0.32;
+    const snipFlash = Math.abs(Math.sin(t * 7.5)) > 0.72;
+    return (
+      <g>
+        <rect width={1080} height={1920} fill={lanternGone ? '#020205' : '#080507'} />
+        {!lanternGone && (
+          <g transform={`rotate(${p * 110} 540 ${800 + p * 700})`}>
+            <Lantern x={540} y={800 + p * 700} t={t} id="fln" s={0.9} lit={1 - p * 2.6} glow={1 - p * 2.8} />
+          </g>
+        )}
+        {/* Claustrophobic blackout flashes (no giant text!): scissor steel glint + crimson nail slashes + trembling hand/foot silhouettes */}
+        {lanternGone && (
+          <g>
+            <ellipse cx={540} cy={1260} rx={360} ry={220} fill={S8_RED} opacity={snipFlash ? 0.16 : 0.05} />
+            <g opacity={0.42}>
+              <S8Hand
+                x={320}
+                y={1350}
+                t={t}
+                s={0.92}
+                rot={-16}
+                nails={nTuple('black', 'black', 'black', 'black', cutCount >= 9 ? 'black' : 'pink')}
+              />
+              <S8Foot
+                x={760}
+                y={1390}
+                t={t}
+                s={0.92}
+                rot={14}
+                nails={nTuple(cutCount >= 10 ? 'black' : 'pink', cutCount >= 11 ? 'black' : 'pink', 'pink', 'pink', 'pink')}
+              />
+            </g>
+            {/* Brief metallic snip slash arc synced cleanly in blackout */}
+            {snipFlash && (
+              <path
+                d={`M ${280 + ((cutCount * 97) % 380)} ${940 + ((cutCount * 73) % 240)} L ${420 + ((cutCount * 113) % 360)} ${1040 + ((cutCount * 61) % 240)}`}
+                stroke="#e8eff8"
+                strokeWidth={7}
+                strokeLinecap="round"
+                opacity={0.78}
+              />
+            )}
+          </g>
+        )}
+      </g>
+    );
+  }
+
+  if (mode === 'hay-fall') {
+    const p = clamp01(progress);
+    return (
+      <g>
+        <rect width={1080} height={1920} fill="#05070e" />
+        {/* Silver moonlight streaming down from open square wooden loft hatch as potli is yanked upward */}
+        <polygon points="360,120 720,120 960,1520 120,1520" fill="#7c96bd" opacity={0.14} />
+        <rect x={0} y={0} width={1080} height={180} fill="#120c08" />
+        <rect x={360} y={40} width={360} height={140} fill="#030408" stroke="#2c1d11" strokeWidth={8} />
+        <g transform={`translate(0 ${-p * 195})`}>
+          <S8Potli x={540} y={240} t={t} s={0.92} glow={0.75} />
+        </g>
+        {/* Scattered golden-brown straw bundles at barn floor */}
+        <rect x={0} y={1420} width={1080} height={500} fill="#141009" />
+        <ellipse cx={260} cy={1510} rx={240} ry={90} fill="#3c2d17" stroke="#181208" strokeWidth={4} />
+        <ellipse cx={820} cy={1530} rx={260} ry={95} fill="#362814" stroke="#181208" strokeWidth={4} />
+        {Array.from({ length: 16 }).map((_, i) => (
+          <line
+            key={i}
+            x1={90 + i * 64}
+            y1={1470 + (i % 3) * 28}
+            x2={140 + i * 62}
+            y2={1555 + (i % 2) * 30}
+            stroke="#594322"
+            strokeWidth={5}
+            strokeLinecap="round"
+          />
+        ))}
+        {/* Moonlit view: blackened 9 hand nails + 2 fresh black foot nails (= 11/20)! */}
+        <S8Hand x={330} y={1310} t={t} s={1.08} rot={-12} nails={nTuple('black', 'black', 'black', 'black', 'black')} dripBlack={1} />
+        <S8Foot x={740} y={1365} t={t} s={1.08} rot={10} nails={nTuple('black', 'black', 'pink', 'pink', 'pink')} />
+      </g>
+    );
+  }
+
+  // mode === 'field-cliff': Mist-shrouded field behind house: kneeling Maa ("ले…") & 2x giant Nakhchuni anchored in reeds
+  const rise = clamp01(progress);
+  return (
+    <g>
+      <rect width={1080} height={1920} fill="#04060c" />
+      <defs>
+        <radialGradient id="fld-mist" cx={560} cy={1040} r={620} gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stopColor="#3b4f6e" stopOpacity={0.34} />
+          <stop offset="60%" stopColor="#172030" stopOpacity={0.16} />
+          <stop offset="100%" stopColor="#04060c" stopOpacity={0} />
+        </radialGradient>
+      </defs>
+      {/* Cold silver moon mist backlit behind figure silhouettes */}
+      <circle cx={820} cy={380} r={145} fill="#2d3c56" opacity={0.42} />
+      <rect width={1080} height={1920} fill="url(#fld-mist)" />
+      <Fog t={t} opacity={0.62} y={1360} color="145,170,210" />
+      {/* 2x towering Nakhchuni silhouette emerging vertically right out of earth mist behind kneeling Maa */}
+      <g transform={`translate(0 ${360 - rise * 360})`} opacity={0.3 + rise * 0.7}>
+        <NakhchuniSilhouette x={600} y={1540} t={t} s={1.68} />
+      </g>
+      <rect x={0} y={1460} width={1080} height={460} fill="#06090e" />
+      {/* Ragged field reeds at dark earth horizon */}
+      {Array.from({ length: 18 }).map((_, i) => (
+        <path
+          key={i}
+          d={`M ${40 + i * 62} 1480 Q ${52 + i * 62 + Math.sin(t * 2 + i) * 14} 1330 ${38 + i * 62} 1270`}
+          stroke="#0f151f"
+          strokeWidth={6}
+          fill="none"
+        />
+      ))}
+      {/* Small vulnerable silhouette of Maa kneeling ahead in field holding out one hand */}
+      <g transform="translate(390 1440) scale(0.74)">
+        <OldWomanSilhouette x={0} y={0} s={0.95} fill="#0c0b10" rim="#5a7090" />
+      </g>
+    </g>
+  );
+};
+
+// ---------- 8. Part 4 Self-Drag to Latch, Nailed B&W Photo, Half-Face JS2, Rapid 19, Pink Thumb JS3 ----------
+
+export const S8DragPhotoHalfFaceThumbScene: React.FC<{
+  t: number;
+  mode: 'self-drag' | 'low-photo' | 'halfface-snip' | 'nani-fire' | 'lone-thumb';
+  progress?: number;
+  clipCount?: number;
+}> = ({ t, mode, progress = 0, clipCount = 11 }) => {
+  if (mode === 'self-drag') {
+    const p = clamp01(progress);
+    return (
+      <g>
+        <S8Room t={t} id="sd4" lit={0.48} boltOpen={p} doorOpen={p * 0.45} hearthGlow={0.35} />
+        <S8Cot x={260} y={1450} t={t} occupant="empty" />
+        {/* Self-moving blackened arms stretching straight up toward iron kundi */}
+        <S8Hand
+          x={520}
+          y={1280 - p * 230}
+          t={t}
+          s={1.32}
+          nails={nTuple('black', 'black', 'black', 'black', 'pink')}
+          dripBlack={1}
+        />
+      </g>
+    );
+  }
+
+  if (mode === 'low-photo') {
+    const p = clamp01(progress);
+    return (
+      <g>
+        <rect width={1080} height={1920} fill="#070507" />
+        <rect x={80} y={120} width={920} height={1540} fill="#140e0b" />
+        {/* Potli hanging low at iron kundi level */}
+        <S8Potli x={320} y={960} t={t} s={1.08} glow={0.55} />
+        {/* Aged Sepia Studio Print of Young Maa + Baby Aaru nailed to mud wall: WHITE GAUZE ON BOTH HANDS 22 YRS AGO! */}
+        <g transform={`translate(${660 - p * 30} 820) rotate(-3) scale(${1 + p * 0.14})`}>
+          <rect x={-195} y={-240} width={390} height={480} rx={6} fill="#9c8b70" stroke="#2c2419" strokeWidth={10} />
+          <rect x={-168} y={-210} width={336} height={392} fill="#342d26" />
+          {[[-178, -222], [178, -222], [-178, 222], [178, 222]].map(([nx, ny], i) => (
+            <circle key={i} cx={nx} cy={ny} r={10} fill="#b2a898" stroke="#18130f" strokeWidth={3} />
+          ))}
+          {/* Young Maa portrait bust: hair bun, hairline, cotton saree shoulder pallu, tender face cradling baby */}
+          <circle cx={-12} cy={-125} r={22} fill="#14110f" />
+          <ellipse cx={-12} cy={-96} rx={42} ry={46} fill="#705e4d" stroke="#1d1814" strokeWidth={3} />
+          <path d="M -54 -105 C -52 -152 28 -152 30 -105 C 8 -122 -28 -122 -54 -105 Z" fill="#171412" />
+          <circle cx={-12} cy={-106} r={3} fill="#5e1b18" />
+          <path d="M -112 145 L -95 -28 Q -12 -52 72 -28 L 95 145 Z" fill="#4f362e" stroke="#1b1512" strokeWidth={3} />
+          <path d="M -68 -36 L 68 95 L 48 128 L -84 -4 Z" fill="#6b4b3e" opacity={0.7} />
+          {/* Swaddled Baby Aaru bundled cleanly across chest */}
+          <ellipse cx={36} cy={42} rx={64} ry={42} transform="rotate(-14 36 42)" fill="#8c7d65" stroke="#2b231b" strokeWidth={3} />
+          <circle cx={72} cy={14} r={26} fill="#7d6956" stroke="#261f18" strokeWidth={2.5} />
+          {/* CRITICAL TWIST CLUE: Bandaged gauze fingers holding baby on BOTH left and right sides! */}
+          <g transform="translate(-48 48) rotate(-18)">
+            <rect x={-18} y={-24} width={52} height={38} rx={10} fill="#dfd4bd" stroke="#524638" strokeWidth={3} />
+            <line x1={-8} y1={-24} x2={-8} y2={14} stroke="#8c7a62" strokeWidth={2} />
+            <line x1={8} y1={-24} x2={8} y2={14} stroke="#8c7a62" strokeWidth={2} />
+          </g>
+          <g transform="translate(88 68) rotate(24)">
+            <rect x={-18} y={-20} width={48} height={34} rx={10} fill="#dfd4bd" stroke="#524638" strokeWidth={3} />
+            <line x1={-6} y1={-20} x2={-6} y2={14} stroke="#8c7a62" strokeWidth={2} />
+          </g>
+          <text x={0} y={214} textAnchor="middle" fill="#2e2418" fontSize={22} fontWeight={900} fontFamily="serif">
+            1984 · बाँदा गाँव
+          </text>
+        </g>
+      </g>
+    );
+  }
+
+  if (mode === 'halfface-snip') {
+    const jolt = clamp01(progress);
+    const allBlack = clipCount >= 19;
+    return (
+      <g>
+        <rect width={1080} height={1920} fill="#030204" />
+        {/* Swinging dim lantern arc illuminating sunken hollow eye & jagged nail-teeth on exposed half-face */}
+        <ellipse cx={585} cy={690 + jolt * 100} rx={165} ry={175} fill={S8_AMBER} opacity={0.2} />
+        {/* Ceiling upside-down hanging HALF-FACE (left half masked under shadow band; right eye & nail grin exposed!) */}
+        <g transform={`translate(540 ${-160 + jolt * 110}) scale(${1.05 + jolt * 0.22})`}>
+          <NakhchuniSilhouette x={0} y={0} t={t} hanging halfFace={1} s={1.26} />
+        </g>
+        {/* Hard black shadow slice burying left half of face so STRICTLY half-face is visible */}
+        <rect x={0} y={240} width={536} height={660} fill="#030204" opacity={0.94} />
+        {/* Rapid 11..19 snips: Foot nails snip black alongside trembling lone pink thumb! */}
+        <S8Foot
+          x={290}
+          y={1560}
+          t={t}
+          s={1.08}
+          rot={-10}
+          nails={nTuple(
+            'black',
+            'black',
+            clipCount >= 14 ? 'black' : 'pink',
+            clipCount >= 16 ? 'black' : 'pink',
+            allBlack ? 'black' : clipCount >= 18 ? 'halfblack' : 'pink',
+          )}
+          bleedIdx={clipCount >= 14 ? 4 : 2}
+        />
+        <S8Hand
+          x={745}
+          y={1525}
+          t={t}
+          s={1.16}
+          nails={nTuple('black', 'black', 'black', 'black', 'pink')}
+          cutterAt={clipCount % 4}
+          dripBlack={1}
+        />
+      </g>
+    );
+  }
+
+  if (mode === 'nani-fire') {
+    return (
+      <g>
+        <S8Room t={t} id="nf4" lit={0.72} hearthGlow={0.85} />
+        <OldWomanSilhouette x={360} y={1340} s={0.96} fill="#0c090c" rim={S8_AMBER} />
+        <S8Chulha x={495} y={1160} t={t} fire={1} flare={0.65} s={0.65} />
+        <Smoke x={495} y={960} t={t} amount={0.65} id="nf-smk" />
+      </g>
+    );
+  }
+
+  // mode === 'lone-thumb': 4 blackened fingers + creeping hairline black streak halfway up ONLY PINK RIGHT THUMB + silent doorway Maa
+  const creep = clamp01(progress);
+  return (
+    <g>
+      <S8Room t={t} id="lt4" lit={0.5} doorOpen={0.4} />
+      <OldWomanSilhouette x={840} y={1220} s={0.72} fill="#07060a" rim="#48566e" />
+      <S8Hand
+        x={450}
+        y={1485}
+        t={t}
+        s={1.36}
+        rot={8}
+        nails={nTuple('black', 'black', 'black', 'black', creep > 0.25 ? 'halfblack' : 'pink')}
+        dripBlack={creep}
+      />
+    </g>
+  );
+};
+
+// ---------- 9. Part 5 Amavas Finale: Bound Hearth, Grip JS1, Unwrap Scarred Maa, Potli Fire JS2/JS3, Heal & Box ----------
+
+export const S8AmavasFinaleScene: React.FC<{
+  t: number;
+  mode: 'bound-hearth' | 'frame-grip' | 'unwrap-truth' | 'twist-card' | 'potli-fire' | 'burn-heal-end';
+  progress?: number;
+  boltOpen?: number;
+}> = ({ t, mode, progress = 0, boltOpen = 0 }) => {
+  if (mode === 'bound-hearth') {
+    return (
+      <g>
+        <S8Room t={t} id="bh5" lit={0.75} hearthGlow={0.95} doorOpen={boltOpen * 0.25} boltOpen={boltOpen} />
+        <S8Chulha x={420} y={1450} t={t} fire={0.95} s={1.08} />
+        {/* Rough hemp rope lashing wrists firmly to stove corner */}
+        <path d="M 380 1540 C 440 1440 500 1380 560 1360" stroke="#7d5d38" strokeWidth={12} fill="none" />
+        <S8Hand x={600} y={1360} t={t} s={1.15} nails={nTuple('black', 'black', 'black', 'black', 'pink')} />
+        {/* Maa calmly crossing rear threshold toward kundi */}
+        <OldWomanSilhouette x={820} y={1160} s={0.86} fill="#0c090d" rim="#7e5530" />
+      </g>
+    );
+  }
+
+  if (mode === 'frame-grip') {
+    const p = clamp01(progress);
+    return (
+      <g>
+        <S8Room t={t} id="fg5" lit={0.58} doorOpen={0.92} boltOpen={1} hearthGlow={0.95} />
+        <S8Chulha x={540} y={1460} t={t} fire={0.98} s={1.1} />
+        {/* Towering foreground wooden chaukhat doorposts framing Nakhchuni inside doorway */}
+        <rect x={54} y={240} width={96} height={1380} fill="#1d1008" stroke="#0c0603" strokeWidth={4} />
+        <rect x={930} y={240} width={96} height={1380} fill="#1d1008" stroke="#0c0603" strokeWidth={4} />
+        <rect x={40} y={210} width={1000} height={82} fill="#160c05" stroke="#0a0502" strokeWidth={4} />
+        {/* 10 anatomical gnarled ash-grey clawed fingers wrapping INWARD around left & right wooden chaukhat jambs (JS1!) */}
+        {[-1, 1].map((sd) => {
+          const jx = sd < 0 ? 128 : 952;
+          const dir = sd < 0 ? 1 : -1;
+          return (
+            <g key={sd} transform={`translate(${jx} 910) scale(${dir} 1)`}>
+              {[-130, -68, -6, 56, 118].map((dy, i) => {
+                const reachX = 96 + (i % 2) * 24;
+                return (
+                  <g key={i}>
+                    <path
+                      d={`M -48 ${dy - 14} Q 26 ${dy - 18} ${reachX} ${dy + 4} Q 28 ${dy + 20} -48 ${dy + 14} Z`}
+                      fill="#5a5963"
+                      stroke="#141318"
+                      strokeWidth={3}
+                    />
+                    <path d={`M ${reachX - 6} ${dy - 2} Q ${reachX + 44} ${dy + 12} ${reachX + 36} ${dy + 28} Q ${reachX + 8} ${dy + 12} ${reachX - 6} ${dy + 10} Z`} fill="#050608" stroke={S8_RED} strokeWidth={1.6} />
+                  </g>
+                );
+              })}
+            </g>
+          );
+        })}
+        {/* Shadowy tall Nakhchuni prowling just past the open doorframe outside firelight */}
+        <NakhchuniSilhouette x={540 + Math.sin(t * 2.1) * 145 * p} y={1240} t={t} s={1.34} />
+      </g>
+    );
+  }
+
+  if (mode === 'unwrap-truth') {
+    const unw = clamp01(progress);
+    return (
+      <g>
+        <S8Room t={t} id="ut5" lit={0.72} hearthGlow={0.92} />
+        <S8Chulha x={540} y={1540} t={t} fire={0.9} s={0.9} />
+        {/* Unwinding white cotton bandage ribbons falling away from Maa's smooth healed zero-nail fingertips */}
+        {unw < 0.85 && (
+          <path
+            d={`M 360 ${1220 + unw * 220} Q 540 ${1140 + unw * 180} 720 ${1280 + unw * 260}`}
+            stroke="#c8bea8"
+            strokeWidth={24}
+            fill="none"
+            opacity={1 - unw * 0.9}
+          />
+        )}
+        <S8Hand
+          x={540}
+          y={1280}
+          t={t}
+          s={1.58}
+          nails={
+            unw > 0.35
+              ? nTuple('none', 'none', 'none', 'none', 'none')
+              : nTuple('bandaged', 'bandaged', 'bandaged', 'bandaged', 'bandaged')
+          }
+        />
+      </g>
+    );
+  }
+
+  if (mode === 'twist-card') {
+    return (
+      <g>
+        <rect width={1080} height={1920} fill="#030204" />
+        <ellipse cx={540} cy={960} rx={480} ry={480} fill={S8_RED} opacity={0.14} />
+      </g>
+    );
+  }
+
+  if (mode === 'potli-fire') {
+    const p = clamp01(progress);
+    const blue = p > 0.45 ? clamp01((p - 0.45) * 2.2) : 0;
+    return (
+      <g>
+        <S8Room t={t} id="pf5" lit={0.75} hearthGlow={1} blueFire={blue} doorOpen={0.7} />
+        <S8Chulha x={540} y={1440} t={t} fire={1} blue={blue} flare={blue} s={1.25} />
+        {/* Red potli arcing straight down into blazing blue hearth flames as scarred hands hold it down */}
+        <S8Potli x={540} y={1020 + p * 360} t={t} s={1.1} glow={0.75 + blue * 0.25} />
+        {/* Pink thumb hooking red string at top of pull */}
+        {p < 0.55 && (
+          <S8Hand x={370} y={1180} t={t} s={1.2} rot={18} nails={nTuple('black', 'black', 'black', 'black', 'pink')} />
+        )}
+        {p > 0.4 && (
+          <S8Hand x={710} y={1320} t={t} s={1.25} rot={-22} flipX nails={nTuple('none', 'none', 'none', 'none', 'none')} />
+        )}
+      </g>
+    );
+  }
+
+  // mode === 'burn-heal-end': JS3 blue flames shatter Nakhchuni -> Emotional embrace heal -> Ch2 1964 unmelted ash nail -> tied cutter box
+  const p = clamp01(progress);
+  if (p < 0.34) {
+    const burnP = p / 0.34;
+    return (
+      <g>
+        <S8Room t={t} id="bhf" lit={0.78} hearthGlow={1} blueFire={1} />
+        <S8Chulha x={540} y={1490} t={t} fire={1} blue={1} flare={1} s={1.28} />
+        <g opacity={1 - burnP * 0.88}>
+          <NakhchuniSilhouette x={540} y={1450} t={t} s={1.22 - burnP * 0.2} flaming={1} />
+        </g>
+        {Array.from({ length: 18 }).map((_, i) => (
+          <circle
+            key={i}
+            cx={340 + ((i * 89) % 400)}
+            cy={1380 - ((burnP * 1100 + i * 75) % 980)}
+            r={4 + (i % 4) * 2.5}
+            fill={i % 2 === 0 ? '#4ca8ff' : '#ff9a3d'}
+            opacity={0.75}
+          />
+        ))}
+      </g>
+    );
+  }
+  if (p < 0.62) {
+    // Emotional Maa + Aaru Embrace beside dying hearth + shed healed pink nails!
+    return (
+      <g>
+        <S8Room t={t} id="hld" lit={0.82} hearthGlow={0.62} />
+        <Lantern x={240} y={620} t={t} id="s8hdl" s={0.85} lit={0.9} glow={0.95} />
+        <S8Chulha x={820} y={1540} t={t} fire={0.45} s={0.82} />
+        {/* Embracing Silhouettes: Aaru cradling exhausted scarred Maa beside warm firelight */}
+        <g transform="translate(490 1320)">
+          <path d="M -110 220 L -95 -85 C -95 -195 -40 -235 0 -240 C 35 -235 85 -195 95 -85 L 115 220 Z" fill="#171e2b" stroke="#805e3a" strokeWidth={3} />
+          <circle cx={-12} cy={-278} r={42} fill="#141822" stroke="#805e3a" strokeWidth={2.5} />
+          <path d="M 15 220 L 22 -45 C 22 -135 68 -175 112 -170 C 155 -165 178 -95 178 10 L 185 220 Z" fill="#2e1418" stroke="#9e6d42" strokeWidth={3} />
+          <circle cx={92} cy={-215} r={36} fill="#241013" stroke="#9e6d42" strokeWidth={2.5} />
+          {/* Maa's scarred nail-less healed hand gently resting on Aaru's shoulder */}
+          <path d="M 48 -95 L -22 -148" stroke="#6b3e28" strokeWidth={22} strokeLinecap="round" fill="none" />
+          <circle cx={-26} cy={-152} r={14} fill="#78462e" />
+        </g>
+        {/* Foreground shed healthy pink hand inset */}
+        <S8Hand x={235} y={1445} t={t} s={0.78} rot={14} nails={nTuple('pink', 'pink', 'pink', 'pink', 'pink')} />
+      </g>
+    );
+  }
+  if (p < 0.85) {
+    // CHAPTER 2 SEED: Close-up on dead cooling gray hearth ash — untouched 1964 pitch-black nail refuses to melt!
+    const vib = Math.sin(t * 24) * 1.8;
+    return (
+      <g>
+        <rect width={1080} height={1920} fill="#040407" />
+        <S8Chulha x={540} y={1360} t={t} fire={0.04} s={1.5} />
+        <ellipse cx={540} cy={1380} rx={220} ry={68} fill="#252429" stroke="#100f13" strokeWidth={4} />
+        {/* Single unbroken, unmelted 1964 curved pitch-black nail gleaming crimson in grey ash */}
+        <g transform={`translate(${540 + vib} 1355) rotate(-18) scale(1.65)`}>
+          <ellipse cx={0} cy={12} rx={28} ry={10} fill="#050406" opacity={0.65} />
+          <path d="M -18 14 C -24 -28 8 -48 26 -14 C 30 6 12 20 -18 14 Z" fill="#06070b" stroke={S8_RED} strokeWidth={3} />
+        </g>
+        <ellipse cx={540} cy={1350} rx={165} ry={95} fill={S8_RED} opacity={0.18 + 0.08 * Math.sin(t * 6)} />
+      </g>
+    );
+  }
+  // Final closing shot: dark wooden box wrapped with red kalawa below EndCard button (loops cleanly to P5 Frame 0)
+  return (
+    <g>
+      <rect width={1080} height={1920} fill="#040508" />
+      <S8Chulha x={540} y={1580} t={t} fire={0.28} s={0.9} />
+      <g transform="translate(540 1485) scale(0.86)">
+        <rect x={-160} y={-85} width={320} height={165} rx={16} fill="#1f140d" stroke="#472d1b" strokeWidth={5} />
+        <line x1={-160} y1={-4} x2={160} y2={-4} stroke={S8_RED} strokeWidth={14} />
+        <line x1={0} y1={-85} x2={0} y2={80} stroke={S8_RED} strokeWidth={14} />
+        <circle cx={0} cy={-4} r={16} fill={S8_RED} />
+      </g>
+    </g>
+  );
+};
+
+export const S8EndBg: React.FC<{ t: number }> = ({ t }) => (
+  <g>
+    <S8Room t={t} id="endbg" lit={0.26} hearthGlow={0.18} />
+    <S8Chulha x={540} y={1600} t={t} fire={0.22} s={0.85} />
+  </g>
+);
+
+const clamp01 = (v: number) => Math.min(1, Math.max(0, v));

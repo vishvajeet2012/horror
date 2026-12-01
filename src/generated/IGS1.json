@@ -1,0 +1,143 @@
+{
+  "fps": 30,
+  "duration": 14.754,
+  "durationInFrames": 443,
+  "segments": [
+    {
+      "id": "igs1-call",
+      "voice": "MAA",
+      "fx": "far",
+      "scene": "door",
+      "file": "story1/voiceover/ig-story/fx/igs1-call.wav",
+      "overlay": false,
+      "start": 0.3,
+      "end": 1.298,
+      "fileDuration": 2.462,
+      "captions": [
+        {
+          "text": "आरू…",
+          "start": 0.3,
+          "end": 1.298
+        }
+      ]
+    },
+    {
+      "id": "igs1-lakh",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "door",
+      "file": "story1/voiceover/ig-story/fx/igs1-lakh.wav",
+      "overlay": false,
+      "start": 1.798,
+      "end": 3.714,
+      "fileDuration": 2.032,
+      "captions": [
+        {
+          "text": "एक लाख",
+          "start": 1.798,
+          "end": 2.14
+        },
+        {
+          "text": "लोगों ने मेरी",
+          "start": 2.14,
+          "end": 2.893
+        },
+        {
+          "text": "कहानी सुनी।",
+          "start": 2.893,
+          "end": 3.714
+        }
+      ]
+    },
+    {
+      "id": "igs1-naam",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "door",
+      "file": "story1/voiceover/ig-story/fx/igs1-naam.wav",
+      "overlay": false,
+      "start": 4.114,
+      "end": 6.519,
+      "fileDuration": 2.549,
+      "captions": [
+        {
+          "text": "अब वो…",
+          "start": 4.114,
+          "end": 4.887
+        },
+        {
+          "text": "आप सबका नाम",
+          "start": 4.887,
+          "end": 5.66
+        },
+        {
+          "text": "जानती है।",
+          "start": 5.66,
+          "end": 6.519
+        }
+      ]
+    },
+    {
+      "id": "igs1-nani",
+      "voice": "NANI",
+      "fx": "whisper-around",
+      "scene": "photo",
+      "file": "story1/voiceover/ig-story/fx/igs1-nani.wav",
+      "overlay": false,
+      "start": 7.019,
+      "end": 10.283,
+      "fileDuration": 3.264,
+      "captions": [
+        {
+          "text": "मैंने तुझे",
+          "start": 7.019,
+          "end": 7.835
+        },
+        {
+          "text": "आधा ही नियम",
+          "start": 7.835,
+          "end": 8.651
+        },
+        {
+          "text": "बताया था…",
+          "start": 8.651,
+          "end": 9.739
+        },
+        {
+          "text": "आरू।",
+          "start": 9.739,
+          "end": 10.283
+        }
+      ]
+    },
+    {
+      "id": "igs1-end",
+      "voice": "MAA",
+      "fx": "far",
+      "scene": "end",
+      "file": "story1/voiceover/ig-story/fx/igs1-end.wav",
+      "overlay": false,
+      "start": 12.483,
+      "end": 13.754,
+      "fileDuration": 2.623,
+      "captions": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "door",
+      "start": 0,
+      "end": 6.769
+    },
+    {
+      "id": "photo",
+      "start": 6.769,
+      "end": 10.633
+    },
+    {
+      "id": "end",
+      "start": 10.633,
+      "end": 14.754
+    }
+  ]
+}

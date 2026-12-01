@@ -1,0 +1,1083 @@
+{
+  "fps": 30,
+  "duration": 177.606,
+  "durationInFrames": 5329,
+  "segments": [
+    {
+      "id": "s3p5-khol",
+      "voice": "GAURI",
+      "fx": "room",
+      "scene": "cold",
+      "file": "story3/voiceover/part5/fx/s3p5-khol.wav",
+      "overlay": false,
+      "start": 2.2,
+      "end": 6.714,
+      "fileDuration": 5.235,
+      "captions": [
+        {
+          "text": "नानाजी…",
+          "start": 2.2,
+          "end": 3.303
+        },
+        {
+          "text": "दरवाज़ा खोल दो…",
+          "start": 3.303,
+          "end": 5.009
+        },
+        {
+          "text": "बहुत अंधेरा है…",
+          "start": 5.009,
+          "end": 6.714
+        }
+      ]
+    },
+    {
+      "id": "s3p5-subah",
+      "voice": "BABUJI",
+      "fx": "door",
+      "scene": "cold",
+      "file": "story3/voiceover/part5/fx/s3p5-subah.wav",
+      "overlay": false,
+      "start": 8.314,
+      "end": 11.118,
+      "fileDuration": 3.013,
+      "captions": [
+        {
+          "text": "रोना बंद कर!",
+          "start": 8.314,
+          "end": 9.589
+        },
+        {
+          "text": "सुबह खोलूँगा!",
+          "start": 9.589,
+          "end": 11.118
+        }
+      ]
+    },
+    {
+      "id": "s3p5-bari",
+      "voice": "GAURI",
+      "fx": "ear",
+      "scene": "cold",
+      "file": "story3/voiceover/part5/fx/s3p5-bari.wav",
+      "overlay": false,
+      "start": 13.518,
+      "end": 15.222,
+      "fileDuration": 1.709,
+      "captions": [
+        {
+          "text": "अब आपकी",
+          "start": 13.518,
+          "end": 14.119
+        },
+        {
+          "text": "बारी है…",
+          "start": 14.119,
+          "end": 15.222
+        }
+      ]
+    },
+    {
+      "id": "s3p5-din11",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "day11",
+      "file": "story3/voiceover/part5/fx/s3p5-din11.wav",
+      "overlay": false,
+      "start": 19.022,
+      "end": 23.552,
+      "fileDuration": 4.694,
+      "captions": [
+        {
+          "text": "ग्यारहवें दिन",
+          "start": 19.022,
+          "end": 19.833
+        },
+        {
+          "text": "अम्मा ने वो",
+          "start": 19.833,
+          "end": 20.442
+        },
+        {
+          "text": "सच बताया…",
+          "start": 20.442,
+          "end": 21.253
+        },
+        {
+          "text": "जिसे इस घर",
+          "start": 21.253,
+          "end": 21.794
+        },
+        {
+          "text": "ने ग्यारह",
+          "start": 21.794,
+          "end": 22.335
+        },
+        {
+          "text": "साल से दफ़ना",
+          "start": 22.335,
+          "end": 23.011
+        },
+        {
+          "text": "रखा था।",
+          "start": 23.011,
+          "end": 23.552
+        }
+      ]
+    },
+    {
+      "id": "s3p5-gauri",
+      "voice": "KAMLA",
+      "fx": "room",
+      "scene": "day11",
+      "file": "story3/voiceover/part5/fx/s3p5-gauri.wav",
+      "overlay": false,
+      "start": 24.352,
+      "end": 27.211,
+      "fileDuration": 3.612,
+      "captions": [
+        {
+          "text": "अम्मा…",
+          "start": 24.352,
+          "end": 25.067
+        },
+        {
+          "text": "मेरी गौरी",
+          "start": 25.067,
+          "end": 25.639
+        },
+        {
+          "text": "को तुमने कहाँ",
+          "start": 25.639,
+          "end": 26.425
+        },
+        {
+          "text": "छुपाया था?",
+          "start": 26.425,
+          "end": 27.211
+        }
+      ]
+    },
+    {
+      "id": "s3p5-neeche",
+      "voice": "AMMA",
+      "fx": "room",
+      "scene": "day11",
+      "file": "story3/voiceover/part5/fx/s3p5-neeche.wav",
+      "overlay": false,
+      "start": 29.611,
+      "end": 31.781,
+      "fileDuration": 2.71,
+      "captions": [
+        {
+          "text": "तुलसी के नीचे…",
+          "start": 29.611,
+          "end": 31.781
+        }
+      ]
+    },
+    {
+      "id": "s3p5-beti",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "day11",
+      "file": "story3/voiceover/part5/fx/s3p5-beti.wav",
+      "overlay": false,
+      "start": 32.681,
+      "end": 37.262,
+      "fileDuration": 4.712,
+      "captions": [
+        {
+          "text": "गौरी…",
+          "start": 32.681,
+          "end": 33.368
+        },
+        {
+          "text": "कमला की",
+          "start": 33.368,
+          "end": 33.826
+        },
+        {
+          "text": "बेटी थी।",
+          "start": 33.826,
+          "end": 34.513
+        },
+        {
+          "text": "ग्यारह साल पहले",
+          "start": 34.513,
+          "end": 35.506
+        },
+        {
+          "text": "इसी घर",
+          "start": 35.506,
+          "end": 35.888
+        },
+        {
+          "text": "में उसकी मौत",
+          "start": 35.888,
+          "end": 36.651
+        },
+        {
+          "text": "हुई थी।",
+          "start": 36.651,
+          "end": 37.262
+        }
+      ]
+    },
+    {
+      "id": "s3p5-batao",
+      "voice": "CHINU",
+      "fx": "room",
+      "scene": "day11",
+      "file": "story3/voiceover/part5/fx/s3p5-batao.wav",
+      "overlay": false,
+      "start": 38.462,
+      "end": 41.943,
+      "fileDuration": 4.059,
+      "captions": [
+        {
+          "text": "दीदी कह",
+          "start": 38.462,
+          "end": 39.158
+        },
+        {
+          "text": "रही हैं…",
+          "start": 39.158,
+          "end": 40.435
+        },
+        {
+          "text": "अब सबको बताओ।",
+          "start": 40.435,
+          "end": 41.943
+        }
+      ]
+    },
+    {
+      "id": "s3p5-kothri",
+      "voice": "BABUJI",
+      "fx": "room",
+      "scene": "past",
+      "file": "story3/voiceover/part5/fx/s3p5-kothri.wav",
+      "overlay": false,
+      "start": 44.543,
+      "end": 46.702,
+      "fileDuration": 2.837,
+      "captions": [
+        {
+          "text": "आज इसी कोठरी",
+          "start": 44.543,
+          "end": 45.524
+        },
+        {
+          "text": "में बंद रहेगी!",
+          "start": 45.524,
+          "end": 46.702
+        }
+      ]
+    },
+    {
+      "id": "s3p5-pani",
+      "voice": "GAURI",
+      "fx": "door",
+      "scene": "past",
+      "file": "story3/voiceover/part5/fx/s3p5-pani.wav",
+      "overlay": false,
+      "start": 49.302,
+      "end": 53.775,
+      "fileDuration": 4.702,
+      "captions": [
+        {
+          "text": "नानाजी…",
+          "start": 49.302,
+          "end": 50.597
+        },
+        {
+          "text": "पानी आ रहा",
+          "start": 50.597,
+          "end": 51.539
+        },
+        {
+          "text": "है! अम्मा…",
+          "start": 51.539,
+          "end": 53.069
+        },
+        {
+          "text": "बचा लो!",
+          "start": 53.069,
+          "end": 53.775
+        }
+      ]
+    },
+    {
+      "id": "s3p5-ekbaar",
+      "voice": "GAURI",
+      "fx": "door",
+      "scene": "past",
+      "file": "story3/voiceover/part5/fx/s3p5-ekbaar.wav",
+      "overlay": false,
+      "start": 55.575,
+      "end": 58.174,
+      "fileDuration": 2.789,
+      "captions": [
+        {
+          "text": "अम्मा…",
+          "start": 55.575,
+          "end": 56.538
+        },
+        {
+          "text": "बस एक बार",
+          "start": 56.538,
+          "end": 57.211
+        },
+        {
+          "text": "खोल दो…",
+          "start": 57.211,
+          "end": 58.174
+        }
+      ]
+    },
+    {
+      "id": "s3p5-awaaz",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "past",
+      "file": "story3/voiceover/part5/fx/s3p5-awaaz.wav",
+      "overlay": false,
+      "start": 60.174,
+      "end": 64.595,
+      "fileDuration": 4.487,
+      "captions": [
+        {
+          "text": "सुबह दरवाज़ा",
+          "start": 60.174,
+          "end": 60.946
+        },
+        {
+          "text": "खोला गया…",
+          "start": 60.946,
+          "end": 61.788
+        },
+        {
+          "text": "लेकिन गौरी की",
+          "start": 61.788,
+          "end": 62.56
+        },
+        {
+          "text": "आवाज़ हमेशा के",
+          "start": 62.56,
+          "end": 63.402
+        },
+        {
+          "text": "लिए बंद हो",
+          "start": 63.402,
+          "end": 63.963
+        },
+        {
+          "text": "चुकी थी।",
+          "start": 63.963,
+          "end": 64.595
+        }
+      ]
+    },
+    {
+      "id": "s3p5-yahin",
+      "voice": "GAURI",
+      "fx": "ear",
+      "scene": "past",
+      "file": "story3/voiceover/part5/fx/s3p5-yahin.wav",
+      "overlay": false,
+      "start": 67.195,
+      "end": 68.718,
+      "fileDuration": 1.587,
+      "captions": [
+        {
+          "text": "मैं अभी भी",
+          "start": 67.195,
+          "end": 67.804
+        },
+        {
+          "text": "यहीं हूँ…",
+          "start": 67.804,
+          "end": 68.718
+        }
+      ]
+    },
+    {
+      "id": "s3p5-vakil",
+      "voice": "VAKIL",
+      "fx": "room",
+      "scene": "day12",
+      "file": "story3/voiceover/part5/fx/s3p5-vakil.wav",
+      "overlay": false,
+      "start": 71.518,
+      "end": 78.271,
+      "fileDuration": 7.448,
+      "captions": [
+        {
+          "text": "मास्टरजी मरने से",
+          "start": 71.518,
+          "end": 72.493
+        },
+        {
+          "text": "पहले अपना",
+          "start": 72.493,
+          "end": 73.05
+        },
+        {
+          "text": "अपराध स्वीकार करना",
+          "start": 73.05,
+          "end": 74.164
+        },
+        {
+          "text": "चाहते थे।",
+          "start": 74.164,
+          "end": 74.86
+        },
+        {
+          "text": "और अपनी संपत्ति",
+          "start": 74.86,
+          "end": 75.765
+        },
+        {
+          "text": "गौरी की याद",
+          "start": 75.765,
+          "end": 76.391
+        },
+        {
+          "text": "में एक",
+          "start": 76.391,
+          "end": 76.739
+        },
+        {
+          "text": "ट्रस्ट को देना",
+          "start": 76.739,
+          "end": 77.575
+        },
+        {
+          "text": "चाहते थे।",
+          "start": 77.575,
+          "end": 78.271
+        }
+      ]
+    },
+    {
+      "id": "s3p5-ramesh",
+      "voice": "RAMESH",
+      "fx": "room",
+      "scene": "day12",
+      "file": "story3/voiceover/part5/fx/s3p5-ramesh.wav",
+      "overlay": false,
+      "start": 79.471,
+      "end": 85.912,
+      "fileDuration": 7.141,
+      "captions": [
+        {
+          "text": "वसीयत के",
+          "start": 79.471,
+          "end": 80.057
+        },
+        {
+          "text": "नकली दस्तख़त मैंने",
+          "start": 80.057,
+          "end": 81.395
+        },
+        {
+          "text": "किए थे…",
+          "start": 81.395,
+          "end": 82.231
+        },
+        {
+          "text": "मकान बचाने",
+          "start": 82.231,
+          "end": 82.984
+        },
+        {
+          "text": "के लिए।",
+          "start": 82.984,
+          "end": 83.653
+        },
+        {
+          "text": "लेकिन मैंने बाबूजी",
+          "start": 83.653,
+          "end": 84.992
+        },
+        {
+          "text": "को नहीं मारा!",
+          "start": 84.992,
+          "end": 85.912
+        }
+      ]
+    },
+    {
+      "id": "s3p5-sunita",
+      "voice": "SUNITA",
+      "fx": "room",
+      "scene": "day12",
+      "file": "story3/voiceover/part5/fx/s3p5-sunita.wav",
+      "overlay": false,
+      "start": 86.812,
+      "end": 91.637,
+      "fileDuration": 5.439,
+      "captions": [
+        {
+          "text": "दूध में दो",
+          "start": 86.812,
+          "end": 87.435
+        },
+        {
+          "text": "नींद की गोलियाँ",
+          "start": 87.435,
+          "end": 88.446
+        },
+        {
+          "text": "मैंने डाली थीं…",
+          "start": 88.446,
+          "end": 89.769
+        },
+        {
+          "text": "लेकिन बाकी छह",
+          "start": 89.769,
+          "end": 90.625
+        },
+        {
+          "text": "मैंने नहीं दीं!",
+          "start": 90.625,
+          "end": 91.637
+        }
+      ]
+    },
+    {
+      "id": "s3p5-chup",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "day12",
+      "file": "story3/voiceover/part5/fx/s3p5-chup.wav",
+      "overlay": false,
+      "start": 92.437,
+      "end": 97.137,
+      "fileDuration": 4.831,
+      "captions": [
+        {
+          "text": "और तभी…",
+          "start": 92.437,
+          "end": 93.183
+        },
+        {
+          "text": "चिनू ने",
+          "start": 93.183,
+          "end": 93.631
+        },
+        {
+          "text": "उस इंसान की",
+          "start": 93.631,
+          "end": 94.302
+        },
+        {
+          "text": "तरफ़ देखा…",
+          "start": 94.302,
+          "end": 95.272
+        },
+        {
+          "text": "जो अब",
+          "start": 95.272,
+          "end": 95.57
+        },
+        {
+          "text": "तक सबसे ज़्यादा",
+          "start": 95.57,
+          "end": 96.54
+        },
+        {
+          "text": "चुप था।",
+          "start": 96.54,
+          "end": 97.137
+        }
+      ]
+    },
+    {
+      "id": "s3p5-mummy",
+      "voice": "CHINU",
+      "fx": "room",
+      "scene": "killer",
+      "file": "story3/voiceover/part5/fx/s3p5-mummy.wav",
+      "overlay": false,
+      "start": 98.537,
+      "end": 101.538,
+      "fileDuration": 3.851,
+      "captions": [
+        {
+          "text": "दीदी कह",
+          "start": 98.537,
+          "end": 99.051
+        },
+        {
+          "text": "रही हैं…",
+          "start": 99.051,
+          "end": 99.995
+        },
+        {
+          "text": "मम्मी ने",
+          "start": 99.995,
+          "end": 100.595
+        },
+        {
+          "text": "नहीं मारा।",
+          "start": 100.595,
+          "end": 101.538
+        }
+      ]
+    },
+    {
+      "id": "s3p5-maine",
+      "voice": "KAMLA",
+      "fx": "room",
+      "scene": "killer",
+      "file": "story3/voiceover/part5/fx/s3p5-maine.wav",
+      "overlay": false,
+      "start": 102.738,
+      "end": 105.95,
+      "fileDuration": 4.018,
+      "captions": [
+        {
+          "text": "हाँ…",
+          "start": 102.738,
+          "end": 103.432
+        },
+        {
+          "text": "बाकी छह गोलियाँ",
+          "start": 103.432,
+          "end": 104.561
+        },
+        {
+          "text": "मैंने मिलाई थीं।",
+          "start": 104.561,
+          "end": 105.95
+        }
+      ]
+    },
+    {
+      "id": "s3p5-kyon",
+      "voice": "KAMLA",
+      "fx": "room",
+      "scene": "lastnight",
+      "file": "story3/voiceover/part5/fx/s3p5-kyon.wav",
+      "overlay": false,
+      "start": 110.35,
+      "end": 115.001,
+      "fileDuration": 5.433,
+      "captions": [
+        {
+          "text": "गौरी उस रात",
+          "start": 110.35,
+          "end": 111.097
+        },
+        {
+          "text": "बहुत रोई थी,",
+          "start": 111.097,
+          "end": 111.845
+        },
+        {
+          "text": "बाबूजी…",
+          "start": 111.845,
+          "end": 112.759
+        },
+        {
+          "text": "आपने दरवाज़ा क्यों",
+          "start": 112.759,
+          "end": 114.087
+        },
+        {
+          "text": "नहीं खोला?",
+          "start": 114.087,
+          "end": 115.001
+        }
+      ]
+    },
+    {
+      "id": "s3p5-peeche",
+      "voice": "BABUJI",
+      "fx": "room",
+      "scene": "lastnight",
+      "file": "story3/voiceover/part5/fx/s3p5-peeche.wav",
+      "overlay": false,
+      "start": 115.701,
+      "end": 118.999,
+      "fileDuration": 4.062,
+      "captions": [
+        {
+          "text": "उसे वापस",
+          "start": 115.701,
+          "end": 116.401
+        },
+        {
+          "text": "ले जा…",
+          "start": 116.401,
+          "end": 117.3
+        },
+        {
+          "text": "वो मेरे पीछे",
+          "start": 117.3,
+          "end": 118.299
+        },
+        {
+          "text": "खड़ी है!",
+          "start": 118.299,
+          "end": 118.999
+        }
+      ]
+    },
+    {
+      "id": "s3p5-badla",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "lastnight",
+      "file": "story3/voiceover/part5/fx/s3p5-badla.wav",
+      "overlay": false,
+      "start": 120.999,
+      "end": 126.754,
+      "fileDuration": 5.895,
+      "captions": [
+        {
+          "text": "कमला ने अपनी",
+          "start": 120.999,
+          "end": 121.684
+        },
+        {
+          "text": "बेटी की",
+          "start": 121.684,
+          "end": 122.095
+        },
+        {
+          "text": "मौत का बदला",
+          "start": 122.095,
+          "end": 122.712
+        },
+        {
+          "text": "लिया था।",
+          "start": 122.712,
+          "end": 123.328
+        },
+        {
+          "text": "लेकिन उस रात…",
+          "start": 123.328,
+          "end": 124.356
+        },
+        {
+          "text": "बाबूजी को डराने",
+          "start": 124.356,
+          "end": 125.247
+        },
+        {
+          "text": "वाली गौरी सचमुच",
+          "start": 125.247,
+          "end": 126.137
+        },
+        {
+          "text": "वहाँ थी।",
+          "start": 126.137,
+          "end": 126.754
+        }
+      ]
+    },
+    {
+      "id": "s3p5-din13",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "day13",
+      "file": "story3/voiceover/part5/fx/s3p5-din13.wav",
+      "overlay": false,
+      "start": 128.954,
+      "end": 136.692,
+      "fileDuration": 7.853,
+      "captions": [
+        {
+          "text": "तेरहवें दिन अम्मा",
+          "start": 128.954,
+          "end": 130.049
+        },
+        {
+          "text": "ने अपना",
+          "start": 130.049,
+          "end": 130.487
+        },
+        {
+          "text": "अपराध सबके सामने",
+          "start": 130.487,
+          "end": 131.509
+        },
+        {
+          "text": "स्वीकार किया।",
+          "start": 131.509,
+          "end": 132.531
+        },
+        {
+          "text": "उन्होंने गौरी की",
+          "start": 132.531,
+          "end": 133.553
+        },
+        {
+          "text": "मौत छुपाई थी…",
+          "start": 133.553,
+          "end": 134.648
+        },
+        {
+          "text": "और उसे तुलसी",
+          "start": 134.648,
+          "end": 135.378
+        },
+        {
+          "text": "के नीचे दबा",
+          "start": 135.378,
+          "end": 136.035
+        },
+        {
+          "text": "दिया था।",
+          "start": 136.035,
+          "end": 136.692
+        }
+      ]
+    },
+    {
+      "id": "s3p5-maaf",
+      "voice": "AMMA",
+      "fx": "room",
+      "scene": "day13",
+      "file": "story3/voiceover/part5/fx/s3p5-maaf.wav",
+      "overlay": false,
+      "start": 138.092,
+      "end": 140.029,
+      "fileDuration": 2.589,
+      "captions": [
+        {
+          "text": "गौरी…",
+          "start": 138.092,
+          "end": 138.818
+        },
+        {
+          "text": "मुझे माफ़",
+          "start": 138.818,
+          "end": 139.464
+        },
+        {
+          "text": "कर दे।",
+          "start": 139.464,
+          "end": 140.029
+        }
+      ]
+    },
+    {
+      "id": "s3p5-kyunahi",
+      "voice": "GAURI",
+      "fx": "whisper-around",
+      "scene": "day13",
+      "file": "story3/voiceover/part5/fx/s3p5-kyunahi.wav",
+      "overlay": false,
+      "start": 142.029,
+      "end": 145.067,
+      "fileDuration": 3.038,
+      "captions": [
+        {
+          "text": "जब मैं रो",
+          "start": 142.029,
+          "end": 142.654
+        },
+        {
+          "text": "रही थी…",
+          "start": 142.654,
+          "end": 143.548
+        },
+        {
+          "text": "तब क्यों",
+          "start": 143.548,
+          "end": 144.173
+        },
+        {
+          "text": "नहीं आईं?",
+          "start": 144.173,
+          "end": 145.067
+        }
+      ]
+    },
+    {
+      "id": "s3p5-cheekh",
+      "voice": "AMMA",
+      "fx": "room",
+      "scene": "day13",
+      "file": "story3/voiceover/part5/fx/s3p5-cheekh.wav",
+      "overlay": false,
+      "start": 147.467,
+      "end": 149.267,
+      "fileDuration": 2.22,
+      "captions": []
+    },
+    {
+      "id": "s3p5-shant",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "door",
+      "file": "story3/voiceover/part5/fx/s3p5-shant.wav",
+      "overlay": false,
+      "start": 151.667,
+      "end": 157.798,
+      "fileDuration": 6.231,
+      "captions": [
+        {
+          "text": "गौरी का नाम",
+          "start": 151.667,
+          "end": 152.332
+        },
+        {
+          "text": "वापस आ गया।",
+          "start": 152.332,
+          "end": 153.144
+        },
+        {
+          "text": "कमला का अपराध",
+          "start": 153.144,
+          "end": 153.957
+        },
+        {
+          "text": "खुल गया।",
+          "start": 153.957,
+          "end": 154.622
+        },
+        {
+          "text": "और बाबूजी",
+          "start": 154.622,
+          "end": 155.213
+        },
+        {
+          "text": "की खड़ाऊँ…",
+          "start": 155.213,
+          "end": 156.173
+        },
+        {
+          "text": "हमेशा के लिए",
+          "start": 156.173,
+          "end": 156.912
+        },
+        {
+          "text": "शांत हो गईं।",
+          "start": 156.912,
+          "end": 157.798
+        }
+      ]
+    },
+    {
+      "id": "s3p5-andhera",
+      "voice": "BABUJI",
+      "fx": "door",
+      "scene": "door",
+      "file": "story3/voiceover/part5/fx/s3p5-andhera.wav",
+      "overlay": false,
+      "start": 159.398,
+      "end": 163.819,
+      "fileDuration": 4.643,
+      "captions": [
+        {
+          "text": "अम्मा…",
+          "start": 159.398,
+          "end": 160.403
+        },
+        {
+          "text": "दरवाज़ा खोल दो…",
+          "start": 160.403,
+          "end": 162.111
+        },
+        {
+          "text": "बहुत अंधेरा है…",
+          "start": 162.111,
+          "end": 163.819
+        }
+      ]
+    },
+    {
+      "id": "s3p5-nahi",
+      "voice": "CHINU",
+      "fx": "room",
+      "scene": "door",
+      "file": "story3/voiceover/part5/fx/s3p5-nahi.wav",
+      "overlay": false,
+      "start": 166.019,
+      "end": 170.012,
+      "fileDuration": 4.594,
+      "captions": [
+        {
+          "text": "दादाजी…",
+          "start": 166.019,
+          "end": 167.588
+        },
+        {
+          "text": "अब सुबह",
+          "start": 167.588,
+          "end": 168.443
+        },
+        {
+          "text": "नहीं होगी।",
+          "start": 168.443,
+          "end": 170.012
+        }
+      ]
+    },
+    {
+      "id": "s3p5-kholo",
+      "voice": "BABUJI",
+      "fx": "door",
+      "scene": "door",
+      "file": "story3/voiceover/part5/fx/s3p5-kholo.wav",
+      "overlay": false,
+      "start": 172.412,
+      "end": 173.606,
+      "fileDuration": 1.361,
+      "captions": [
+        {
+          "text": "दरवाज़ा खोलो!",
+          "start": 172.412,
+          "end": 173.606
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "cold",
+      "start": 0,
+      "end": 15.572
+    },
+    {
+      "id": "day11",
+      "start": 15.572,
+      "end": 42.293
+    },
+    {
+      "id": "past",
+      "start": 42.293,
+      "end": 69.068
+    },
+    {
+      "id": "day12",
+      "start": 69.068,
+      "end": 97.487
+    },
+    {
+      "id": "killer",
+      "start": 97.487,
+      "end": 106.3
+    },
+    {
+      "id": "lastnight",
+      "start": 106.3,
+      "end": 127.104
+    },
+    {
+      "id": "day13",
+      "start": 127.104,
+      "end": 149.617
+    },
+    {
+      "id": "door",
+      "start": 149.617,
+      "end": 177.606
+    }
+  ]
+}

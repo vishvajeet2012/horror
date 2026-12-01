@@ -1,0 +1,384 @@
+{
+  "fps": 30,
+  "duration": 55.994,
+  "durationInFrames": 1680,
+  "segments": [
+    {
+      "id": "t6-hook1",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "hook",
+      "file": "story6/voiceover/ig-story/fx/t6-hook1.wav",
+      "overlay": false,
+      "start": 2.6,
+      "end": 6.388,
+      "fileDuration": 3.788,
+      "captions": [
+        {
+          "text": "अभी…",
+          "start": 2.6,
+          "end": 3.289
+        },
+        {
+          "text": "आप लेटे हुए",
+          "start": 3.289,
+          "end": 4.064
+        },
+        {
+          "text": "हो ना?",
+          "start": 4.064,
+          "end": 4.666
+        },
+        {
+          "text": "आपके पैर किस",
+          "start": 4.666,
+          "end": 5.527
+        },
+        {
+          "text": "तरफ़ हैं?",
+          "start": 5.527,
+          "end": 6.388
+        }
+      ]
+    },
+    {
+      "id": "t6-chant-a",
+      "voice": "PITAR",
+      "fx": "far",
+      "scene": "hook",
+      "file": "story6/voiceover/ig-story/fx/t6-chant-a.wav",
+      "overlay": true,
+      "start": 0.2,
+      "end": 6.7,
+      "fileDuration": 7.964,
+      "captions": []
+    },
+    {
+      "id": "t6-chant-b",
+      "voice": "PITAR2",
+      "fx": "far",
+      "scene": "hook",
+      "file": "story6/voiceover/ig-story/fx/t6-chant-b.wav",
+      "overlay": true,
+      "start": 0.35,
+      "end": 6.847,
+      "fileDuration": 8.088,
+      "captions": []
+    },
+    {
+      "id": "t6-hook2",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "hook",
+      "file": "story6/voiceover/ig-story/fx/t6-hook2.wav",
+      "overlay": false,
+      "start": 7.288,
+      "end": 11.422,
+      "fileDuration": 4.238,
+      "captions": [
+        {
+          "text": "अगर दरवाज़े की",
+          "start": 7.288,
+          "end": 8.051
+        },
+        {
+          "text": "तरफ़ हैं…",
+          "start": 8.051,
+          "end": 8.814
+        },
+        {
+          "text": "तो घुमा लो।",
+          "start": 8.814,
+          "end": 9.514
+        },
+        {
+          "text": "ऐसे सिर्फ़ मुर्दों",
+          "start": 9.514,
+          "end": 10.532
+        },
+        {
+          "text": "को लिटाते हैं।",
+          "start": 10.532,
+          "end": 11.422
+        }
+      ]
+    },
+    {
+      "id": "t6-gali",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "gali",
+      "file": "story6/voiceover/ig-story/fx/t6-gali.wav",
+      "overlay": false,
+      "start": 13.122,
+      "end": 16.86,
+      "fileDuration": 3.897,
+      "captions": [
+        {
+          "text": "बनारस में एक",
+          "start": 13.122,
+          "end": 13.917
+        },
+        {
+          "text": "गली है…",
+          "start": 13.917,
+          "end": 14.713
+        },
+        {
+          "text": "जहाँ हर",
+          "start": 14.713,
+          "end": 15.19
+        },
+        {
+          "text": "दुकान पर कफ़न",
+          "start": 15.19,
+          "end": 16.065
+        },
+        {
+          "text": "बिकता है।",
+          "start": 16.065,
+          "end": 16.86
+        }
+      ]
+    },
+    {
+      "id": "t6-amma1",
+      "voice": "AMMA",
+      "fx": "above",
+      "scene": "amma",
+      "file": "story6/voiceover/ig-story/fx/t6-amma1.wav",
+      "overlay": false,
+      "start": 17.86,
+      "end": 23.052,
+      "fileDuration": 5.74,
+      "captions": [
+        {
+          "text": "रात को इस",
+          "start": 17.86,
+          "end": 18.533
+        },
+        {
+          "text": "गली से एक",
+          "start": 18.533,
+          "end": 19.206
+        },
+        {
+          "text": "अर्थी गुज़रती है…",
+          "start": 19.206,
+          "end": 21.033
+        },
+        {
+          "text": "जिसे तीन लोग",
+          "start": 21.033,
+          "end": 21.994
+        },
+        {
+          "text": "उठाते हैं।",
+          "start": 21.994,
+          "end": 23.052
+        }
+      ]
+    },
+    {
+      "id": "t6-amma2",
+      "voice": "AMMA",
+      "fx": "above",
+      "scene": "amma",
+      "file": "story6/voiceover/ig-story/fx/t6-amma2.wav",
+      "overlay": false,
+      "start": 23.552,
+      "end": 26.627,
+      "fileDuration": 3.523,
+      "captions": [
+        {
+          "text": "और सुन…",
+          "start": 23.552,
+          "end": 24.889
+        },
+        {
+          "text": "उसे देखना मत।",
+          "start": 24.889,
+          "end": 26.627
+        }
+      ]
+    },
+    {
+      "id": "t6-arthi",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "night",
+      "file": "story6/voiceover/ig-story/fx/t6-arthi.wav",
+      "overlay": false,
+      "start": 29.827,
+      "end": 33.098,
+      "fileDuration": 3.348,
+      "captions": [
+        {
+          "text": "मैंने देखा।",
+          "start": 29.827,
+          "end": 30.808
+        },
+        {
+          "text": "चौथे कंधे",
+          "start": 30.808,
+          "end": 31.462
+        },
+        {
+          "text": "की जगह…",
+          "start": 31.462,
+          "end": 32.28
+        },
+        {
+          "text": "ख़ाली थी।",
+          "start": 32.28,
+          "end": 33.098
+        }
+      ]
+    },
+    {
+      "id": "t6-chant-c",
+      "voice": "PITAR",
+      "fx": "far",
+      "scene": "night",
+      "file": "story6/voiceover/ig-story/fx/t6-chant-c.wav",
+      "overlay": true,
+      "start": 26.927,
+      "end": 33.427,
+      "fileDuration": 7.964,
+      "captions": []
+    },
+    {
+      "id": "t6-chant-d",
+      "voice": "PITAR2",
+      "fx": "far",
+      "scene": "night",
+      "file": "story6/voiceover/ig-story/fx/t6-chant-d.wav",
+      "overlay": true,
+      "start": 27.077,
+      "end": 33.574,
+      "fileDuration": 8.088,
+      "captions": []
+    },
+    {
+      "id": "t6-babu",
+      "voice": "BABU",
+      "fx": "room",
+      "scene": "register",
+      "file": "story6/voiceover/ig-story/fx/t6-babu.wav",
+      "overlay": false,
+      "start": 34.898,
+      "end": 39.495,
+      "fileDuration": 5.293,
+      "captions": [
+        {
+          "text": "ये एंट्री…",
+          "start": 34.898,
+          "end": 36.356
+        },
+        {
+          "text": "वही पूरी करेगा,",
+          "start": 36.356,
+          "end": 37.701
+        },
+        {
+          "text": "जिसका नाम",
+          "start": 37.701,
+          "end": 38.598
+        },
+        {
+          "text": "कटा है।",
+          "start": 38.598,
+          "end": 39.495
+        }
+      ]
+    },
+    {
+      "id": "t6-dekha",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "turn",
+      "file": "story6/voiceover/ig-story/fx/t6-dekha.wav",
+      "overlay": false,
+      "start": 40.695,
+      "end": 43.864,
+      "fileDuration": 3.306,
+      "captions": [
+        {
+          "text": "और फिर…",
+          "start": 40.695,
+          "end": 41.45
+        },
+        {
+          "text": "तीनों ने",
+          "start": 41.45,
+          "end": 41.978
+        },
+        {
+          "text": "एक साथ…",
+          "start": 41.978,
+          "end": 42.732
+        },
+        {
+          "text": "मेरी तरफ़ देखा।",
+          "start": 42.732,
+          "end": 43.864
+        }
+      ]
+    },
+    {
+      "id": "t6-kandha",
+      "voice": "PITAR",
+      "fx": "whisper-around",
+      "scene": "kandha",
+      "file": "story6/voiceover/ig-story/fx/t6-kandha.wav",
+      "overlay": false,
+      "start": 46.664,
+      "end": 47.794,
+      "fileDuration": 1.13,
+      "captions": [
+        {
+          "text": "कंधा…",
+          "start": 46.664,
+          "end": 47.794
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "hook",
+      "start": 0,
+      "end": 11.772
+    },
+    {
+      "id": "gali",
+      "start": 11.772,
+      "end": 17.21
+    },
+    {
+      "id": "amma",
+      "start": 17.21,
+      "end": 26.977
+    },
+    {
+      "id": "night",
+      "start": 26.977,
+      "end": 33.448
+    },
+    {
+      "id": "register",
+      "start": 33.448,
+      "end": 39.845
+    },
+    {
+      "id": "turn",
+      "start": 39.845,
+      "end": 44.214
+    },
+    {
+      "id": "kandha",
+      "start": 44.214,
+      "end": 55.994
+    }
+  ]
+}

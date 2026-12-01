@@ -1,0 +1,222 @@
+{
+  "fps": 30,
+  "duration": 45.161,
+  "durationInFrames": 1355,
+  "segments": [
+    {
+      "id": "t5-bua",
+      "voice": "BUA",
+      "fx": "phone",
+      "scene": "call",
+      "file": "story5/voiceover/ig-story/fx/t5-bua.wav",
+      "overlay": false,
+      "start": 2.4,
+      "end": 8.812,
+      "fileDuration": 6.412,
+      "captions": [
+        {
+          "text": "अंकित,",
+          "start": 2.4,
+          "end": 2.994
+        },
+        {
+          "text": "आज ही",
+          "start": 2.994,
+          "end": 3.469
+        },
+        {
+          "text": "आ जा…",
+          "start": 3.469,
+          "end": 4.419
+        },
+        {
+          "text": "आख़िरी बस से।",
+          "start": 4.419,
+          "end": 5.962
+        },
+        {
+          "text": "सब तेरा इंतज़ार",
+          "start": 5.962,
+          "end": 7.506
+        },
+        {
+          "text": "कर रहे हैं।",
+          "start": 7.506,
+          "end": 8.812
+        }
+      ]
+    },
+    {
+      "id": "t5-akela",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "bus",
+      "file": "story5/voiceover/ig-story/fx/t5-akela.wav",
+      "overlay": false,
+      "start": 12.212,
+      "end": 14.718,
+      "fileDuration": 2.658,
+      "captions": [
+        {
+          "text": "आख़िरी बस में…",
+          "start": 12.212,
+          "end": 13.296
+        },
+        {
+          "text": "मेरे अलावा कोई",
+          "start": 13.296,
+          "end": 14.108
+        },
+        {
+          "text": "नहीं था।",
+          "start": 14.108,
+          "end": 14.718
+        }
+      ]
+    },
+    {
+      "id": "t5-c1",
+      "voice": "CONDUCTOR",
+      "fx": "cabin",
+      "scene": "stop",
+      "file": "story5/voiceover/ig-story/fx/t5-c1.wav",
+      "overlay": false,
+      "start": 16.918,
+      "end": 19.648,
+      "fileDuration": 2.824,
+      "captions": [
+        {
+          "text": "रामपुरा वाले…",
+          "start": 16.918,
+          "end": 18.424
+        },
+        {
+          "text": "यहीं उतर जाओ।",
+          "start": 18.424,
+          "end": 19.648
+        }
+      ]
+    },
+    {
+      "id": "t5-a1",
+      "voice": "NARRATOR",
+      "fx": "cabin",
+      "scene": "stop",
+      "file": "story5/voiceover/ig-story/fx/t5-a1.wav",
+      "overlay": false,
+      "start": 20.248,
+      "end": 22.195,
+      "fileDuration": 1.995,
+      "captions": [
+        {
+          "text": "यहीं?",
+          "start": 20.248,
+          "end": 20.735
+        },
+        {
+          "text": "अभी तो गाँव",
+          "start": 20.735,
+          "end": 21.361
+        },
+        {
+          "text": "आया भी नहीं।",
+          "start": 21.361,
+          "end": 22.195
+        }
+      ]
+    },
+    {
+      "id": "t5-c2",
+      "voice": "CONDUCTOR",
+      "fx": "cabin",
+      "scene": "stop",
+      "file": "story5/voiceover/ig-story/fx/t5-c2.wav",
+      "overlay": false,
+      "start": 23.195,
+      "end": 26.373,
+      "fileDuration": 3.214,
+      "captions": [
+        {
+          "text": "रात को…",
+          "start": 23.195,
+          "end": 24.103
+        },
+        {
+          "text": "ये बस",
+          "start": 24.103,
+          "end": 24.466
+        },
+        {
+          "text": "उस चौराहे से",
+          "start": 24.466,
+          "end": 25.374
+        },
+        {
+          "text": "नहीं जाती।",
+          "start": 25.374,
+          "end": 26.373
+        }
+      ]
+    },
+    {
+      "id": "t5-gaon",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "highway",
+      "file": "story5/voiceover/ig-story/fx/t5-gaon.wav",
+      "overlay": false,
+      "start": 28.973,
+      "end": 32.961,
+      "fileDuration": 4.085,
+      "captions": [
+        {
+          "text": "गाँव तीन",
+          "start": 28.973,
+          "end": 29.49
+        },
+        {
+          "text": "किलोमीटर था।",
+          "start": 29.49,
+          "end": 30.45
+        },
+        {
+          "text": "बीच में सरसों",
+          "start": 30.45,
+          "end": 31.262
+        },
+        {
+          "text": "के खेत…",
+          "start": 31.262,
+          "end": 32.001
+        },
+        {
+          "text": "और एक चौराहा।",
+          "start": 32.001,
+          "end": 32.961
+        }
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "id": "call",
+      "start": 0,
+      "end": 9.162
+    },
+    {
+      "id": "bus",
+      "start": 9.162,
+      "end": 15.068
+    },
+    {
+      "id": "stop",
+      "start": 15.068,
+      "end": 26.723
+    },
+    {
+      "id": "highway",
+      "start": 26.723,
+      "end": 45.161
+    }
+  ]
+}
