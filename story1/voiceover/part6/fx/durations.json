@@ -1,0 +1,130 @@
+{
+  "p6-hook-call": {
+    "speech": 0.446,
+    "file": 2.845
+  },
+  "p6-hook": {
+    "speech": 6.229,
+    "file": 6.243
+  },
+  "p6-hook-2": {
+    "speech": 5.31,
+    "file": 5.397
+  },
+  "p6-recap-haan": {
+    "speech": 0.574,
+    "file": 0.718
+  },
+  "p6-recap-cry": {
+    "speech": 3.323,
+    "file": 3.323
+  },
+  "p6-tape-intro": {
+    "speech": 6.739,
+    "file": 6.802
+  },
+  "p6-nani-1": {
+    "speech": 6.604,
+    "file": 7.004
+  },
+  "p6-nani-pc": {
+    "speech": 2.113,
+    "file": 2.513
+  },
+  "p6-nani-2": {
+    "speech": 6.164,
+    "file": 6.564
+  },
+  "p6-303": {
+    "speech": 6.701,
+    "file": 6.751
+  },
+  "p6-aaru": {
+    "speech": 1.178,
+    "file": 1.182
+  },
+  "p6-call1": {
+    "speech": 0.446,
+    "file": 2.845
+  },
+  "p6-pehli": {
+    "speech": 3.614,
+    "file": 3.689
+  },
+  "p6-niyam": {
+    "speech": 6.982,
+    "file": 7.039
+  },
+  "p6-saans": {
+    "speech": 3.489,
+    "file": 3.559
+  },
+  "p6-call2": {
+    "speech": 2.668,
+    "file": 2.878
+  },
+  "p6-dupatta": {
+    "speech": 2.092,
+    "file": 2.14
+  },
+  "p6-mukka": {
+    "speech": 4.001,
+    "file": 4.009
+  },
+  "p6-taiyaar": {
+    "speech": 8.597,
+    "file": 8.652
+  },
+  "p6-call3": {
+    "speech": 8.743,
+    "file": 8.75
+  },
+  "p6-baat": {
+    "speech": 3.997,
+    "file": 4.069
+  },
+  "p6-tark": {
+    "speech": 6.372,
+    "file": 6.401
+  },
+  "p6-answer": {
+    "speech": 4.141,
+    "file": 4.141
+  },
+  "p6-answer-echo": {
+    "speech": 4.141,
+    "file": 6.536
+  },
+  "p6-beta": {
+    "speech": 1.151,
+    "file": 1.234
+  },
+  "p6-saamne": {
+    "speech": 4.45,
+    "file": 4.492
+  },
+  "p6-nakhoon": {
+    "speech": 3.838,
+    "file": 3.924
+  },
+  "p6-naam": {
+    "speech": 9.016,
+    "file": 9.072
+  },
+  "p6-kiran": {
+    "speech": 3.84,
+    "file": 3.85
+  },
+  "p6-yaadein": {
+    "speech": 11.375,
+    "file": 11.413
+  },
+  "p6-cta": {
+    "speech": 3.916,
+    "file": 3.979
+  },
+  "p6-loop-call": {
+    "speech": 0.446,
+    "file": 2.845
+  }
+}

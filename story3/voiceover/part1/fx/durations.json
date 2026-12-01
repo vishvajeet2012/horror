@@ -1,0 +1,98 @@
+{
+  "s3p1-chinu0": {
+    "speech": 3.996,
+    "file": 4.808
+  },
+  "s3p1-mitti": {
+    "speech": 2.068,
+    "file": 2.872
+  },
+  "s3p1-hook": {
+    "speech": 6.274,
+    "file": 6.392
+  },
+  "s3p1-vasiyat": {
+    "speech": 5.113,
+    "file": 5.877
+  },
+  "s3p1-neend": {
+    "speech": 4.31,
+    "file": 4.436
+  },
+  "s3p1-chai": {
+    "speech": 2.928,
+    "file": 3.439
+  },
+  "s3p1-aaine": {
+    "speech": 5.54,
+    "file": 5.667
+  },
+  "s3p1-wail": {
+    "speech": 4.207,
+    "file": 4.775
+  },
+  "s3p1-chaar": {
+    "speech": 4.682,
+    "file": 4.748
+  },
+  "s3p1-ramesh-n": {
+    "speech": 2.318,
+    "file": 2.449
+  },
+  "s3p1-ramesh": {
+    "speech": 2.457,
+    "file": 3.252
+  },
+  "s3p1-sunita-n": {
+    "speech": 4.161,
+    "file": 4.313
+  },
+  "s3p1-sunita": {
+    "speech": 1.863,
+    "file": 2.436
+  },
+  "s3p1-kamla-n": {
+    "speech": 2.518,
+    "file": 2.638
+  },
+  "s3p1-kamla": {
+    "speech": 2.66,
+    "file": 3.441
+  },
+  "s3p1-chinu-n": {
+    "speech": 5.021,
+    "file": 5.067
+  },
+  "s3p1-darwaza": {
+    "speech": 2.53,
+    "file": 2.714
+  },
+  "s3p1-pandit": {
+    "speech": 1.912,
+    "file": 2.357
+  },
+  "s3p1-amma": {
+    "speech": 2.364,
+    "file": 2.987
+  },
+  "s3p1-sir": {
+    "speech": 3.37,
+    "file": 3.486
+  },
+  "s3p1-mirror": {
+    "speech": 1.024,
+    "file": 1.024
+  },
+  "s3p1-chinu": {
+    "speech": 3.978,
+    "file": 4.665
+  },
+  "s3p1-chinu2": {
+    "speech": 4.61,
+    "file": 5.342
+  },
+  "s3p1-end": {
+    "speech": 2.62,
+    "file": 2.744
+  }
+}

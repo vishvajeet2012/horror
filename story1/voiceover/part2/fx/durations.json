@@ -1,0 +1,162 @@
+{
+  "p2-hook-call": {
+    "speech": 2.187,
+    "file": 3.566
+  },
+  "p2-hook-line": {
+    "speech": 2.916,
+    "file": 3.136
+  },
+  "p2-recap-1": {
+    "speech": 1.007,
+    "file": 2.579
+  },
+  "p2-recap-2": {
+    "speech": 0.574,
+    "file": 0.718
+  },
+  "p2-recap-4": {
+    "speech": 3.264,
+    "file": 3.264
+  },
+  "p2-corner-1": {
+    "speech": 4.682,
+    "file": 4.769
+  },
+  "p2-corner-2": {
+    "speech": 3.867,
+    "file": 3.982
+  },
+  "p2-corner-3": {
+    "speech": 3.431,
+    "file": 3.664
+  },
+  "p2-corner-maa": {
+    "speech": 0.539,
+    "file": 0.715
+  },
+  "p2-corner-4": {
+    "speech": 6.952,
+    "file": 7.207
+  },
+  "p2-corner-trance": {
+    "speech": 3.156,
+    "file": 3.156
+  },
+  "p2-subah-1": {
+    "speech": 1.628,
+    "file": 1.792
+  },
+  "p2-subah-maa": {
+    "speech": 4.94,
+    "file": 4.954
+  },
+  "p2-subah-2": {
+    "speech": 2.564,
+    "file": 2.736
+  },
+  "p2-subah-3": {
+    "speech": 9.301,
+    "file": 9.424
+  },
+  "p2-subah-4": {
+    "speech": 3.562,
+    "file": 3.64
+  },
+  "p2-cas-1": {
+    "speech": 4.68,
+    "file": 4.816
+  },
+  "p2-cas-nani-1": {
+    "speech": 7.293,
+    "file": 7.693
+  },
+  "p2-cas-nani-2": {
+    "speech": 8.963,
+    "file": 9.363
+  },
+  "p2-cas-nani-3": {
+    "speech": 6.089,
+    "file": 6.489
+  },
+  "p2-cas-nani-4": {
+    "speech": 5.868,
+    "file": 6.268
+  },
+  "p2-cas-cry-a": {
+    "speech": 7.277,
+    "file": 7.677
+  },
+  "p2-cas-cry-b": {
+    "speech": 8.697,
+    "file": 9.097
+  },
+  "p2-cas-2": {
+    "speech": 5.024,
+    "file": 5.183
+  },
+  "p2-raat-1": {
+    "speech": 3.752,
+    "file": 3.9
+  },
+  "p2-raat-2": {
+    "speech": 5.861,
+    "file": 6.03
+  },
+  "p2-call1": {
+    "speech": 0.659,
+    "file": 1.939
+  },
+  "p2-meri": {
+    "speech": 1.79,
+    "file": 1.958
+  },
+  "p2-call2": {
+    "speech": 3.161,
+    "file": 3.409
+  },
+  "p2-maa-wake": {
+    "speech": 2.938,
+    "file": 2.952
+  },
+  "p2-maa-walk": {
+    "speech": 3.217,
+    "file": 3.423
+  },
+  "p2-call3": {
+    "speech": 3.434,
+    "file": 3.633
+  },
+  "p2-cliff-1": {
+    "speech": 2.562,
+    "file": 2.75
+  },
+  "p2-cliff-shout": {
+    "speech": 1.416,
+    "file": 1.419
+  },
+  "p2-cliff-shout-out": {
+    "speech": 1.416,
+    "file": 1.648
+  },
+  "p2-cliff-2": {
+    "speech": 1.967,
+    "file": 2.11
+  },
+  "p2-cliff-maa": {
+    "speech": 3.29,
+    "file": 3.29
+  },
+  "p2-giggle": {
+    "speech": 1.87,
+    "file": 2.094
+  },
+  "p2-cta": {
+    "speech": 3.425,
+    "file": 3.63
+  },
+  "p2-loop": {
+    "speech": 0.899,
+    "file": 2.425
+  }
+}

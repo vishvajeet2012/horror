@@ -1,0 +1,86 @@
+{
+  "s2p4-hook": {
+    "speech": 3.636,
+    "file": 3.806
+  },
+  "s2p4-recap": {
+    "speech": 1.65,
+    "file": 1.737
+  },
+  "s2p4-rub": {
+    "speech": 6.015,
+    "file": 6.186
+  },
+  "s2p4-munia": {
+    "speech": 6.953,
+    "file": 7.035
+  },
+  "s2p4-call": {
+    "speech": 3.87,
+    "file": 4.063
+  },
+  "s2p4-trap": {
+    "speech": 9.517,
+    "file": 9.686
+  },
+  "s2p4-breath": {
+    "speech": 4.318,
+    "file": 4.404
+  },
+  "s2p4-sunny-1": {
+    "speech": 4.695,
+    "file": 4.766
+  },
+  "s2p4-lamps": {
+    "speech": 10.672,
+    "file": 10.822
+  },
+  "s2p4-tourist": {
+    "speech": 4.472,
+    "file": 4.641
+  },
+  "s2p4-maa": {
+    "speech": 2.365,
+    "file": 2.454
+  },
+  "s2p4-table": {
+    "speech": 7.187,
+    "file": 7.46
+  },
+  "s2p4-register": {
+    "speech": 3.744,
+    "file": 3.852
+  },
+  "s2p4-sunny-2": {
+    "speech": 3.463,
+    "file": 3.564
+  },
+  "s2p4-sunny-3": {
+    "speech": 5.044,
+    "file": 5.099
+  },
+  "s2p4-upload": {
+    "speech": 4.679,
+    "file": 4.789
+  },
+  "s2p4-views": {
+    "speech": 2.948,
+    "file": 3.157
+  },
+  "s2p4-sunny-boli": {
+    "speech": 1.077,
+    "file": 1.181
+  },
+  "s2p4-shadow": {
+    "speech": 9.517,
+    "file": 9.611
+  },
+  "s2p4-sutradhar": {
+    "speech": 6.531,
+    "file": 7.642
+  },
+  "s2p4-cta": {
+    "speech": 3.907,
+    "file": 3.932
+  }
+}

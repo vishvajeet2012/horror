@@ -1,0 +1,98 @@
+{
+  "s3p3-dabaa": {
+    "speech": 3.07,
+    "file": 5.468
+  },
+  "s3p3-chup": {
+    "speech": 2.632,
+    "file": 3.035
+  },
+  "s3p3-din5": {
+    "speech": 4.946,
+    "file": 5.091
+  },
+  "s3p3-kkya": {
+    "speech": 2.273,
+    "file": 3.016
+  },
+  "s3p3-dabarehne": {
+    "speech": 2.547,
+    "file": 3.045
+  },
+  "s3p3-khodunga": {
+    "speech": 1.788,
+    "file": 2.448
+  },
+  "s3p3-khabardar": {
+    "speech": 2.957,
+    "file": 3.634
+  },
+  "s3p3-payal-n": {
+    "speech": 4.256,
+    "file": 4.383
+  },
+  "s3p3-giggle": {
+    "speech": 2,
+    "file": 2.632
+  },
+  "s3p3-doosri": {
+    "speech": 2.155,
+    "file": 2.155
+  },
+  "s3p3-kaun": {
+    "speech": 1.161,
+    "file": 1.824
+  },
+  "s3p3-photo-n": {
+    "speech": 4.817,
+    "file": 4.961
+  },
+  "s3p3-cheekh": {
+    "speech": 1.8,
+    "file": 2.591
+  },
+  "s3p3-din7": {
+    "speech": 7.868,
+    "file": 8.007
+  },
+  "s3p3-zikr": {
+    "speech": 3.337,
+    "file": 3.337
+  },
+  "s3p3-cdadaji": {
+    "speech": 4.741,
+    "file": 5.568
+  },
+  "s3p3-chalijaye": {
+    "speech": 2.105,
+    "file": 2.843
+  },
+  "s3p3-yahi": {
+    "speech": 4.057,
+    "file": 4.699
+  },
+  "s3p3-roi": {
+    "speech": 3.61,
+    "file": 3.682
+  },
+  "s3p3-maaf": {
+    "speech": 1.327,
+    "file": 2.102
+  },
+  "s3p3-bachaya": {
+    "speech": 1.98,
+    "file": 1.98
+  },
+  "s3p3-saaf": {
+    "speech": 6.403,
+    "file": 6.472
+  },
+  "s3p3-lene": {
+    "speech": 6.84,
+    "file": 7.561
+  },
+  "s3p3-end": {
+    "speech": 3.016,
+    "file": 3.151
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "_note": "Part 4 audio source of truth. Starts on Part 3's last moment (dusk, at the well). fake-nani = cassette fx on a slowed, lowered Nani (it's 'वो', not Nani). demon = the jumpscare voice.",
+  "composition": "S1P4",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/part4",
+  "voices": {
+    "NARRATOR": { "id": "2f4654989a3147b0a775db4f9a13ae74", "name": "janam", "speed": 0.9 },
+    "MAA": { "id": "6e596a1d9dab47f6b130983b8db64ab9", "name": "Sweety — Banaras", "speed": 1.0 },
+    "NANI": { "id": "3f2fd929173049bc95de9b3ef49e4f23", "name": "Old crying India woman", "speed": 1.0 }
+  },
+  "segments": [
+    { "id": "p4-hook", "scene": "hook", "voice": "NARRATOR", "pauseBefore": 0.4,
+      "emotion": "low, slow, tense", "text": "बाईस साल में… किसी ने मुझे मेरे असली नाम से नहीं पुकारा। आज रात… कोई पुकारने वाला था।" },
+
+    { "id": "p4-recap-maa", "scene": "recap", "voice": "MAA", "fx": "close", "pauseBefore": 2.9,
+      "reuse": "story1/voiceover/part3/fx/p3-maa-naam.wav", "text": "आरू… ये तेरा असली नाम है। जो हमने तुझे कभी नहीं बताया।" },
+    { "id": "p4-recap-cry", "scene": "recapWell", "voice": "MAA", "fx": "well", "pauseBefore": 0.5, "noCaption": true,
+      "reuse": "story1/voiceover/part3/fx/p3-cry-a.wav", "text": "" },
+
+    { "id": "p4-pal-1", "scene": "pal", "voice": "NARRATOR", "pauseBefore": 1.2,
+      "emotion": "confused, then scared", "text": "मेरा असली नाम? पर माँ ने मेरी कलाई पकड़ी… और कुएँ से दूर खींचने लगीं।" },
+    { "id": "p4-pal-maa", "scene": "palMaa", "voice": "MAA", "fx": "close", "pauseBefore": 0.4,
+      "emotion": "panicked whisper", "text": "यहाँ वो नाम ज़ुबान पर भी मत लाना… वो सुन रही है।" },
+    { "id": "p4-pal-2", "scene": "palHum", "voice": "NARRATOR", "pauseBefore": 0.8,
+      "emotion": "whisper", "text": "तभी कुएँ के अंदर… कोई गुनगुनाने लगा।" },
+    { "id": "p4-hum", "scene": "palHum", "voice": "MAA", "fx": "well", "pauseBefore": 0.4, "noCaption": true, "maxLen": 5,
+      "emotion": "humming a slow, sad lullaby, no words", "text": "[humming a slow lullaby] हम्म… हम्म… हम्म… हम्म…" },
+    { "id": "p4-hum-nani", "voice": "NANI", "fx": "well", "overlay": { "ref": "p4-hum", "edge": "start", "offset": 0.15 }, "maxLen": 5,
+      "emotion": "old woman humming a slow lullaby", "text": "[humming a slow lullaby] हम्म… हम्म… हम्म…" },
+    { "id": "p4-pal-3", "scene": "lane", "voice": "NARRATOR", "pauseBefore": 0.6,
+      "emotion": "running, out of breath", "text": "घर तक… वो गुनगुनाहट हमारे पीछे-पीछे चलती रही।" },
+    { "id": "p4-hum-follow", "voice": "MAA", "fx": "whisper-around", "source": "p4-hum", "overlay": { "ref": "p4-pal-3", "edge": "start", "offset": -0.3 }, "maxLen": 5,
+      "text": "" },
+
+    { "id": "p4-sach-1", "scene": "sach", "voice": "MAA", "fx": "close", "pauseBefore": 1.6,
+      "emotion": "guilty, slow, quiet", "text": "तू इसी घर में पैदा हुआ था। छठी की रात नानी ने तेरा नाम रखा… और उसी रात… कुएँ से किसी ने वही नाम पुकारा।" },
+    { "id": "p4-sach-2", "scene": "sachFace", "voice": "MAA", "fx": "close", "pauseBefore": 0.7,
+      "emotion": "crying", "text": "उस दिन के बाद तुझे सिर्फ़ आरू कहा गया। नानी कहती थीं… जिस दिन वो तुझे असली नाम से बुलाएगी… और तूने जवाब दिया… तू लौटकर नहीं आएगा।" },
+
+    { "id": "p4-tape-1", "scene": "tape", "voice": "NARRATOR", "pauseBefore": 1.4,
+      "emotion": "low", "text": "रात को मैंने उलझा टेप ठीक किया… और फिर चलाया। जहाँ कल सिर्फ़ ख़ामोशी थी… आज वहाँ नानी की आवाज़ थी।" },
+    { "id": "p4-fake", "scene": "tape", "voice": "NANI", "fx": "fake-nani", "pauseBefore": 1.2,
+      "emotion": "old woman, slow, calm, almost too calm", "text": "आरू… उसे रोकने का एक ही तरीक़ा है। कुएँ में झाँककर… उसका असली नाम… तीन बार पुकार।" },
+    { "id": "p4-tape-2", "scene": "tape", "voice": "NARRATOR", "pauseBefore": 0.8,
+      "emotion": "hopeless", "text": "पर जिसका नाम नानी पचास साल में नहीं ढूँढ पाईं… वो मैं एक रात में कैसे ढूँढता?" },
+
+    { "id": "p4-lori-1", "scene": "lori", "voice": "NARRATOR", "pauseBefore": 1.3,
+      "emotion": "uneasy", "text": "फिर माँ आँगन में दीया जलाते हुए… वही धुन गुनगुनाने लगीं। जो कुएँ से आ रही थी।" },
+    { "id": "p4-lori-maa", "scene": "lori", "voice": "MAA", "fx": "close", "pauseBefore": 0.6,
+      "emotion": "softly singing a lullaby, dreamy, slow", "text": "[softly singing a lullaby] सो जा रे… सो जा… कुएँ का पानी सो गया… तू भी सो जा…" },
+    { "id": "p4-lori-q", "scene": "lori", "voice": "NARRATOR", "pauseBefore": 0.7,
+      "emotion": "quiet, worried", "text": "ये लोरी कहाँ से सीखी, माँ?" },
+    { "id": "p4-lori-maa-2", "scene": "lori", "voice": "MAA", "fx": "close", "pauseBefore": 0.6,
+      "emotion": "distant, dreamy, like in a trance", "text": "पता नहीं… आज अपने आप याद आ गई। माँ कहती थीं… ये कमला मौसी गाती थीं।" },
+
+    { "id": "p4-raat-1", "scene": "night3", "voice": "NARRATOR", "pauseBefore": 1.6,
+      "emotion": "low, tense", "text": "आख़िरी रात। मैं माँ का हाथ पकड़कर बैठा रहा। पर दो बजकर उनसठ मिनट पर… मेरी आँख लग गई।" },
+    { "id": "p4-raat-2", "scene": "wake", "voice": "NARRATOR", "pauseBefore": 2.2,
+      "emotion": "slow whisper", "text": "मेरी आँख खुली… क्योंकि चेहरे पर पानी टपक रहा था। ठंडा… कुएँ जैसा।" },
+    { "id": "p4-raat-3", "scene": "wake", "voice": "NARRATOR", "pauseBefore": 0.8,
+      "emotion": "barely audible whisper", "text": "मैंने ऊपर देखा।" },
+    { "id": "p4-jump", "scene": "jump", "voice": "MAA", "fx": "demon", "pauseBefore": 1.6,
+      "emotion": "distorted, inhuman, singing", "text": "सो जा रे…" },
+    { "id": "p4-raat-4", "scene": "backwards", "voice": "NARRATOR", "pauseBefore": 1.3,
+      "emotion": "terrified whisper", "text": "माँ उल्टे क़दमों… अँधेरे में चली गईं। दरवाज़े की कुंडी… खुली थी।" },
+
+    { "id": "p4-cliff-1", "scene": "cliff", "voice": "NARRATOR", "pauseBefore": 1.4,
+      "emotion": "whisper", "text": "तीन बजकर तीन मिनट। कुएँ से आवाज़ आई।" },
+    { "id": "p4-call1", "scene": "cliff", "voice": "MAA", "fx": "well", "pauseBefore": 1.0,
+      "emotion": "calling from deep inside a well", "text": "आरू…" },
+    { "id": "p4-call2", "scene": "cliff", "voice": "MAA", "fx": "well", "pauseBefore": 1.2,
+      "emotion": "crying, calling from deep inside a well", "text": "आरू… मैं यहाँ हूँ… नीचे… बहुत ठंड है…" },
+    { "id": "p4-cliff-2", "scene": "cliffClock", "voice": "NARRATOR", "pauseBefore": 0.9,
+      "emotion": "terrified whisper", "text": "दो बार। तीसरी पुकार आने वाली थी… और इस बार… वो मुझे आरू नहीं बुलाएगी।" },
+
+    { "id": "p4-cta", "scene": "cta", "voice": "NARRATOR", "pauseBefore": 2.0,
+      "emotion": "whisper", "text": "आख़िरी भाग… ठीक यहीं से। फ़ॉलो कर लो।" },
+    { "id": "p4-loop", "scene": "cta", "voice": "MAA", "fx": "well", "source": "p4-call1", "pauseBefore": 1.0, "tail": 1.2,
+      "text": "आरू…" }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "_note": "Instagram Story 'follow karo' for जवाब मत देना (src/ig/S1FollowStory.tsx). The narrator's voice (janam), plain narrator fx. The Story places each line at a fixed time; this file only makes the takes.",
+  "composition": "IGS1F",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/ig-follow",
+  "voices": {
+    "NARRATOR": { "id": "2f4654989a3147b0a775db4f9a13ae74", "name": "janam (Aaru's voice, now hers)", "speed": 0.9 }
+  },
+  "segments": [
+    { "id": "fv-ruko", "scene": "ruko", "voice": "NARRATOR", "pauseBefore": 0.3, "emotion": "slow creepy whisper, close to the ear, accusing", "text": "रुको… तुमने अभी तक फ़ॉलो नहीं किया?" },
+    { "id": "fv-baari", "scene": "card", "voice": "NARRATOR", "pauseBefore": 0.3, "emotion": "slow creepy whisper with a cold smile", "text": "उसने तो फ़ॉलो कर लिया… अब तुम्हारी बारी।" },
+    { "id": "fv-warna", "scene": "end", "voice": "NARRATOR", "pauseBefore": 0.3, "emotion": "low, slow, threatening whisper, almost playful", "text": "फ़ॉलो कर लो… आगे और भी कहानियाँ आएँगी। वरना आज रात तीन बजकर तीन मिनट पर… वो आपका नाम पुकारेगी।" }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "_note": "Story 2 (कठपुतली) Part 3 'सात घुँघरू' audio source of truth. Voices picked by the user from story2/voiceover/_casting. Gangaram's shop = room fx; the putla in the mirror = janam + boli.",
+  "composition": "S2P3",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/part3",
+  "voices": {
+    "NARRATOR": { "id": "2f4654989a3147b0a775db4f9a13ae74", "name": "janam", "speed": 0.9 },
+    "KESAR": { "id": "621a60ce15dc46db98ac029a4f829438", "name": "हिंदी कथावाचक (user pick)", "speed": 0.9 },
+    "MUNIA": { "id": "945bff296ae44c5583b0bb413cc23aab", "name": "Kid sweet (user pick)", "speed": 1.0 },
+    "GANGARAM": { "id": "94fa06d5e47b47e283ed5a1ecc6060ca", "name": "शांत पुरुष आवाज़ (user pick)", "speed": 0.9 },
+    "SUTRADHAR": { "id": "faa5fe03240642f28593f994a022712c", "name": "Deep Horror (user pick)", "speed": 0.85 }
+  },
+  "segments": [
+    { "id": "s2p3-hook", "scene": "hook", "voice": "NARRATOR", "pauseBefore": 0.3,
+      "emotion": "low, haunted", "text": "उस रात मैंने नाचना सीखा। अपनी मर्ज़ी के बिना।" },
+
+    { "id": "s2p3-recap", "scene": "recap", "voice": "SUTRADHAR", "fx": "boli-ceiling", "pauseBefore": 2.4,
+      "reuse": "story2/voiceover/part2/fx/s2p2-abhay.wav", "text": "अ… भ… य…" },
+
+    { "id": "s2p3-dance-1", "scene": "dance", "voice": "NARRATOR", "pauseBefore": 1.2,
+      "emotion": "terrified, breathless", "text": "मेरी गर्दन एक तरफ़ झुकी… और एक पैर ज़मीन से उठा। और पहली बार… घुँघरू की आवाज़… मेरे अपने पैर से आई।" },
+    { "id": "s2p3-dance-2", "scene": "joints", "voice": "NARRATOR", "pauseBefore": 1.0,
+      "emotion": "horrified, quiet", "text": "हर झटके पर मेरे जोड़ों से आवाज़ आती— करक। जैसे हड्डी नहीं… सूखी लकड़ी मुड़ रही हो।" },
+    { "id": "s2p3-munia", "scene": "munia", "voice": "MUNIA", "fx": "ear", "pan": -0.5, "rms": -16.5, "pauseBefore": 0.6, "maxLen": 7.3,
+      "emotion": "little girl screaming a desperate warning", "text": "भैया! पैर मत उठाना! नाचोगे… तो डोर और कसेगी!" },
+    { "id": "s2p3-resist", "scene": "resist", "voice": "NARRATOR", "pauseBefore": 0.8,
+      "emotion": "straining, through clenched teeth", "text": "मैंने पैर ज़मीन में गड़ा दिए। ऊपर से डोर खिंचती रही… घंटों।" },
+    { "id": "s2p3-aarti", "scene": "aarti", "voice": "NARRATOR", "pauseBefore": 1.2,
+      "emotion": "exhausted, then relieved", "text": "फिर गोविंद देव जी के मंदिर से… मंगला आरती की घंटियाँ बजीं… और डोर ढीली पड़ गई।" },
+
+    { "id": "s2p3-morning", "scene": "morning", "voice": "NARRATOR", "pauseBefore": 1.4,
+      "emotion": "slow, dread", "text": "सुबह मेरे टख़ने में… काले धागे पर… दो घुँघरू बँधे थे। चमड़ी के अंदर तक।" },
+
+    { "id": "s2p3-shop", "scene": "shop", "voice": "NARRATOR", "pauseBefore": 1.2,
+      "emotion": "storytelling, tense", "text": "त्रिपोलिया बाज़ार में एक बूढ़े कठपुतलीवाले ने मेरा टख़ना देखा… और उसके हाथ से कठपुतली छूट गई।" },
+    { "id": "s2p3-g1", "scene": "gangaram", "voice": "GANGARAM", "fx": "room", "pauseBefore": 0.8,
+      "emotion": "old Rajasthani man, shocked, slow", "text": "केसर बाई? वो तो उन्नीस सौ बासठ में… उसी हवेली में ग़ायब होई थी।" },
+    { "id": "s2p3-g2", "scene": "darbar", "voice": "GANGARAM", "fx": "room", "pauseBefore": 0.8,
+      "emotion": "old man telling a dark legend, slow and grave", "text": "भँवर लाल भाट ने कसम खाई थी— म्हारी कठपुतली बिना डोर के नाचेगी। अर फेर… उसने इंसानों को लकड़ी में उतारणो शुरू कर्यो।" },
+    { "id": "s2p3-g3", "scene": "rule5", "voice": "GANGARAM", "fx": "room", "pauseBefore": 0.8,
+      "emotion": "very grave warning, slow", "text": "जिसकी कलाई पे उसकी डोर चढ़े… हर रात एक घुँघरू उगे। सातवें पे… तू लकड़ी… अर थारो पुतलो… तू बणके बाहर निकलेगो।" },
+    { "id": "s2p3-g4", "scene": "boli", "voice": "GANGARAM", "fx": "room", "pauseBefore": 0.6,
+      "emotion": "urgent, low", "text": "डोर काटणी है… तो उसकी बोली तोड़। वो सीटी… उसकी साँस है।" },
+    { "id": "s2p3-face", "scene": "face", "voice": "NARRATOR", "pauseBefore": 2.2,
+      "emotion": "terrified whisper", "text": "उनमें एक कठपुतली… मेरे चेहरे वाली थी। जो एक मिनट पहले… वहाँ नहीं थी।" },
+
+    { "id": "s2p3-evening", "scene": "evening", "voice": "NARRATOR", "pauseBefore": 1.2,
+      "emotion": "helpless, uneasy", "text": "शाम होते ही मेरे पैर ख़ुद चलने लगे। वापस उसी हवेली की तरफ़। और हर दुकान की कठपुतलियाँ… मेरे गुज़रते ही… मेरी तरफ़ मुड़ जातीं।" },
+    { "id": "s2p3-kesar", "scene": "door", "voice": "KESAR", "fx": "room", "pauseBefore": 0.8,
+      "emotion": "very old woman, warm smile, creepy", "text": "पधारो सा।" },
+
+    { "id": "s2p3-belt", "scene": "belt", "voice": "NARRATOR", "pauseBefore": 1.4,
+      "emotion": "determined, then fading", "text": "उस रात मैंने अपने पैर बेल्ट से पलंग में बाँध दिए। बारह चालीस पर सीटी बजी… और फिर… मुझे कुछ याद नहीं।" },
+    { "id": "s2p3-mirror-1", "scene": "mirror", "voice": "NARRATOR", "pauseBefore": 1.6,
+      "emotion": "trembling, horrified", "text": "आँख खुली… तो मैं आईने के सामने खड़ा था। मेरा चेहरा रंगा हुआ था… लाल गाल… काजल… और एक चौड़ी, पेंट की हुई मुस्कान।" },
+    { "id": "s2p3-mirror-2", "scene": "smile", "voice": "NARRATOR", "pauseBefore": 0.6,
+      "emotion": "panicked, almost crying", "text": "मैं चीख़ रहा था। पर आईने में मेरा अक्स… मुस्कुरा रहा था।" },
+    { "id": "s2p3-putla", "scene": "putla", "voice": "NARRATOR", "fx": "boli", "pauseBefore": 1.2,
+      "emotion": "slow, creepy, delighted", "text": "चार घुँघरू और…" },
+
+    { "id": "s2p3-cta", "scene": "cta", "voice": "NARRATOR", "pauseBefore": 2.8, "tail": 1.4,
+      "emotion": "whisper", "text": "आईने वाला अभय… असली है? या पुतला? भाग 4 जल्द।" }
+  ]
+}

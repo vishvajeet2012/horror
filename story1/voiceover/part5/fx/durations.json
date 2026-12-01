@@ -1,0 +1,162 @@
+{
+  "p5-hook": {
+    "speech": 3.06,
+    "file": 3.251
+  },
+  "p5-recap": {
+    "speech": 4.566,
+    "file": 6.966
+  },
+  "p5-run-1": {
+    "speech": 6.856,
+    "file": 6.948
+  },
+  "p5-run-2": {
+    "speech": 2.14,
+    "file": 2.257
+  },
+  "p5-third": {
+    "speech": 2.267,
+    "file": 4.667
+  },
+  "p5-third-2": {
+    "speech": 4.208,
+    "file": 4.355
+  },
+  "p5-third-3": {
+    "speech": 1.986,
+    "file": 2.127
+  },
+  "p5-name-1": {
+    "speech": 3.165,
+    "file": 3.327
+  },
+  "p5-name-2": {
+    "speech": 3.321,
+    "file": 3.413
+  },
+  "p5-name-3": {
+    "speech": 2.309,
+    "file": 2.454
+  },
+  "p5-kamla-1": {
+    "speech": 0.497,
+    "file": 0.686
+  },
+  "p5-kamla-1-echo": {
+    "speech": 0.497,
+    "file": 2.897
+  },
+  "p5-kamla-2": {
+    "speech": 0.605,
+    "file": 0.757
+  },
+  "p5-kamla-2-echo": {
+    "speech": 0.605,
+    "file": 3.005
+  },
+  "p5-kamla-3": {
+    "speech": 1.977,
+    "file": 2.097
+  },
+  "p5-cry-1": {
+    "speech": 2.096,
+    "file": 2.204
+  },
+  "p5-cry-a": {
+    "speech": 3.377,
+    "file": 5.776
+  },
+  "p5-cry-b": {
+    "speech": 2.624,
+    "file": 5.024
+  },
+  "p5-cry-2": {
+    "speech": 4.634,
+    "file": 4.772
+  },
+  "p5-laugh-1": {
+    "speech": 3.379,
+    "file": 3.54
+  },
+  "p5-laugh-a": {
+    "speech": 1.545,
+    "file": 3.879
+  },
+  "p5-laugh-b": {
+    "speech": 3.5,
+    "file": 5.768
+  },
+  "p5-laugh-c": {
+    "speech": 2.342,
+    "file": 4.734
+  },
+  "p5-truth-1": {
+    "speech": 3.116,
+    "file": 3.249
+  },
+  "p5-tape-truth": {
+    "speech": 6.948,
+    "file": 7.348
+  },
+  "p5-truth-2": {
+    "speech": 4.92,
+    "file": 5.12
+  },
+  "p5-thanks": {
+    "speech": 1.222,
+    "file": 1.222
+  },
+  "p5-morning-1": {
+    "speech": 3.375,
+    "file": 3.521
+  },
+  "p5-maa-cry": {
+    "speech": 3.323,
+    "file": 3.323
+  },
+  "p5-morning-2": {
+    "speech": 3.957,
+    "file": 4.141
+  },
+  "p5-names": {
+    "speech": 5.02,
+    "file": 5.121
+  },
+  "p5-end-1": {
+    "speech": 8.686,
+    "file": 8.864
+  },
+  "p5-end-2": {
+    "speech": 5.384,
+    "file": 5.515
+  },
+  "p5-final-laugh": {
+    "speech": 2.486,
+    "file": 2.493
+  },
+  "p5-final-laugh-b": {
+    "speech": 3.5,
+    "file": 3.5
+  },
+  "p5-final-laugh-c": {
+    "speech": 2.342,
+    "file": 2.356
+  },
+  "p5-final-whisper": {
+    "speech": 3.501,
+    "file": 3.501
+  },
+  "p5-final-whisper-b": {
+    "speech": 4.5,
+    "file": 4.512
+  },
+  "p5-final-whisper-c": {
+    "speech": 4.054,
+    "file": 4.054
+  },
+  "p5-loop": {
+    "speech": 0.989,
+    "file": 3.389
+  }
+}

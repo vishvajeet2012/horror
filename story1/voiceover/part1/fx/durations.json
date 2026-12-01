@@ -1,0 +1,106 @@
+{
+  "s00-hook-call": {
+    "speech": 0.998,
+    "file": 2.462
+  },
+  "s00-hook-rule": {
+    "speech": 4.15,
+    "file": 4.299
+  },
+  "s00-hook-half": {
+    "speech": 2.854,
+    "file": 3.043
+  },
+  "s02-gaon": {
+    "speech": 10.637,
+    "file": 10.75
+  },
+  "s03-niyam-intro": {
+    "speech": 4.312,
+    "file": 4.483
+  },
+  "s03-niyam-nani": {
+    "speech": 9.269,
+    "file": 9.725
+  },
+  "s03-niyam-ruk": {
+    "speech": 3.585,
+    "file": 3.676
+  },
+  "s04-raat": {
+    "speech": 7.918,
+    "file": 8.014
+  },
+  "s04-aangan": {
+    "speech": 6.288,
+    "file": 6.398
+  },
+  "s04-3am": {
+    "speech": 4.055,
+    "file": 4.166
+  },
+  "s04-phir": {
+    "speech": 1.92,
+    "file": 1.992
+  },
+  "s05-call1": {
+    "speech": 1.007,
+    "file": 2.579
+  },
+  "s05-maa-awaaz": {
+    "speech": 5.803,
+    "file": 5.991
+  },
+  "s05-khaali": {
+    "speech": 1.474,
+    "file": 1.569
+  },
+  "s06-call2": {
+    "speech": 3.078,
+    "file": 3.211
+  },
+  "s06-diya": {
+    "speech": 5.597,
+    "file": 5.789
+  },
+  "s06-wait": {
+    "speech": 2.201,
+    "file": 2.352
+  },
+  "s07-call3": {
+    "speech": 5.877,
+    "file": 5.946
+  },
+  "s07-insaan": {
+    "speech": 5.389,
+    "file": 5.591
+  },
+  "s07-haan-maa": {
+    "speech": 0.574,
+    "file": 0.718
+  },
+  "s08-khaali-aangan": {
+    "speech": 4.675,
+    "file": 4.808
+  },
+  "s08-maa-peeche": {
+    "speech": 4.254,
+    "file": 4.268
+  },
+  "s08-peeche-se": {
+    "speech": 3.326,
+    "file": 3.457
+  },
+  "s09-aadha-niyam": {
+    "speech": 3.264,
+    "file": 3.264
+  },
+  "s10-cta": {
+    "speech": 5.7,
+    "file": 5.858
+  },
+  "s10-loop-call": {
+    "speech": 1.271,
+    "file": 2.623
+  }
+}

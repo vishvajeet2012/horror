@@ -1,0 +1,90 @@
+{
+  "s2p5-hook": {
+    "speech": 3.792,
+    "file": 3.946
+  },
+  "s2p5-recap": {
+    "speech": 2.459,
+    "file": 3.43
+  },
+  "s2p5-whistle": {
+    "speech": 3.799,
+    "file": 3.931
+  },
+  "s2p5-s1": {
+    "speech": 5.435,
+    "file": 6.275
+  },
+  "s2p5-jerk": {
+    "speech": 8.079,
+    "file": 8.232
+  },
+  "s2p5-k1": {
+    "speech": 8.095,
+    "file": 8.674
+  },
+  "s2p5-k2": {
+    "speech": 5.874,
+    "file": 6.492
+  },
+  "s2p5-scream": {
+    "speech": 2.086,
+    "file": 2.247
+  },
+  "s2p5-k3": {
+    "speech": 6.317,
+    "file": 6.949
+  },
+  "s2p5-fight": {
+    "speech": 8.552,
+    "file": 8.67
+  },
+  "s2p5-aah": {
+    "speech": 1.127,
+    "file": 1.127
+  },
+  "s2p5-grab": {
+    "speech": 5.006,
+    "file": 5.098
+  },
+  "s2p5-face": {
+    "speech": 4.98,
+    "file": 5.171
+  },
+  "s2p5-rain": {
+    "speech": 6.338,
+    "file": 6.482
+  },
+  "s2p5-thanks": {
+    "speech": 2.4,
+    "file": 4.715
+  },
+  "s2p5-crawl": {
+    "speech": 7.992,
+    "file": 8.143
+  },
+  "s2p5-pick": {
+    "speech": 1.107,
+    "file": 1.284
+  },
+  "s2p5-seventh": {
+    "speech": 4.788,
+    "file": 4.931
+  },
+  "s2p5-end-1": {
+    "speech": 9.83,
+    "file": 9.956
+  },
+  "s2p5-end-2": {
+    "speech": 8.221,
+    "file": 8.305
+  },
+  "s2p5-yours": {
+    "speech": 1.622,
+    "file": 1.778
+  },
+  "s2p5-final": {
+    "speech": 3.756,
+    "file": 3.995
+  }
+}

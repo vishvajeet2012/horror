@@ -1,0 +1,208 @@
+{
+  "model": "s2.1-pro-free",
+  "outDir": ".",
+  "voices": {
+    "kesar_agrawalMaam": {
+      "id": "31abdc113c4048f0a6e131eccec54782"
+    },
+    "kesar_kathavachak": {
+      "id": "621a60ce15dc46db98ac029a4f829438"
+    },
+    "kesar_cryingIndiaWoman": {
+      "id": "96edfe7a41c84d3e93676829d8763de9"
+    },
+    "kesar_devotionalDadi": {
+      "id": "585ee61f924f49a09425fe99d106772a"
+    },
+    "munia_child": {
+      "id": "fd0a0640763447f287aab78e92a787ec"
+    },
+    "munia_kidSweet": {
+      "id": "945bff296ae44c5583b0bb413cc23aab"
+    },
+    "munia_deep": {
+      "id": "be456eaf3c7247d2996b7b1b4bf6335d"
+    },
+    "munia_yogesh15": {
+      "id": "93788382cd7f4a4f99adbf84db8ea6f0"
+    },
+    "sunny_anilMehrasi": {
+      "id": "22c69fc978e34ac9ace9c35b662dcec8"
+    },
+    "sunny_rohanClone": {
+      "id": "dd616b7a026d4d339727dddaa2e53ee4"
+    },
+    "sunny_vansh": {
+      "id": "18e6b1cfba314dda915911ef9a23f812"
+    },
+    "sunny_papaExplain": {
+      "id": "7db45f836fc541ab8993d0d1b9edea3c"
+    },
+    "gangaram_regarRajasthani": {
+      "id": "de69b961149e42388b58fbffe2ed0fe2"
+    },
+    "gangaram_shantPurush": {
+      "id": "94fa06d5e47b47e283ed5a1ecc6060ca"
+    },
+    "gangaram_amitJi": {
+      "id": "e196010bae9b4f358c668a50ff66f746"
+    },
+    "gangaram_gyanpurna": {
+      "id": "0ba6a433d89b493c97c7dd744638ffe8"
+    },
+    "sutradhar_gehraNatakiya": {
+      "id": "4f1e1e7a994645b5a61ecb0164f9b5a9"
+    },
+    "sutradhar_deepHorror": {
+      "id": "faa5fe03240642f28593f994a022712c"
+    },
+    "sutradhar_it": {
+      "id": "3353f7ee84ef44a58fe5a3ee4bf34050"
+    },
+    "kesar_dadi": {
+      "id": "26bad420a4e949b69a3bf46a4ac36982"
+    }
+  },
+  "segments": [
+    {
+      "id": "kesar-agrawalMaam",
+      "voice": "kesar_agrawalMaam",
+      "emotion": "very old Rajasthani woman, slow, dry, unsettling",
+      "text": "पधारो सा… किराएदार… ज़्यादा दिन टिकता कोनी।",
+      "fx": "narrator"
+    },
+    {
+      "id": "kesar-kathavachak",
+      "voice": "kesar_kathavachak",
+      "emotion": "very old Rajasthani woman, slow, dry, unsettling",
+      "text": "पधारो सा… किराएदार… ज़्यादा दिन टिकता कोनी।",
+      "fx": "narrator"
+    },
+    {
+      "id": "kesar-cryingIndiaWoman",
+      "voice": "kesar_cryingIndiaWoman",
+      "emotion": "very old Rajasthani woman, slow, dry, unsettling",
+      "text": "पधारो सा… किराएदार… ज़्यादा दिन टिकता कोनी।",
+      "fx": "narrator"
+    },
+    {
+      "id": "kesar-devotionalDadi",
+      "voice": "kesar_devotionalDadi",
+      "emotion": "very old Rajasthani woman, slow, dry, unsettling",
+      "text": "पधारो सा… किराएदार… ज़्यादा दिन टिकता कोनी।",
+      "fx": "narrator"
+    },
+    {
+      "id": "kesar-dadi",
+      "voice": "kesar_dadi",
+      "emotion": "very old Rajasthani woman, slow, dry, unsettling",
+      "text": "पधारो सा… किराएदार… ज़्यादा दिन टिकता कोनी।",
+      "fx": "narrator"
+    },
+    {
+      "id": "munia-child",
+      "voice": "munia_child",
+      "emotion": "little 8 year old girl, crying softly, scared",
+      "text": "भैया… मेरी डोर काट दो… बहुत दर्द होता है…",
+      "fx": "narrator"
+    },
+    {
+      "id": "munia-kidSweet",
+      "voice": "munia_kidSweet",
+      "emotion": "little 8 year old girl, crying softly, scared",
+      "text": "भैया… मेरी डोर काट दो… बहुत दर्द होता है…",
+      "fx": "narrator"
+    },
+    {
+      "id": "munia-deep",
+      "voice": "munia_deep",
+      "emotion": "little 8 year old girl, crying softly, scared",
+      "text": "भैया… मेरी डोर काट दो… बहुत दर्द होता है…",
+      "fx": "narrator"
+    },
+    {
+      "id": "munia-yogesh15",
+      "voice": "munia_yogesh15",
+      "emotion": "little 8 year old girl, crying softly, scared",
+      "text": "भैया… मेरी डोर काट दो… बहुत दर्द होता है…",
+      "fx": "narrator"
+    },
+    {
+      "id": "sunny-anilMehrasi",
+      "voice": "sunny_anilMehrasi",
+      "emotion": "young man on a phone call, scared, whispering fast",
+      "text": "भाई… वो हरे लहँगे वाली कठपुतली… वो अपनी जगह पर नहीं है।",
+      "fx": "narrator"
+    },
+    {
+      "id": "sunny-rohanClone",
+      "voice": "sunny_rohanClone",
+      "emotion": "young man on a phone call, scared, whispering fast",
+      "text": "भाई… वो हरे लहँगे वाली कठपुतली… वो अपनी जगह पर नहीं है।",
+      "fx": "narrator"
+    },
+    {
+      "id": "sunny-vansh",
+      "voice": "sunny_vansh",
+      "emotion": "young man on a phone call, scared, whispering fast",
+      "text": "भाई… वो हरे लहँगे वाली कठपुतली… वो अपनी जगह पर नहीं है।",
+      "fx": "narrator"
+    },
+    {
+      "id": "sunny-papaExplain",
+      "voice": "sunny_papaExplain",
+      "emotion": "young man on a phone call, scared, whispering fast",
+      "text": "भाई… वो हरे लहँगे वाली कठपुतली… वो अपनी जगह पर नहीं है।",
+      "fx": "narrator"
+    },
+    {
+      "id": "gangaram-regarRajasthani",
+      "voice": "gangaram_regarRajasthani",
+      "emotion": "old Rajasthani man, grave, slow, warning",
+      "text": "जिसकी कलाई पे उसकी डोर चढ़ जावे… उसके पाँव में हर रात एक घुँघरू उगे।",
+      "fx": "narrator"
+    },
+    {
+      "id": "gangaram-shantPurush",
+      "voice": "gangaram_shantPurush",
+      "emotion": "old Rajasthani man, grave, slow, warning",
+      "text": "जिसकी कलाई पे उसकी डोर चढ़ जावे… उसके पाँव में हर रात एक घुँघरू उगे।",
+      "fx": "narrator"
+    },
+    {
+      "id": "gangaram-amitJi",
+      "voice": "gangaram_amitJi",
+      "emotion": "old Rajasthani man, grave, slow, warning",
+      "text": "जिसकी कलाई पे उसकी डोर चढ़ जावे… उसके पाँव में हर रात एक घुँघरू उगे।",
+      "fx": "narrator"
+    },
+    {
+      "id": "gangaram-gyanpurna",
+      "voice": "gangaram_gyanpurna",
+      "emotion": "old Rajasthani man, grave, slow, warning",
+      "text": "जिसकी कलाई पे उसकी डोर चढ़ जावे… उसके पाँव में हर रात एक घुँघरू उगे।",
+      "fx": "narrator"
+    },
+    {
+      "id": "sutradhar-gehraNatakiya",
+      "voice": "sutradhar_gehraNatakiya",
+      "emotion": "slow, creepy, delighted whisper",
+      "text": "पधारो सा… अभय।",
+      "fx": "boli"
+    },
+    {
+      "id": "sutradhar-deepHorror",
+      "voice": "sutradhar_deepHorror",
+      "emotion": "slow, creepy, delighted whisper",
+      "text": "पधारो सा… अभय।",
+      "fx": "boli"
+    },
+    {
+      "id": "sutradhar-it",
+      "voice": "sutradhar_it",
+      "emotion": "slow, creepy, delighted whisper",
+      "text": "पधारो सा… अभय।",
+      "fx": "boli"
+    }
+  ]
+}

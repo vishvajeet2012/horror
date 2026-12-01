@@ -1,0 +1,74 @@
+{
+  "_note": "Story 3 (तेरह दिन) Part 3 'तुलसी के नीचे' (the user's script, days 5-7) audio source of truth. Narrator janam; Didi is the other little girl (fx well from under the earth, a whisper in the room, at Amma's ear); Babuji's voice reads his own line in the register (whisper-around). pauseBefore values are the gaps the picture needs (the scratching and three thuds, the title, the spade, the anklet in the tulsi, the trunk, the photo by the diya and ⚡1, the register, the khadaun coming, the two shadows, the 2s silence and ⚡2, the dark, the two kinds of footprints).",
+  "composition": "S3P3",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/part3",
+  "voices": {
+    "NARRATOR": { "id": "2f4654989a3147b0a775db4f9a13ae74", "name": "janam (narrator of Story 1 and 2)", "speed": 0.9 },
+    "AMMA": { "id": "3f2fd929173049bc95de9b3ef49e4f23", "name": "Old crying India woman (Nani, Story 1)", "speed": 1.0 },
+    "BABUJI": { "id": "e196010bae9b4f358c668a50ff66f746", "name": "Amit ji (old storyteller)", "speed": 0.9 },
+    "SUNITA": { "id": "6e596a1d9dab47f6b130983b8db64ab9", "name": "Sweety Banaras (Maa, Story 1)", "speed": 1.0 },
+    "RAMESH": { "id": "015e4f0be89c4c7b834ac30876597fc0", "name": "Viraj (deep, smooth)", "speed": 1.0 },
+    "KAMLA": { "id": "9132b0d28b73481a83a14117753e5ede", "name": "हिंदी कथावाचक महिला", "speed": 1.0 },
+    "CHINU": { "id": "945bff296ae44c5583b0bb413cc23aab", "name": "Kid sweet (user pick in Story 2)", "speed": 0.95 },
+    "DIDI": { "id": "fd0a0640763447f287aab78e92a787ec", "name": "Child (Didi — a different little girl)", "speed": 0.9 }
+  },
+  "segments": [
+    { "id": "s3p3-dabaa", "scene": "cold", "voice": "DIDI", "fx": "well", "rms": -15, "pauseBefore": 4.2,
+      "emotion": "thin wet little girl's whisper from under the earth, hurt, slow", "text": "अम्मा… मुझे फिर से क्यों दबा रही हो?" },
+    { "id": "s3p3-chup", "scene": "cold", "voice": "AMMA", "fx": "room", "pauseBefore": 1.4,
+      "emotion": "old woman, terrified, trembling, hissing at the ground", "text": "चुप हो जा… ग्यारह साल हो गए!" },
+
+    { "id": "s3p3-din5", "scene": "day5", "voice": "NARRATOR", "pauseBefore": 5.8,
+      "emotion": "slow, grave storyteller", "text": "पाँचवें दिन कमला के पैर पर उस हाथ के निशान थे… जो पिछली रात तुलसी की मिट्टी से निकला था।" },
+    { "id": "s3p3-kkya", "scene": "day5", "voice": "KAMLA", "fx": "room", "pauseBefore": 0.9,
+      "emotion": "frightened daughter, shaky, demanding", "text": "अम्मा… तुलसी के नीचे क्या है?" },
+    { "id": "s3p3-dabarehne", "scene": "day5", "voice": "AMMA", "fx": "room", "pauseBefore": 0.8,
+      "emotion": "old widow, hard and cold, final", "text": "जो दबा है… उसे दबा रहने दे।" },
+    { "id": "s3p3-khodunga", "scene": "day5", "voice": "RAMESH", "fx": "room", "pauseBefore": 1.6,
+      "emotion": "angry son, determined, shouting", "text": "आज ये तुलसी खोदकर रहूँगा!" },
+    { "id": "s3p3-khabardar", "scene": "day5", "voice": "AMMA", "fx": "room", "rms": -14, "pauseBefore": 1.3,
+      "emotion": "old woman screaming in fury, fierce", "text": "खबरदार! इस मिट्टी को हाथ लगाया तो!" },
+
+    { "id": "s3p3-payal-n", "scene": "payal", "voice": "NARRATOR", "pauseBefore": 6.0,
+      "emotion": "slow, hushed, creepy storyteller", "text": "वही पायल… जिसका दूसरा हिस्सा अम्मा ने तुलसी की मिट्टी में दबाया था।" },
+    { "id": "s3p3-giggle", "scene": "payal", "voice": "DIDI", "fx": "room", "rms": -20, "pan": 0.35, "pauseBefore": 2.4, "maxLen": 2.0, "noCaption": true,
+      "emotion": "little girl giggling softly in a dark corner, creepy", "text": "[giggles softly] हिहिही…" },
+    { "id": "s3p3-doosri", "scene": "payal", "voice": "DIDI", "fx": "whisper-around", "pauseBefore": 0.5,
+      "emotion": "little girl whispering, wet, pleading, eerie", "text": "मेरी दूसरी पायल भी दे दो…" },
+
+    { "id": "s3p3-kaun", "scene": "day6", "voice": "KAMLA", "fx": "room", "pauseBefore": 5.6,
+      "emotion": "puzzled, uneasy, quiet", "text": "ये बच्ची कौन है?" },
+    { "id": "s3p3-photo-n", "scene": "day6", "voice": "NARRATOR", "pauseBefore": 1.0,
+      "emotion": "slow, ominous storyteller", "text": "तस्वीर ग्यारह साल पुरानी थी… लेकिन घर में किसी ने उस बच्ची का नाम कभी नहीं लिया था।" },
+    { "id": "s3p3-cheekh", "scene": "day6", "voice": "DIDI", "fx": "room", "rms": -9, "pauseBefore": 6.0, "maxLen": 1.8, "noCaption": true,
+      "emotion": "little girl's ear-splitting scream", "text": "[screaming] आआआह!" },
+
+    { "id": "s3p3-din7", "scene": "day7", "voice": "NARRATOR", "pauseBefore": 4.8,
+      "emotion": "slow, grave storyteller revealing a secret", "text": "सातवें दिन एक पुराना राज़ सामने आया। ग्यारह साल पहले इस घर से जुड़ी एक सात साल की बच्ची मर गई थी। सरकारी काग़ज़ों में उसे दुर्घटना कहा गया।" },
+    { "id": "s3p3-zikr", "scene": "day7", "voice": "BABUJI", "fx": "whisper-around", "pauseBefore": 2.6,
+      "emotion": "dead old man, cold commanding whisper", "text": "उस रात जो हुआ… उसका ज़िक्र कोई नहीं करेगा।" },
+
+    { "id": "s3p3-cdadaji", "scene": "night", "voice": "CHINU", "fx": "room", "pauseBefore": 3.8,
+      "emotion": "little girl, innocent, curious, soft", "text": "अम्मा… दीदी पूछ रही हैं, दादाजी को क्यों मारा?" },
+    { "id": "s3p3-chalijaye", "scene": "night", "voice": "AMMA", "fx": "room", "pauseBefore": 1.8,
+      "emotion": "old woman frozen with fear, low, not turning around", "text": "उससे कह… यहाँ से चली जाए।" },
+    { "id": "s3p3-yahi", "scene": "night", "voice": "CHINU", "fx": "room", "pauseBefore": 0.8,
+      "emotion": "little girl, innocent, matter-of-fact, eerie", "text": "वो कह रही हैं… दादाजी ने भी उनसे यही कहा था।" },
+    { "id": "s3p3-roi", "scene": "shadow", "voice": "DIDI", "fx": "ear", "pan": -0.25, "pauseBefore": 12.0,
+      "emotion": "wet, broken little girl's voice right at her ear, sad, slow", "text": "अम्मा… उस रात… मैं रोई थी ना?" },
+    { "id": "s3p3-maaf", "scene": "shadow", "voice": "AMMA", "fx": "room", "pauseBefore": 1.4,
+      "emotion": "old woman crying, trembling, begging forgiveness", "text": "मुझे माफ़ कर दे…" },
+    { "id": "s3p3-bachaya", "scene": "shadow", "voice": "DIDI", "fx": "ear", "rms": -9, "pauseBefore": 2.8, "maxLen": 2.8,
+      "emotion": "little girl screaming in rage right into her ear", "text": "[screaming] फिर मुझे बचाया क्यों नहीं?!" },
+
+    { "id": "s3p3-saaf", "scene": "morning", "voice": "NARRATOR", "pauseBefore": 5.0,
+      "emotion": "deep, slow, heavy storyteller", "text": "अब एक बात साफ़ थी। इस घर में सिर्फ़ बाबूजी की मौत का राज़ नहीं था… एक बच्ची की मौत भी छुपाई गई थी।" },
+    { "id": "s3p3-lene", "scene": "morning", "voice": "CHINU", "fx": "room", "pauseBefore": 1.8,
+      "emotion": "little girl, quiet, eerie, looking at something", "text": "दादाजी कह रहे हैं… वो बच्ची उनसे पहले मरी थी… पर उन्हें लेने अब आई है।" },
+
+    { "id": "s3p3-end", "scene": "end", "voice": "NARRATOR", "pauseBefore": 2.6, "tail": 4.5,
+      "emotion": "very slow, deep, asking the listener", "text": "बच्ची कौन थी? और बाबूजी उससे इतना क्यों डरते थे?" }
+  ]
+}

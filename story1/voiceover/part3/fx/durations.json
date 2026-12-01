@@ -1,0 +1,134 @@
+{
+  "p3-hook-shout": {
+    "speech": 1.416,
+    "file": 1.419
+  },
+  "p3-hook-shout-out": {
+    "speech": 1.416,
+    "file": 1.648
+  },
+  "p3-recap-maa": {
+    "speech": 3.29,
+    "file": 3.29
+  },
+  "p3-recap-giggle": {
+    "speech": 1.87,
+    "file": 2.094
+  },
+  "p3-pal-1": {
+    "speech": 1.626,
+    "file": 1.803
+  },
+  "p3-pal-2": {
+    "speech": 4.479,
+    "file": 4.598
+  },
+  "p3-maa-warm": {
+    "speech": 2.977,
+    "file": 2.977
+  },
+  "p3-pal-3": {
+    "speech": 2.891,
+    "file": 3.025
+  },
+  "p3-laugh-a": {
+    "speech": 1.545,
+    "file": 1.685
+  },
+  "p3-laugh-b": {
+    "speech": 3.5,
+    "file": 3.5
+  },
+  "p3-laugh-c": {
+    "speech": 2.342,
+    "file": 2.52
+  },
+  "p3-pal-4": {
+    "speech": 4.578,
+    "file": 4.805
+  },
+  "p3-pal-5": {
+    "speech": 3.215,
+    "file": 3.328
+  },
+  "p3-well-1": {
+    "speech": 5.754,
+    "file": 5.929
+  },
+  "p3-well-2": {
+    "speech": 3.221,
+    "file": 3.406
+  },
+  "p3-well-3": {
+    "speech": 4.1,
+    "file": 4.173
+  },
+  "p3-maa-kamla": {
+    "speech": 7.336,
+    "file": 7.336
+  },
+  "p3-well-4": {
+    "speech": 3.631,
+    "file": 3.761
+  },
+  "p3-well-whisper": {
+    "speech": 0.769,
+    "file": 0.769
+  },
+  "p3-well-5": {
+    "speech": 3.008,
+    "file": 3.151
+  },
+  "p3-cas-1": {
+    "speech": 1.468,
+    "file": 1.575
+  },
+  "p3-nani-1": {
+    "speech": 10.31,
+    "file": 10.71
+  },
+  "p3-nani-2": {
+    "speech": 7.963,
+    "file": 8.363
+  },
+  "p3-nani-3": {
+    "speech": 3.578,
+    "file": 3.978
+  },
+  "p3-cas-2": {
+    "speech": 1.053,
+    "file": 1.221
+  },
+  "p3-cas-3": {
+    "speech": 5.174,
+    "file": 5.277
+  },
+  "p3-cliff-1": {
+    "speech": 8.235,
+    "file": 8.376
+  },
+  "p3-cliff-2": {
+    "speech": 3.741,
+    "file": 3.901
+  },
+  "p3-maa-naam": {
+    "speech": 5.374,
+    "file": 5.374
+  },
+  "p3-cry-a": {
+    "speech": 4.4,
+    "file": 6.605
+  },
+  "p3-cry-b": {
+    "speech": 2.093,
+    "file": 4.492
+  },
+  "p3-cta": {
+    "speech": 3.373,
+    "file": 3.501
+  },
+  "p3-loop": {
+    "speech": 0.659,
+    "file": 1.939
+  }
+}

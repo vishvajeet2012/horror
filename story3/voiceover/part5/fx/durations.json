@@ -1,0 +1,122 @@
+{
+  "s3p5-khol": {
+    "speech": 4.514,
+    "file": 5.235
+  },
+  "s3p5-subah": {
+    "speech": 2.804,
+    "file": 3.013
+  },
+  "s3p5-bari": {
+    "speech": 1.704,
+    "file": 1.709
+  },
+  "s3p5-din11": {
+    "speech": 4.53,
+    "file": 4.694
+  },
+  "s3p5-gauri": {
+    "speech": 2.859,
+    "file": 3.612
+  },
+  "s3p5-neeche": {
+    "speech": 2.17,
+    "file": 2.71
+  },
+  "s3p5-beti": {
+    "speech": 4.581,
+    "file": 4.712
+  },
+  "s3p5-batao": {
+    "speech": 3.481,
+    "file": 4.059
+  },
+  "s3p5-kothri": {
+    "speech": 2.159,
+    "file": 2.837
+  },
+  "s3p5-pani": {
+    "speech": 4.473,
+    "file": 4.702
+  },
+  "s3p5-ekbaar": {
+    "speech": 2.599,
+    "file": 2.789
+  },
+  "s3p5-awaaz": {
+    "speech": 4.421,
+    "file": 4.487
+  },
+  "s3p5-yahin": {
+    "speech": 1.523,
+    "file": 1.587
+  },
+  "s3p5-vakil": {
+    "speech": 6.753,
+    "file": 7.448
+  },
+  "s3p5-ramesh": {
+    "speech": 6.441,
+    "file": 7.141
+  },
+  "s3p5-sunita": {
+    "speech": 4.825,
+    "file": 5.439
+  },
+  "s3p5-chup": {
+    "speech": 4.7,
+    "file": 4.831
+  },
+  "s3p5-mummy": {
+    "speech": 3.001,
+    "file": 3.851
+  },
+  "s3p5-maine": {
+    "speech": 3.212,
+    "file": 4.018
+  },
+  "s3p5-kyon": {
+    "speech": 4.651,
+    "file": 5.433
+  },
+  "s3p5-peeche": {
+    "speech": 3.298,
+    "file": 4.062
+  },
+  "s3p5-badla": {
+    "speech": 5.755,
+    "file": 5.895
+  },
+  "s3p5-din13": {
+    "speech": 7.738,
+    "file": 7.853
+  },
+  "s3p5-maaf": {
+    "speech": 1.937,
+    "file": 2.589
+  },
+  "s3p5-kyunahi": {
+    "speech": 3.038,
+    "file": 3.038
+  },
+  "s3p5-cheekh": {
+    "speech": 1.8,
+    "file": 2.22
+  },
+  "s3p5-shant": {
+    "speech": 6.131,
+    "file": 6.231
+  },
+  "s3p5-andhera": {
+    "speech": 4.421,
+    "file": 4.643
+  },
+  "s3p5-nahi": {
+    "speech": 3.993,
+    "file": 4.594
+  },
+  "s3p5-kholo": {
+    "speech": 1.194,
+    "file": 1.361
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "_note": "Story 2 (कठपुतली) Part 1 audio source of truth. Voices picked by the user from story2/voiceover/_casting. room = haveli stone echo, footage = camera mic, boli = puppeteer whistle voice.",
+  "composition": "S2P1",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/part1",
+  "voices": {
+    "NARRATOR": { "id": "2f4654989a3147b0a775db4f9a13ae74", "name": "janam", "speed": 0.9 },
+    "KESAR": { "id": "621a60ce15dc46db98ac029a4f829438", "name": "हिंदी कथावाचक (user pick)", "speed": 0.9 },
+    "KIRAYEDAAR": { "id": "7db45f836fc541ab8993d0d1b9edea3c", "name": "Papa Explain (user pick, = Sunny)", "speed": 1.0 }
+  },
+  "segments": [
+    { "id": "s2p1-cold-1", "scene": "cold", "voice": "NARRATOR", "pauseBefore": 0.4,
+      "emotion": "low, slow, tense", "text": "ये फुटेज मेरे कैमरे की है। रात तीन बजकर बारह मिनट। बिस्तर पर जो सो रहा है… वो मैं हूँ।" },
+    { "id": "s2p1-cold-2", "scene": "cold", "voice": "NARRATOR", "pauseBefore": 0.6,
+      "emotion": "terrified whisper", "text": "तो फिर… कैमरे के सामने खड़ा कौन है?" },
+
+    { "id": "s2p1-intro-1", "scene": "jaipur", "voice": "NARRATOR", "pauseBefore": 3.0,
+      "emotion": "calm, slightly tired storytelling", "text": "मेरा नाम अभय है। डरावनी जगहों की वीडियो बनाता हूँ… और मुझे बस एक वायरल वीडियो चाहिए थी।" },
+    { "id": "s2p1-intro-2", "scene": "jaipur", "voice": "NARRATOR", "pauseBefore": 0.5,
+      "emotion": "storytelling", "text": "इसलिए मैं जयपुर के परकोटे में… भाटों की हवेली पहुँचा। वो परिवार, जो पीढ़ियों से कठपुतलियाँ नचाता आया था।" },
+    { "id": "s2p1-intro-3", "scene": "gate", "voice": "NARRATOR", "pauseBefore": 0.6,
+      "emotion": "uneasy", "text": "दरवाज़ा एक बूढ़ी औरत ने खोला। चाँदी के कड़े… और आँखें, जो पलक नहीं झपकती थीं।" },
+    { "id": "s2p1-kesar-1", "scene": "gate", "voice": "KESAR", "fx": "room", "pauseBefore": 0.6,
+      "emotion": "very old Rajasthani woman, slow, dry, unsettling", "text": "पधारो सा… किराया पाँच सौ। किराएदार… ज़्यादा दिन टिकता कोनी। [dry creepy chuckle]" },
+
+    { "id": "s2p1-rule-1", "scene": "rules", "voice": "KESAR", "fx": "room", "pauseBefore": 0.8,
+      "emotion": "old woman, slow, warning", "text": "पहलो— रात बारह बाद घुँघरू बाजे… तो ऊपर मत जाणा।" },
+    { "id": "s2p1-rule-2", "scene": "rules", "voice": "KESAR", "fx": "room", "pauseBefore": 0.5,
+      "emotion": "old woman, slow, warning", "text": "दूजो— कठपुतली की आँख में… तीन साँस से ज़्यादा मत देखणा।" },
+    { "id": "s2p1-rule-3", "scene": "rules", "voice": "KESAR", "fx": "room", "pauseBefore": 0.5,
+      "emotion": "old woman, very slow, whispering a warning", "text": "तीजो— कलाई पे लाल धागो दिखे… तो सूरज उगने से पहले… भाग जाणा।" },
+
+    { "id": "s2p1-cam-1", "scene": "oldcam", "voice": "NARRATOR", "pauseBefore": 1.0,
+      "emotion": "curious, then uneasy", "text": "कमरे के कोने में… पिछले किराएदार का कैमरा पड़ा था। उसकी आख़िरी क्लिप में… बस एक फुसफुसाहट थी—" },
+    { "id": "s2p1-cam-2", "scene": "oldcam", "voice": "KIRAYEDAAR", "fx": "footage", "pauseBefore": 0.5,
+      "emotion": "terrified, breathless whisper", "text": "सातवाँ… मत होने देना…" },
+
+    { "id": "s2p1-up-1", "scene": "night", "voice": "NARRATOR", "pauseBefore": 1.6,
+      "emotion": "slow whisper", "text": "रात बारह बजकर चालीस मिनट। ऊपर… कोई नाच रहा था।" },
+    { "id": "s2p1-up-2", "scene": "puppets", "voice": "NARRATOR", "pauseBefore": 2.2,
+      "emotion": "tense, low", "text": "पहला नियम मैंने वहीं तोड़ दिया। ऊपर सैकड़ों कठपुतलियाँ लटकी थीं… और सबकी सब… दरवाज़े की तरफ़ मुँह किए।" },
+    { "id": "s2p1-up-3", "scene": "munia", "voice": "NARRATOR", "pauseBefore": 0.7,
+      "emotion": "slow, hypnotized whisper", "text": "बीच में एक छोटी कठपुतली थी। हरा लहँगा… खरोंचा हुआ चेहरा। मैंने उसकी आँखों में देखा। एक साँस… दो… तीन…" },
+    { "id": "s2p1-up-4", "scene": "munia", "voice": "NARRATOR", "pauseBefore": 1.6,
+      "emotion": "barely audible whisper", "text": "…चार।" },
+    { "id": "s2p1-up-5", "scene": "run", "voice": "NARRATOR", "pauseBefore": 2.0,
+      "emotion": "out of breath, panicked", "text": "मैं भागा। और पीछे से… टक… टक… टक…" },
+
+    { "id": "s2p1-morning", "scene": "morning", "voice": "NARRATOR", "pauseBefore": 1.4,
+      "emotion": "slow, uneasy", "text": "सुबह आँगन में लाल आलता के निशान थे। नंगे पैरों के। सीढ़ियों से… मेरे बिस्तर तक। और बिस्तर के चारों तरफ़… गोल-गोल।" },
+
+    { "id": "s2p1-cliff-1", "scene": "laptop", "voice": "NARRATOR", "pauseBefore": 1.2,
+      "emotion": "slow, horrified", "text": "फिर मैंने फुटेज खोली। बिस्तर पर मैं सो रहा था… और कैमरे के सामने… मैं ही खड़ा था। उसकी गर्दन… लकड़ी की तरह मुड़ रही थी।" },
+    { "id": "s2p1-putla", "scene": "putla", "voice": "NARRATOR", "fx": "boli", "pauseBefore": 1.8,
+      "emotion": "slow, creepy, delighted", "text": "पधारो सा…" },
+    { "id": "s2p1-cliff-2", "scene": "wrist", "voice": "NARRATOR", "pauseBefore": 1.0,
+      "emotion": "terrified whisper", "text": "और उसके हाथ से एक लाल धागा… सीधा मेरी कलाई तक जा रहा था।" },
+
+    { "id": "s2p1-cta", "scene": "cta", "voice": "NARRATOR", "pauseBefore": 2.0, "tail": 1.4,
+      "emotion": "whisper", "text": "अपनी कलाई देखो… भाग 2 जल्द।" }
+  ]
+}

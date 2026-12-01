@@ -1,0 +1,126 @@
+{
+  "s3p4-mara": {
+    "speech": 4.068,
+    "file": 4.068
+  },
+  "s3p4-din8": {
+    "speech": 4.97,
+    "file": 5.123
+  },
+  "s3p4-chabi": {
+    "speech": 1.93,
+    "file": 2.751
+  },
+  "s3p4-gaya": {
+    "speech": 4.716,
+    "file": 5.327
+  },
+  "s3p4-bataya": {
+    "speech": 1.998,
+    "file": 2.73
+  },
+  "s3p4-rona": {
+    "speech": 3.407,
+    "file": 3.908
+  },
+  "s3p4-kholiye": {
+    "speech": 2.083,
+    "file": 2.707
+  },
+  "s3p4-sob": {
+    "speech": 3,
+    "file": 3.11
+  },
+  "s3p4-lejaa": {
+    "speech": 4.607,
+    "file": 4.806
+  },
+  "s3p4-hansi": {
+    "speech": 2,
+    "file": 2.242
+  },
+  "s3p4-bhaga": {
+    "speech": 6.429,
+    "file": 6.517
+  },
+  "s3p4-chhupaya": {
+    "speech": 3.443,
+    "file": 4.205
+  },
+  "s3p4-wapas": {
+    "speech": 2.279,
+    "file": 2.696
+  },
+  "s3p4-zinda": {
+    "speech": 5.911,
+    "file": 6.027
+  },
+  "s3p4-laut": {
+    "speech": 3.306,
+    "file": 4.119
+  },
+  "s3p4-kaunb": {
+    "speech": 0.907,
+    "file": 1.386
+  },
+  "s3p4-mitaya": {
+    "speech": 2.274,
+    "file": 2.974
+  },
+  "s3p4-haath": {
+    "speech": 4.299,
+    "file": 4.308
+  },
+  "s3p4-do": {
+    "speech": 2.106,
+    "file": 2.718
+  },
+  "s3p4-chhe": {
+    "speech": 1.435,
+    "file": 1.436
+  },
+  "s3p4-naam": {
+    "speech": 2.02,
+    "file": 2.668
+  },
+  "s3p4-vakil1": {
+    "speech": 6.297,
+    "file": 6.954
+  },
+  "s3p4-vakil2": {
+    "speech": 3.892,
+    "file": 4.498
+  },
+  "s3p4-chitthi-n": {
+    "speech": 1.701,
+    "file": 1.955
+  },
+  "s3p4-chitthi": {
+    "speech": 4.411,
+    "file": 4.411
+  },
+  "s3p4-nahimara": {
+    "speech": 2.682,
+    "file": 3.43
+  },
+  "s3p4-darwaza": {
+    "speech": 3.948,
+    "file": 6.344
+  },
+  "s3p4-cheekh": {
+    "speech": 0.606,
+    "file": 1.395
+  },
+  "s3p4-darte": {
+    "speech": 3.52,
+    "file": 4.276
+  },
+  "s3p4-jaag": {
+    "speech": 7.319,
+    "file": 8.051
+  },
+  "s3p4-end": {
+    "speech": 3.867,
+    "file": 4.012
+  }
+}

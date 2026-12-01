@@ -1,0 +1,70 @@
+{
+  "_note": "Story 2 (कठपुतली) Part 2 'डोर' audio source of truth. Voices picked by the user from story2/voiceover/_casting. phone = Sunny on a video call, ear = right at your ear (mono-safe pan), boli-ceiling = the Sutradhar's whistle voice from the dark above.",
+  "composition": "S2P2",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/part2",
+  "voices": {
+    "NARRATOR": { "id": "2f4654989a3147b0a775db4f9a13ae74", "name": "janam", "speed": 0.9 },
+    "KESAR": { "id": "621a60ce15dc46db98ac029a4f829438", "name": "हिंदी कथावाचक (user pick)", "speed": 0.9 },
+    "SUNNY": { "id": "7db45f836fc541ab8993d0d1b9edea3c", "name": "Papa Explain (user pick)", "speed": 1.0 },
+    "MUNIA": { "id": "945bff296ae44c5583b0bb413cc23aab", "name": "Kid sweet (user pick)", "speed": 0.95 },
+    "SUTRADHAR": { "id": "faa5fe03240642f28593f994a022712c", "name": "Deep Horror (user pick)", "speed": 0.85 }
+  },
+  "segments": [
+    { "id": "s2p2-hook", "scene": "hook", "voice": "NARRATOR", "pauseBefore": 0.3,
+      "emotion": "low, uneasy, slow", "text": "उस सुबह मेरी कलाई पर… एक पतला लाल निशान था। जैसे धागा… चमड़ी के अंदर तक बँधा हो।" },
+
+    { "id": "s2p2-recap", "scene": "recap", "voice": "NARRATOR", "fx": "boli", "pauseBefore": 2.6,
+      "reuse": "story2/voiceover/part1/fx/s2p1-putla.wav", "text": "पधारो सा…" },
+
+    { "id": "s2p2-marks", "scene": "marks", "voice": "NARRATOR", "pauseBefore": 1.4,
+      "emotion": "rising panic, quiet", "text": "दोनों कलाइयों पर… और दोनों टख़नों पर। तीसरा नियम— सूरज से पहले भाग जाना। सूरज… कब का उग चुका था।" },
+    { "id": "s2p2-run", "scene": "run", "voice": "NARRATOR", "pauseBefore": 0.6,
+      "emotion": "hurried, tense", "text": "मैं बैग उठाकर भागा। केसर बाई आँगन में लाल धागे में सुई पिरो रही थीं। उन्होंने मुझे रोका तक नहीं।" },
+    { "id": "s2p2-kesar", "scene": "kesar", "voice": "KESAR", "fx": "room", "pauseBefore": 0.6,
+      "emotion": "very old woman, calm, not looking up, quietly amused", "text": "जाओ सा… जठे तक डोर जाण देवे।" },
+
+    { "id": "s2p2-lanes", "scene": "lanes", "voice": "NARRATOR", "pauseBefore": 1.0,
+      "emotion": "fast, breathless", "text": "मैंने बाएँ मोड़ लिया… फिर दाएँ… फिर सीधा। पाँच मिनट बाद… मैं फिर उसी दरवाज़े के सामने खड़ा था।" },
+    { "id": "s2p2-again", "scene": "gates", "voice": "NARRATOR", "pauseBefore": 0.7,
+      "emotion": "panicked, breathless, counting", "text": "दूसरी बार… तीसरी… पाँचवीं बार…" },
+    { "id": "s2p2-chai-1", "scene": "chai", "voice": "NARRATOR", "pauseBefore": 1.0,
+      "emotion": "out of breath, asking", "text": "चाय वाले से पूछा— केसर बाई की हवेली? उसने कप नीचे रख दिया।" },
+    { "id": "s2p2-chai-2", "scene": "chai", "voice": "NARRATOR", "pauseBefore": 0.6,
+      "emotion": "slow, quoting an old man, chilling", "text": "बोला— साहब… वो हवेली तो बीस साल से ख़ाली है।" },
+
+    { "id": "s2p2-sunny-1", "scene": "sunny", "voice": "SUNNY", "fx": "phone", "pauseBefore": 1.6,
+      "emotion": "scared young man on a video call, talking fast", "text": "भाई… ऊपर वाली फुटेज देख। जब तू भागा… सारी कठपुतलियों की गर्दन… तेरी तरफ़ मुड़ी थी। और हरे लहँगे वाली… वो अपनी जगह पर नहीं है।" },
+    { "id": "s2p2-sunny-2", "scene": "paper", "voice": "SUNNY", "fx": "phone", "pauseBefore": 0.8,
+      "emotion": "scared whisper", "text": "उन्नीस सौ निन्यानवे… एक बच्ची ग़ायब हुई थी। मुनिया। हरा लहँगा। और कमरे में मिले… बस इक्कीस घुँघरू।" },
+
+    { "id": "s2p2-night", "scene": "night", "voice": "NARRATOR", "pauseBefore": 1.8,
+      "emotion": "whisper", "text": "बारह बजकर चालीस मिनट। इस बार घुँघरू… नीचे आँगन में थे। और साथ में… एक बच्ची की आवाज़।" },
+    { "id": "s2p2-song", "scene": "song", "voice": "MUNIA", "fx": "far", "rms": -18.5, "pauseBefore": 0.8, "maxLen": 7,
+      "emotion": "little girl softly singing an eerie Rajasthani lullaby", "text": "नाच री कठपुतली… डोर म्हारे हाथ…" },
+    { "id": "s2p2-ghoomar", "scene": "ghoomar", "voice": "NARRATOR", "pauseBefore": 0.9,
+      "emotion": "slow, horrified whisper", "text": "जाली से झाँका। आँगन में केसर बाई घूमर नाच रही थीं… उनके पैर ज़मीन को छू ही नहीं रहे थे। और चाँदनी में… उनकी कलाइयों से… पतले धागे ऊपर अँधेरे में जा रहे थे।" },
+    { "id": "s2p2-crawl", "scene": "crawl", "voice": "NARRATOR", "pauseBefore": 0.8,
+      "emotion": "terrified whisper", "text": "और उन धागों में से एक… मुड़ा… और जाली के छेद से… मेरे कमरे में रेंगने लगा।" },
+    { "id": "s2p2-turn", "scene": "turn", "voice": "NARRATOR", "pauseBefore": 0.8,
+      "emotion": "barely breathing whisper", "text": "फिर उनका सिर… मेरी तरफ़ घूमा। टक… टक… टक…" },
+    { "id": "s2p2-laugh", "scene": "turn", "voice": "KESAR", "fx": "room", "pauseBefore": 0.5, "maxLen": 4,
+      "emotion": "dry, wooden, creepy old woman laugh, slow", "text": "ही… ही… ही…" },
+
+    { "id": "s2p2-bhaiya", "scene": "bed", "voice": "MUNIA", "fx": "ear", "pan": 0.85, "rms": -18.5, "pauseBefore": 2.4,
+      "emotion": "little girl whispering right into your ear", "text": "भैया…" },
+    { "id": "s2p2-cry", "scene": "cry", "voice": "MUNIA", "fx": "ear", "pan": 0.3, "pauseBefore": 1.6, "maxLen": 8,
+      "emotion": "little girl crying and sobbing, begging", "text": "मेरी डोर काट दो… बहुत दर्द होता है…" },
+
+    { "id": "s2p2-abhay", "scene": "dark", "voice": "SUTRADHAR", "fx": "boli-ceiling", "rms": -19, "pauseBefore": 2.4,
+      "emotion": "deep, slow, drawn out, menacing, calling a name", "text": "अ… भ… य…" },
+    { "id": "s2p2-scream", "scene": "dark", "voice": "MUNIA", "fx": "ear", "pan": 0, "pauseBefore": 0.5, "maxLen": 3,
+      "emotion": "little girl screaming in terror", "text": "वो आ गया!" },
+    { "id": "s2p2-hands", "scene": "hands", "voice": "NARRATOR", "pauseBefore": 0.8,
+      "emotion": "breathless, terrified, voice shaking", "text": "मेरी उँगलियाँ अपने आप मुड़ीं… और फिर मेरे दोनों हाथ… ऊपर उठने लगे। जैसे छत से… किसी ने डोर खींची हो।" },
+
+    { "id": "s2p2-cta", "scene": "cta", "voice": "NARRATOR", "pauseBefore": 2.6, "tail": 1.4,
+      "emotion": "whisper", "text": "केसर बाई… इंसान हैं? या कठपुतली? भाग 3 जल्द।" }
+  ]
+}

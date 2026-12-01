@@ -1,0 +1,98 @@
+{
+  "model": "s2.1-pro-free",
+  "outDir": ".",
+  "voices": {
+    "maa_mom": {
+      "id": "11fe9da09fb84869a2e98f3289e76552"
+    },
+    "maa_mummy": {
+      "id": "b9f125d53bbe4979b6e4298741040ad8"
+    },
+    "maa_sweetyBanaras": {
+      "id": "6e596a1d9dab47f6b130983b8db64ab9"
+    },
+    "maa_ammi": {
+      "id": "e996964b6dea4c6cabfa08173f2746de"
+    },
+    "nani_cryingOldWoman": {
+      "id": "55de598b23c1463cacf21e5d06949a46"
+    },
+    "nani_cryingIndiaWoman": {
+      "id": "96edfe7a41c84d3e93676829d8763de9"
+    },
+    "nani_oldCryingStory": {
+      "id": "3f2fd929173049bc95de9b3ef49e4f23"
+    },
+    "nani_agrawalMaam": {
+      "id": "31abdc113c4048f0a6e131eccec54782"
+    },
+    "nani_devotionalDadi": {
+      "id": "585ee61f924f49a09425fe99d106772a"
+    },
+    "nani_hindiKathavachak": {
+      "id": "621a60ce15dc46db98ac029a4f829438"
+    }
+  },
+  "segments": [
+    {
+      "id": "maa2-mom",
+      "voice": "maa_mom",
+      "emotion": "soft, tired, motherly, calling gently",
+      "text": "आरू… बेटा… मैं हूँ… दरवाज़ा खोल दे।"
+    },
+    {
+      "id": "maa2-mummy",
+      "voice": "maa_mummy",
+      "emotion": "soft, tired, motherly, calling gently",
+      "text": "आरू… बेटा… मैं हूँ… दरवाज़ा खोल दे।"
+    },
+    {
+      "id": "maa2-sweetyBanaras",
+      "voice": "maa_sweetyBanaras",
+      "emotion": "soft, tired, motherly, calling gently",
+      "text": "आरू… बेटा… मैं हूँ… दरवाज़ा खोल दे।"
+    },
+    {
+      "id": "maa2-ammi",
+      "voice": "maa_ammi",
+      "emotion": "soft, tired, motherly, calling gently",
+      "text": "आरू… बेटा… मैं हूँ… दरवाज़ा खोल दे।"
+    },
+    {
+      "id": "nani2-cryingOldWoman",
+      "voice": "nani_cryingOldWoman",
+      "emotion": "very old woman, slow eerie whisper",
+      "text": "बारह बजे के बाद कोई नाम लेकर बुलाए… तो पहली दो बार चुप रहना।"
+    },
+    {
+      "id": "nani2-cryingIndiaWoman",
+      "voice": "nani_cryingIndiaWoman",
+      "emotion": "very old woman, slow eerie whisper",
+      "text": "बारह बजे के बाद कोई नाम लेकर बुलाए… तो पहली दो बार चुप रहना।"
+    },
+    {
+      "id": "nani2-oldCryingStory",
+      "voice": "nani_oldCryingStory",
+      "emotion": "very old woman, slow eerie whisper",
+      "text": "बारह बजे के बाद कोई नाम लेकर बुलाए… तो पहली दो बार चुप रहना।"
+    },
+    {
+      "id": "nani2-agrawalMaam",
+      "voice": "nani_agrawalMaam",
+      "emotion": "very old woman, slow eerie whisper",
+      "text": "बारह बजे के बाद कोई नाम लेकर बुलाए… तो पहली दो बार चुप रहना।"
+    },
+    {
+      "id": "nani2-devotionalDadi",
+      "voice": "nani_devotionalDadi",
+      "emotion": "very old woman, slow eerie whisper",
+      "text": "बारह बजे के बाद कोई नाम लेकर बुलाए… तो पहली दो बार चुप रहना।"
+    },
+    {
+      "id": "nani2-hindiKathavachak",
+      "voice": "nani_hindiKathavachak",
+      "emotion": "very old woman, slow eerie whisper",
+      "text": "बारह बजे के बाद कोई नाम लेकर बुलाए… तो पहली दो बार चुप रहना।"
+    }
+  ]
+}

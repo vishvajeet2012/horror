@@ -1,0 +1,19 @@
+{
+  "_note": "Instagram Story (~16s): thank-you for जवाब मत देना PART 1 crossing 1M views (39K likes, 30K shares). Told in the story's own voices: Maa's call and the closing call are Part 1 takes (reuse); Aaru (janam) thanks the listeners; Nani's whisper is new — she now knows a million names — then ⚡ and a Follow @hauntedtoons.horror card.",
+  "composition": "IGS1T",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/ig-story",
+  "voices": {
+    "NARRATOR": { "id": "2f4654989a3147b0a775db4f9a13ae74", "name": "janam (Aaru)", "speed": 0.9 },
+    "NANI": { "id": "3f2fd929173049bc95de9b3ef49e4f23", "name": "Old crying India woman (Nani)", "speed": 0.9 }
+  },
+  "segments": [
+    { "id": "ty-call", "scene": "door", "voice": "MAA", "fx": "far", "reuse": "story1/voiceover/part1/fx/s00-hook-call.wav", "pauseBefore": 0.3, "text": "आरू…" },
+    { "id": "ty-million", "scene": "door", "voice": "NARRATOR", "fx": "narrator", "pauseBefore": 0.5, "emotion": "low, slow, eerie but grateful whisper", "text": "दस लाख लोगों ने मेरी आवाज़ सुनी…" },
+    { "id": "ty-jawab", "scene": "door", "voice": "NARRATOR", "fx": "narrator", "pauseBefore": 0.3, "emotion": "slow whisper, a small smile in the voice", "text": "और किसी ने जवाब नहीं दिया।" },
+    { "id": "ty-shukriya", "scene": "door", "voice": "NARRATOR", "fx": "narrator", "pauseBefore": 0.5, "emotion": "warm, quiet, heartfelt", "text": "शुक्रिया।" },
+    { "id": "ty-nani", "scene": "photo", "voice": "NANI", "fx": "whisper-around", "pauseBefore": 1.0, "emotion": "very old woman, slow, creepy whisper with a cold smile", "text": "अब मैं… दस लाख नाम जानती हूँ।" },
+    { "id": "ty-end", "scene": "end", "voice": "MAA", "fx": "far", "reuse": "story1/voiceover/part1/fx/s10-loop-call.wav", "pauseBefore": 2.4, "tail": 1.0, "noCaption": true, "text": "आरू…" }
+  ]
+}

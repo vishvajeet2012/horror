@@ -1,0 +1,94 @@
+{
+  "s2p2-hook": {
+    "speech": 5.759,
+    "file": 5.882
+  },
+  "s2p2-recap": {
+    "speech": 1.216,
+    "file": 1.328
+  },
+  "s2p2-marks": {
+    "speech": 7.194,
+    "file": 7.357
+  },
+  "s2p2-run": {
+    "speech": 5.705,
+    "file": 5.857
+  },
+  "s2p2-kesar": {
+    "speech": 3.056,
+    "file": 3.617
+  },
+  "s2p2-lanes": {
+    "speech": 6.277,
+    "file": 6.394
+  },
+  "s2p2-again": {
+    "speech": 2.481,
+    "file": 2.633
+  },
+  "s2p2-chai-1": {
+    "speech": 4.206,
+    "file": 4.339
+  },
+  "s2p2-chai-2": {
+    "speech": 3.641,
+    "file": 3.782
+  },
+  "s2p2-sunny-1": {
+    "speech": 9.2,
+    "file": 9.256
+  },
+  "s2p2-sunny-2": {
+    "speech": 7.442,
+    "file": 7.528
+  },
+  "s2p2-night": {
+    "speech": 6.227,
+    "file": 6.337
+  },
+  "s2p2-song": {
+    "speech": 4.006,
+    "file": 5.601
+  },
+  "s2p2-ghoomar": {
+    "speech": 10.776,
+    "file": 10.887
+  },
+  "s2p2-crawl": {
+    "speech": 5.377,
+    "file": 5.528
+  },
+  "s2p2-turn": {
+    "speech": 3.794,
+    "file": 4.016
+  },
+  "s2p2-laugh": {
+    "speech": 2.498,
+    "file": 3.165
+  },
+  "s2p2-bhaiya": {
+    "speech": 1.059,
+    "file": 1.173
+  },
+  "s2p2-cry": {
+    "speech": 4.113,
+    "file": 4.113
+  },
+  "s2p2-abhay": {
+    "speech": 3.585,
+    "file": 4.668
+  },
+  "s2p2-scream": {
+    "speech": 0.962,
+    "file": 1.017
+  },
+  "s2p2-hands": {
+    "speech": 7.293,
+    "file": 7.459
+  },
+  "s2p2-cta": {
+    "speech": 4.174,
+    "file": 4.228
+  }
+}

@@ -1,0 +1,313 @@
+{
+  "_note": "Story 1 Chapter 2 'बरसी' Part 6 audio source of truth (script: part06-script.md, FINAL). Narrator = MAA (Kiran). 'वो' speaks in AARU's stolen voice (janam): the same take 'माँ…' opens the reel (p6-hook-call), is the first call (p6-call1) and closes the loop (p6-loop-call). The voice comes closer: well -> door (under the plank) -> ear (right, behind). Part 7's recap reuses p6-call1 and p6-answer: never change those ids or texts. Pauses carry the beats: p6-call1 = 1.5s silence (JS1 on the call); p6-saans = the sound-only scare; p6-mukka = JS2 (plank) + black; p6-answer = 3.5s heartbeat only; p6-saamne = 1s silence, JS3 (lantern), black; p6-kiran = the finger, the last stroke under it, the name held.",
+  "composition": "S1P6",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../../voiceover/part6",
+  "voices": {
+    "MAA": {
+      "id": "6e596a1d9dab47f6b130983b8db64ab9",
+      "name": "Sweety — Banaras (Maa / Kiran, narrator)",
+      "speed": 1
+    },
+    "AARU": {
+      "id": "2f4654989a3147b0a775db4f9a13ae74",
+      "name": "janam (Aaru's stolen voice)",
+      "speed": 0.9
+    },
+    "NANI": {
+      "id": "3f2fd929173049bc95de9b3ef49e4f23",
+      "name": "Old crying India woman",
+      "speed": 1
+    }
+  },
+  "segments": [
+    {
+      "id": "p6-hook-call",
+      "scene": "hook",
+      "voice": "AARU",
+      "fx": "well",
+      "source": "p6-call1",
+      "rms": -21,
+      "pauseBefore": 0.15,
+      "noCaption": true,
+      "text": ""
+    },
+    {
+      "id": "p6-hook",
+      "scene": "hook",
+      "voice": "MAA",
+      "fx": "close",
+      "pauseBefore": 0.2,
+      "emotion": "low intimate whisper right at the ear, a warning",
+      "text": "आज रात… कोई मरा हुआ अपना… आपको पुकारे… तो जवाब मत देना।"
+    },
+    {
+      "id": "p6-hook-2",
+      "scene": "hook",
+      "voice": "MAA",
+      "pauseBefore": 0.35,
+      "emotion": "slow, tired, grieving mother telling her story",
+      "text": "मेरे बेटे को गए एक साल हुआ था। उस रात… कुएँ से उसने मुझे पुकारा।",
+      "af": "atempo=1.06"
+    },
+    {
+      "id": "p6-recap-haan",
+      "scene": "recap",
+      "voice": "AARU",
+      "reuse": "story1/voiceover/part1/fx/s07-haan-maa.wav",
+      "pauseBefore": 0.35,
+      "noCaption": true,
+      "text": "हाँ माँ?"
+    },
+    {
+      "id": "p6-recap-cry",
+      "scene": "recap",
+      "voice": "MAA",
+      "reuse": "story1/voiceover/part5/fx/p5-maa-cry.wav",
+      "pauseBefore": 1.75,
+      "noCaption": true,
+      "text": "आरू…! आरू…! आरू…!"
+    },
+    {
+      "id": "p6-tape-intro",
+      "scene": "tape",
+      "voice": "MAA",
+      "pauseBefore": 0.55,
+      "emotion": "quiet, heavy",
+      "text": "आरू की नानी… मेरी माँ… की आख़िरी टेप। ऊपर लिखा था — मत सुनना।",
+      "af": "atempo=1.06"
+    },
+    {
+      "id": "p6-nani-1",
+      "scene": "tape",
+      "voice": "NANI",
+      "fx": "cassette",
+      "pauseBefore": 0.7,
+      "emotion": "very old woman on an old cassette, slow, frightened, warning",
+      "text": "बरसी की रात… वो तीसरी बार भी बोलती है। तब भी… जवाब मत देना।"
+    },
+    {
+      "id": "p6-nani-pc",
+      "scene": "tape",
+      "voice": "NANI",
+      "reuse": "story1/voiceover/youtube-postcredit/fx/pc-nani.wav",
+      "pauseBefore": 0.4,
+      "text": "कमला… पहली नहीं थी।"
+    },
+    {
+      "id": "p6-nani-2",
+      "scene": "tape",
+      "voice": "NANI",
+      "fx": "cassette",
+      "pauseBefore": 0.35,
+      "emotion": "very old woman on an old cassette, whispering a secret, frightened",
+      "text": "पहली का नाम… इस घर ने मिटा दिया। उसका असली नाम कोई ले दे… तो ये कुआँ चुप हो जाएगा।"
+    },
+    {
+      "id": "p6-303",
+      "scene": "w303",
+      "voice": "MAA",
+      "pauseBefore": 0.7,
+      "emotion": "slow, hollow, a ritual of grief",
+      "text": "हर रात तीन बजकर तीन मिनट पर… मैं इसी मुँडेर पर बैठकर आरू को पुकारती थी। आँखें बंद करके।",
+      "af": "atempo=1.06"
+    },
+    {
+      "id": "p6-aaru",
+      "scene": "w303",
+      "voice": "MAA",
+      "fx": "close",
+      "pauseBefore": 0.7,
+      "emotion": "a mother softly calling her dead son down a well, tender",
+      "text": "आरू…"
+    },
+    {
+      "id": "p6-call1",
+      "scene": "call1",
+      "voice": "AARU",
+      "fx": "well",
+      "pauseBefore": 1.9,
+      "emotion": "a young man calling his mother softly from far away, gentle, lost",
+      "text": "माँ…"
+    },
+    {
+      "id": "p6-pehli",
+      "scene": "call1",
+      "voice": "MAA",
+      "pauseBefore": 1.2,
+      "emotion": "breaking, whispering in shock",
+      "text": "एक साल में पहली बार… कुएँ ने जवाब दिया।"
+    },
+    {
+      "id": "p6-niyam",
+      "scene": "chup",
+      "voice": "MAA",
+      "pauseBefore": 0.5,
+      "emotion": "shaken, holding herself together",
+      "text": "आवाज़ आरू की थी। पर मेरी माँ का नियम याद था। वो नक़ल करती है… पर नक़ल को यादें नहीं होतीं।",
+      "af": "atempo=1.06"
+    },
+    {
+      "id": "p6-saans",
+      "scene": "saans",
+      "voice": "MAA",
+      "pauseBefore": 3,
+      "emotion": "terrified whisper, barely breathing",
+      "text": "मेरी गर्दन के पीछे… कोई गीली साँस ले रहा था।"
+    },
+    {
+      "id": "p6-call2",
+      "scene": "call2",
+      "voice": "AARU",
+      "fx": "door",
+      "pauseBefore": 0.8,
+      "emotion": "shivering, pleading, a cold scared son calling his mother",
+      "text": "माँ… यहाँ बहुत ठंड है… माँ…"
+    },
+    {
+      "id": "p6-dupatta",
+      "scene": "call2",
+      "voice": "MAA",
+      "pauseBefore": 0.5,
+      "emotion": "strained whisper",
+      "text": "मैंने दुपट्टा मुँह में ठूँस लिया।"
+    },
+    {
+      "id": "p6-mukka",
+      "scene": "js2",
+      "voice": "MAA",
+      "pauseBefore": 2.3,
+      "emotion": "panting, shocked",
+      "text": "किसी ने नीचे से… पटिया पर मुक्का मारा था।"
+    },
+    {
+      "id": "p6-taiyaar",
+      "scene": "thehrav",
+      "voice": "MAA",
+      "pauseBefore": 0.8,
+      "emotion": "low, steady, bracing herself",
+      "text": "दो पुकारें हो चुकी थीं। मैं जानती थी… तीसरी आएगी। दुपट्टा दाँतों में था। मैं तैयार थी।",
+      "af": "atempo=1.06"
+    },
+    {
+      "id": "p6-call3",
+      "scene": "call3",
+      "voice": "AARU",
+      "fx": "ear",
+      "pan": 0.75,
+      "pauseBefore": 0.9,
+      "emotion": "loving, calm, remembering, a son whispering a private memory right at his mother's ear",
+      "text": "माँ… आप सोचती थीं मैं सो जाता था… पर मैं जागता था। हर रात आप मेरे माथे पर तीन बार हाथ फेरती थीं… और कहती थीं… मेरा आरू।"
+    },
+    {
+      "id": "p6-baat",
+      "scene": "call3",
+      "voice": "MAA",
+      "pauseBefore": 0.4,
+      "emotion": "breaking, tears",
+      "text": "ये बात… मैंने कभी किसी को नहीं बताई थी।"
+    },
+    {
+      "id": "p6-tark",
+      "scene": "call3",
+      "voice": "MAA",
+      "pauseBefore": 0.5,
+      "emotion": "convincing herself, breath quickening",
+      "text": "नक़ल को यादें नहीं होतीं। ये बात सिर्फ़ आरू जानता था। तो ये… आरू ही था।",
+      "af": "atempo=1.06"
+    },
+    {
+      "id": "p6-answer",
+      "scene": "answer",
+      "voice": "MAA",
+      "fx": "close",
+      "pauseBefore": 3.5,
+      "emotion": "crying out loud, sobbing, a mother answering her son",
+      "text": "हाँ बेटा! मैं यहीं हूँ!"
+    },
+    {
+      "id": "p6-answer-echo",
+      "voice": "MAA",
+      "fx": "well",
+      "source": "p6-answer",
+      "overlay": {
+        "ref": "p6-answer",
+        "edge": "start",
+        "offset": 0.3
+      },
+      "text": ""
+    },
+    {
+      "id": "p6-beta",
+      "scene": "rahat",
+      "voice": "MAA",
+      "pauseBefore": 2.3,
+      "emotion": "whisper, smiling through tears",
+      "text": "मेरा बेटा…"
+    },
+    {
+      "id": "p6-saamne",
+      "scene": "js3",
+      "voice": "MAA",
+      "pauseBefore": 3.2,
+      "emotion": "out of breath, horrified",
+      "text": "ठीक मेरे सामने… सफ़ेद साड़ी में कोई खड़ी थी।"
+    },
+    {
+      "id": "p6-nakhoon",
+      "scene": "cliff",
+      "voice": "MAA",
+      "pauseBefore": 0.8,
+      "emotion": "low, dread",
+      "text": "फिर मुँडेर पर… नाख़ून पत्थर खुरचने लगे।"
+    },
+    {
+      "id": "p6-naam",
+      "scene": "cliff",
+      "voice": "MAA",
+      "pauseBefore": 0.6,
+      "emotion": "slow, reading, dread growing",
+      "text": "इस पर उन्हीं के नाम हैं… जिन्हें कुआँ ले गया। कमला मौसी… मेरा आरू… और उनके नीचे… एक नया नाम।",
+      "af": "atempo=1.06"
+    },
+    {
+      "id": "p6-kiran",
+      "scene": "kiran",
+      "voice": "MAA",
+      "pauseBefore": 3.2,
+      "emotion": "very quiet, numb",
+      "text": "वो नाम… मेरा था। किरण।"
+    },
+    {
+      "id": "p6-yaadein",
+      "scene": "kiran",
+      "voice": "MAA",
+      "pauseBefore": 0.5,
+      "emotion": "cold, flat, understanding",
+      "text": "जिसकी आवाज़ वो छीन लेती है… उसकी यादें भी उसकी हो जाती हैं। तीन रातें… फिर वो मुझे ले जाएगी। और तब तक… मेरी आवाज़ भी उसकी।",
+      "af": "atempo=1.06"
+    },
+    {
+      "id": "p6-cta",
+      "scene": "cta",
+      "voice": "MAA",
+      "pauseBefore": 0.6,
+      "emotion": "whisper",
+      "text": "भाग 7… ठीक यहीं से शुरू होगा। फ़ॉलो कर लो।",
+      "captionText": "भाग 7… ठीक यहीं से शुरू होगा। Follow कर लो।"
+    },
+    {
+      "id": "p6-loop-call",
+      "scene": "cta",
+      "voice": "AARU",
+      "fx": "well",
+      "source": "p6-call1",
+      "rms": -21,
+      "pauseBefore": 0.6,
+      "tail": 0.6,
+      "noCaption": true,
+      "text": ""
+    }
+  ]
+}

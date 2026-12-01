@@ -1,0 +1,64 @@
+{
+  "_note": "Story 2 (कठपुतली) Part 5 'सूत्रधार' (finale) audio source of truth. Voices picked by the user from story2/voiceover/_casting. boli-light = Abhay's own voice with the boli already creeping into it (the new keeper); echo = Munia, freed, from somewhere bright.",
+  "composition": "S2P5",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/part5",
+  "voices": {
+    "NARRATOR": { "id": "2f4654989a3147b0a775db4f9a13ae74", "name": "janam", "speed": 0.9 },
+    "KESAR": { "id": "621a60ce15dc46db98ac029a4f829438", "name": "हिंदी कथावाचक (user pick)", "speed": 0.9 },
+    "MUNIA": { "id": "945bff296ae44c5583b0bb413cc23aab", "name": "Kid sweet (user pick)", "speed": 1.0 },
+    "SUTRADHAR": { "id": "faa5fe03240642f28593f994a022712c", "name": "Deep Horror (user pick)", "speed": 0.85 }
+  },
+  "segments": [
+    { "id": "s2p5-hook", "scene": "hook", "voice": "NARRATOR", "pauseBefore": 0.3,
+      "emotion": "low, steady, terrified", "text": "सूत्रधार मेरे सामने खड़ा था। और मेरे पैर में… चार घुँघरू।" },
+    { "id": "s2p5-recap", "scene": "recap", "voice": "SUTRADHAR", "fx": "boli-deep", "rms": -15.5, "pauseBefore": 2.4,
+      "emotion": "deep, slow, menacing, pleased", "text": "पधारो सा… अभय।" },
+
+    { "id": "s2p5-whistle", "scene": "face-off", "voice": "NARRATOR", "pauseBefore": 1.0,
+      "emotion": "slow, tense", "text": "उसके होंठों पर एक छोटी सी सीटी थी। हड्डी की। उसकी बोली।" },
+    { "id": "s2p5-s1", "scene": "face-off", "voice": "SUTRADHAR", "fx": "boli-deep", "rms": -15.5, "pauseBefore": 0.6,
+      "emotion": "ancient, tired, slow, menacing", "text": "डेढ़ सौ बरस… म्हारे हाथ थक गया। म्हने एक कारीगर चाहिजे।" },
+    { "id": "s2p5-jerk", "scene": "jerk", "voice": "NARRATOR", "pauseBefore": 0.6,
+      "emotion": "straining, panicked", "text": "उसने डंडी झटकी। मैंने पैर गड़ा दिए… पर हर झटके पर… एक और घुँघरू उगा। और मेरी पिंडलियों पर… लकड़ी की धारियाँ।" },
+
+    { "id": "s2p5-k1", "scene": "kesar", "voice": "KESAR", "fx": "room", "pauseBefore": 1.2,
+      "emotion": "very old woman, crying, confessing", "text": "म्हें भी किराएदार थी, छोरा… उन्नीस सौ बासठ में। सातवीं रात म्हें लकड़ी कोनी बणी… इसकी नौकर बणी।" },
+    { "id": "s2p5-k2", "scene": "kesar", "voice": "KESAR", "fx": "room", "pauseBefore": 0.5,
+      "emotion": "old woman, sobbing, bitter", "text": "वो नियम म्हें बचाणे खातर बणाया था… पर जो मना करो… इंसान वो ही करे।" },
+    { "id": "s2p5-scream", "scene": "snip", "voice": "SUTRADHAR", "fx": "boli", "rms": -13, "pauseBefore": 1.2, "maxLen": 2.2,
+      "emotion": "a furious shrieking scream", "text": "ईईईई—!" },
+    { "id": "s2p5-k3", "scene": "fall", "voice": "KESAR", "fx": "room", "pauseBefore": 0.5,
+      "emotion": "old woman, dying, weak whisper", "text": "बोली तोड़, छोरा… पर याद राखजे… डोर टूटती कोनी… सिर्फ़ हाथ बदलते हैं।" },
+
+    { "id": "s2p5-fight", "scene": "fight", "voice": "NARRATOR", "pauseBefore": 1.4,
+      "emotion": "fast, frantic", "text": "ऊपर पूरी हवेली नाचने लगी। छठा घुँघरू। तभी मुनिया उसकी बाँह पर चढ़ी… और केसर बाई की कैंची से… मेरे दाहिने हाथ की डोर काट दी।" },
+    { "id": "s2p5-aah", "scene": "fight", "voice": "MUNIA", "fx": "ear", "pan": 0, "rms": -15, "pauseBefore": 0.6, "maxLen": 1.8,
+      "emotion": "little girl screaming in pain", "text": "आह—!" },
+    { "id": "s2p5-grab", "scene": "grab", "voice": "NARRATOR", "pauseBefore": 0.5,
+      "emotion": "fast, desperate", "text": "मैंने आगे झपटकर… उसकी सीटी खींच ली। और तब… उसका चेहरा देखा।" },
+    { "id": "s2p5-face", "scene": "face", "voice": "NARRATOR", "pauseBefore": 1.6,
+      "emotion": "loud, horrified, shouting", "text": "वो चेहरा… चेहरा नहीं था। अधूरी पेंट की हुई लकड़ी। मैंने सीटी तोड़ दी।" },
+
+    { "id": "s2p5-rain", "scene": "rain", "voice": "NARRATOR", "pauseBefore": 1.6,
+      "emotion": "slow, stunned", "text": "लाखों धागे… बारिश की तरह गिरे। पूरी हवेली की कठपुतलियाँ… ज़मीन पर। फिर सन्नाटा।" },
+    { "id": "s2p5-thanks", "scene": "munia", "voice": "MUNIA", "fx": "echo", "rms": -17.5, "pauseBefore": 1.6, "maxLen": 4,
+      "emotion": "little girl, innocent happy giggle, then soft thanks", "text": "हीही… शुक्रिया भैया…" },
+    { "id": "s2p5-crawl", "scene": "crawl", "voice": "NARRATOR", "pauseBefore": 1.0,
+      "emotion": "dread, slow", "text": "पर धागे… वापस उस डंडी की तरफ़ रेंगने लगे… और सूत्रधार का शरीर हिला। अगर ये डंडी किसी ने नहीं पकड़ी… तो वो फिर उठेगा।" },
+    { "id": "s2p5-pick", "scene": "pick", "voice": "NARRATOR", "pauseBefore": 0.9,
+      "emotion": "quiet decision", "text": "मैंने डंडी उठा ली।" },
+    { "id": "s2p5-seventh", "scene": "seventh", "voice": "NARRATOR", "pauseBefore": 1.4,
+      "emotion": "slow, eerie calm", "text": "सातवाँ घुँघरू बजा… पर मैं लकड़ी नहीं बना। क्योंकि अब… डोर मेरे हाथ में थी।" },
+
+    { "id": "s2p5-end-1", "scene": "after", "voice": "NARRATOR", "pauseBefore": 1.4,
+      "emotion": "calm, distant storytelling", "text": "सनी की कलाई का निशान मिट गया। वीडियो हट गई। और मैं… आज भी उसी हवेली में हूँ। हर रात बारह चालीस पर… डोर कस के पकड़ता हूँ… ताकि कोई नाचे नहीं।" },
+    { "id": "s2p5-end-2", "scene": "keeper", "voice": "NARRATOR", "pauseBefore": 0.8,
+      "emotion": "tired, hollow", "text": "पर मेरे हाथ… थकने लगे हैं। कल रात मेरी उँगलियाँ… अपने आप… एक नई लकड़ी छीलने लगीं। उस पर एक चेहरा उभर रहा है…" },
+    { "id": "s2p5-yours", "scene": "yours", "voice": "NARRATOR", "pauseBefore": 1.0,
+      "emotion": "very slow whisper", "text": "शायद… तुम्हारा।" },
+    { "id": "s2p5-final", "scene": "final", "voice": "NARRATOR", "fx": "boli-light", "pauseBefore": 1.2, "tail": 7.5,
+      "emotion": "slow, warm, creepy, inviting", "text": "नया किराएदार चाहिए। पाँच सौ रुपये महीना… पधारो सा।" }
+  ]
+}

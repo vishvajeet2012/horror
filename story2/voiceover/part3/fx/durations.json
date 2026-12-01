@@ -1,0 +1,86 @@
+{
+  "s2p3-hook": {
+    "speech": 2.743,
+    "file": 2.909
+  },
+  "s2p3-recap": {
+    "speech": 3.585,
+    "file": 4.668
+  },
+  "s2p3-dance-1": {
+    "speech": 7.187,
+    "file": 7.299
+  },
+  "s2p3-dance-2": {
+    "speech": 5.541,
+    "file": 5.678
+  },
+  "s2p3-munia": {
+    "speech": 6.929,
+    "file": 6.96
+  },
+  "s2p3-resist": {
+    "speech": 4.312,
+    "file": 4.446
+  },
+  "s2p3-aarti": {
+    "speech": 5.178,
+    "file": 5.373
+  },
+  "s2p3-morning": {
+    "speech": 5.756,
+    "file": 5.908
+  },
+  "s2p3-shop": {
+    "speech": 5.078,
+    "file": 5.253
+  },
+  "s2p3-g1": {
+    "speech": 5.51,
+    "file": 6.008
+  },
+  "s2p3-g2": {
+    "speech": 10.71,
+    "file": 11.234
+  },
+  "s2p3-g3": {
+    "speech": 11.726,
+    "file": 12.256
+  },
+  "s2p3-g4": {
+    "speech": 6.702,
+    "file": 7.202
+  },
+  "s2p3-face": {
+    "speech": 4.965,
+    "file": 5.117
+  },
+  "s2p3-evening": {
+    "speech": 8.28,
+    "file": 8.333
+  },
+  "s2p3-kesar": {
+    "speech": 2.201,
+    "file": 2.63
+  },
+  "s2p3-belt": {
+    "speech": 6.439,
+    "file": 6.549
+  },
+  "s2p3-mirror-1": {
+    "speech": 8.159,
+    "file": 8.257
+  },
+  "s2p3-mirror-2": {
+    "speech": 3.586,
+    "file": 3.726
+  },
+  "s2p3-putla": {
+    "speech": 1.65,
+    "file": 1.737
+  },
+  "s2p3-cta": {
+    "speech": 3.86,
+    "file": 3.946
+  }
+}

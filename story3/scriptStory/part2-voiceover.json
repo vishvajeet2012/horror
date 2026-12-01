@@ -1,0 +1,75 @@
+{
+  "_note": "Story 3 (तेरह दिन) Part 2 'दूध का गिलास' (the user's script, days 2-4) audio source of truth. Narrator janam; Babuji speaks as a ghost (dry, through the wall, all around, at her ear); Didi is a different little girl's voice from under the earth (fx well). pauseBefore values are the gaps the picture needs (the glass sliding, the locked room, the mirror, the bag, the red water, the milk footprints, both jumpscares, the anklet).",
+  "composition": "S3P2",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/part2",
+  "voices": {
+    "NARRATOR": { "id": "2f4654989a3147b0a775db4f9a13ae74", "name": "janam (narrator of Story 1 and 2)", "speed": 0.9 },
+    "BABUJI": { "id": "e196010bae9b4f358c668a50ff66f746", "name": "Amit ji (old storyteller)", "speed": 0.9 },
+    "SUNITA": { "id": "6e596a1d9dab47f6b130983b8db64ab9", "name": "Sweety Banaras (Maa, Story 1)", "speed": 1.0 },
+    "RAMESH": { "id": "015e4f0be89c4c7b834ac30876597fc0", "name": "Viraj (deep, smooth)", "speed": 1.0 },
+    "KAMLA": { "id": "9132b0d28b73481a83a14117753e5ede", "name": "हिंदी कथावाचक महिला", "speed": 1.0 },
+    "CHINU": { "id": "945bff296ae44c5583b0bb413cc23aab", "name": "Kid sweet (user pick in Story 2)", "speed": 0.95 },
+    "DIDI": { "id": "fd0a0640763447f287aab78e92a787ec", "name": "Child (Didi — a different little girl)", "speed": 0.9 }
+  },
+  "segments": [
+    { "id": "s3p2-goliyan", "scene": "cold", "voice": "BABUJI", "fx": "room", "pauseBefore": 3.8,
+      "emotion": "dead old man, dry broken whisper, accusing", "text": "बहू… आज दूध में कितनी गोलियाँ मिलाई हैं?" },
+    { "id": "s3p2-giggle", "scene": "cold", "voice": "DIDI", "fx": "well", "pauseBefore": 2.0, "maxLen": 2.0, "noCaption": true,
+      "emotion": "little girl giggling softly, creepy", "text": "[giggles softly] हिहिही…" },
+
+    { "id": "s3p2-din2", "scene": "day2", "voice": "NARRATOR", "pauseBefore": 3.9,
+      "emotion": "slow, grave storyteller", "text": "बाबूजी की मौत को दो दिन हुए थे। मगर हर सुबह उनकी खड़ाऊँ तुलसी के सामने मिलती… जबकि रात में उन्हें कमरे में बंद किया जाता था।" },
+    { "id": "s3p2-lock", "scene": "day2", "voice": "RAMESH", "fx": "room", "pauseBefore": 1.4,
+      "emotion": "angry son, defiant, locking a door", "text": "अब देखते हैं कौन निकालता है!" },
+    { "id": "s3p2-wall", "scene": "day2", "voice": "BABUJI", "fx": "door", "rms": -18, "pauseBefore": 8.5,
+      "emotion": "dead old man's voice from behind a wall, slow, cold", "text": "रमेश… मकान बेचेगा?" },
+
+    { "id": "s3p2-din3", "scene": "day3", "voice": "NARRATOR", "pauseBefore": 2.5,
+      "emotion": "slow, creepy storyteller", "text": "तीसरे दिन चिनू अकेले बातें करने लगी। कभी तुलसी से… कभी खाली कमरे से।" },
+    { "id": "s3p2-sunq", "scene": "day3", "voice": "SUNITA", "fx": "room", "pauseBefore": 0.8,
+      "emotion": "mother, uneasy, gentle", "text": "चिनू, किससे बात कर रही है?" },
+    { "id": "s3p2-aaina", "scene": "day3", "voice": "CHINU", "fx": "room", "pauseBefore": 0.6,
+      "emotion": "little girl, innocent, matter-of-fact", "text": "दीदी से। वो कहती है आईना मत खोलना।" },
+
+    { "id": "s3p2-rgoli", "scene": "pills", "voice": "RAMESH", "fx": "room", "pauseBefore": 8.5,
+      "emotion": "angry husband shouting", "text": "सुनीता! ये गोलियाँ यहाँ क्या कर रही हैं?" },
+    { "id": "s3p2-scry", "scene": "pills", "voice": "SUNITA", "fx": "room", "pauseBefore": 0.8,
+      "emotion": "crying, frightened daughter-in-law", "text": "बाबूजी रात भर चिल्लाते थे… उस रात दूध में बस दो गोलियाँ मिलाई थीं… ताकि सो जाएँ।" },
+    { "id": "s3p2-chhe", "scene": "pills", "voice": "KAMLA", "fx": "room", "pauseBefore": 0.6,
+      "emotion": "cold, sharp sister-in-law", "text": "तो बाकी छह कहाँ गईं, भाभी?" },
+    { "id": "s3p2-ngoli", "scene": "pills", "voice": "NARRATOR", "pauseBefore": 3.0,
+      "emotion": "slow, suspicious storyteller", "text": "सुनीता ने दूध में कुछ मिलाया था। लेकिन बाकी गोलियाँ किसने निकालीं… ये कोई नहीं जानता था।" },
+
+    { "id": "s3p2-doodh", "scene": "night", "voice": "BABUJI", "fx": "whisper-around", "pauseBefore": 13,
+      "emotion": "dead old man, slow, hungry, from everywhere", "text": "बहू… आज मेरा दूध नहीं दिया?" },
+    { "id": "s3p2-akele", "scene": "night", "voice": "BABUJI", "fx": "ear", "pan": -0.3, "pauseBefore": 7.5,
+      "emotion": "dead old man whispering right in her ear, sinister", "text": "दूध… मैंने अकेले नहीं पिया था।" },
+    { "id": "s3p2-scream", "scene": "night", "voice": "SUNITA", "fx": "room", "rms": -12, "pauseBefore": 0.9, "maxLen": 1.6, "noCaption": true,
+      "emotion": "screaming in terror", "text": "[screaming] आआह!" },
+
+    { "id": "s3p2-cdidi", "scene": "tulsi", "voice": "CHINU", "fx": "room", "pauseBefore": 5,
+      "emotion": "little girl whispering to someone, worried", "text": "दीदी… मम्मी ने दादाजी को नहीं मारा ना?" },
+    { "id": "s3p2-dekha", "scene": "tulsi", "voice": "DIDI", "fx": "well", "pauseBefore": 0.8,
+      "emotion": "thin wet little girl's voice from under the ground, slow", "text": "मैंने… सब देखा था।" },
+    { "id": "s3p2-kkis", "scene": "tulsi", "voice": "KAMLA", "fx": "room", "pauseBefore": 0.7,
+      "emotion": "aunt, startled, sharp", "text": "चिनू! किससे बात कर रही है?" },
+    { "id": "s3p2-didise", "scene": "tulsi", "voice": "CHINU", "fx": "room", "pauseBefore": 0.5,
+      "emotion": "little girl, calm", "text": "दीदी से।" },
+    { "id": "s3p2-kaun", "scene": "tulsi", "voice": "KAMLA", "fx": "room", "pauseBefore": 0.5,
+      "emotion": "aunt, uneasy", "text": "कौन दीदी?" },
+    { "id": "s3p2-neeche", "scene": "tulsi", "voice": "CHINU", "fx": "room", "pauseBefore": 0.8,
+      "emotion": "little girl, quiet, pointing, eerie", "text": "जो नीचे सोती है।" },
+    { "id": "s3p2-bahar", "scene": "tulsi", "voice": "DIDI", "fx": "well", "rms": -12, "pauseBefore": 9, "maxLen": 2.6,
+      "emotion": "little girl screaming from under the earth", "text": "[screaming] मुझे बाहर निकालो!" },
+
+    { "id": "s3p2-subah", "scene": "morning", "voice": "NARRATOR", "pauseBefore": 3,
+      "emotion": "slow, hushed storyteller", "text": "सुबह अम्मा ने तुलसी की उखड़ी मिट्टी फिर बराबर कर दी। जैसे वहाँ कभी कुछ हुआ ही न हो।" },
+    { "id": "s3p2-dabaya", "scene": "morning", "voice": "CHINU", "fx": "room", "pauseBefore": 4.5,
+      "emotion": "little girl, innocent question, soft", "text": "अम्मा… दीदी को फिर क्यों दबा दिया?" },
+
+    { "id": "s3p2-end", "scene": "end", "voice": "NARRATOR", "pauseBefore": 3, "tail": 4.0,
+      "emotion": "very slow, deep, asking the listener", "text": "तुलसी के नीचे कौन है… और अम्मा किसका सच छुपा रही हैं?" }
+  ]
+}

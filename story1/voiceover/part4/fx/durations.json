@@ -1,0 +1,122 @@
+{
+  "p4-hook": {
+    "speech": 5.771,
+    "file": 5.877
+  },
+  "p4-recap-maa": {
+    "speech": 5.374,
+    "file": 5.374
+  },
+  "p4-recap-cry": {
+    "speech": 4.4,
+    "file": 6.605
+  },
+  "p4-pal-1": {
+    "speech": 4.63,
+    "file": 4.791
+  },
+  "p4-pal-maa": {
+    "speech": 4.004,
+    "file": 4.018
+  },
+  "p4-pal-2": {
+    "speech": 2.472,
+    "file": 2.59
+  },
+  "p4-hum": {
+    "speech": 5,
+    "file": 7.374
+  },
+  "p4-hum-nani": {
+    "speech": 4.946,
+    "file": 7.246
+  },
+  "p4-pal-3": {
+    "speech": 3.013,
+    "file": 3.222
+  },
+  "p4-hum-follow": {
+    "speech": 5,
+    "file": 5.177
+  },
+  "p4-sach-1": {
+    "speech": 8.445,
+    "file": 8.459
+  },
+  "p4-sach-2": {
+    "speech": 11.211,
+    "file": 11.211
+  },
+  "p4-tape-1": {
+    "speech": 6.297,
+    "file": 6.439
+  },
+  "p4-fake": {
+    "speech": 7.692,
+    "file": 8.092
+  },
+  "p4-tape-2": {
+    "speech": 5.177,
+    "file": 5.331
+  },
+  "p4-lori-1": {
+    "speech": 5.019,
+    "file": 5.152
+  },
+  "p4-lori-maa": {
+    "speech": 4.646,
+    "file": 4.66
+  },
+  "p4-lori-q": {
+    "speech": 1.413,
+    "file": 1.583
+  },
+  "p4-lori-maa-2": {
+    "speech": 6.863,
+    "file": 6.863
+  },
+  "p4-raat-1": {
+    "speech": 5.568,
+    "file": 5.743
+  },
+  "p4-raat-2": {
+    "speech": 5.019,
+    "file": 5.13
+  },
+  "p4-raat-3": {
+    "speech": 0.989,
+    "file": 1.079
+  },
+  "p4-jump": {
+    "speech": 1.462,
+    "file": 1.521
+  },
+  "p4-raat-4": {
+    "speech": 5.022,
+    "file": 5.237
+  },
+  "p4-cliff-1": {
+    "speech": 2.289,
+    "file": 2.394
+  },
+  "p4-call1": {
+    "speech": 0.989,
+    "file": 3.389
+  },
+  "p4-call2": {
+    "speech": 4.566,
+    "file": 6.966
+  },
+  "p4-cliff-2": {
+    "speech": 5.178,
+    "file": 5.267
+  },
+  "p4-cta": {
+    "speech": 3.444,
+    "file": 3.55
+  },
+  "p4-loop": {
+    "speech": 0.989,
+    "file": 3.389
+  }
+}

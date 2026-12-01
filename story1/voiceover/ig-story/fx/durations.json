@@ -1,0 +1,26 @@
+{
+  "ty-call": {
+    "speech": 0.998,
+    "file": 2.462
+  },
+  "ty-million": {
+    "speech": 2.149,
+    "file": 2.252
+  },
+  "ty-jawab": {
+    "speech": 1.278,
+    "file": 1.395
+  },
+  "ty-shukriya": {
+    "speech": 0.606,
+    "file": 0.735
+  },
+  "ty-nani": {
+    "speech": 3.846,
+    "file": 3.846
+  },
+  "ty-end": {
+    "speech": 1.271,
+    "file": 2.623
+  }
+}

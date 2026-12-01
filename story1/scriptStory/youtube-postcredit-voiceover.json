@@ -1,0 +1,13 @@
+{
+  "_note": "Post-credit scene of the one-video YouTube cut of जवाब मत देना (src/yt/s1-full/PostCredit.tsx). One year later at 3:03: a third name is being clawed into the well's rim (year 2027, the name scratched past reading); under the moss, older lines — the names worn away, the years 1952 and 1931 still there. Then Nani's cassette, side B: 'कमला… पहली नहीं थी।' Leaves two questions for the comments (whose is the third name? who came before Kamla?) and room for a sequel or prequel.",
+  "composition": "YTS1PC",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/youtube-postcredit",
+  "voices": {
+    "NANI": { "id": "3f2fd929173049bc95de9b3ef49e4f23", "name": "Old crying India woman", "speed": 0.9 }
+  },
+  "segments": [
+    { "id": "pc-nani", "scene": "tape", "voice": "NANI", "fx": "cassette", "pauseBefore": 0.2, "tail": 0.6, "emotion": "very old woman on an old cassette recording, slow, frightened, whispering a secret she never told anyone", "text": "कमला… पहली नहीं थी।" }
+  ]
+}

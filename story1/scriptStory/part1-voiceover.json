@@ -1,0 +1,260 @@
+{
+  "_note": "Single source of truth for Part 1 audio. fish-tts -> voice-fx -> build-timeline. [cues] inside text are S2 performance cues and are stripped from captions. pauseBefore = silence (sec) before the line. fx = where the voice is in space (see tools/voice-fx.mjs).",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/part1",
+  "voices": {
+    "NARRATOR": {
+      "id": "2f4654989a3147b0a775db4f9a13ae74",
+      "name": "janam",
+      "speed": 0.9
+    },
+    "MAA": {
+      "id": "6e596a1d9dab47f6b130983b8db64ab9",
+      "name": "Sweety — Banaras (user pick)",
+      "speed": 1
+    },
+    "NANI": {
+      "id": "3f2fd929173049bc95de9b3ef49e4f23",
+      "name": "Old crying India woman (user pick)",
+      "speed": 1
+    }
+  },
+  "segments": [
+    {
+      "id": "s00-hook-call",
+      "scene": "hook",
+      "voice": "MAA",
+      "fx": "far",
+      "pauseBefore": 0.4,
+      "emotion": "soft, calling from far away",
+      "text": "आरू…"
+    },
+    {
+      "id": "s00-hook-rule",
+      "scene": "hook",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 0.5,
+      "emotion": "low, slow, tense whisper",
+      "text": "अगर रात को कोई आपका नाम पुकारे… तो पहली दो बार… जवाब मत देना।"
+    },
+    {
+      "id": "s00-hook-half",
+      "scene": "hook",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 0.9,
+      "emotion": "serious, low",
+      "text": "ये नियम मेरी नानी ने बताया था… पर पूरा नहीं।"
+    },
+    {
+      "id": "s02-gaon",
+      "scene": "gaon",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 3,
+      "emotion": "calm, slow storytelling, slightly sad",
+      "text": "नानी को गुज़रे बारह दिन हुए थे। तेरहवीं के लिए मैं और माँ उनके गाँव पहुँचे… वो गाँव, जहाँ रात ग्यारह बजते ही बिजली चली जाती है… और हर घर अपने दरवाज़े की कुंडी लगा लेता है।"
+    },
+    {
+      "id": "s03-niyam-intro",
+      "scene": "niyam",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 0.8,
+      "emotion": "soft, nostalgic",
+      "text": "बचपन में नानी हर रात कुंडी लगाते हुए… मेरे कान में एक ही बात कहती थीं…"
+    },
+    {
+      "id": "s03-niyam-nani",
+      "scene": "niyam",
+      "voice": "NANI",
+      "fx": "memory",
+      "pauseBefore": 0.5,
+      "emotion": "very old woman, slow eerie whisper",
+      "text": "बारह बजे के बाद कोई नाम लेकर बुलाए… तो पहली दो बार चुप रहना। वो सिर्फ़ दो बार बुलाती है। [pause] तीसरी बार बुलाए… तो इंसान है।"
+    },
+    {
+      "id": "s03-niyam-ruk",
+      "scene": "niyam",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 0.6,
+      "emotion": "soft, uneasy",
+      "text": "और हर बार… वो कुछ और कहने को होतीं… और रुक जातीं।"
+    },
+    {
+      "id": "s04-raat",
+      "scene": "raat",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 1.3,
+      "emotion": "low, slow, tense",
+      "text": "तेरहवीं की रात। कमरे में घुप्प अँधेरा था। रस्सी वाली खाट… मिट्टी की ठंडी ज़मीन… और बगल वाली खाट पर माँ की धीमी साँसें।"
+    },
+    {
+      "id": "s04-aangan",
+      "scene": "aangan",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 0.6,
+      "emotion": "low, slow",
+      "text": "दरवाज़े की दरार से आँगन दिख रहा था। नानी की तस्वीर… गेंदे की माला… और उसके आगे जलता एक दीया।"
+    },
+    {
+      "id": "s04-3am",
+      "scene": "clock",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 0.8,
+      "emotion": "slow whisper",
+      "text": "रात के ठीक तीन बजकर तीन मिनट पर… झींगुरों की आवाज़ अचानक बंद हो गई।"
+    },
+    {
+      "id": "s04-phir",
+      "scene": "clock",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 1.6,
+      "emotion": "whisper",
+      "text": "और फिर… आँगन से आवाज़ आई।"
+    },
+    {
+      "id": "s05-call1",
+      "scene": "call1",
+      "voice": "MAA",
+      "fx": "far",
+      "pauseBefore": 0.9,
+      "emotion": "soft, calling from far away",
+      "text": "आरू…"
+    },
+    {
+      "id": "s05-maa-awaaz",
+      "scene": "call1",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 0.9,
+      "emotion": "confused whisper",
+      "text": "माँ की आवाज़। वही आवाज़… जो बचपन से मुझे उठाती आई थी। मैंने बगल में देखा…"
+    },
+    {
+      "id": "s05-khaali",
+      "scene": "emptyCot",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 0.7,
+      "emotion": "scared whisper",
+      "text": "[sharp inhale] माँ की खाट खाली थी।"
+    },
+    {
+      "id": "s06-call2",
+      "scene": "call2",
+      "voice": "MAA",
+      "fx": "door",
+      "pauseBefore": 1.2,
+      "emotion": "soft, calling, slightly urgent",
+      "text": "आरू… दरवाज़ा खोल।"
+    },
+    {
+      "id": "s06-diya",
+      "scene": "call2",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 0.7,
+      "emotion": "scared whisper",
+      "text": "आवाज़ अब ठीक दरवाज़े के उस पार थी। और दरवाज़े के नीचे से आती दीये की रोशनी… बुझ गई।"
+    },
+    {
+      "id": "s06-wait",
+      "scene": "wait",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 0.8,
+      "emotion": "holding breath, whisper",
+      "text": "मैंने साँस रोकी… और इंतज़ार किया।"
+    },
+    {
+      "id": "s07-call3",
+      "scene": "call3",
+      "voice": "MAA",
+      "fx": "door",
+      "pauseBefore": 4.2,
+      "emotion": "soft, crying, pleading",
+      "text": "आरू… बेटा… मैं हूँ… दरवाज़ा खोल दे।"
+    },
+    {
+      "id": "s07-insaan",
+      "scene": "call3",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 0.8,
+      "emotion": "relieved but shaky",
+      "text": "[exhale] तीसरी बार। नानी के नियम से… इंसान। मैंने काँपते हाथों से कुंडी खोली…"
+    },
+    {
+      "id": "s07-haan-maa",
+      "scene": "doorOpen",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 1.8,
+      "emotion": "normal voice, relieved",
+      "text": "हाँ माँ?"
+    },
+    {
+      "id": "s08-khaali-aangan",
+      "scene": "emptyCourtyard",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 1,
+      "emotion": "whisper",
+      "text": "आँगन खाली था। दीया बुझा पड़ा था… और उसमें से अब भी धुआँ उठ रहा था।"
+    },
+    {
+      "id": "s08-maa-peeche",
+      "scene": "behind",
+      "voice": "MAA",
+      "fx": "close",
+      "pauseBefore": 1.5,
+      "emotion": "sleepy, confused, just woke up",
+      "text": "आरू? इतनी रात को… किससे बात कर रहा है?"
+    },
+    {
+      "id": "s08-peeche-se",
+      "scene": "behind",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 1,
+      "emotion": "terrified, trembling whisper",
+      "text": "ये आवाज़… मेरे पीछे से आई थी। कमरे के अंदर से।"
+    },
+    {
+      "id": "s09-aadha-niyam",
+      "scene": "cliff",
+      "voice": "NANI",
+      "fx": "whisper-around",
+      "pauseBefore": 1.2,
+      "emotion": "very close, slow, eerie whisper",
+      "text": "मैंने तुझे आधा ही नियम बताया था… आरू।"
+    },
+    {
+      "id": "s10-cta",
+      "scene": "cta",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 1.8,
+      "emotion": "whisper",
+      "text": "नियम का दूसरा आधा… भाग 2 में। फ़ॉलो कर लो… इससे पहले कि वो आपका नाम ले।"
+    },
+    {
+      "id": "s10-loop-call",
+      "scene": "cta",
+      "voice": "MAA",
+      "fx": "far",
+      "pauseBefore": 1,
+      "tail": 1.2,
+      "emotion": "soft, calling from far away",
+      "text": "आरू…"
+    }
+  ]
+}

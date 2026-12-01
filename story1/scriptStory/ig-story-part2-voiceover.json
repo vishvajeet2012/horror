@@ -1,0 +1,17 @@
+{
+  "_note": "Instagram Story teaser (~15s) after Part 1 crossed 1 lakh views: thanks the viewers in the story's own voice, teases Part 2 'आधा नियम', ends on a jumpscare and a Follow @hauntedtoons.horror card. Only the two narrator lines are new; Maa's call and Nani's whisper are the Part 1 takes (reuse).",
+  "composition": "IGS1",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/ig-story",
+  "voices": {
+    "NARRATOR": { "id": "2f4654989a3147b0a775db4f9a13ae74", "name": "janam (Aaru)", "speed": 0.9 }
+  },
+  "segments": [
+    { "id": "igs1-call", "scene": "door", "voice": "MAA", "fx": "far", "reuse": "story1/voiceover/part1/fx/s00-hook-call.wav", "pauseBefore": 0.3, "text": "आरू…" },
+    { "id": "igs1-lakh", "scene": "door", "voice": "NARRATOR", "fx": "narrator", "pauseBefore": 0.5, "emotion": "low, slow, eerie whisper", "text": "एक लाख लोगों ने मेरी कहानी सुनी।" },
+    { "id": "igs1-naam", "scene": "door", "voice": "NARRATOR", "fx": "narrator", "pauseBefore": 0.4, "emotion": "slow, chilling whisper", "text": "अब वो… आप सबका नाम जानती है।" },
+    { "id": "igs1-nani", "scene": "photo", "voice": "NANI", "fx": "whisper-around", "reuse": "story1/voiceover/part1/fx/s09-aadha-niyam.wav", "pauseBefore": 0.5, "text": "मैंने तुझे आधा ही नियम बताया था… आरू।" },
+    { "id": "igs1-end", "scene": "end", "voice": "MAA", "fx": "far", "reuse": "story1/voiceover/part1/fx/s10-loop-call.wav", "pauseBefore": 2.2, "tail": 1.0, "noCaption": true, "text": "आरू…" }
+  ]
+}

@@ -1,0 +1,328 @@
+{
+  "_note": "Part 3 audio source of truth. Starts on Part 2's last moment. reuse = Part 2 fx wav; overlay = plays on top without moving the clock; chewAt = word where the tape starts to chew (cassette-chew fx).",
+  "composition": "S1P3",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/part3",
+  "voices": {
+    "NARRATOR": {
+      "id": "2f4654989a3147b0a775db4f9a13ae74",
+      "name": "janam",
+      "speed": 0.9
+    },
+    "MAA": {
+      "id": "6e596a1d9dab47f6b130983b8db64ab9",
+      "name": "Sweety — Banaras",
+      "speed": 1
+    },
+    "NANI": {
+      "id": "3f2fd929173049bc95de9b3ef49e4f23",
+      "name": "Old crying India woman",
+      "speed": 1
+    }
+  },
+  "segments": [
+    {
+      "id": "p3-hook-shout",
+      "scene": "hook",
+      "voice": "NARRATOR",
+      "fx": "close",
+      "pauseBefore": 0.5,
+      "reuse": "story1/voiceover/part2/fx/p2-cliff-shout.wav",
+      "text": "माँ, मत खोलना!"
+    },
+    {
+      "id": "p3-hook-shout-out",
+      "voice": "NARRATOR",
+      "fx": "door",
+      "overlay": {
+        "ref": "p3-hook-shout",
+        "edge": "start",
+        "offset": 0.02
+      },
+      "reuse": "story1/voiceover/part2/fx/p2-cliff-shout-out.wav",
+      "text": "माँ, मत खोलना!"
+    },
+    {
+      "id": "p3-recap-maa",
+      "scene": "recap",
+      "voice": "MAA",
+      "fx": "close",
+      "pauseBefore": 3,
+      "reuse": "story1/voiceover/part2/fx/p2-cliff-maa.wav",
+      "text": "तुम दोनों में से… मेरा आरू कौन है?"
+    },
+    {
+      "id": "p3-recap-giggle",
+      "scene": "recap",
+      "voice": "NARRATOR",
+      "fx": "door",
+      "pauseBefore": 0.8,
+      "reuse": "story1/voiceover/part2/fx/p2-giggle.wav",
+      "text": "ही… ही… ही…"
+    },
+    {
+      "id": "p3-pal-1",
+      "scene": "pal",
+      "voice": "NARRATOR",
+      "pauseBefore": 1,
+      "emotion": "tense whisper",
+      "text": "माँ का हाथ अब भी कुंडी पर था।"
+    },
+    {
+      "id": "p3-pal-2",
+      "scene": "pal",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.6,
+      "emotion": "soft, emotional",
+      "text": "मैंने माँ का हाथ अपने माथे पर रख दिया… जैसे बचपन में बुख़ार में रखती थीं।"
+    },
+    {
+      "id": "p3-maa-warm",
+      "scene": "palFace",
+      "voice": "MAA",
+      "fx": "close",
+      "pauseBefore": 0.7,
+      "emotion": "crying with relief, trembling",
+      "text": "ये गरम है… ये मेरा बेटा है।"
+    },
+    {
+      "id": "p3-pal-3",
+      "scene": "palFace",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.6,
+      "emotion": "low, realization",
+      "text": "बाहर वाली आवाज़ ने कहा था— बाहर बहुत ठंड है।"
+    },
+    {
+      "id": "p3-laugh-a",
+      "scene": "scratch",
+      "voice": "NARRATOR",
+      "fx": "door",
+      "pauseBefore": 2.6,
+      "emotion": "slow, deep, creepy laughter",
+      "text": "[slow creepy laughter] हा… हा… हा…",
+      "maxLen": 3.5
+    },
+    {
+      "id": "p3-laugh-b",
+      "voice": "MAA",
+      "fx": "door",
+      "overlay": {
+        "ref": "p3-laugh-a",
+        "edge": "start",
+        "offset": 0.06
+      },
+      "emotion": "slow, creepy laughter",
+      "text": "[slow creepy laughter] हा… हा… हा…",
+      "maxLen": 3.5
+    },
+    {
+      "id": "p3-laugh-c",
+      "voice": "NANI",
+      "fx": "door",
+      "overlay": {
+        "ref": "p3-laugh-a",
+        "edge": "start",
+        "offset": 0.14
+      },
+      "emotion": "old woman, slow creepy laughter",
+      "text": "[slow creepy laughter] हा… हा… हा…",
+      "maxLen": 3.5
+    },
+    {
+      "id": "p3-pal-4",
+      "scene": "scratch",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.6,
+      "emotion": "terrified whisper",
+      "text": "उस हँसी में मेरी आवाज़ थी… माँ की… नानी की… और न जाने कितनों की।"
+    },
+    {
+      "id": "p3-pal-5",
+      "scene": "scratch",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.6,
+      "emotion": "whisper",
+      "text": "फिर गीले क़दम… दूर जाते हुए। कुएँ की तरफ़।"
+    },
+    {
+      "id": "p3-well-1",
+      "scene": "well",
+      "voice": "NARRATOR",
+      "pauseBefore": 2,
+      "emotion": "low, uneasy",
+      "text": "सुबह निशान हमें कुएँ तक ले गए। वहाँ तीन मरे हुए कौवे पड़े थे… गर्दनें कुएँ की तरफ़ मुड़ी हुई।"
+    },
+    {
+      "id": "p3-well-2",
+      "scene": "well",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.6,
+      "emotion": "low",
+      "text": "कुएँ की पटिया पर सात लाल धागे बँधे थे… सातों टूटे हुए।"
+    },
+    {
+      "id": "p3-well-3",
+      "scene": "wellName",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.7,
+      "emotion": "slow",
+      "text": "मुँडेर पर एक पुराना नाम खुदा था— कमला… उन्नीस सौ अठहत्तर।"
+    },
+    {
+      "id": "p3-maa-kamla",
+      "scene": "wellName",
+      "voice": "MAA",
+      "fx": "close",
+      "pauseBefore": 0.6,
+      "emotion": "shocked, quiet",
+      "text": "कमला… माँ की छोटी बहन। वो तो मेरे पैदा होने से पहले ही… गायब हो गई थीं।"
+    },
+    {
+      "id": "p3-well-4",
+      "scene": "wellDown",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.8,
+      "emotion": "slow, tense",
+      "text": "मैंने पटिया सरकाई… और नीचे झाँका। सिर्फ़ काला पानी।"
+    },
+    {
+      "id": "p3-well-whisper",
+      "scene": "wellDown",
+      "voice": "MAA",
+      "fx": "whisper-around",
+      "pauseBefore": 3,
+      "emotion": "eerie whisper right in the ear",
+      "text": "आरू…"
+    },
+    {
+      "id": "p3-well-5",
+      "scene": "wellDown",
+      "voice": "NARRATOR",
+      "pauseBefore": 1.3,
+      "emotion": "out of breath, terrified",
+      "text": "किसी ने मेरा नाम लिया… बिलकुल मेरे कान के पास।"
+    },
+    {
+      "id": "p3-cas-1",
+      "scene": "cassette",
+      "voice": "NARRATOR",
+      "pauseBefore": 1.4,
+      "emotion": "quiet",
+      "text": "संदूक में दूसरी कैसेट थी।"
+    },
+    {
+      "id": "p3-nani-1",
+      "scene": "cassette",
+      "voice": "NANI",
+      "fx": "cassette",
+      "pauseBefore": 1.3,
+      "emotion": "old woman, sad, grave, remembering",
+      "text": "अठहत्तर में… बाबूजी की तेरहवीं की रात… कमला ने तीसरी पुकार का जवाब दिया था। तीसरी रात… वो हँसते-हँसते… कुएँ में उतर गई।"
+    },
+    {
+      "id": "p3-nani-2",
+      "scene": "cassette",
+      "voice": "NANI",
+      "fx": "cassette",
+      "pauseBefore": 0.6,
+      "emotion": "old woman, serious",
+      "text": "मैंने उसका नाम कुएँ पर खोदा… धागे बाँधे… और हर रात एक दीया जलाया। जब तक दीया जलेगा… वो बँधी रहेगी।"
+    },
+    {
+      "id": "p3-nani-3",
+      "scene": "cassette",
+      "voice": "NANI",
+      "fx": "cassette-chew",
+      "chewAt": "कभी",
+      "pauseBefore": 0.6,
+      "emotion": "old woman, urgent warning",
+      "text": "और आरू… उसका नाम कभी ज़ुबान पर मत लाना। नाम लेते ही… वो कुएँ से आज़ाद हो जाएगी।",
+      "captionText": "और आरू… उसका नाम कभी— …मत…"
+    },
+    {
+      "id": "p3-cas-2",
+      "scene": "cassette",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.9,
+      "emotion": "low",
+      "text": "टेप वहीं उलझ गया।"
+    },
+    {
+      "id": "p3-cas-3",
+      "scene": "diyaMemory",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.7,
+      "emotion": "whisper, realization",
+      "text": "हर रात एक दीया… और तेरहवीं की रात जो रोशनी बुझी थी… वो नानी का आख़िरी दीया था।"
+    },
+    {
+      "id": "p3-cliff-1",
+      "scene": "dusk",
+      "voice": "NARRATOR",
+      "pauseBefore": 1.6,
+      "emotion": "low, tense",
+      "text": "शाम को कुएँ पर… कमला के ठीक नीचे… एक और नाम खुदा था। सुबह वो वहाँ नहीं था। जैसे किसी ने… नाख़ूनों से खोदा हो।"
+    },
+    {
+      "id": "p3-cliff-2",
+      "scene": "dusk",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.6,
+      "emotion": "whisper",
+      "text": "वो नाम मैंने कभी नहीं सुना था। पर माँ का चेहरा… सफ़ेद पड़ गया।"
+    },
+    {
+      "id": "p3-maa-naam",
+      "scene": "duskMaa",
+      "voice": "MAA",
+      "fx": "close",
+      "pauseBefore": 0.7,
+      "emotion": "terrified whisper",
+      "text": "आरू… ये तेरा असली नाम है। जो हमने तुझे कभी नहीं बताया।"
+    },
+    {
+      "id": "p3-cry-a",
+      "scene": "duskMaa",
+      "voice": "MAA",
+      "fx": "well",
+      "pauseBefore": 0.5,
+      "noCaption": true,
+      "emotion": "young girl sobbing deep inside a well",
+      "text": "[sobbing] अँ… हँ… हँ… अँ…",
+      "maxLen": 6
+    },
+    {
+      "id": "p3-cry-b",
+      "voice": "NANI",
+      "fx": "well",
+      "overlay": {
+        "ref": "p3-cry-a",
+        "edge": "start",
+        "offset": 0.3
+      },
+      "emotion": "weeping",
+      "text": "[weeping] हँ… अँ… हँ…",
+      "maxLen": 6
+    },
+    {
+      "id": "p3-cta",
+      "scene": "cta",
+      "voice": "NARRATOR",
+      "pauseBefore": 1.9,
+      "emotion": "whisper",
+      "text": "आज रात… वो मुझे इसी नाम से पुकारेगी। फ़ॉलो कर लो।"
+    },
+    {
+      "id": "p3-loop",
+      "scene": "cta",
+      "voice": "NARRATOR",
+      "fx": "far",
+      "pauseBefore": 1,
+      "tail": 1.2,
+      "reuse": "story1/voiceover/part2/fx/p2-call1.wav",
+      "text": "माँ…"
+    }
+  ]
+}

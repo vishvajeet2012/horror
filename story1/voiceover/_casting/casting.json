@@ -1,0 +1,116 @@
+{
+  "model": "s2.1-pro-free",
+  "outDir": ".",
+  "voices": {
+    "n_horrorNarration": {
+      "id": "44b4aafc0bbd4b73a425b020f1325a1a"
+    },
+    "n_deepHorror": {
+      "id": "faa5fe03240642f28593f994a022712c"
+    },
+    "n_horrorMyst": {
+      "id": "e4c8699844bf4b5eb095bc66ed72199b"
+    },
+    "n_janam": {
+      "id": "2f4654989a3147b0a775db4f9a13ae74"
+    },
+    "n_horrorNarrYoung": {
+      "id": "76f9676b519140a7a01e6c0039d5e01e"
+    },
+    "n_vansh": {
+      "id": "18e6b1cfba314dda915911ef9a23f812"
+    },
+    "m_mom": {
+      "id": "11fe9da09fb84869a2e98f3289e76552"
+    },
+    "m_her": {
+      "id": "c4e807c19b3f43e88839c29212bf77a0"
+    },
+    "m_horrorFemale": {
+      "id": "033c21af67714f48b1a1540a4400fdbc"
+    },
+    "g_dadi": {
+      "id": "26bad420a4e949b69a3bf46a4ac36982"
+    },
+    "g_myHorror": {
+      "id": "4396820cc6a542ee9d13f0d09403a1a9"
+    },
+    "g_darkSpace": {
+      "id": "bc6ca4efaaf44511a876355a42660e75"
+    }
+  },
+  "segments": [
+    {
+      "id": "narrator-1-horrorNarration",
+      "voice": "n_horrorNarration",
+      "text": "रात के तीन बजकर तीन मिनट पर… आँगन से आवाज़ आई।",
+      "emotion": "slow, low voice, scared whisper"
+    },
+    {
+      "id": "narrator-2-deepHorror",
+      "voice": "n_deepHorror",
+      "text": "रात के तीन बजकर तीन मिनट पर… आँगन से आवाज़ आई।",
+      "emotion": "slow, low voice, scared whisper"
+    },
+    {
+      "id": "narrator-3-horrorMyst",
+      "voice": "n_horrorMyst",
+      "text": "रात के तीन बजकर तीन मिनट पर… आँगन से आवाज़ आई।",
+      "emotion": "slow, low voice, scared whisper"
+    },
+    {
+      "id": "narrator-4-janam",
+      "voice": "n_janam",
+      "text": "रात के तीन बजकर तीन मिनट पर… आँगन से आवाज़ आई।",
+      "emotion": "slow, low voice, scared whisper"
+    },
+    {
+      "id": "narrator-5-horrorNarrYoung",
+      "voice": "n_horrorNarrYoung",
+      "text": "रात के तीन बजकर तीन मिनट पर… आँगन से आवाज़ आई।",
+      "emotion": "slow, low voice, scared whisper"
+    },
+    {
+      "id": "narrator-6-vansh",
+      "voice": "n_vansh",
+      "text": "रात के तीन बजकर तीन मिनट पर… आँगन से आवाज़ आई।",
+      "emotion": "slow, low voice, scared whisper"
+    },
+    {
+      "id": "maa-1-mom",
+      "voice": "m_mom",
+      "text": "आरू… बेटा… मैं हूँ।",
+      "emotion": "soft, pleading, from far away"
+    },
+    {
+      "id": "maa-2-her",
+      "voice": "m_her",
+      "text": "आरू… बेटा… मैं हूँ।",
+      "emotion": "soft, pleading, from far away"
+    },
+    {
+      "id": "maa-3-horrorFemale",
+      "voice": "m_horrorFemale",
+      "text": "आरू… बेटा… मैं हूँ।",
+      "emotion": "soft, pleading, from far away"
+    },
+    {
+      "id": "nani-1-dadi",
+      "voice": "g_dadi",
+      "text": "मैंने तुझे आधा ही नियम बताया था… आरू।",
+      "emotion": "old woman, eerie slow whisper"
+    },
+    {
+      "id": "nani-2-myHorror",
+      "voice": "g_myHorror",
+      "text": "मैंने तुझे आधा ही नियम बताया था… आरू।",
+      "emotion": "old woman, eerie slow whisper"
+    },
+    {
+      "id": "nani-3-darkSpace",
+      "voice": "g_darkSpace",
+      "text": "मैंने तुझे आधा ही नियम बताया था… आरू।",
+      "emotion": "old woman, eerie slow whisper"
+    }
+  ]
+}

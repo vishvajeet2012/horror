@@ -1,0 +1,64 @@
+{
+  "_note": "Story 2 (कठपुतली) Part 4 'कारख़ाना' audio source of truth. Voices picked by the user from story2/voiceover/_casting. phone-boli = Sunny's voice turned into the boli, over the call; boli-deep = the Sutradhar in the same room, with a deep echo under it.",
+  "composition": "S2P4",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/part4",
+  "voices": {
+    "NARRATOR": { "id": "2f4654989a3147b0a775db4f9a13ae74", "name": "janam", "speed": 0.9 },
+    "MUNIA": { "id": "945bff296ae44c5583b0bb413cc23aab", "name": "Kid sweet (user pick)", "speed": 1.0 },
+    "SUNNY": { "id": "7db45f836fc541ab8993d0d1b9edea3c", "name": "Papa Explain (user pick)", "speed": 1.0 },
+    "SUTRADHAR": { "id": "faa5fe03240642f28593f994a022712c", "name": "Deep Horror (user pick)", "speed": 0.85 }
+  },
+  "segments": [
+    { "id": "s2p4-hook", "scene": "hook", "voice": "NARRATOR", "pauseBefore": 0.3,
+      "emotion": "low, ominous", "text": "हवेली के नीचे एक तहख़ाना था। और उस रात… मैं उसमें उतरा।" },
+
+    { "id": "s2p4-recap", "scene": "recap", "voice": "NARRATOR", "fx": "boli", "pauseBefore": 2.4,
+      "reuse": "story2/voiceover/part3/fx/s2p3-putla.wav", "text": "चार घुँघरू और…" },
+
+    { "id": "s2p4-rub", "scene": "rub", "voice": "NARRATOR", "pauseBefore": 1.2,
+      "emotion": "panicked, breathless", "text": "मैंने चेहरा रगड़ा… रंग नहीं उतरा। वो चमड़ी के नीचे था। तभी मुनिया ने मेरा कुर्ता खींचा।" },
+    { "id": "s2p4-munia", "scene": "munia", "voice": "MUNIA", "fx": "ear", "pan": 0.6, "rms": -18, "pauseBefore": 0.5, "maxLen": 7,
+      "emotion": "little girl whispering urgently and fast", "text": "भैया… अभी चलो। वो सो रहा है। सिर्फ़ अभी… तहख़ाना खुलेगा।" },
+    { "id": "s2p4-call", "scene": "call", "voice": "NARRATOR", "pauseBefore": 0.7,
+      "emotion": "tense, quick", "text": "मैंने सनी को वीडियो कॉल किया। अगर मुझे कुछ हुआ… तो कोई तो देखे।" },
+
+    { "id": "s2p4-trap", "scene": "trap", "voice": "NARRATOR", "pauseBefore": 1.0,
+      "emotion": "slow, tense", "text": "आँगन के सूखे फव्वारे के नीचे… एक चोर-दरवाज़ा था। नीचे घूमती सीढ़ियाँ… और हर मोड़ पर, दीवार से निकला एक लकड़ी का हाथ… उँगलियाँ फैलाए।" },
+    { "id": "s2p4-breath", "scene": "stairs", "voice": "NARRATOR", "pauseBefore": 0.8,
+      "emotion": "terrified whisper", "text": "और नीचे से… किसी के साँस लेने की आवाज़ आ रही थी। सीटी जैसी।" },
+    { "id": "s2p4-sunny-1", "scene": "behind", "voice": "SUNNY", "fx": "phone", "pauseBefore": 1.0,
+      "emotion": "suddenly alarmed, urgent, scared", "text": "रुक! भाई… वीडियो में… तेरे पीछे सीढ़ियों पर… कोई और भी उतर रहा है।" },
+
+    { "id": "s2p4-lamps", "scene": "hall", "voice": "NARRATOR", "pauseBefore": 2.0,
+      "emotion": "slow, horrified", "text": "नीचे दीये अपने आप जल उठे। एक छेनी की धार पर… अभी भी ताज़ा, गीला लाल रंग था। छत से अधूरे पुतले लटके थे… और हर पुतले का चेहरा… किसी असली इंसान का था।" },
+    { "id": "s2p4-tourist", "scene": "tourist", "voice": "NARRATOR", "pauseBefore": 0.8,
+      "emotion": "slow, sad, whisper", "text": "एक विदेशी लड़की… सुनहरे बाल… पीठ पर अब भी बैग बँधा हुआ…" },
+    { "id": "s2p4-maa", "scene": "parents", "voice": "MUNIA", "fx": "ear", "pan": -0.3, "rms": -17, "pauseBefore": 2.2, "maxLen": 4,
+      "emotion": "little girl suddenly crying for her parents", "text": "माँ… बाबा…" },
+    { "id": "s2p4-table", "scene": "table", "voice": "NARRATOR", "pauseBefore": 1.0,
+      "emotion": "slow, dread", "text": "और बीच की मेज़ पर… एक अधूरा पुतला पड़ा था। उसका चेहरा… मेरा था। पास में एक पुराना रजिस्टर… और आख़िरी लाइन—" },
+    { "id": "s2p4-register", "scene": "register", "voice": "NARRATOR", "pauseBefore": 0.6,
+      "emotion": "barely a whisper, reading", "text": "अभय… कमरा नंबर दो… सात घुँघरू… बाकी।" },
+
+    { "id": "s2p4-sunny-2", "scene": "sunny", "voice": "SUNNY", "fx": "phone", "pauseBefore": 1.2,
+      "emotion": "confused, scared", "text": "भाई… तेरी आवाज़ में… ये सीटी सी क्यों आ रही है?" },
+    { "id": "s2p4-sunny-3", "scene": "sunny", "voice": "SUNNY", "fx": "phone", "pauseBefore": 0.7,
+      "emotion": "trembling, about to cry", "text": "और भाई… मेरी कलाई पे लाल निशान है… मैंने तो सिर्फ़… फुटेज देखी थी…" },
+    { "id": "s2p4-upload", "scene": "upload", "voice": "NARRATOR", "pauseBefore": 0.8,
+      "emotion": "realization, horror", "text": "और तभी याद आया— पहली रात की वो फुटेज… मैंने अपने चैनल पर अपलोड कर दी थी।" },
+    { "id": "s2p4-views", "scene": "views", "voice": "NARRATOR", "pauseBefore": 0.8,
+      "emotion": "whisper, devastated", "text": "बीस लाख व्यूज़। बीस लाख… कलाइयाँ।" },
+    { "id": "s2p4-sunny-boli", "scene": "sunnyJump", "voice": "SUNNY", "fx": "phone-boli", "pauseBefore": 1.4,
+      "emotion": "slow, creepy, delighted", "text": "पधारो सा…" },
+
+    { "id": "s2p4-shadow", "scene": "shadow", "voice": "NARRATOR", "pauseBefore": 2.6,
+      "emotion": "terrified, slow", "text": "वो सीटी जैसी साँसें… रुक गई थीं। अँधेरे से एक लंबी परछाईं उठी। उसकी उँगलियाँ… हाथ से दुगनी लंबी… और उसकी डंडी से… लाखों धागे ऊपर जा रहे थे।" },
+    { "id": "s2p4-sutradhar", "scene": "sutradhar", "voice": "SUTRADHAR", "fx": "boli-deep", "rms": -15.5, "pauseBefore": 1.0,
+      "emotion": "deep, slow, menacing, pleased", "text": "पधारो सा… अभय। बीस लाख मेहमान… अर एक कारीगर।" },
+
+    { "id": "s2p4-cta", "scene": "cta", "voice": "NARRATOR", "pauseBefore": 3.2, "tail": 1.4,
+      "emotion": "whisper", "text": "तुमने भी वो फुटेज देखी है… अपनी कलाई देखो। आख़िरी भाग जल्द।" }
+  ]
+}

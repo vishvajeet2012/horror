@@ -1,0 +1,102 @@
+{
+  "s3p2-goliyan": {
+    "speech": 4.695,
+    "file": 5.392
+  },
+  "s3p2-giggle": {
+    "speech": 1.175,
+    "file": 3.563
+  },
+  "s3p2-din2": {
+    "speech": 7.819,
+    "file": 7.96
+  },
+  "s3p2-lock": {
+    "speech": 1.623,
+    "file": 2.336
+  },
+  "s3p2-wall": {
+    "speech": 2.245,
+    "file": 2.446
+  },
+  "s3p2-din3": {
+    "speech": 4.521,
+    "file": 4.628
+  },
+  "s3p2-sunq": {
+    "speech": 2.376,
+    "file": 2.814
+  },
+  "s3p2-aaina": {
+    "speech": 4.102,
+    "file": 4.858
+  },
+  "s3p2-rgoli": {
+    "speech": 2.768,
+    "file": 3.375
+  },
+  "s3p2-scry": {
+    "speech": 6.421,
+    "file": 6.868
+  },
+  "s3p2-chhe": {
+    "speech": 1.726,
+    "file": 2.574
+  },
+  "s3p2-ngoli": {
+    "speech": 5.021,
+    "file": 5.187
+  },
+  "s3p2-doodh": {
+    "speech": 3.004,
+    "file": 3.006
+  },
+  "s3p2-akele": {
+    "speech": 2.779,
+    "file": 2.822
+  },
+  "s3p2-scream": {
+    "speech": 0.942,
+    "file": 1.42
+  },
+  "s3p2-cdidi": {
+    "speech": 3.428,
+    "file": 4.027
+  },
+  "s3p2-dekha": {
+    "speech": 2.107,
+    "file": 4.507
+  },
+  "s3p2-kkis": {
+    "speech": 2.151,
+    "file": 2.938
+  },
+  "s3p2-didise": {
+    "speech": 1.286,
+    "file": 1.955
+  },
+  "s3p2-kaun": {
+    "speech": 0.886,
+    "file": 1.632
+  },
+  "s3p2-neeche": {
+    "speech": 1.587,
+    "file": 2.417
+  },
+  "s3p2-bahar": {
+    "speech": 1.93,
+    "file": 4.321
+  },
+  "s3p2-subah": {
+    "speech": 4.625,
+    "file": 4.74
+  },
+  "s3p2-dabaya": {
+    "speech": 3.725,
+    "file": 4.385
+  },
+  "s3p2-end": {
+    "speech": 3.214,
+    "file": 3.299
+  }
+}
