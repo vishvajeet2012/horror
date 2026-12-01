@@ -1,0 +1,446 @@
+{
+  "rs1-hook": {
+    "speech": 9.858,
+    "file": 9.935
+  },
+  "rs1-arr1": {
+    "speech": 7.948,
+    "file": 8.175
+  },
+  "rs1-dhaba1": {
+    "speech": 11.658,
+    "file": 12.286
+  },
+  "rs1-dhaba-tea": {
+    "speech": 12.726,
+    "file": 13.259
+  },
+  "rs1-dhaba-ask": {
+    "speech": 9.541,
+    "file": 10.004
+  },
+  "rs1-dhaba-warn1": {
+    "speech": 15.578,
+    "file": 16.308
+  },
+  "rs1-dhaba-warn2": {
+    "speech": 12.643,
+    "file": 12.644
+  },
+  "rs1-arr2": {
+    "speech": 11.659,
+    "file": 11.933
+  },
+  "rs1-jeep1": {
+    "speech": 12.634,
+    "file": 13.221
+  },
+  "rs1-jeep-sign": {
+    "speech": 14.554,
+    "file": 14.809
+  },
+  "rs1-jeep-stop": {
+    "speech": 13.844,
+    "file": 14.121
+  },
+  "rs1-aman-arr": {
+    "speech": 9.243,
+    "file": 9.475
+  },
+  "rs1-cab1": {
+    "speech": 10.556,
+    "file": 11.161
+  },
+  "rs1-cab2": {
+    "speech": 9.516,
+    "file": 10.172
+  },
+  "rs1-cab3": {
+    "speech": 10.586,
+    "file": 11.22
+  },
+  "rs1-ask-log": {
+    "speech": 5.548,
+    "file": 6.255
+  },
+  "rs1-gopal-log1": {
+    "speech": 12.35,
+    "file": 13.023
+  },
+  "rs1-gopal-log2": {
+    "speech": 13.024,
+    "file": 13.024
+  },
+  "rs1-cab-1999": {
+    "speech": 15.383,
+    "file": 15.978
+  },
+  "rs1-aman-skeptic": {
+    "speech": 10.104,
+    "file": 10.714
+  },
+  "rs1-tape-intro": {
+    "speech": 12.833,
+    "file": 13.54
+  },
+  "rs1-tape-play": {
+    "speech": 13.65,
+    "file": 14.05
+  },
+  "rs1-tape-cut": {
+    "speech": 1.7,
+    "file": 2.1
+  },
+  "rs1-tape-react": {
+    "speech": 10.692,
+    "file": 11.19
+  },
+  "rs1-diary-1999": {
+    "speech": 14.623,
+    "file": 15.135
+  },
+  "rs1-diary-read": {
+    "speech": 6.906,
+    "file": 6.964
+  },
+  "rs1-cab-rain": {
+    "speech": 9.881,
+    "file": 10.552
+  },
+  "rs1-cab-window": {
+    "speech": 12.916,
+    "file": 13.447
+  },
+  "rs1-cab-tea2": {
+    "speech": 10.293,
+    "file": 10.84
+  },
+  "rs1-camp1": {
+    "speech": 8.244,
+    "file": 8.502
+  },
+  "rs1-gopal1": {
+    "speech": 9.735,
+    "file": 9.979
+  },
+  "rs1-gopal2": {
+    "speech": 12.776,
+    "file": 12.992
+  },
+  "rs1-gopal3": {
+    "speech": 14.093,
+    "file": 14.123
+  },
+  "rs1-camp-oath": {
+    "speech": 12.307,
+    "file": 12.522
+  },
+  "rs1-watch1": {
+    "speech": 10.469,
+    "file": 10.73
+  },
+  "rs1-aman-leave": {
+    "speech": 6.915,
+    "file": 7.137
+  },
+  "rs1-trail-breath": {
+    "speech": 11.522,
+    "file": 11.691
+  },
+  "rs1-trail-fog": {
+    "speech": 10.766,
+    "file": 11.02
+  },
+  "rs1-tower1": {
+    "speech": 12.101,
+    "file": 12.372
+  },
+  "rs1-tower-false": {
+    "speech": 11.494,
+    "file": 11.725
+  },
+  "rs1-tower2": {
+    "speech": 11.28,
+    "file": 11.526
+  },
+  "rs1-mile1": {
+    "speech": 14.607,
+    "file": 14.878
+  },
+  "rs1-mile-pebble": {
+    "speech": 13.046,
+    "file": 13.138
+  },
+  "rs1-mile-pebble2": {
+    "speech": 7.636,
+    "file": 7.658
+  },
+  "rs1-mile-aman": {
+    "speech": 7.353,
+    "file": 7.57
+  },
+  "rs1-watch2": {
+    "speech": 9.776,
+    "file": 10.019
+  },
+  "rs1-bridge1": {
+    "speech": 11.033,
+    "file": 11.26
+  },
+  "rs1-bridge-cable": {
+    "speech": 11.581,
+    "file": 11.833
+  },
+  "rs1-aman-bridge": {
+    "speech": 9.055,
+    "file": 9.286
+  },
+  "rs1-shelter1": {
+    "speech": 8.947,
+    "file": 9.208
+  },
+  "rs1-shelter2": {
+    "speech": 15.126,
+    "file": 15.39
+  },
+  "rs1-shelter-name": {
+    "speech": 8.957,
+    "file": 9.186
+  },
+  "rs1-shelter3": {
+    "speech": 8.258,
+    "file": 8.524
+  },
+  "rs1-shelter-tag": {
+    "speech": 8.71,
+    "file": 8.95
+  },
+  "rs1-shelter-cold": {
+    "speech": 10.4,
+    "file": 10.4
+  },
+  "rs1-cry1": {
+    "speech": 9.839,
+    "file": 10.03
+  },
+  "rs1-aman-cry": {
+    "speech": 10.517,
+    "file": 10.725
+  },
+  "rs1-radio-try": {
+    "speech": 11.109,
+    "file": 11.379
+  },
+  "rs1-count1": {
+    "speech": 8.576,
+    "file": 8.68
+  },
+  "rs1-count2": {
+    "speech": 8.001,
+    "file": 8.157
+  },
+  "rs1-count-pause": {
+    "speech": 9.511,
+    "file": 9.527
+  },
+  "rs1-count-third": {
+    "speech": 9.732,
+    "file": 9.732
+  },
+  "rs1-count3": {
+    "speech": 10.576,
+    "file": 10.817
+  },
+  "rs1-step1": {
+    "speech": 11.706,
+    "file": 11.961
+  },
+  "rs1-fog-figure": {
+    "speech": 10.924,
+    "file": 11.006
+  },
+  "rs1-step2": {
+    "speech": 7.003,
+    "file": 7.272
+  },
+  "rs1-mimic1": {
+    "speech": 10.659,
+    "file": 10.913
+  },
+  "rs1-mimic2": {
+    "speech": 12.13,
+    "file": 12.25
+  },
+  "rs1-mimic3": {
+    "speech": 9.07,
+    "file": 9.19
+  },
+  "rs1-mist-upright": {
+    "speech": 12.861,
+    "file": 13.139
+  },
+  "rs1-ambush1": {
+    "speech": 11.502,
+    "file": 11.721
+  },
+  "rs1-clue-high": {
+    "speech": 13.95,
+    "file": 14.174
+  },
+  "rs1-muffler-wind": {
+    "speech": 10.476,
+    "file": 10.727
+  },
+  "rs1-aman-scarf": {
+    "speech": 6.805,
+    "file": 7.014
+  },
+  "rs1-shout": {
+    "speech": 3.221,
+    "file": 3.466
+  },
+  "rs1-echo-trap": {
+    "speech": 9.915,
+    "file": 9.935
+  },
+  "rs1-hollow": {
+    "speech": 10.86,
+    "file": 11.092
+  },
+  "rs1-fall1": {
+    "speech": 10.21,
+    "file": 10.367
+  },
+  "rs1-fall2": {
+    "speech": 11.683,
+    "file": 11.926
+  },
+  "rs1-mud-drag": {
+    "speech": 16.993,
+    "file": 17.224
+  },
+  "rs1-phone-msg": {
+    "speech": 12.252,
+    "file": 12.419
+  },
+  "rs1-lone-breath": {
+    "speech": 9.823,
+    "file": 9.882
+  },
+  "rs1-call-aman": {
+    "speech": 2.232,
+    "file": 2.486
+  },
+  "rs1-aman-lure1": {
+    "speech": 4.879,
+    "file": 6.302
+  },
+  "rs1-aman-lure2": {
+    "speech": 4.879,
+    "file": 6.302
+  },
+  "rs1-aman-lure3": {
+    "speech": 4.879,
+    "file": 6.302
+  },
+  "rs1-wave1": {
+    "speech": 12.623,
+    "file": 12.719
+  },
+  "rs1-wave2": {
+    "speech": 5.073,
+    "file": 5.19
+  },
+  "rs1-silence": {
+    "speech": 9.579,
+    "file": 9.667
+  },
+  "rs1-walkie": {
+    "speech": 13.815,
+    "file": 13.893
+  },
+  "rs1-look-up": {
+    "speech": 11.264,
+    "file": 11.271
+  },
+  "rs1-impose": {
+    "speech": 9.569,
+    "file": 9.575
+  },
+  "rs1-impose-eyes": {
+    "speech": 14.973,
+    "file": 15.006
+  },
+  "rs1-impose-antler": {
+    "speech": 14.145,
+    "file": 14.162
+  },
+  "rs1-rescue": {
+    "speech": 15.665,
+    "file": 15.891
+  },
+  "rs1-ending1": {
+    "speech": 12.411,
+    "file": 12.503
+  },
+  "rs1-dogs1": {
+    "speech": 16.802,
+    "file": 16.898
+  },
+  "rs1-dogs-refuse": {
+    "speech": 12.518,
+    "file": 12.61
+  },
+  "rs1-ending2": {
+    "speech": 16.239,
+    "file": 16.378
+  },
+  "rs1-dawn-map": {
+    "speech": 11.377,
+    "file": 12.126
+  },
+  "rs1-log-add": {
+    "speech": 11.392,
+    "file": 12.162
+  },
+  "rs1-siege-door": {
+    "speech": 9.678,
+    "file": 10.395
+  },
+  "rs1-gen-fail": {
+    "speech": 13.641,
+    "file": 14.305
+  },
+  "rs1-siege-knock": {
+    "speech": 12.6,
+    "file": 12.6
+  },
+  "rs1-twist-final": {
+    "speech": 10.404,
+    "file": 10.452
+  },
+  "rs1-mimic-aman": {
+    "speech": 4.879,
+    "file": 6.302
+  },
+  "rs1-mimic-raghav-1": {
+    "speech": 3.221,
+    "file": 5.208
+  },
+  "rs1-mimic-raghav-2": {
+    "speech": 3.221,
+    "file": 5.208
+  },
+  "rs1-horizon-chorus": {
+    "speech": 4.879,
+    "file": 6.249
+  },
+  "rs1-window-rise": {
+    "speech": 17.501,
+    "file": 17.53
+  },
+  "rs1-rule-final": {
+    "speech": 12.598,
+    "file": 12.649
+  }
+}

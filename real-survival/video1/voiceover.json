@@ -1,0 +1,1086 @@
+{
+  "_note": "Real Survival Video 1 ('बच्चे की आवाज़') — Full ~20 Min YouTube Survival Horror Film (112 segments across 9 chapters, 4 voices: NARRATOR Raghav, AMAN 22-yo rookie, GOPAL 55-yo ranger, DHABA old mountain keeper / 2023 patrol cassette).",
+  "composition": "RS1",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "voiceover",
+  "voices": {
+    "NARRATOR": {
+      "id": "2f4654989a3147b0a775db4f9a13ae74",
+      "name": "janam (Raghav, senior trekker narrator)",
+      "speed": 0.89
+    },
+    "AMAN": {
+      "id": "94fa06d5e47b47e283ed5a1ecc6060ca",
+      "name": "Young male Hindi partner (Aman)",
+      "speed": 0.94
+    },
+    "GOPAL": {
+      "id": "015e4f0be89c4c7b834ac30876597fc0",
+      "name": "Viraj (Gopal Da, 55-yo veteran mountain ranger)",
+      "speed": 0.87
+    },
+    "DHABA": {
+      "id": "e196010bae9b4f358c668a50ff66f746",
+      "name": "Amit ji (Old Chakrata tea keeper / 2023 cassette officer)",
+      "speed": 0.87
+    }
+  },
+  "segments": [
+    {
+      "id": "rs1-hook",
+      "scene": "hook",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pan": 0.15,
+      "pauseBefore": 0.15,
+      "rms": -16.5,
+      "emotion": "low, grave, urgent midnight warning right beside listener's ear",
+      "text": "आज रात… अगर पहाड़ या घने जंगल में किसी छोटे बच्चे के रोने की आवाज़ आए—तो मदद करने एक क़दम भी आगे मत बढ़ना। वरना लौटने वाला रास्ता भी बंद हो जाएगा।"
+    },
+    {
+      "id": "rs1-arr1",
+      "scene": "arrival",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "pauseBefore": 10.6,
+      "emotion": "serious calm documentary narrator setting the freezing high-altitude mission",
+      "text": "पिछले नवंबर की बात है। देहरादून से निकलकर हम चकराता की ऊँचाई से भी ऊपर, सात हज़ार चार सौ फीट की देवबन रिज की तरफ़ बढ़ रहे थे।"
+    },
+    {
+      "id": "rs1-dhaba1",
+      "scene": "dhaba",
+      "voice": "NARRATOR",
+      "fx": "room",
+      "pauseBefore": 0.9,
+      "emotion": "reflective documentary tone entering last roadside tin tea stall",
+      "text": "चढ़ाई शुरू होने से ठीक पहले, तीन बजकर दस मिनट पर हमने जंगल मोड़ के आख़िरी लकड़ी के ढाबे पर जीप रोकी। बाहर हल्की बूंदाबांदी शुरू हो चुकी थी और चूल्हे से उठती इलायची चाय की भाप काँच पर जम रही थी।"
+    },
+    {
+      "id": "rs1-dhaba-tea",
+      "scene": "dhaba",
+      "voice": "NARRATOR",
+      "fx": "room",
+      "pauseBefore": 0.7,
+      "emotion": "curious watchful pause noticing faded official forest warning behind counter",
+      "text": "पचपन साल के ढाबे वाले बहादुर चाचा ने हमारे गीले स्वेटर देखे तो एक पल चुप रहे। उनकी पीछे की लकड़ी की दीवार पर वन विभाग का एक पीला पुराना इश्तेहार कीलों से ठुका था… जिस पर तारीख़ें तो मिट चुकी थीं, बस मोटे अक्षर बचे थे।"
+    },
+    {
+      "id": "rs1-dhaba-ask",
+      "scene": "dhaba",
+      "voice": "AMAN",
+      "fx": "room",
+      "pauseBefore": 0.55,
+      "emotion": "casual upbeat youngster paying coins on counter",
+      "text": "चाचा जी, दो पैकेट ग्लूकोज़ बिस्कुट और दे दीजिए। हमें रात दो बजे तक ऊपर टावर लाइन चेक करनी है—वापस कल सुबह ही उतरेंगे।"
+    },
+    {
+      "id": "rs1-dhaba-warn1",
+      "scene": "dhaba",
+      "voice": "DHABA",
+      "fx": "room",
+      "pauseBefore": 0.95,
+      "emotion": "grave wrinkled village elder pushing back warm glass carefully",
+      "text": "बिस्कुट रख लो बेटा, पर एक बात गाँठ बाँध लो। देवबन की ऊपरी खाई में सूरज डूबने के बाद कोई मुसाफ़िर नहीं चलता। अगर शाम के बाद नीचे से किसी छोटे बच्चे के रोने की आवाज़ आए… तो अपनी जीप का शीशा भी नीचे मत करना।"
+    },
+    {
+      "id": "rs1-dhaba-warn2",
+      "scene": "dhaba",
+      "voice": "DHABA",
+      "fx": "ear",
+      "pan": -0.18,
+      "pauseBefore": 0.75,
+      "rms": -16.5,
+      "emotion": "quiet shivering whisper recalling local boy lost a year before",
+      "text": "पिछले अक्टूबर में मेरे ही गाँव का जवान लड़का विशाल ऊपर गया था… चार दिन बाद पहाड़ी से न वो लौटा, न उसकी साँस… वापस बस उसका एक नीला मफ़लर आया।"
+    },
+    {
+      "id": "rs1-arr2",
+      "scene": "arrival",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "pauseBefore": 0.8,
+      "emotion": "descriptive, establishing weather isolation and partner Aman",
+      "text": "मैं और मेरा बाईस साल का नया जूनियर साथी अमन—हम दोनों एक बंद पड़ा मौसम रिले टावर ठीक करने निकले थे। शाम के पाँच बजे ही पहाड़ पर ऐसी कोहरे की चादर उतरी कि जीप की हेडलाइट भी दस फीट आगे नहीं दिख रही थी।"
+    },
+    {
+      "id": "rs1-jeep1",
+      "scene": "jeepfog",
+      "voice": "NARRATOR",
+      "fx": "room",
+      "pauseBefore": 0.75,
+      "emotion": "clenched steering tension on narrow fogged mountain ledge",
+      "text": "पुरानी जीप के वाइपर हर दो सेकेंड में बर्फ़ीली धुँध को चीरते, और बाईं तरफ़ आठ सौ फीट गहरी खाई सिर्फ़ काले कोहरे की एक खाली दीवार दिखती। रास्ते में एक छोटा गाँव तो दूर, चार किलोमीटर से कोई बिजली का खंभा भी नहीं दिखा था।"
+    },
+    {
+      "id": "rs1-jeep-sign",
+      "scene": "jeepfog",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "pauseBefore": 0.75,
+      "emotion": "uneasy slow notice catching slashed rusty forest signpost in beam",
+      "text": "अचानक मोड़ पर पीली हेडलाइट ने झाड़ियों में टेढ़ा गड़ा लोहे का बोर्ड पकड़ा—चेतावनी: सायं पाँच बजे के बाद बाँज नाला में प्रवेश वर्जित। अजीब बात ये थी कि उस बोर्ड की टिन पर ऊपर से नीचे तीन टेढ़ी खरोंचें ऐसे खिंची थीं जैसे किसी लोहे की कील से चीरा गया हो।"
+    },
+    {
+      "id": "rs1-jeep-stop",
+      "scene": "jeepfog",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "pauseBefore": 1.5,
+      "emotion": "sudden gasp jamming brakes in mountain mist then exhaling nervously",
+      "text": "ठीक अगली मोड़ पर अमन जोर से चिल्लाया—भाई ब्रेक मारो! मैंने पूरी ताक़त से क्लच और ब्रेक दबा दिए—टायर गीली बजरी पर फिसलते हुए रुके। धुँध के बीच सड़क पर एक टूटी हुई लंबी टहनी लटककर बिल्कुल इंसान की छाया जैसी हिल रही थी।"
+    },
+    {
+      "id": "rs1-aman-arr",
+      "scene": "arrival",
+      "voice": "AMAN",
+      "fx": "outdoor",
+      "pauseBefore": 0.85,
+      "emotion": "light cheerful young man shivering playfully while unloading gear",
+      "text": "राघव भाई, यहाँ तो सिग्नल का एक डंडा भी नहीं है! शुक्र है रात चौकी में ही रुकना है, वरना इस कोहरे में तो रास्ता भी न मिले।"
+    },
+    {
+      "id": "rs1-cab1",
+      "scene": "cabin",
+      "voice": "NARRATOR",
+      "fx": "room",
+      "pauseBefore": 1.1,
+      "emotion": "quiet observant mood inside an old wooden mountain checkpost",
+      "text": "हम देवबन की आख़िरी वन चौकी के अंदर पहुंचे। देवदार की पुरानी मोटी तख़्तियों से बना छोटा कमरा… छत की हुक से झूलती पीतल की लालटेन… और चूल्हे पर उबलती चाय की केतली।"
+    },
+    {
+      "id": "rs1-cab2",
+      "scene": "cabin",
+      "voice": "NARRATOR",
+      "fx": "room",
+      "pauseBefore": 0.7,
+      "emotion": "noticing eerie maps and an open worn leather patrol register",
+      "text": "दीवार पर पूरे जंगल का नक़्शा टँगा था, जिस पर लाल पिनों से कई मोड़ कटे हुए थे। और मेज़ पर पच्चीस साल पुराने फ़ॉरेस्ट गार्ड गोपाल दा का मोटा हरा लॉगबुक खुला पड़ा था।"
+    },
+    {
+      "id": "rs1-cab3",
+      "scene": "cabin",
+      "voice": "NARRATOR",
+      "fx": "room",
+      "pauseBefore": 0.65,
+      "emotion": "slow uneasy reading of faded names in red ink",
+      "text": "मेरी नज़र खुले पन्ने पर टिक गई। लाल स्याही से दो नाम घेरे गए थे—अक्टूबर दो हज़ार तेईस… सुमित और विशाल। नीचे मोटे अक्षरों में बस एक शब्द लिखा था… लापता।"
+    },
+    {
+      "id": "rs1-ask-log",
+      "scene": "cabin",
+      "voice": "NARRATOR",
+      "fx": "room",
+      "pauseBefore": 0.6,
+      "emotion": "curious quiet question while holding a warm metal tea glass",
+      "text": "मैंने चाय का गिलास रखते हुए पूछा—गोपाल दा, ये दोनों लड़के क्या आज तक वापस नहीं मिले?"
+    },
+    {
+      "id": "rs1-gopal-log1",
+      "scene": "cabin",
+      "voice": "GOPAL",
+      "fx": "room",
+      "pauseBefore": 0.9,
+      "emotion": "heavy somber old ranger remembering a chilling four-day search",
+      "text": "हम चौदह लोग चार दिन तक पूरी खाई छानते रहे बेटा। ना उनकी लाश मिली, ना खून का एक निशान। बस चौथे दिन विशाल का फटा नीला मफ़लर और टूटी टॉर्च मिली…"
+    },
+    {
+      "id": "rs1-gopal-log2",
+      "scene": "cabin",
+      "voice": "GOPAL",
+      "fx": "ear",
+      "pan": -0.2,
+      "pauseBefore": 0.65,
+      "rms": -16.5,
+      "emotion": "grave low voice leaning under swaying lantern shadow",
+      "text": "लेकिन ज़मीन पर नहीं… बाँज नाला के पास एक ऊँचे देवदार की डाल में… बारह फीट ऊपर फँसी हुई। गाँव वालों ने बताया था, दोनों रात में किसी रोते बच्चे को बचाने खाई में उतरे थे।"
+    },
+    {
+      "id": "rs1-cab-1999",
+      "scene": "cabin",
+      "voice": "GOPAL",
+      "fx": "room",
+      "pauseBefore": 0.75,
+      "emotion": "slower haunted whisper recalling an even older tragedy from 1999",
+      "text": "और उससे पहले दिसंबर उन्नीस सौ निन्यानवे में भी तीन सिपाही वही आवाज़ सुनकर नीचे गए थे। दो आज तक नहीं मिले… और जो एक भोर में लौटकर आया, वो मरने तक बस चुपचाप पेड़ों की ऊँचाई घूरता रहा।"
+    },
+    {
+      "id": "rs1-aman-skeptic",
+      "scene": "cabin",
+      "voice": "AMAN",
+      "fx": "room",
+      "pauseBefore": 0.6,
+      "emotion": "half-nervous chuckle trying to dismiss dark superstition",
+      "text": "दादा, वो ज़माना और था। हो सकता है कोई तेंदुआ या पहाड़ी रीछ पीछे पड़ गया हो। हमारे पास तो भारी टॉर्च और वॉकी-टॉकी दोनों हैं।"
+    },
+    {
+      "id": "rs1-tape-intro",
+      "scene": "cassette",
+      "voice": "NARRATOR",
+      "fx": "room",
+      "pauseBefore": 1.0,
+      "emotion": "stunned silence watching Gopal Da unlock steel drawer for old cassette deck",
+      "text": "गोपाल दा ने जवाब देने की बजाय अपनी लोहे की दराज़ खोली। उसमें से एक पुराना प्लास्टिक बैग निकाला… जिसके अंदर सुमित की टूटी जेब वाली छोटी कैसेट मशीन और धूल लगी एक नारंगी रील रखी थी। दादा ने धीरे से प्ले बटन दबाया।"
+    },
+    {
+      "id": "rs1-tape-play",
+      "scene": "cassette",
+      "voice": "DHABA",
+      "fx": "cassette",
+      "pauseBefore": 1.15,
+      "rms": -16.0,
+      "emotion": "panicked desperate 2023 ranger breathing hard on cracked night trail",
+      "text": "कंट्रोल… देवबन पोस्ट सुनो… हम बाँज नाला मोड़ के पास हैं। नीचे धुँध में कोई तीन साल का बच्चा बुरी तरह सिसक रहा है… विशाल नीचे उतर रहा है, मैं टॉर्च रख रहा हूँ—"
+    },
+    {
+      "id": "rs1-tape-cut",
+      "scene": "cassette",
+      "voice": "DHABA",
+      "fx": "cassette-chew",
+      "pauseBefore": 0.55,
+      "rms": -15.5,
+      "emotion": "sudden sharp terrified shriek breaking upward into tree canopy",
+      "text": "अरे ये ऊपर डालियों पर कौन बैठा—विशाल नीचे मत जा—वो ऊपर—!!"
+    },
+    {
+      "id": "rs1-tape-react",
+      "scene": "cassette",
+      "voice": "AMAN",
+      "fx": "room",
+      "pauseBefore": 1.6,
+      "emotion": "shaken quiet gulp losing every bit of youthful arrogance",
+      "text": "दादा… ये आख़िरी सेकेंड में टेप के पीछे वही रोना… हर ढाई सेकेंड पर एक ही सुर में वापस कैसे आ रहा था? जैसे कोई चीज़ उसे रोककर दोहरा रही हो…"
+    },
+    {
+      "id": "rs1-diary-1999",
+      "scene": "cassette",
+      "voice": "GOPAL",
+      "fx": "room",
+      "pauseBefore": 0.85,
+      "emotion": "low mourning reverence touching yellowed paper inside ledger",
+      "text": "वो सुमित की जेब में बची आख़िरी रिकॉर्डिंग थी। और उन्नीस सौ निन्यानवे वाला ज़िंदा लौटा सिपाही ध्यान सिंह… मरने से एक रात पहले इसी लॉगबुक के पिछले सफ़हे पर काँपते हाथ से सिर्फ़ छह शब्द लिख गया था।"
+    },
+    {
+      "id": "rs1-diary-read",
+      "scene": "cassette",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pan": 0.12,
+      "pauseBefore": 0.9,
+      "rms": -16.5,
+      "emotion": "soft frozen whisper reading old faded pencil ink slowly",
+      "text": "मैंने पन्ना पलटा तो फीकी पेंसिल की टेढ़ी लकीरें साफ़ चमक उठीं… आवाज़ नीचे खाई से… आँखें हमेशा ऊपर पेड़ों से।"
+    },
+    {
+      "id": "rs1-cab-rain",
+      "scene": "cassette",
+      "voice": "NARRATOR",
+      "fx": "room",
+      "pauseBefore": 0.9,
+      "emotion": "tense cabin atmosphere as icy storm wind slams wooden shutters",
+      "text": "कमरे में लौ एकदम काँप उठी। बाहर टिन की छत पर बर्फ़ीली बारिश पत्थरों की तरह बरस रही थी… और उसी शोर में गोपाल दा ने चुपचाप खिड़की की लकड़ी की चिटकनी ऊपर से दबाकर बंद की।"
+    },
+    {
+      "id": "rs1-cab-window",
+      "scene": "cassette",
+      "voice": "GOPAL",
+      "fx": "room",
+      "pauseBefore": 0.7,
+      "emotion": "firm grim protective veteran cautioning young technicians",
+      "text": "यहाँ कोई भूत-प्रेत नहीं रहता राघव… जो भी इस रिज पर रहता है, उसे भूख और इंतज़ार दोनों आते हैं। और सर्दियों में जब कोहरा उतरता है, वो शिकार खोजने सीधा पगडंडी तक चढ़ आता है।"
+    },
+    {
+      "id": "rs1-cab-tea2",
+      "scene": "cassette",
+      "voice": "NARRATOR",
+      "fx": "room",
+      "pauseBefore": 0.65,
+      "emotion": "quiet somber resolve draining last warm sip of brass tea cup",
+      "text": "अमन ने बिना कुछ बोले अपना आखिरी घूँट ख़त्म किया। मेज़ पर रखी लालटेन की लौ ने एक सेकंड के लिए हमारे चेहरों पर लंबी परछाइयाँ फेंकी… और अब चौकी से बाहर निकलने का वक्त हो चुका था।"
+    },
+    {
+      "id": "rs1-camp1",
+      "scene": "camp",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "pauseBefore": 1.5,
+      "emotion": "solemn tension moving outside toward crackling forest campfire",
+      "text": "बाहर चौकी के आँगन में आग तापते वक्त गोपाल दा ने चुपचाप अपना कोट उतारा, अमन के कंधे पर हाथ रखा, और मेरी आँखों में देखकर तीन नियम गिनाए।"
+    },
+    {
+      "id": "rs1-gopal1",
+      "scene": "camp",
+      "voice": "GOPAL",
+      "fx": "outdoor",
+      "pauseBefore": 0.7,
+      "emotion": "stern unyielding veteran ranger instructing life-saving rules",
+      "text": "पहला नियम—रात एक बजे के बाद अगर खाई या पगडंडी के नीचे से कोई तीन साल का बच्चा रोता सुनाई दे… तो अपनी टॉर्च की रोशनी कभी उधर मत मारना।"
+    },
+    {
+      "id": "rs1-gopal2",
+      "scene": "camp",
+      "voice": "GOPAL",
+      "fx": "outdoor",
+      "pauseBefore": 0.65,
+      "emotion": "sharp deliberate survival warning about acoustic repetition",
+      "text": "दूसरा नियम—आवाज़ की लय सुनना। असली बच्चा डरकर कभी धीमे, कभी साँस रोककर रोता है। लेकिन जंगल का शिकारी… एक ही चीख़ रिकॉर्डर की तरह ठीक एक जैसी दोहराता है।"
+    },
+    {
+      "id": "rs1-gopal3",
+      "scene": "camp",
+      "voice": "GOPAL",
+      "fx": "ear",
+      "pan": -0.2,
+      "pauseBefore": 0.65,
+      "rms": -16.5,
+      "emotion": "ice-cold whisper leaning directly into the ear",
+      "text": "और तीसरा—जिस पल वो एक जैसी आवाज़ अचानक एकदम बंद हो जाए… तो भागने की गलती मत करना। सीधे अपने सिर के ऊपर देखना… क्योंकि वो तब तक तेरे पीछे आ चुका होता है।"
+    },
+    {
+      "id": "rs1-camp-oath",
+      "scene": "camp",
+      "voice": "GOPAL",
+      "fx": "outdoor",
+      "pauseBefore": 0.8,
+      "emotion": "tired paternal concern pressing red magnesium flare into pocket",
+      "text": "और ये लाल फ्लेयर अपनी जेब के बाहर रखना राघव। अगर दो बजे के बाद धुँध सफ़ेद की जगह गहरी काली दिखने लगे… तो टावर छोड़ देना, सीधा चौकी वापस भागना।"
+    },
+    {
+      "id": "rs1-watch1",
+      "scene": "watch1",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "pauseBefore": 1.4,
+      "emotion": "focused trekker strapping pack and checking wristwatch time",
+      "text": "हमने भारी बैग कंधे पर टाँगे। घड़ी में एक बजकर बयालीस मिनट हो रहे थे। सुबह से पहले ऊपर का मौसम रिले चालू करना ज़रूरी था, वरना नीचे कंट्रोल रूम से संपर्क टूट जाता।"
+    },
+    {
+      "id": "rs1-aman-leave",
+      "scene": "watch1",
+      "voice": "AMAN",
+      "fx": "outdoor",
+      "pauseBefore": 0.55,
+      "emotion": "eager confident youngster tightening gloves",
+      "text": "चलो भाई, घड़ी मिला ली है। चैनल चार पर गोपाल दा से हर बीस मिनट पर रिपोर्ट देते रहेंगे।"
+    },
+    {
+      "id": "rs1-trail-breath",
+      "scene": "tower",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "pauseBefore": 1.0,
+      "emotion": "cold rhythmic trudging climb narrating steep dark elevation",
+      "text": "चौकी की बाड़ पार करते ही हवा का तापमान अचानक शून्य के पास लुढ़क गया। हमारे मुँह से निकलती भाप टॉर्च की सफ़ेद रोशनी में धुएँ जैसी उड़ी जा रही थी और गीली पगडंडी पाले से शीशे जैसी फिसलन बन चुकी थी।"
+    },
+    {
+      "id": "rs1-trail-fog",
+      "scene": "tower",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "pauseBefore": 0.75,
+      "emotion": "eerie tranquil beauty masking growing vertical forest height",
+      "text": "चारों तरफ़ पुराने देवदारों की मोटी जड़ें रास्ता थामे खड़ी थीं। कहीं दूर एक रात का उल्लू सामान्य सुर में बोला… और इतनी सी परिचित आवाज़ सुनकर पहली बार हमें पहाड़ थोड़ा कम डरावना लगा।"
+    },
+    {
+      "id": "rs1-tower1",
+      "scene": "tower",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "pauseBefore": 1.1,
+      "emotion": "calm steady ascent to weather tower creating brief false safety",
+      "text": "पहला एक घंटा बिल्कुल शांत रहा। ऊँचे लोहे के रिले टावर के पास ठंडी हवा के सिवा कुछ नहीं था। हमने बैटरी बदली, इंडिकेटर हरी बत्ती पर चमक उठा… और हमें लगा कि गोपाल दा बस बूढ़े हो गए हैं।"
+    },
+    {
+      "id": "rs1-tower-false",
+      "scene": "tower",
+      "voice": "AMAN",
+      "fx": "outdoor",
+      "pauseBefore": 0.65,
+      "emotion": "relieved cheerful joke exhaling frost breath under green LED light",
+      "text": "देखा राघव भाई! पहला टावर दस मिनट में चालू हो गया। अब ऊपर वाला बॉक्स जोड़कर सीधे चौकी लौटेंगे… सुबह होने से पहले ही काम खत्म!"
+    },
+    {
+      "id": "rs1-tower2",
+      "scene": "tower",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "pauseBefore": 0.85,
+      "emotion": "walking higher into dense white timber fog as cold spikes",
+      "text": "फिर हमें दूसरे सेंसर बॉक्स के लिए और ऊपर, बाँज नाला वाले सँकरे रिज पर बढ़ना था। पगडंडी के दोनों ओर सौ-सौ फीट ऊँचे देवदार धुँध में ऐसे खड़े थे जैसे किसी दीवार ने रास्ता घेर लिया हो।"
+    },
+    {
+      "id": "rs1-mile1",
+      "scene": "milestone",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "pauseBefore": 1.35,
+      "emotion": "alert wary observation spotting old forest boundary stone and frozen hoof marks",
+      "text": "सँकरे मोड़ पर पुराना सफ़ेद पत्थर का खंभा गड़ा था—मील नंबर सात, निषिद्ध वन क्षेत्र। उसकी गीली मिट्टी में जंगली काकड़ के ताज़ा खुर एक दम आधे क़दम पर रुककर वापस मुड़ते दिखे… जैसे किसी ताक़तवर चीज़ ने आगे रास्ता बंद कर रखा हो।"
+    },
+    {
+      "id": "rs1-mile-pebble",
+      "scene": "milestone",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 1.1,
+      "emotion": "tense experimental curiosity as Aman drops white pebble down cliff mist",
+      "text": "गहराई देखने के लिए अमन ने ज़मीन से मुट्ठी भर बड़ा एक सफ़ेद पत्थर उठाया और नीचे अँधेरी खाई में फेंक दिया। हम दोनों ने दम साधकर गिना—एक… दो… तीन… नीचे पत्थर चट्टान से टकराने की हल्की टप आवाज़ आई…"
+    },
+    {
+      "id": "rs1-mile-pebble2",
+      "scene": "milestone",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pan": -0.15,
+      "pauseBefore": 3.4,
+      "rms": -16.0,
+      "emotion": "sudden chilled shock hearing stones thrown BACK upward out of blackness",
+      "text": "और ठीक दो सेकेंड के सन्नाटे के बाद… खाई की गहराई से एक नहीं, दो भारी पत्थर सीधा ऊपर हमारी चट्टान के ठीक नीचे आकर टकराए!"
+    },
+    {
+      "id": "rs1-mile-aman",
+      "scene": "milestone",
+      "voice": "AMAN",
+      "fx": "outdoor",
+      "pauseBefore": 0.85,
+      "emotion": "dry swallowed fear backing half a step from edge",
+      "text": "राघव भाई… पत्थर तो मैंने एक ही फेंका था… नीचे से ऊपर की तरफ़ दो पत्थर किसने उछाले?!"
+    },
+    {
+      "id": "rs1-watch2",
+      "scene": "watch2",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "pauseBefore": 1.4,
+      "emotion": "uneasy observation as watch screen flickers strangely at 02:14",
+      "text": "ठीक दो बजकर चौदह मिनट पर मेरे बाएँ हाथ की डिजिटल घड़ी की नीली रोशनी दो बार अजीब तरह से काँपी। और ठीक उसी सेकेंड मेरे कानों में रेडियो की एक हल्की सी झनझनाहट आकर रुक गई।"
+    },
+    {
+      "id": "rs1-bridge1",
+      "scene": "bridge",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "pauseBefore": 1.35,
+      "emotion": "tense careful footsteps across a high swaying canyon bridge",
+      "text": "सामने बाँज नाला का पुराना लकड़ी और लोहे के तारों वाला झूला पुल लटक रहा था। नीचे सैकड़ों फीट गहरी खाई सफेद धुँध से भरी थी। हमारे गीले बूटों के नीचे भीगी लकड़ियाँ तेज़ चरमराने लगीं।"
+    },
+    {
+      "id": "rs1-bridge-cable",
+      "scene": "bridge",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "pauseBefore": 0.7,
+      "emotion": "unsettled heavy tension midway on swaying steel cables",
+      "text": "पुल के बीचों-बीच पहुँचते ही मैंने लोहे का जंग खाया तार थामा—और अजीब बात ये थी कि नीचे से हवा रुकने के बावजूद पूरा पुल धीरे-धीरे आगे-पीछे झूल रहा था… जैसे दूसरी तरफ़ किसी भारी वज़न ने पाँव रखा हो।"
+    },
+    {
+      "id": "rs1-aman-bridge",
+      "scene": "bridge",
+      "voice": "AMAN",
+      "fx": "outdoor",
+      "pauseBefore": 0.6,
+      "emotion": "slightly nervous young voice looking down mist gap",
+      "text": "भाई… अजीब बात है ना। इतनी तेज़ हवा में भी नीचे के पेड़ बिल्कुल नहीं हिल रहे… और झींगुर भी अचानक कितने धीमे पड़ गए हैं।"
+    },
+    {
+      "id": "rs1-shelter1",
+      "scene": "shelter",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "pauseBefore": 1.25,
+      "emotion": "wary alertness spotting a corroded tin shelter beside trail",
+      "text": "पुल पार करते ही रास्ते के बाईं तरफ़ जंग खाई टिन की एक पुरानी राहगीर गुमटी दिखी। उसका एक कब्ज़ा टूटा था और लोहे का दरवाज़ा आधा खुला हवा में झूल रहा था।"
+    },
+    {
+      "id": "rs1-shelter2",
+      "scene": "shelter",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "pauseBefore": 0.85,
+      "emotion": "horrified meticulous inspection of clues inside the dark shack",
+      "text": "अंदर टॉर्च डालते ही हम दोनों के हाथ ठिठक गए। कोने में एक खुला पुराना स्टील टिफ़िन ज़मीन पर उल्टा पड़ा था—और टिन की चादर पर अंदर की तरफ़ से ऊपर से नीचे चार गहरी नुकीली खरोंचें बनी थीं… जैसे किसी ने दरवाज़ा अंदर से पकड़े रखने की नाकाम कोशिश की हो।"
+    },
+    {
+      "id": "rs1-shelter-name",
+      "scene": "shelter",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "pauseBefore": 0.7,
+      "emotion": "heavy chilled realization spotting desperate knife scratches by hinge",
+      "text": "खरोंचों के ठीक बग़ल में जंग खाए पेंट पर किसी ने चाकू की नोक से गिनकर चार आड़ी लकीरें काटी थीं… और पांचवीं लकीर बीच में ही तिरछी खिंचकर अधूरी छूट गई थी।"
+    },
+    {
+      "id": "rs1-shelter3",
+      "scene": "shelter",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "pauseBefore": 0.75,
+      "emotion": "low cold dread tracing single-direction muddy footprints",
+      "text": "और चौखट की गीली मिट्टी पर दो लोगों के बूटों के निशान सिर्फ़ बाहर की गहरी झाड़ियों में उतरते दिख रहे थे। वापस ऊपर लौटने का… एक भी निशान नहीं था।"
+    },
+    {
+      "id": "rs1-shelter-tag",
+      "scene": "shelter",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "pauseBefore": 0.8,
+      "emotion": "chilled discovery spotting brass guard whistle covered in dried canyon dirt",
+      "text": "कोने की गीली बेंच पर पीतल की एक पुरानी वन रक्षक सीटी पड़ी थी, जिसके सिरे पर सूखी काली मिट्टी इस तरह चिपकी थी जैसे गिरते हुए किसी ने उसे मुँह तक लाकर छोड़ दिया हो।"
+    },
+    {
+      "id": "rs1-shelter-cold",
+      "scene": "shelter",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pan": 0.15,
+      "pauseBefore": 0.8,
+      "rms": -16.5,
+      "emotion": "whispered uncanny cold shock gripping steel door latch",
+      "text": "पर सबसे ज़्यादा डरावनी बात कुछ और थी। बाहर ठंड थी… मगर इस लोहे की गुमटी के अंदर तापमान इतना गिर चुका था कि बेंच पर बर्फ़ की पतली परत अभी-अभी जमी हुई दिख रही थी।"
+    },
+    {
+      "id": "rs1-cry1",
+      "scene": "crywait",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "pauseBefore": 2.2,
+      "emotion": "breath stopped, frozen whisper as first child cry floats up",
+      "text": "और ठीक उसी दमघोंटू ख़ामोशी में… नीचे बाईं तरफ़ खाई के घने कोहरे से… बिल्कुल तीन साल के किसी डरे हुए बच्चे के सिसकने की आवाज़ ऊपर तैरती हुई आई।"
+    },
+    {
+      "id": "rs1-aman-cry",
+      "scene": "crywait",
+      "voice": "AMAN",
+      "fx": "outdoor",
+      "pauseBefore": 1.5,
+      "emotion": "urgent sympathetic panic wanting to step off trail",
+      "text": "राघव भाई! सुनो… नीचे सच में कोई छोटा बच्चा फँसा है! शायद किसी गाँव वाले का बेटा रास्ता भटक गया है—ठंड से मर जाएगा वो!"
+    },
+    {
+      "id": "rs1-radio-try",
+      "scene": "crywait",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "pauseBefore": 0.65,
+      "emotion": "panicked fast urgent attempt to reach checkpost",
+      "text": "मैंने झटपट कंधे वाला वॉकी दबाया—गोपाल दा! बाँज नाला ब्रिज के नीचे सच में कोई बच्चा रो रहा है! पर स्पीकर से बस तेज़ झरझराती स्टैटिक निकली। पहाड़ी ने सिग्नल निगल लिया था।"
+    },
+    {
+      "id": "rs1-count1",
+      "scene": "countcalls",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 2.2,
+      "emotion": "tight counting panic weighing empathy against Gopal Da's first warning",
+      "text": "पहली सिसकी—लगभग पचास गज नीचे से आई थी। मैंने अमन की बाँह जोर से पकड़ ली… गोपाल दा का पहला नियम मेरे दिमाग़ में चीख़ रहा था।"
+    },
+    {
+      "id": "rs1-count2",
+      "scene": "countcalls",
+      "voice": "NARRATOR",
+      "fx": "door",
+      "pan": -0.35,
+      "pauseBefore": 1.9,
+      "emotion": "horrified realization as second sob moves sharply up underneath bridge pylon",
+      "text": "लेकिन ठीक आठ सेकेंड बाद… दूसरी सिसकी सुनाई दी। और इस बार वो खाई से नहीं—हमारे पुल के ठीक नीचे के खंभे के पास से आ रही थी।"
+    },
+    {
+      "id": "rs1-count-pause",
+      "scene": "countcalls",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pan": -0.1,
+      "pauseBefore": 2.4,
+      "rms": -16.5,
+      "emotion": "holding breath desperately trying to verify Gopal Da's second acoustic rule",
+      "text": "हमने चार सेकेंड साँस रोककर तीसरी आवाज़ का इंतज़ार किया। मेरा पूरा शरीर पसीने से भीग रहा था… कान सिर्फ़ यह पकड़ना चाहते थे कि रोने की लय बदली या नहीं।"
+    },
+    {
+      "id": "rs1-count-third",
+      "scene": "countcalls",
+      "voice": "NARRATOR",
+      "fx": "close",
+      "pan": -0.25,
+      "pauseBefore": 1.8,
+      "rms": -16.0,
+      "emotion": "chilled terror as third sob creeps even closer behind stone edge",
+      "text": "और फिर आई तीसरी सिसकी—अब खाई में नहीं, ठीक हमारे दाहिनी तरफ़ पगडंडी के किनारे सफ़ेद पत्थर के पीछे से! आवाज़ बिल्कुल नन्हे मासूम बच्चे जैसी काँप रही थी…"
+    },
+    {
+      "id": "rs1-count3",
+      "scene": "countcalls",
+      "voice": "AMAN",
+      "fx": "outdoor",
+      "pauseBefore": 0.8,
+      "emotion": "desperate young compassion pulling arm free in cold mist",
+      "text": "वो ख़ुद ऊपर चढ़ने की कोशिश कर रहा है राघव भाई! हम अगर दस सेकेंड भी यहीं खड़े रहे, वो खाई में फिसल जाएगा—बस किनारे से झाँक तो लें!"
+    },
+    {
+      "id": "rs1-step1",
+      "scene": "trailgo",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "pauseBefore": 1.2,
+      "emotion": "conflicted humanity slowly betraying survival training",
+      "text": "नीचे से फिर वही सिसकी आई… अब पहले से ज़्यादा काँपती और कमज़ोर। अमन ढलान की तरफ़ बढ़ चुका था, और इंसानियत के आगे मेरे भी क़दम नहीं रुके। हमने बाईं ढलान के तीन फिसलन भरे पत्थर नीचे उतरे।"
+    },
+    {
+      "id": "rs1-fog-figure",
+      "scene": "trailgo",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pan": 0.25,
+      "pauseBefore": 1.1,
+      "rms": -16.2,
+      "emotion": "paralyzed whisper catching impossibly tall shadow dissolving behind pine",
+      "text": "पर तीसरे पत्थर पर पाँव रखते ही मेरे रोंगटे खड़े हो गए। बीस गज सामने दो देवदारों के बीच एक अजीब सी लंबी आकृति बिल्कुल सीधे खड़ी थी… और टॉर्च घूमते ही बिना किसी आवाज़ के धुँध में पीछे सरक गई।"
+    },
+    {
+      "id": "rs1-step2",
+      "scene": "js1",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "pauseBefore": 1.35,
+      "emotion": "whispering cautiously into wet branches right before violent burst",
+      "text": "हमने अपनी दोनों टॉर्च की तेज़ रोशनी घनी झाड़ियों के अंदर घुमाई और धीमे से पुकारा—अरे बेटा… डरो मत… और तभी—"
+    },
+    {
+      "id": "rs1-mimic1",
+      "scene": "predator",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "pauseBefore": 3.0,
+      "emotion": "shaken gasping shock whipping back toward opposite ridge",
+      "text": "हम दोनों पीछे पत्थर पर गिरते-गिरते बचे! उस झपट्टे के दो ही सेकेंड बाद… वही नन्हे बच्चे की रोने की आवाज़ हमारे ठीक पीछे, साठ गज दूर पुल के दूसरी तरफ़ ऊँची चट्टान से आई!"
+    },
+    {
+      "id": "rs1-mimic2",
+      "scene": "predator",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 0.85,
+      "emotion": "horrified rapid realization connecting wildlife facts with terror",
+      "text": "कोई तीन साल का बच्चा एक पल में बर्फ़ीली गहरी खाई पार नहीं कर सकता। तब गोपाल दा की चेतावनी मेरे दिमाग़ में धमाके की तरह फटी—लोमड़ी, पहाड़ी तेंदुआ, और लकड़बग्घे अँधेरे में हूबहू बच्चे जैसा रोना निकालते हैं।"
+    },
+    {
+      "id": "rs1-mimic3",
+      "scene": "predator",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 0.65,
+      "emotion": "grim chilling explanation of acoustic echo trap",
+      "text": "और खाई की सीधी पत्थर वाली दीवारें उस गूँज को इतना इंसानी बना देती हैं… कि सुनने वाला मदद करने के लिए अपनी सुरक्षित पगडंडी छोड़कर नीचे मौत के मुँह में उतर आए।"
+    },
+    {
+      "id": "rs1-mist-upright",
+      "scene": "predator",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "pauseBefore": 0.85,
+      "emotion": "sickening realization spotting bent tall outline scaling rock face silently",
+      "text": "पर सामने धुँध फटी तो मेरे मुँह से आवाज़ भी नहीं निकली। उस चट्टान पर कोई लोमड़ी नहीं बैठी थी… एक छह-सात फीट लंबी झुकी हुई काली आकृति बिना एक पत्ता हिलाए तने से ऊपर सरक रही थी। वो नक़ल करके हमें ऊपर नीचे फँसा रही थी!"
+    },
+    {
+      "id": "rs1-ambush1",
+      "scene": "ambush",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "pauseBefore": 1.1,
+      "emotion": "breathless panic returning onto bridge and discovering encirclement",
+      "text": "हम हाँफते हुए वापस पुल पर चढ़े और चौकी लौटने वाले रास्ते पर रोशनी मारी—तो नसों में खून जम गया। पगडंडी के दोनों तरफ़ झाड़ियों के बीच चार जोड़ी लाल चमकती आँखें चुपचाप रेंगकर रास्ता घेर चुकी थीं।"
+    },
+    {
+      "id": "rs1-clue-high",
+      "scene": "muffler",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "pauseBefore": 1.2,
+      "emotion": "paralyzed terror staring high up at leafless winter branches",
+      "text": "जब अमन ने घबराकर टॉर्च ऊपर सूखे देवदार की डाल की तरफ़ उठाई—तो उसकी टॉर्च काँपने लगी। ज़मीन से बारह फीट ऊपर एक फटा नीला ऊनी मफ़लर बिना हवा के झूल रहा था… और उसके ठीक नीचे काँटों में अमन के अपने हरे दस्ताने की फटी हुई पट्टी फँसी थी!"
+    },
+    {
+      "id": "rs1-muffler-wind",
+      "scene": "muffler",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "pauseBefore": 0.75,
+      "emotion": "bone-cold stillness observing liquid dripping down off high bark",
+      "text": "और अजीब बात ये थी कि नीचे घास की एक पत्ती तक नहीं हिल रही थी… फिर भी वो मफ़लर धीरे-धीरे गोल घूम रहा था, और उसके ठीक नीचे काली लार जैसी मोटी गाढ़ी बूँदें पत्तों पर टप-टप गिर रही थीं।"
+    },
+    {
+      "id": "rs1-aman-scarf",
+      "scene": "muffler",
+      "voice": "AMAN",
+      "fx": "outdoor",
+      "pauseBefore": 0.65,
+      "emotion": "choked trembling terrified teen voice breaking",
+      "text": "भाई… ये पट्टी तो गुमटी के पास खरोंच लगी थी… वो इतनी ऊँचाई पर ऊपर कैसे पहुंच गई?!"
+    },
+    {
+      "id": "rs1-shout",
+      "scene": "muffler",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "pauseBefore": 0.55,
+      "emotion": "desperate full-lung shout crying for rescue in canyon",
+      "text": "कोई है?! दादा—बचाओ!!"
+    },
+    {
+      "id": "rs1-echo-trap",
+      "scene": "muffler",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pan": -0.1,
+      "pauseBefore": 1.0,
+      "rms": -16.0,
+      "emotion": "frozen horror noticing predator eyes stop blinking simultaneously",
+      "text": "जिस पल मेरी वो चीख़ पहाड़ों से टकराई—पीछे झाड़ियों की चारों जोड़ी लाल आँखें एक साथ झपकना बंद कर गईं। उस अंधेरे में हमने अपनी ख़ुद की आवाज़ उसके सामने परोस दी थी।"
+    },
+    {
+      "id": "rs1-hollow",
+      "scene": "js2",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "pauseBefore": 1.15,
+      "emotion": "rushed panting panic running up rocky bend",
+      "text": "पहाड़ी ने सिर्फ़ हमारी गूँज लौटाई। तभी ऊपर टूटे पुराने देवदार के मोटे खोखले से फिर वही सिसकी सुनाई दी—इतनी पास कि लगा वो अंदर ही छिपा है। मैंने बिना सोचे टॉर्च काले सूराख़ में डाल दी—"
+    },
+    {
+      "id": "rs1-fall1",
+      "scene": "dropped",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 3.2,
+      "emotion": "bruised stunned panic scrambling onto rock after crash",
+      "text": "पैर फिसलते ही मैं गीली चट्टानों से टकराकर नीचे जा गिरा! सिर में तेज़ झनझनाहट गूँजी… और जब काँपते हाथ से अपनी टिमटिमाती टॉर्च संभाली—तो मेरी तरफ़ देखता अमन वहाँ नहीं था।"
+    },
+    {
+      "id": "rs1-fall2",
+      "scene": "dropped",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "pauseBefore": 0.85,
+      "emotion": "frantic rising dread spotting dropped phone light in mud",
+      "text": "दस गज नीचे झाड़ियों के पास कीचड़ में बस उसका टूटा हुआ फ़ोन उल्टा पड़ा था—उसकी सफ़ेद फ्लैशलाइट तिरछी पेड़ों पर चमक रही थी, और घसीटने के निशान सीधे ऊँचे देवदारों के नीचे जाकर ग़ायब थे।"
+    },
+    {
+      "id": "rs1-mud-drag",
+      "scene": "dropped",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "pauseBefore": 0.8,
+      "emotion": "devastated horror inspecting deep heel trenches ending mid-air beneath canopy",
+      "text": "मैं घुटनों के बल कीचड़ पर झुका। अमन के बूट की एड़ियाँ ज़मीन में तीन-तीन इंच धँसी हुई थीं—उसने पूरी ताक़त से ख़ुद को रोका था। मगर देवदार के मोटे तने के ठीक नीचे पहुँचकर वे लकीरें अचानक रुक गईं… आगे कोई घसीटने का निशान नहीं था, क्योंकि उसे ज़मीन से ऊपर खींचा गया था!"
+    },
+    {
+      "id": "rs1-phone-msg",
+      "scene": "dropped",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 0.8,
+      "emotion": "heartbroken shock reading an unfinished unsent text on shattered screen",
+      "text": "जब मैंने अमन का चटका हुआ फ़ोन उठाया, तो उसके नोटपैड पर आख़िरी अधूरा संदेश चमका हुआ था—समय दो बजकर सत्ताईस मिनट… 'राघव भाई, पेड़ों के ऊपर कोई—' शब्द वहीं बीच में टूटा हुआ था।"
+    },
+    {
+      "id": "rs1-lone-breath",
+      "scene": "dropped",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pan": -0.15,
+      "pauseBefore": 1.0,
+      "rms": -16.5,
+      "emotion": "barely audible shaking whisper pinned against freezing slate rock",
+      "text": "उस घने जंगल में अब मैं बिल्कुल अकेला था। मैंने अपनी टॉर्च बंद करके घुटने सीने से लगा लिए… और हर दस गज ऊपर से आती पत्तियों के हिलने की हल्की खड़खड़ाहट गिनने लगा।"
+    },
+    {
+      "id": "rs1-call-aman",
+      "scene": "dropped",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "pauseBefore": 0.7,
+      "emotion": "shouting partner's name desperately in darkness",
+      "text": "अमन!! अमन कहाँ चला गया तू?!"
+    },
+    {
+      "id": "rs1-aman-lure1",
+      "scene": "check",
+      "voice": "AMAN",
+      "fx": "far",
+      "pauseBefore": 1.4,
+      "rms": -17.0,
+      "emotion": "weak pained pleading voice calling from high dark trees",
+      "text": "राघव भाई… पैर फँस गया है… जल्दी ऊपर आ…"
+    },
+    {
+      "id": "rs1-aman-lure2",
+      "scene": "check",
+      "voice": "AMAN",
+      "fx": "far",
+      "source": "rs1-aman-lure1",
+      "pauseBefore": 1.35,
+      "rms": -17.0,
+      "text": "राघव भाई… पैर फँस गया है… जल्दी ऊपर आ…"
+    },
+    {
+      "id": "rs1-aman-lure3",
+      "scene": "check",
+      "voice": "AMAN",
+      "fx": "far",
+      "source": "rs1-aman-lure1",
+      "pauseBefore": 1.35,
+      "rms": -17.0,
+      "text": "राघव भाई… पैर फँस गया है… जल्दी ऊपर आ…"
+    },
+    {
+      "id": "rs1-wave1",
+      "scene": "check",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 0.85,
+      "emotion": "blood-draining analytical shock recognizing rule two",
+      "text": "मेरा बढ़ा हुआ क़दम हवा में ही जम गया। मैंने अपनी साँस रोककर सुना… बच्चे का वो रोना और अमन की ये पुकार—दोनों ठीक तीन-तीन सेकेंड के अंतराल में, एक ही साँस, एक ही टूटे स्वर में बिना हिले दोहराए जा रहे थे।"
+    },
+    {
+      "id": "rs1-wave2",
+      "scene": "check",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 0.5,
+      "emotion": "devastated quiet certainty swallowing terror",
+      "text": "वो अमन नहीं बोल रहा था… उस रात अँधेरे ने मेरी आँखों के सामने अमन की आवाज़ भी पकड़ ली थी।"
+    },
+    {
+      "id": "rs1-silence",
+      "scene": "climax",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pan": 0.1,
+      "pauseBefore": 1.6,
+      "rms": -16.5,
+      "emotion": "barely breathing ice-cold whisper as whole mountain drops mute",
+      "text": "और ठीक उसी पल… अमन की वो आवाज़… झींगुर… हवा की सरसराहट… सब कुछ एक साथ बंद हो गया। पूरे जंगल में क़ब्र जैसा सन्नाटा उतर आया।"
+    },
+    {
+      "id": "rs1-walkie",
+      "scene": "climax",
+      "voice": "GOPAL",
+      "fx": "phone",
+      "pauseBefore": 3.2,
+      "rms": -16.2,
+      "emotion": "frantic horrified older ranger yelling through roaring radio static",
+      "text": "राघव! अमन वापस चौकी नहीं आया! क्या अभी सारी आवाज़ें अचानक बंद हुईं?! सुन—नीचे मत देख, हिम्मत करके सीधे अपने सिर के ऊपर टॉर्च मार… वो हमेशा पेड़ों की ऊँचाई से झुककर देखता है!"
+    },
+    {
+      "id": "rs1-look-up",
+      "scene": "climax",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pan": 0.0,
+      "pauseBefore": 1.1,
+      "rms": -16.0,
+      "emotion": "suffocating slow dread feeling cold pine sap drip onto shoulder",
+      "text": "मेरी उँगली टॉर्च के बटन पर पत्थर हो गई। ठीक मेरे कंधे पर ऊपर से कोई भारी, ठंडी चिपचिपी बूंद टपकी… और मेरे ठीक पीछे कोई बहुत बड़ी, बहुत पुरानी चीज़ टहनियाँ झुकाकर नीचे झुक रही थी।"
+    },
+    {
+      "id": "rs1-impose",
+      "scene": "imposing",
+      "voice": "NARRATOR",
+      "fx": "close",
+      "pauseBefore": 1.25,
+      "rms": -15.5,
+      "emotion": "frozen trembling whisper as scorching heavy breath washes over neck",
+      "text": "तभी मेरी गरदन के ठीक पीछे गीली मिट्टी और गर्म साँसों का भारी झोंका टकराया। काँपते हाथ से मैंने फड़फड़ाती टॉर्च ठीक अपने पीछे… सीधे आसमान की तरफ़ ऊपर उठाई—"
+    },
+    {
+      "id": "rs1-impose-eyes",
+      "scene": "imposing",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pan": 0.0,
+      "pauseBefore": 1.8,
+      "rms": -15.5,
+      "emotion": "paralyzed breathless awe panning beam up impossibly tall tree-like legs",
+      "text": "रोशनी सबसे पहले दो काले सूखे खंभों जैसे पैरों पर पड़ी—छह फीट ऊपर तक कोई कमर नहीं थी। फिर मेरे काँपते हाथ ने टॉर्च और ऊपर उठाई… आठ फीट… दस फीट… उसकी छाती की जगह छाल जैसी फटी चमड़ी और लटकते हुए लंबे काले नाख़ून दिखे।"
+    },
+    {
+      "id": "rs1-impose-antler",
+      "scene": "imposing",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pan": 0.05,
+      "pauseBefore": 1.1,
+      "rms": -15.5,
+      "emotion": "terrorized quiet disbelief seeing horned silhouette blot out stars",
+      "text": "और चौदह फीट की ऊँचाई पर जहाँ देवदार की डालें मुड़ती हैं—उसका लंबा बिना आँखों वाला सफ़ेद कपाल मेरी तरफ़ नीचे झुका था। उसकी सूखी टहनियों जैसे सींगों ने पूरे आसमान के तारे ढँक रखे थे… और लाल अंगारों जैसी दो आँखें बिना झपके मुझे घूर रही थीं।"
+    },
+    {
+      "id": "rs1-rescue",
+      "scene": "dawn",
+      "voice": "NARRATOR",
+      "fx": "outdoor",
+      "pauseBefore": 5.5,
+      "emotion": "stunned breathless gasp as jeep sirens tear open the black ridge",
+      "text": "जिस पल मेरे ऊपर झुकते उन चौदह फीट ऊँचे पंजों ने मुझे दबोचने को हाथ फैलाए—नीचे घाटी के मोड़ से गोपाल दा की फ़ॉरेस्ट जीप की तेज़ हेडलाइट और सायरन सीधा उस चट्टान से टकराए। वो विशाल आकृति बिना एक भी पत्ती हिलाए… ऊपर काले पेड़ों के ऊपर विलीन हो गई।"
+    },
+    {
+      "id": "rs1-ending1",
+      "scene": "dawn",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 1.2,
+      "emotion": "hollow numb dawn recount staring into wet frozen forest mud",
+      "text": "सुबह पाँच बजकर पैंतालीस मिनट पर हथियारबंद गश्ती दल के साथ हम दोबारा उसी ढलान पर पहुँचे। कीचड़ में तेंदुए के सामान्य पंजों के पीछे… दो पैरों पर खड़े अठारह इंच लंबे नुकीले पंजों के गहरे निशान धँसे मिले।"
+    },
+    {
+      "id": "rs1-dogs1",
+      "scene": "dogs",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 1.0,
+      "emotion": "chilling morning observation watching trained mountain tracking dogs panic",
+      "text": "छह बजकर दस मिनट पर पुलिस के दो खोजी कुत्ते पगडंडी पर लाए गए। मगर जैसे ही उन्होंने गुमटी से पांच क़दम आगे सुमित वाले पुराने मोड़ की गंध सूँघी—दोनों प्रशिक्षित कुत्ते पेट के बल कीचड़ में लेटकर कूँकूँ करने लगे। धूप निकलने के बाद भी… उनकी निगाहें सिर्फ़ सीधे देवदारों की चोटियों पर जमी थीं।"
+    },
+    {
+      "id": "rs1-dogs-refuse",
+      "scene": "dogs",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 0.75,
+      "emotion": "grim factual horror describing veteran hound breaking its own leash",
+      "text": "हैंडलर ने चमड़े का पट्टा खींचा तो सबसे बहादुर जर्मन शेफ़र्ड ने ख़ुद अपना कॉलर दाँतों से चबाकर काट डाला… और पूँछ दबाकर बिना मुड़े नीचे घाटी की सड़क पर भाग खड़ा हुआ। बारह साल की सेवा में ऐसा कभी नहीं हुआ था।"
+    },
+    {
+      "id": "rs1-ending2",
+      "scene": "barkclue",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 0.9,
+      "emotion": "slow traumatized awe tilting eyes straight up scarred tree trunk",
+      "text": "फिर गोपाल दा ने टॉर्च गुमटी के बग़ल वाले मोटे देवदार पर ऊपर घुमाई। ज़मीन से ग्यारह फीट की ऊँचाई पर पेड़ की सख़्त छाल में चार-चार इंच गहरे चार पंजों की खरोंचें धँसी थीं… और सबसे ऊपर की डाल में अमन का टूटा हेडलैम्प अभी भी धीमे-धीमे झिलमिला रहा था। अमन… कभी नीचे नहीं मिला।"
+    },
+    {
+      "id": "rs1-dawn-map",
+      "scene": "barkclue",
+      "voice": "NARRATOR",
+      "fx": "room",
+      "pauseBefore": 0.85,
+      "emotion": "heavy somber realization as forestry officers seal upper mountain permanently",
+      "text": "दोपहर बारह बजे तक तीन रेंज अफ़सर ऊपर पहुँचे। उन्होंने खाई में एक भी कदम नीचे नहीं उतारा—बस नक़्शे पर पूरे बाँज नाला सेक्टर को मोटी लाल लकीर से काटकर लिख दिया: अनिश्चितकाल के लिए बंद।"
+    },
+    {
+      "id": "rs1-log-add",
+      "scene": "siege",
+      "voice": "NARRATOR",
+      "fx": "room",
+      "pauseBefore": 1.1,
+      "emotion": "quiet devastated grief watching ranger add one final name to book",
+      "text": "शाम को चौकी लौटने के बाद गोपाल दा ने एक शब्द भी नहीं कहा। उन्होंने काँपते हाथ से मेज़ पर पड़ा हरा लॉगबुक खोला, सुमित और विशाल के ठीक नीचे एक लाल लकीर खींची… और लिख दिया—नवंबर… अमन।"
+    },
+    {
+      "id": "rs1-siege-door",
+      "scene": "siege",
+      "voice": "NARRATOR",
+      "fx": "room",
+      "pauseBefore": 0.75,
+      "emotion": "tight methodical survival fortification inside dim log cabin",
+      "text": "अँधेरा उतरने से पहले मैंने और गोपाल दा ने खिड़कियों पर लकड़ी के भारी तख़्ते कील दिए, दरवाज़े के ऊपर नीचे दोनों लोहे की कुंडियाँ बंद कीं… और मेज़ खींचकर दीवार से सटा दी।"
+    },
+    {
+      "id": "rs1-gen-fail",
+      "scene": "siege",
+      "voice": "NARRATOR",
+      "fx": "room",
+      "pauseBefore": 0.9,
+      "emotion": "tight escalating evening terror as cabin generator coughs out at sunset",
+      "text": "शाम साढ़े छह बजे जब बाहर आसमान लाल से काला होने लगा—चौकी के बाहर लगा पुराना डीज़ल जनरेटर दो बार खाँसकर अचानक बंद हो गया। पूरा कमरा एक झटके में अँधेरे में डूब गया… और दीवार पर सिर्फ़ छोटी लालटेन की काँपती लौ रह गई।"
+    },
+    {
+      "id": "rs1-siege-knock",
+      "scene": "siege",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pan": 0.15,
+      "pauseBefore": 2.2,
+      "rms": -16.0,
+      "emotion": "frozen disbelief hearing heavy thuds high on cabin upper timber roofbeam",
+      "text": "और ठीक तीन मिनट बाद… बाहर पोर्च से दस्तक आई। ठक… ठक… ठक। पर वो आवाज़ दरवाज़े की कुंडी पर नहीं थी—वो दस फीट ऊपर, छत की चौखट के ऊपरी काँच पर सीधी तीन उँगलियों से मारी जा रही थी।"
+    },
+    {
+      "id": "rs1-twist-final",
+      "scene": "horizon",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pan": 0.1,
+      "pauseBefore": 1.35,
+      "rms": -16.2,
+      "emotion": "haunted hopeless whisper staring out of locked cabin window",
+      "text": "देवबन चौकी का भारी लोहे की कुंडी वाला दरवाज़ा भीतर से बंद करके हम दोनों सन्न बैठे ही थे… कि बाहर की खिड़की के धुँधले काँच के पार उसी खाई से फिर वही मशीनी गूँज ऊपर उठी।"
+    },
+    {
+      "id": "rs1-mimic-aman",
+      "scene": "horizon",
+      "voice": "AMAN",
+      "source": "rs1-aman-lure1",
+      "fx": "far",
+      "pauseBefore": 1.25,
+      "captionText": "“राघव भाई… पैर फँस गया है… जल्दी ऊपर आ…”",
+      "text": "राघव भाई… पैर फँस गया है… जल्दी ऊपर आ…"
+    },
+    {
+      "id": "rs1-mimic-raghav-1",
+      "scene": "horizon",
+      "voice": "NARRATOR",
+      "source": "rs1-shout",
+      "fx": "tunnel",
+      "pan": -0.45,
+      "pauseBefore": 0.75,
+      "captionText": "“कोई है?! दादा—बचाओ!!”",
+      "text": "कोई है?! दादा—बचाओ!!"
+    },
+    {
+      "id": "rs1-mimic-raghav-2",
+      "scene": "horizon",
+      "voice": "NARRATOR",
+      "source": "rs1-shout",
+      "fx": "tunnel",
+      "pan": 0.55,
+      "pauseBefore": 0.65,
+      "captionText": "“कोई है?! दादा—बचाओ!!”",
+      "text": "कोई है?! दादा—बचाओ!!"
+    },
+    {
+      "id": "rs1-horizon-chorus",
+      "scene": "horizon",
+      "voice": "AMAN",
+      "source": "rs1-aman-lure1",
+      "fx": "tunnel",
+      "pan": -0.5,
+      "pauseBefore": 0.65,
+      "captionText": "“राघव भाई… पैर फँस गया है… जल्दी ऊपर आ…”",
+      "text": "राघव भाई… पैर फँस गया है… जल्दी ऊपर आ…"
+    },
+    {
+      "id": "rs1-window-rise",
+      "scene": "horizon",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pan": -0.1,
+      "pauseBefore": 1.2,
+      "rms": -16.0,
+      "emotion": "awestruck horrified whisper as colossal creature rises over mountain peaks",
+      "text": "और जैसे ही उन दोनों आवाज़ों ने खिड़की को चारों ओर से घेरना शुरू किया—सामने की काली पहाड़ी के पीछे… सैकड़ों देवदारों से भी कई गुना ऊँचा, सींगों वाला एक दानवाकार साया लाल आसमान को चीरता हुआ धीरे-धीरे ऊपर उठा। उसकी दो दहकती लाल आँखें सीधा हमारी छोटी खिड़की के काँच में झाँक रही थीं।"
+    },
+    {
+      "id": "rs1-rule-final",
+      "scene": "endlaw",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pan": 0,
+      "pauseBefore": 2.0,
+      "tail": 12.0,
+      "rms": -15.8,
+      "emotion": "devastating heavy quiet warning echoing directly into viewer's room",
+      "text": "जंगल की वो चीज़ सिर्फ़ बच्चों की आवाज़ नहीं चुराती… वो हर उस इंसान की आवाज़ पकड़ लेती है, जो अँधेरे में मदद करने बाहर निकलता है। इसलिए आज रात… बाहर कोई भी पुकारे—दरवाज़ा कभी मत खोलना।"
+    }
+  ]
+}

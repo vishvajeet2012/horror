@@ -1,0 +1,230 @@
+{
+  "rp1-hook": {
+    "speech": 7.29,
+    "file": 7.29
+  },
+  "rp1-map1": {
+    "speech": 6.842,
+    "file": 6.961
+  },
+  "rp1-map2": {
+    "speech": 8.417,
+    "file": 8.576
+  },
+  "rp1-map3": {
+    "speech": 5.616,
+    "file": 5.764
+  },
+  "rp1-map4": {
+    "speech": 7.841,
+    "file": 7.933
+  },
+  "rp1-map5": {
+    "speech": 9.706,
+    "file": 9.838
+  },
+  "rp1-cab1": {
+    "speech": 8.809,
+    "file": 8.915
+  },
+  "rp1-cab2": {
+    "speech": 7.211,
+    "file": 7.268
+  },
+  "rp1-sharma1": {
+    "speech": 12.765,
+    "file": 12.779
+  },
+  "rp1-cab3": {
+    "speech": 5.989,
+    "file": 6.137
+  },
+  "rp1-sharma2": {
+    "speech": 13.674,
+    "file": 13.686
+  },
+  "rp1-sharma3": {
+    "speech": 12.675,
+    "file": 12.687
+  },
+  "rp1-sharma4": {
+    "speech": 12.564,
+    "file": 12.577
+  },
+  "rp1-js1-react": {
+    "speech": 10.922,
+    "file": 10.949
+  },
+  "rp1-tea1": {
+    "speech": 6.665,
+    "file": 6.808
+  },
+  "rp1-tea2": {
+    "speech": 12.646,
+    "file": 12.658
+  },
+  "rp1-hist1": {
+    "speech": 8.678,
+    "file": 8.822
+  },
+  "rp1-hist2": {
+    "speech": 6.331,
+    "file": 6.466
+  },
+  "rp1-st1": {
+    "speech": 9.495,
+    "file": 9.495
+  },
+  "rp1-bh1": {
+    "speech": 8.397,
+    "file": 8.411
+  },
+  "rp1-hist3": {
+    "speech": 7.339,
+    "file": 7.415
+  },
+  "rp1-bh2": {
+    "speech": 10.496,
+    "file": 10.51
+  },
+  "rp1-st2": {
+    "speech": 8.627,
+    "file": 8.634
+  },
+  "rp1-bh-mud": {
+    "speech": 5.019,
+    "file": 5.019
+  },
+  "rp1-log1": {
+    "speech": 7.346,
+    "file": 7.452
+  },
+  "rp1-log2": {
+    "speech": 10.355,
+    "file": 10.355
+  },
+  "rp1-log2b": {
+    "speech": 11.364,
+    "file": 11.371
+  },
+  "rp1-bh3": {
+    "speech": 8.593,
+    "file": 8.606
+  },
+  "rp1-st3": {
+    "speech": 7.126,
+    "file": 7.126
+  },
+  "rp1-log3": {
+    "speech": 8.371,
+    "file": 8.503
+  },
+  "rp1-js2-wait": {
+    "speech": 1.814,
+    "file": 1.814
+  },
+  "rp1-js2-react": {
+    "speech": 9.516,
+    "file": 9.593
+  },
+  "rp1-lev1": {
+    "speech": 10.301,
+    "file": 10.43
+  },
+  "rp1-lev1b": {
+    "speech": 8.22,
+    "file": 8.366
+  },
+  "rp1-bh4": {
+    "speech": 11.004,
+    "file": 11.004
+  },
+  "rp1-lev2": {
+    "speech": 13.549,
+    "file": 13.616
+  },
+  "rp1-bh5": {
+    "speech": 5.221,
+    "file": 5.235
+  },
+  "rp1-lev3": {
+    "speech": 7.479,
+    "file": 7.53
+  },
+  "rp1-js3-react": {
+    "speech": 6.885,
+    "file": 6.885
+  },
+  "rp1-boycott1": {
+    "speech": 8.686,
+    "file": 8.761
+  },
+  "rp1-boycott2": {
+    "speech": 11.316,
+    "file": 11.464
+  },
+  "rp1-boycott3": {
+    "speech": 11.467,
+    "file": 11.534
+  },
+  "rp1-boycott4": {
+    "speech": 13.168,
+    "file": 13.317
+  },
+  "rp1-run1": {
+    "speech": 8.765,
+    "file": 8.851
+  },
+  "rp1-run2": {
+    "speech": 8.589,
+    "file": 8.691
+  },
+  "rp1-run2b": {
+    "speech": 11.162,
+    "file": 11.273
+  },
+  "rp1-ghost1": {
+    "speech": 1.489,
+    "file": 1.489
+  },
+  "rp1-run3": {
+    "speech": 9.097,
+    "file": 9.19
+  },
+  "rp1-js4-react": {
+    "speech": 10.197,
+    "file": 10.273
+  },
+  "rp1-clim1": {
+    "speech": 11.734,
+    "file": 11.919
+  },
+  "rp1-clim2": {
+    "speech": 7.427,
+    "file": 7.617
+  },
+  "rp1-clim3": {
+    "speech": 9.41,
+    "file": 9.478
+  },
+  "rp1-clim3b": {
+    "speech": 9.604,
+    "file": 9.766
+  },
+  "rp1-js5-react": {
+    "speech": 9.741,
+    "file": 9.741
+  },
+  "rp1-clim4": {
+    "speech": 11.082,
+    "file": 11.204
+  },
+  "rp1-outro1": {
+    "speech": 7.286,
+    "file": 7.409
+  },
+  "rp1-outro2": {
+    "speech": 10.615,
+    "file": 10.688
+  }
+}
