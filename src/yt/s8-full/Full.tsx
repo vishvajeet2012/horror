@@ -82,6 +82,7 @@ export const S8_YT_SCARES: number[] = [
   mapAt('act5', K5.js1),
   mapAt('act5', K5.js2),
   mapAt('act5', K5.js3),
+  mapAt('act5', K5.js4),
 ];
 
 const TitleCard: React.FC = () => {
@@ -234,7 +235,7 @@ const EndCard: React.FC = () => {
             letterSpacing: 1,
           }}
         >
-          🔴 1/20 नाख़ून अभी बाक़ी है…
+          🔴 चौंसठ का बंधन टूटा · …बीस
         </div>
       </div>
       <div
@@ -262,14 +263,14 @@ const EndCard: React.FC = () => {
           textAlign: 'center',
           fontFamily: FONT.caption,
           fontWeight: 800,
-          fontSize: 46,
+          fontSize: 44,
           lineHeight: 1.35,
           color: '#f4eee6',
           textShadow: OUTLINE,
           opacity: a(0.8),
         }}
       >
-        1964 का वो पहला नाख़ून… आग में क्यों नहीं गला?
+        1964 का आख़िरी बंधन जल गया… अब “…बीस” के बाद क्या होगा?
       </div>
       <ChannelName top={520} opacity={a(1.2)} />
       <SubscribeButton t={t} top={650} opacity={a(1.5)} />

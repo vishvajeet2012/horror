@@ -1169,42 +1169,59 @@ export const S8AmavasFinaleScene: React.FC<{
       </g>
     );
   }
-  if (p < 0.62) {
-    // Emotional Maa + Aaru Embrace beside dying hearth + shed healed pink nails!
+  if (p < 0.58) {
+    // OPTION 1 INTERLUDE: False 2s relief collapses as Maa stares horrified & Nani's 60-yr pinky snaps back pitch black!
+    const q = (p - 0.34) / 0.24;
+    const reBlack = q > 0.38;
     return (
       <g>
-        <S8Room t={t} id="hld" lit={0.82} hearthGlow={0.62} />
-        <Lantern x={240} y={620} t={t} id="s8hdl" s={0.85} lit={0.9} glow={0.95} />
-        <S8Chulha x={820} y={1540} t={t} fire={0.45} s={0.82} />
-        {/* Embracing Silhouettes: Aaru cradling exhausted scarred Maa beside warm firelight */}
-        <g transform="translate(490 1320)">
-          <path d="M -110 220 L -95 -85 C -95 -195 -40 -235 0 -240 C 35 -235 85 -195 95 -85 L 115 220 Z" fill="#171e2b" stroke="#805e3a" strokeWidth={3} />
-          <circle cx={-12} cy={-278} r={42} fill="#141822" stroke="#805e3a" strokeWidth={2.5} />
-          <path d="M 15 220 L 22 -45 C 22 -135 68 -175 112 -170 C 155 -165 178 -95 178 10 L 185 220 Z" fill="#2e1418" stroke="#9e6d42" strokeWidth={3} />
-          <circle cx={92} cy={-215} r={36} fill="#241013" stroke="#9e6d42" strokeWidth={2.5} />
-          {/* Maa's scarred nail-less healed hand gently resting on Aaru's shoulder */}
-          <path d="M 48 -95 L -22 -148" stroke="#6b3e28" strokeWidth={22} strokeLinecap="round" fill="none" />
-          <circle cx={-26} cy={-152} r={14} fill="#78462e" />
-        </g>
-        {/* Foreground shed healthy pink hand inset */}
-        <S8Hand x={235} y={1445} t={t} s={0.78} rot={14} nails={nTuple('pink', 'pink', 'pink', 'pink', 'pink')} />
+        <S8Room t={t} id="hld" lit={0.56 - q * 0.14} hearthGlow={0.45 - q * 0.25} doorOpen={q * 0.28} />
+        <Lantern x={210} y={640} t={t} id="s8hdl" s={0.78} lit={0.85 - q * 0.3} glow={0.75} />
+        <S8Chulha x={540} y={1510} t={t} fire={0.28 - q * 0.18} s={0.88} />
+        {/* Left: Aaru's shed pink nails beside Maa's trembling charred nail-less hands frozen in dread (NO hugs) */}
+        <S8Hand x={235} y={1400} t={t} s={0.84} rot={12} nails={nTuple('pink', 'pink', 'pink', 'pink', 'pink')} />
+        <S8Hand x={440} y={1360} t={t} s={0.94} rot={-6} nails={nTuple('none', 'none', 'none', 'none', 'none')} />
+        {/* Right: Nani's gnarled forearm extending — 60-yr pinky nail regrows pitch-black right in front of them! */}
+        <S8Hand
+          x={785}
+          y={1355}
+          t={t}
+          s={1.12}
+          rot={-10}
+          flipX
+          nails={nTuple(reBlack ? 'black' : 'cut', 'cut', 'cut', 'cut', 'cut')}
+          dripBlack={reBlack ? 1 : 0}
+        />
+        {reBlack && (
+          <ellipse cx={730} cy={1210} rx={125} ry={95} fill={S8_RED} opacity={0.18 + 0.08 * Math.sin(t * 9)} />
+        )}
       </g>
     );
   }
   if (p < 0.85) {
-    // CHAPTER 2 SEED: Close-up on dead cooling gray hearth ash — untouched 1964 pitch-black nail refuses to melt!
-    const vib = Math.sin(t * 24) * 1.8;
+    // OPTION 1 CLIMAX ("…बीस।"): 1964 unbroken nail gleams in ash as broken threshold blooms giant Nakhchuni shadow inward!
+    const cp = (p - 0.58) / 0.27;
+    const vib = Math.sin(t * 24) * 2.2;
+    const lungeIn = cp > 0.72 ? clamp01((cp - 0.72) / 0.22) : 0;
     return (
       <g>
-        <rect width={1080} height={1920} fill="#040407" />
-        <S8Chulha x={540} y={1360} t={t} fire={0.04} s={1.5} />
-        <ellipse cx={540} cy={1380} rx={220} ry={68} fill="#252429" stroke="#100f13" strokeWidth={4} />
-        {/* Single unbroken, unmelted 1964 curved pitch-black nail gleaming crimson in grey ash */}
-        <g transform={`translate(${540 + vib} 1355) rotate(-18) scale(1.65)`}>
+        <S8Room t={t} id="ash5" lit={0.24} doorOpen={0.45 + cp * 0.55} boltOpen={1} hearthGlow={0.08} />
+        <S8Chulha x={540} y={1375} t={t} fire={0.03} s={1.45} />
+        <ellipse cx={540} cy={1395} rx={220} ry={68} fill="#252429" stroke="#100f13" strokeWidth={4} />
+        {/* Untouched curved pitch-black 1964 nail gleaming crimson inside grey cooling hearth ash */}
+        <g transform={`translate(${540 + vib} 1370) rotate(-18) scale(1.65)`}>
           <ellipse cx={0} cy={12} rx={28} ry={10} fill="#050406" opacity={0.65} />
           <path d="M -18 14 C -24 -28 8 -48 26 -14 C 30 6 12 20 -18 14 Z" fill="#06070b" stroke={S8_RED} strokeWidth={3} />
         </g>
-        <ellipse cx={540} cy={1350} rx={165} ry={95} fill={S8_RED} opacity={0.18 + 0.08 * Math.sin(t * 6)} />
+        <ellipse cx={540} cy={1365} rx={170} ry={100} fill={S8_RED} opacity={0.2 + 0.09 * Math.sin(t * 7)} />
+        {/* Towering shadow rising wide inside unlocked black doorway as "…बीस।" approaches */}
+        <g
+          transform={`translate(0 ${(1 - cp) * 90 - lungeIn * 140}) scale(${1 + lungeIn * 0.38})`}
+          style={{ transformOrigin: '540px 1240px' }}
+          opacity={0.28 + cp * 0.5 + lungeIn * 0.22}
+        >
+          <NakhchuniSilhouette x={540} y={1340} t={t} s={1.45} />
+        </g>
       </g>
     );
   }

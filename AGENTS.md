@@ -191,8 +191,9 @@ Instagram insights se skip rate aur avg watch time upar wali table mein jodo (st
   - "Ulta niyam" yahan sirf **beech ka reveal** hai aur P8/P9 tak chhupa rahega (P2 mein "भैया बु…" jaisa misdirect). Final twist: Munni mein naya ghar.
   - P1 mein Munni ki aakhri line ke neeche bahut halki Dadi ki awaaz hai (user ka faisla). Dadi ki saaf awaaz P7 se pehle nahi.
   - Story 8 ka naam: "नाख़ून मत काटना".
-- **Story 8 "नाख़ून मत काटना" (Ch.1 P1–P5 complete; Ch.2 P6–P10 planned):**
-  - Ch.1 (P1–P5) ka Clarity audit + Imposing Ending review: P2 1964→1984 20-saal gap, P1 4% phone-vs-lantern logic, aur P5 `"सो जा, आरू"` + `"एक भूख जलाई है"` (vs *"पोटली जली तो वो भी जलेगी"*) rule-gap noted. Ch.2 (P6–P10) aur kisi bhi P5 v3 re-cut par **Rules 14 & 15** strictly lagu rahenge.
+- **Story 8 "नाख़ून मत काटना" (Ch.1 P1–P5 Option 1 Imposing Finale locked; Ch.2 P6–P10 planned):**
+  - **Ch.1 Option 1 Imposing Finale locked (Dec 2026):** `S8P5` + `YTS8Full` mein cozy `"सो जा, आरू"` aur `"एक भूख जलाई है"` hata diya gaya. Naya ant: potli neeli aag mein jali (2s jhoothi rahat, 19 kaale nakhoon gire) → Maa ke jale haath par muskaan nahi → Nani ki 60-saal kaali ungli phir kaali ugi → 1964 ash nail saabut → Nani (*"हमने उसे मारा नहीं, आरू… चौंसठ से जिसने उसे बाहर रोक रखा था… आज हमने वो आख़िरी बंधन जला दिया!"*) → JS4 `"…बीस।"` 💥 + crimson flash + black → hukm.
+  - **Ch.2 (P6–P10) ke liye Clarity checks:** P1–P4 ke bache notes (P2 `1964→1984` 20-saal gap aur P1 `4%` phone-vs-lantern) Ch.2 / v3 mein saaf rakhein; har part **Rules 14 & 15** paas kare.
 - **Story 1 Chapter 2 "बरसी"** (P6–P15, 10 parts, narrator Maa): scripts `story1/scriptStory/chapter2/` mein hain. Independent review par ~8.5 aaya, ≥ 9 nahi, isliye fixes baaki hain. Finale ke end card par agli kahani ka naam user dega.
 - **Story 6 "चौथा कंधा":**
   - **P1 v2** ban gaya (Nov 2026, 2:18; user ne ~2:16 length manzoor ki). Script: `story6/scriptStory/part01-script.md`.

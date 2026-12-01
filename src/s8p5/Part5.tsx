@@ -55,8 +55,13 @@ export const K = {
   potliFire: s('s8p5-lautey').start - 7.8,
   js3: s('s8p5-lautey').start - 3.6,
   lautey: s('s8p5-lautey').start - 0.2,
+  maaBachi: s('s8p5-maa-bachi').start - 0.2,
+  naniUngli: s('s8p5-nani-ungli').start - 0.2,
   ch2ash: s('s8p5-ch2-ash').start - 0.25,
   ch2nani: s('s8p5-ch2-nani').start - 0.2,
+  bees20: s('s8p5-ch2-bees').start,
+  js4: s('s8p5-ch2-bees').end + 0.02,
+  black4: s('s8p5-ch2-bees').end + 0.42,
   hukm: s('s8p5-hukm').start - 0.2,
   endCard: s('s8p5-cta').start - 0.15,
   cta: s('s8p5-cta').start,
@@ -86,14 +91,17 @@ export const Shot: React.FC<{ t: number }> = ({ t }) => {
   if (t < K.js3) {
     return <S8AmavasFinaleScene t={t} mode="potli-fire" progress={s8Prog(t, K.js2, K.js3)} />;
   }
+  if (t >= K.black4 && t < K.hukm) {
+    return <rect width={1080} height={1920} fill="#010102" />;
+  }
   if (t < K.endCard) {
     const bp =
       t < K.lautey + 1.2
         ? s8Prog(t, K.js3, K.lautey + 1.2) * 0.33
         : t < K.ch2ash
-          ? 0.35 + s8Prog(t, K.lautey + 1.2, K.ch2ash) * 0.26
+          ? 0.35 + s8Prog(t, K.lautey + 1.2, K.ch2ash) * 0.22
           : t < K.hukm
-            ? 0.63 + s8Prog(t, K.ch2ash, K.hukm) * 0.21
+            ? 0.59 + s8Prog(t, K.ch2ash, K.js4) * 0.25
             : 0.86 + s8Prog(t, K.hukm, K.endCard) * 0.13;
     return <S8AmavasFinaleScene t={t} mode="burn-heal-end" progress={bp} />;
   }
@@ -105,7 +113,7 @@ export const SoundDesign: React.FC = () => {
   const H = 'soundeffect/human/';
   const I = 'soundeffect/impacts/';
   const R = 'soundeffect/risers/';
-  const SCARES = [K.js1, K.js2, K.js3];
+  const SCARES = [K.js1, K.js2, K.js3, K.js4];
   const Cue: React.FC<Omit<React.ComponentProps<typeof S8Cue>, 'scares'>> = (p) => <S8Cue {...p} scares={SCARES} />;
   return (
     <>
@@ -117,8 +125,9 @@ export const SoundDesign: React.FC = () => {
       <Cue src="sound/music/torn-threads.mp3" at={K.js1} until={K.twist} vol={0.28} duck={duck} loop fadeIn={0.3} fadeOut={0.4} />
       <Cue src="sound/drones/horror-choir-transition.mp3" at={K.twist - 0.6} until={K.twist + 4.5} vol={0.52} duck={duck} fadeIn={0.2} />
       <Cue src="sound/music/delirium-drone.mp3" at={K.twist} until={K.lautey} vol={0.26} duck={duck} loop fadeIn={0.6} fadeOut={0.5} />
-      <Cue src="sound/music/best2.mp3" at={K.lautey} until={K.ch2ash} vol={0.42} duck={duck} loop fadeIn={0.7} fadeOut={0.12} />
-      <Cue src="sound/music/dark-shadows.mp3" at={K.ch2ash} until={K.endCard} vol={0.3} duck={duck} loop fadeIn={0.25} fadeOut={0.5} />
+      <Cue src="sound/music/haunted-slow-orchestra.mp3" at={K.lautey} until={K.naniUngli + 0.3} vol={0.26} duck={duck} loop fadeIn={0.5} fadeOut={0.12} />
+      <Cue src="sound/drones/horror-choir-transition.mp3" at={K.naniUngli} until={K.ch2nani + 1.5} vol={0.38} duck={duck} fadeIn={0.2} fadeOut={0.4} />
+      <Cue src="sound/music/dark-shadows.mp3" at={K.naniUngli} until={K.endCard} vol={0.28} duck={duck} loop fadeIn={0.25} fadeOut={0.5} />
       <Cue src={`${I}sub-boom.wav`} at={K.title} vol={0.58} duck={duck} />
       <Cue src={`${F}campfire-crackles.mp3`} at={K.bound} until={K.ch2ash} vol={0.48} duck={duck} loop />
       <Cue src={`${F}big-fire-flame-burning.mp3`} at={K.potliFire} until={K.lautey} vol={0.52} duck={duck} />
@@ -159,10 +168,16 @@ export const SoundDesign: React.FC = () => {
       <Cue src={`${H}monster-scream.mp3`} at={K.js3 + 0.05} until={K.lautey} vol={0.9} duck={duck} fadeOut={0.45} />
       <Cue src="sound/ambience/crickets-night-nature.mp3" at={K.lautey} until={END} vol={0.2} duck={duck} loop fadeIn={0.8} />
 
-      {/* Ch2 Seed: 1964 unmelted nail chilling reveal + tap */}
-      <Cue src="sound/drones/mystery-heartbeat-transition.mp3" at={K.ch2ash} until={K.hukm} vol={0.28} duck={duck} fadeIn={0.3} />
-      <Cue src={`${F}steel-clink.wav`} at={K.ch2ash + 0.35} vol={0.76} duck={duck} />
-      <Cue src={`${F}scissors-snip.wav`} at={K.ch2nani - 0.25} vol={0.68} duck={duck} />
+      {/* Option 1 Imposing Climax: Nani pinky re-blackens -> 1964 unmelted nail -> Threshold broken -> JS4 "...बीस।" strike */}
+      <Cue src="sound/drones/mystery-heartbeat-transition.mp3" at={K.naniUngli} until={K.js4} vol={0.26} duck={duck} fadeIn={0.25} />
+      <Cue src={`${F}scissors-snip.wav`} at={K.naniUngli + 1.8} vol={0.72} duck={duck} />
+      <Cue src={`${F}steel-clink.wav`} at={K.ch2ash + 0.35} vol={0.78} duck={duck} />
+      <Cue src={`${F}nail-scratch.wav`} at={K.ch2nani + 4.2} until={K.bees20 - 0.25} vol={0.46} duck={duck} />
+      <Cue src={`${R}thriller-impact-swell.mp3`} at={K.bees20 - 0.9} until={K.js4 + 0.04} vol={0.68} duck={duck} />
+      <Cue src={`${I}hard-horror-hit.mp3`} at={K.js4} vol={1.0} duck={duck} />
+      <Cue src={`${I}sub-boom.wav`} at={K.js4} vol={1.0} duck={duck} />
+      <Cue src={`${H}monster-scream.mp3`} at={K.js4 + 0.04} until={K.js4 + 0.65} vol={0.88} duck={duck} fadeOut={0.18} />
+      <Cue src={`${H}tinnitus-ring.wav`} at={K.js4 + 0.25} until={K.hukm + 0.3} vol={0.35} duck={duck} fadeOut={0.4} />
       <Cue src={`${F}old-door-lock.mp3`} at={K.endCard - 0.2} vol={0.68} duck={duck} />
       <Cue src="sound/music/haunted-slow-orchestra.mp3" at={K.endCard} until={END} vol={0.38} duck={duck} fadeIn={0.7} fadeOut={0.6} />
     </>
@@ -176,24 +191,29 @@ export const S8Part5: React.FC = () => {
   const hit1 = t >= K.js1 && t < K.js1 + 0.45;
   const hit2 = t >= K.js2 && t < K.js2 + 0.45;
   const hit3 = t >= K.js3 && t < K.js3 + 0.55;
-  const shake = hit1 || hit2 || hit3 ? 28 : 2;
+  const hit4 = t >= K.js4 && t < K.js4 + 0.45;
+  const shake = hit1 || hit2 || hit3 || hit4 ? 30 : 2;
   const camPush =
     t >= K.maaDoor && t < K.maaLe
       ? s8Prog(t, K.maaDoor, K.js1)
       : t >= K.angootha && t < K.lautey
         ? s8Prog(t, K.angootha, K.js3)
         : t >= K.ch2ash && t < K.hukm
-          ? s8Prog(t, K.ch2ash, K.ch2nani + 1.5)
+          ? s8Prog(t, K.ch2ash, K.js4)
           : 0.1 + 0.08 * Math.sin(t * 0.5);
   const inEnd = t >= K.endCard && t < SEAM;
   const nailBadge =
-    t >= K.ch2ash
-      ? '🔴 1964 वाला: 1/1 बाकी'
-      : t >= K.lautey
-        ? 'नाख़ून: 0/20'
-        : t >= K.js2 && t < K.potliFire
-          ? '🔴 नाख़ून: 19 → 20?'
-          : '🔴 नाख़ून: 19/20';
+    t >= K.js4
+      ? '🔴 …बीस। बंधन टूटा!'
+      : t >= K.ch2ash
+        ? '🔴 1964 का नाख़ून साबुत!'
+        : t >= K.naniUngli
+          ? '🔴 नानी की उँगली फिर काली!'
+          : t >= K.lautey
+            ? '✓ 19 गिरे · माँ 0/20'
+            : t >= K.js2 && t < K.potliFire
+              ? '🔴 नाख़ून: 19 → 20?'
+              : '🔴 नाख़ून: 19/20';
 
   return (
     <AbsoluteFill style={{ background: '#030304' }}>
@@ -209,6 +229,7 @@ export const S8Part5: React.FC = () => {
       <ColorFlash t={t} at={K.js1} color="#ff2020" peak={0.34} dur={0.2} />
       <ColorFlash t={t} at={K.js2} color="#ff2020" peak={0.4} dur={0.2} />
       <ColorFlash t={t} at={K.js3} color="#3b8fff" peak={0.5} dur={0.28} />
+      <ColorFlash t={t} at={K.js4} color="#ff2020" peak={0.48} dur={0.22} />
       <Vignette strength={0.85} />
       <Grain opacity={0.1} />
 
@@ -237,7 +258,7 @@ export const S8Part5: React.FC = () => {
         </AbsoluteFill>
       )}
 
-      {!inEnd && t < SEAM && (
+      {!inEnd && t < SEAM && !(t >= K.black4 && t < K.hukm) && (
         <Captions t={t} tl={tl} hidden={['s8p5-hook']} top={t < K.title ? 1280 : 1140} />
       )}
       <S8HookOverlay
@@ -259,8 +280,8 @@ export const S8Part5: React.FC = () => {
         subLabel="बीसवाँ नाख़ून"
         counterLabel="🔴 नाख़ून: 19/20"
       />
-      {!inEnd && t >= K.bound && t < K.hukm && (
-        <S8Pill label={nailBadge} opacity={1} red={t < K.lautey || t >= K.ch2ash} />
+      {!inEnd && t >= K.bound && t < K.black4 && (
+        <S8Pill label={nailBadge} opacity={1} red={t < K.lautey || t >= K.naniUngli} />
       )}
       <S8EndCard
         t={t}
@@ -269,9 +290,9 @@ export const S8Part5: React.FC = () => {
         finale
         chapterNext
         nextPart={6}
-        badge="CHAPTER 1 समाप्त · 🔴 नाख़ून: 0/20"
-        question="1964 का पहला नाख़ून… आग में क्यों नहीं गला?"
-        commentPrompt="Chapter 2 (भाग 6) में नानी का कौनसा राज़ खुलेगा?"
+        badge="🔴 चौंसठ का बंधन टूटा · …बीस"
+        question="…बीस के बाद अब क्या होगा?"
+        commentPrompt="चौंसठ का आख़िरी बंधन टूट गया — क्या अब वो घर के अंदर रहेगी?"
       />
       {!inEnd && t >= K.bound && <S8Brand />}
       <SoundDesign />

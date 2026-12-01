@@ -46,9 +46,9 @@
    - "**दिया हुआ नाख़ून सौदा होता है। कटा हुआ… क़ब्ज़ा।**" (isliye dene wala uska nahi banta; jiska kata, wahi uska.)
    - **Kaun de raha tha, ye P4 mein nahi bataya jaata.**
 
-**Twist (sirf P5, Nani bolti hain, phir wahi shabd screen par ≥ 2.5s):** *"बाईस साल से… हर अमावस… ये अपना एक नाख़ून उसे दे रही थी, तेरे बदले। और इन रातों में… रोज़।"*
+**Twist (sirf P5, Nani bolti hain, phir wahi shabd screen par ≥ 2.5s):** *"बाईस साल से… हर अमावस… ये अपना एक नाख़ून उसे दे रही थी, तेरे बदले। और इन रातों में… रोज़।"* (Onscreen: *"माँ 22 साल से… हर अमावस… अपना एक नाख़ून देकर तुम्हें बचा रही थीं।"*)
 **Villain ka kyun (ek line, P5):** *"उसे इस ख़ून का एक बच्चा चाहिए था… माँ के नाख़ून बस उसकी भूख टाल रहे थे।"*
-**Ant (P5 Chapter 1 End + Chapter 2 Seed, saaf):** potli chulhe mein, is ghar ke aangan mein aayi nakhchuni usi aag mein jalti hai. **Aaru ke unnees (haath + pair ke) nakhoon laut-te hain.** **Maa bachti hain**, haath jalte hain, ungliyon par **phir kabhi nakhoon nahi ugte**. **Nani bachti hain**, unki kaali ungli bhi laut-ti hai. **LEKIN chulhe ki thandi raakh mein 1964 wala Nani ka pehla kaala nakhoon nahi galta** — wahi **Chapter 2 (Parts 6–10)** kholta hai!
+**Ant (P5 Option 1 Imposing Finale + Ch.2 Seed, saaf):** potli neeli aag mein jalti hai, **Aaru ke unnees kaale nakhoon girte hain (2s jhoothi rahat). Maa ke haath jal jaate hain aur nakhoon kabhi nahi ugte — par Maa muskurati nahi, kyunki Nani ki chhoti ungli par saath saal wala kaala nakhoon phir se ug aata hai! Chulhe ki thandi raakh mein 1964 wala Nani ka pehla nakhoon bina gale chamakta hai. Nani ka khaufnaak khulasa: *"हमने उसे मारा नहीं, आरू… चौंसठ से जिसने उसे बाहर रोक रखा था… आज हमने वो आख़िरी बंधन जला दिया!"* Phir khule andhere darwaze se sar ke chaaron taraf JS4 `"…बीस।"` 💥 + BLACK → Aaru ka ant hukm.** Isse `"सो जा"` relief aur `"एक भूख"` jhol dono khatam — **Chapter 2 (Parts 6–10)** seedha टूटे बंधन se shuru hota hai!
 
 ### Twist ke clues (≥ 2 baar, par P4 mein bhi khulte nahi)
 | Part | Clue | Kaise |
@@ -71,7 +71,7 @@
 | 2 | काली उँगली | 2/5 | 1/20 | 1964: Nani ka ek nakhoon gaya; tab se wo is ghar ke khoon ke peeche; aag ka niyam · ant mein 5th kat (pair) | **वो नाख़ून ले जाकर… रखती कहाँ है?** |
 | 3 | पोटली | 3/5 | 5/20 | Bhoose ki kothri ki atari mein laal dhaage wali potli; 10 haath ke baad 11vaan pair ka kat | **माँ आधी रात को बाहर… किससे बात कर रही थीं?** |
 | 4 | सौदा | 4/5 | 11/20 | Maa nakhchuni se baat kar rahi thi ("ले जा… पर इसे छोड़ दे"); niyam 8, 9 | **PART 5 · आख़िरी भाग… बीसवाँ नाख़ून किसका होगा?** |
-| 5 | बीसवाँ नाख़ून (Ch 1 Finale) | 5/5 · अमावस | 19/20 | **Twist** + 1964 ka pehla nakhoon chulhe mein nahi gala (Chapter 2 seed) | **CHAPTER 2 (PART 6) में… 1964 का पहला नाख़ून किसका था?** |
+| 5 | बीसवाँ नाख़ून (Ch 1 Finale · Option 1) | 5/5 · अमावस | 19/20 | **Twist** + 2s jhoothi rahat → Nani ki kaali ungli wapas + 1964 bandhan jala → `"…बीस।"` 💥 JS4 | **CHAPTER 2 (PART 6) में… चौंसठ का बंधन टूटा · “…बीस” के बाद अब क्या होगा?** |
 
 **Ginti ka hisaab (10 haath + 10 pair = 20):** kaali ungliyan kundi kholti hain, nakhchuni andar aa kar kaat-ti hai, aur **"हर रात वो पिछली रात से ज़्यादा ले जाती है"**: P1 +1 (1/20) · P2 +4 (5/20) · P3 +6 (11/20, haath poore + 1st pair) · P4 +8 (19/20, pair poore except 1 thumb) → P5 climax.
 

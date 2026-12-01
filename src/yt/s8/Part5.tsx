@@ -13,8 +13,8 @@ const focusAt = (t: number): number => {
   if (t < K.kyun) return 960;
   if (t < K.js3) return 1170 + s8YtEase(s8YtProg(t, K.kyun, K.potliFire + 2.2)) * 130;
   if (t < K.lautey) return 1180;
-  if (t < K.ch2ash) return 1220;
-  if (t < K.hukm) return 1320;
+  if (t < K.ch2ash) return 1280;
+  if (t < K.hukm) return 1250 - s8YtEase(s8YtProg(t, K.ch2ash, K.js4)) * 120;
   return 1410;
 };
 
@@ -29,24 +29,29 @@ export const YtS8Part5: React.FC<{
   const hit1 = t >= K.js1 && t < K.js1 + 0.45;
   const hit2 = t >= K.js2 && t < K.js2 + 0.45;
   const hit3 = t >= K.js3 && t < K.js3 + 0.5;
-  const shake = hit1 || hit2 || hit3 ? 30 : t >= K.potliFire && t < K.js3 ? 10 : 2.5;
+  const hit4 = t >= K.js4 && t < K.js4 + 0.45;
+  const shake = hit1 || hit2 || hit3 || hit4 ? 32 : t >= K.potliFire && t < K.js3 ? 10 : 2.5;
   const camPush =
     t >= K.maaDoor && t < K.maaLe
       ? s8YtProg(t, K.maaDoor, K.js1)
       : t >= K.angootha && t < K.lautey
         ? s8YtProg(t, K.angootha, K.js3)
         : t >= K.ch2ash
-          ? s8YtProg(t, K.ch2ash, K.hukm)
+          ? s8YtProg(t, K.ch2ash, K.js4)
           : 0.35 + 0.22 * Math.sin(t * 0.45);
 
   const nailBadge =
-    t >= K.ch2ash
-      ? '🔴 1/20 अभी बाक़ी है…'
-      : t >= K.lautey
-        ? '✓ 20वाँ बच गया · माँ 0/20'
-        : t >= K.unnees
-          ? '🔴 नाख़ून: 19 → 20?'
-          : '🔴 नाख़ून: 19/20';
+    t >= K.js4
+      ? '🔴 …बीस। बंधन टूटा!'
+      : t >= K.ch2ash
+        ? '🔴 1964 का नाख़ून साबुत!'
+        : t >= K.naniUngli
+          ? '🔴 नानी की उँगली फिर काली!'
+          : t >= K.lautey
+            ? '✓ 19 गिरे · माँ 0/20'
+            : t >= K.unnees
+              ? '🔴 नाख़ून: 19 → 20?'
+              : '🔴 नाख़ून: 19/20';
 
   const twistIn = t >= K.twist && t < K.kyun;
 
@@ -62,8 +67,8 @@ export const YtS8Part5: React.FC<{
       shot={<Shot t={t} />}
       overlays={
         <>
-          {t >= K.bound && t < K.hukm && (
-            <YtS8Pill label={nailBadge} red={t < K.lautey || t >= K.ch2ash} size={32} />
+          {t >= K.bound && t < K.black4 && (
+            <YtS8Pill label={nailBadge} red={t < K.lautey || t >= K.naniUngli} size={32} />
           )}
           {twistIn && (
             <AbsoluteFill style={{ pointerEvents: 'none', justifyContent: 'center' }}>
@@ -104,8 +109,9 @@ export const YtS8Part5: React.FC<{
         { at: K.js1, color: '#ff2020', peak: 0.34, dur: 0.2 },
         { at: K.js2, color: '#ff2020', peak: 0.4, dur: 0.2 },
         { at: K.js3, color: '#3b8fff', peak: 0.5, dur: 0.28 },
+        { at: K.js4, color: '#ff2020', peak: 0.48, dur: 0.22 },
       ]}
-      showCaptions={t >= K.bound && t < K.endCard}
+      showCaptions={t >= K.bound && t < K.endCard && !(t >= K.black4 && t < K.hukm)}
       hidden={['s8p5-hook']}
       sound={<SoundDesign />}
       silent={silent}
