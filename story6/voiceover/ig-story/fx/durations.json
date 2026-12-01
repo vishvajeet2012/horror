@@ -1,0 +1,54 @@
+{
+  "t6-hook1": {
+    "speech": 3.788,
+    "file": 3.788
+  },
+  "t6-chant-a": {
+    "speech": 6.5,
+    "file": 7.964
+  },
+  "t6-chant-b": {
+    "speech": 6.497,
+    "file": 8.088
+  },
+  "t6-hook2": {
+    "speech": 4.134,
+    "file": 4.238
+  },
+  "t6-gali": {
+    "speech": 3.738,
+    "file": 3.897
+  },
+  "t6-amma1": {
+    "speech": 5.192,
+    "file": 5.74
+  },
+  "t6-amma2": {
+    "speech": 3.075,
+    "file": 3.523
+  },
+  "t6-arthi": {
+    "speech": 3.271,
+    "file": 3.348
+  },
+  "t6-chant-c": {
+    "speech": 6.5,
+    "file": 7.964
+  },
+  "t6-chant-d": {
+    "speech": 6.497,
+    "file": 8.088
+  },
+  "t6-babu": {
+    "speech": 4.597,
+    "file": 5.293
+  },
+  "t6-dekha": {
+    "speech": 3.169,
+    "file": 3.306
+  },
+  "t6-kandha": {
+    "speech": 1.13,
+    "file": 1.13
+  }
+}

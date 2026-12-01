@@ -1,0 +1,86 @@
+{
+  "u3-recap": {
+    "speech": 1.053,
+    "file": 1.299
+  },
+  "u3-hook": {
+    "speech": 3.077,
+    "file": 3.201
+  },
+  "u3-raatein": {
+    "speech": 3.323,
+    "file": 3.508
+  },
+  "u3-guddi1": {
+    "speech": 8.111,
+    "file": 8.354
+  },
+  "u3-guddi2": {
+    "speech": 7.859,
+    "file": 8.111
+  },
+  "u3-theek": {
+    "speech": 1.834,
+    "file": 1.958
+  },
+  "u3-nazar": {
+    "speech": 3.794,
+    "file": 3.958
+  },
+  "u3-mandir": {
+    "speech": 3.483,
+    "file": 3.627
+  },
+  "u3-ojha1": {
+    "speech": 4.796,
+    "file": 5.298
+  },
+  "u3-ojha2": {
+    "speech": 3.817,
+    "file": 4.508
+  },
+  "u3-nimbu": {
+    "speech": 4.478,
+    "file": 4.592
+  },
+  "u3-niyam": {
+    "speech": 5.492,
+    "file": 6.263
+  },
+  "u3-gun": {
+    "speech": 3.6,
+    "file": 3.745
+  },
+  "u3-awaaz": {
+    "speech": 3.199,
+    "file": 3.33
+  },
+  "u3-rona": {
+    "speech": 2.8,
+    "file": 2.945
+  },
+  "u3-hansi": {
+    "speech": 2.4,
+    "file": 2.637
+  },
+  "u3-behosh": {
+    "speech": 5.913,
+    "file": 6.062
+  },
+  "u3-jin": {
+    "speech": 3.114,
+    "file": 3.264
+  },
+  "u3-thaali": {
+    "speech": 5.294,
+    "file": 5.448
+  },
+  "u3-bua": {
+    "speech": 4.224,
+    "file": 4.811
+  },
+  "u3-cta": {
+    "speech": 4.172,
+    "file": 4.316
+  }
+}

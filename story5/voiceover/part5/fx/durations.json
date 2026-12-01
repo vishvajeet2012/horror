@@ -1,0 +1,98 @@
+{
+  "u5-recap1": {
+    "speech": 1.91,
+    "file": 1.972
+  },
+  "u5-recap2": {
+    "speech": 2.4,
+    "file": 2.891
+  },
+  "u5-hook": {
+    "speech": 2.852,
+    "file": 2.996
+  },
+  "u5-hosh": {
+    "speech": 5.698,
+    "file": 5.822
+  },
+  "u5-ojha": {
+    "speech": 8.289,
+    "file": 8.99
+  },
+  "u5-haath": {
+    "speech": 3.587,
+    "file": 3.754
+  },
+  "u5-pair": {
+    "speech": 2.365,
+    "file": 2.441
+  },
+  "u5-mantra": {
+    "speech": 14.104,
+    "file": 14.329
+  },
+  "u5-gun": {
+    "speech": 3.2,
+    "file": 3.273
+  },
+  "u5-khamba": {
+    "speech": 3.796,
+    "file": 3.991
+  },
+  "u5-guddi1": {
+    "speech": 1.912,
+    "file": 2.162
+  },
+  "u5-nahi": {
+    "speech": 2.568,
+    "file": 2.788
+  },
+  "u5-guddi2": {
+    "speech": 1.967,
+    "file": 2.236
+  },
+  "u5-ungli": {
+    "speech": 2.848,
+    "file": 2.939
+  },
+  "u5-kya": {
+    "speech": 2.694,
+    "file": 2.933
+  },
+  "u5-chunri": {
+    "speech": 3.427,
+    "file": 3.593
+  },
+  "u5-pandit": {
+    "speech": 1.298,
+    "file": 1.542
+  },
+  "u5-uska": {
+    "speech": 2.865,
+    "file": 3.053
+  },
+  "u5-shukriya": {
+    "speech": 0.932,
+    "file": 1.174
+  },
+  "u5-sach": {
+    "speech": 2.026,
+    "file": 2.117
+  },
+  "u5-nishaan": {
+    "speech": 4.105,
+    "file": 4.244
+  },
+  "u5-lauti": {
+    "speech": 2.961,
+    "file": 3.043
+  },
+  "u5-hansi": {
+    "speech": 2.4,
+    "file": 2.891
+  },
+  "u5-cta": {
+    "speech": 5.754,
+    "file": 5.894
+  }
+}

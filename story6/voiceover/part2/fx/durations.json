@@ -1,0 +1,118 @@
+{
+  "s6p2-recap": {
+    "speech": 3.286,
+    "file": 3.299
+  },
+  "s6p2-hook2": {
+    "speech": 5.111,
+    "file": 5.172
+  },
+  "s6p2-khatra": {
+    "speech": 6.05,
+    "file": 6.137
+  },
+  "s6p2-maa1": {
+    "speech": 4.393,
+    "file": 4.908
+  },
+  "s6p2-dekha": {
+    "speech": 4.003,
+    "file": 4.124
+  },
+  "s6p2-papa": {
+    "speech": 3.547,
+    "file": 3.561
+  },
+  "s6p2-maa2": {
+    "speech": 6.488,
+    "file": 6.488
+  },
+  "s6p2-shaam": {
+    "speech": 1.574,
+    "file": 1.728
+  },
+  "s6p2-dukaan": {
+    "speech": 3.793,
+    "file": 4.04
+  },
+  "s6p2-kabhi": {
+    "speech": 2.462,
+    "file": 2.559
+  },
+  "s6p2-yaad": {
+    "speech": 4.263,
+    "file": 4.322
+  },
+  "s6p2-raat": {
+    "speech": 2.577,
+    "file": 2.718
+  },
+  "s6p2-ulte": {
+    "speech": 3.534,
+    "file": 3.718
+  },
+  "s6p2-khaali": {
+    "speech": 4.06,
+    "file": 4.154
+  },
+  "s6p2-arthi": {
+    "speech": 5.65,
+    "file": 5.827
+  },
+  "s6p2-chant-a": {
+    "speech": 6.5,
+    "file": 7.964
+  },
+  "s6p2-chant-b": {
+    "speech": 6.497,
+    "file": 8.088
+  },
+  "s6p2-chant-out-a": {
+    "speech": 6.5,
+    "file": 6.698
+  },
+  "s6p2-chant-out-b": {
+    "speech": 6.497,
+    "file": 6.733
+  },
+  "s6p2-ro": {
+    "speech": 2.557,
+    "file": 2.65
+  },
+  "s6p2-chutki1": {
+    "speech": 4.104,
+    "file": 4.226
+  },
+  "s6p2-kheecha": {
+    "speech": 3.892,
+    "file": 4.027
+  },
+  "s6p2-cheekh": {
+    "speech": 0.591,
+    "file": 0.867
+  },
+  "s6p2-bhaaga": {
+    "speech": 5.16,
+    "file": 5.302
+  },
+  "s6p2-bache": {
+    "speech": 3.938,
+    "file": 4.052
+  },
+  "s6p2-baans": {
+    "speech": 4.625,
+    "file": 4.77
+  },
+  "s6p2-bulana": {
+    "speech": 3.438,
+    "file": 3.46
+  },
+  "s6p2-cta2": {
+    "speech": 3.222,
+    "file": 3.382
+  },
+  "s6p2-chant-loop": {
+    "speech": 2.789,
+    "file": 4.224
+  }
+}

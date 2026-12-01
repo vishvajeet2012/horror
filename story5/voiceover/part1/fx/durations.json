@@ -1,0 +1,86 @@
+{
+  "u1-hook": {
+    "speech": 4.478,
+    "file": 4.604
+  },
+  "u1-maine": {
+    "speech": 4.804,
+    "file": 4.866
+  },
+  "u1-shaadi": {
+    "speech": 3.22,
+    "file": 3.476
+  },
+  "u1-bua": {
+    "speech": 6.412,
+    "file": 6.412
+  },
+  "u1-bus": {
+    "speech": 7.008,
+    "file": 7.085
+  },
+  "u1-ghanti": {
+    "speech": 4.579,
+    "file": 4.699
+  },
+  "u1-utaara": {
+    "speech": 7.72,
+    "file": 7.83
+  },
+  "u1-phone": {
+    "speech": 2.761,
+    "file": 2.93
+  },
+  "u1-hansi": {
+    "speech": 3.2,
+    "file": 3.798
+  },
+  "u1-chup": {
+    "speech": 4.279,
+    "file": 4.34
+  },
+  "u1-payal": {
+    "speech": 4.322,
+    "file": 4.496
+  },
+  "u1-ruka": {
+    "speech": 2.307,
+    "file": 2.445
+  },
+  "u1-ghar": {
+    "speech": 5.39,
+    "file": 5.456
+  },
+  "u1-dadi": {
+    "speech": 2.759,
+    "file": 3.441
+  },
+  "u1-raat": {
+    "speech": 3.691,
+    "file": 3.815
+  },
+  "u1-gun": {
+    "speech": 2.63,
+    "file": 4.225
+  },
+  "u1-aankh": {
+    "speech": 3.217,
+    "file": 3.391
+  },
+  "u1-chunri": {
+    "speech": 5.387,
+    "file": 5.535
+  },
+  "u1-nishaan": {
+    "speech": 6.28,
+    "file": 6.408
+  },
+  "u1-hansi2": {
+    "speech": 2.4,
+    "file": 2.891
+  },
+  "u1-cta": {
+    "speech": 5.23,
+    "file": 5.354
+  }
+}

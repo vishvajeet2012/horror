@@ -1,0 +1,134 @@
+{
+  "s6p5-recap": {
+    "speech": 2.516,
+    "file": 2.676
+  },
+  "s6p5-hook": {
+    "speech": 4.733,
+    "file": 4.917
+  },
+  "s6p5-maa-kis": {
+    "speech": 3.881,
+    "file": 4.315
+  },
+  "s6p5-papase": {
+    "speech": 3.9,
+    "file": 4.012
+  },
+  "s6p5-mare": {
+    "speech": 5.523,
+    "file": 5.537
+  },
+  "s6p5-paanch": {
+    "speech": 3.063,
+    "file": 3.063
+  },
+  "s6p5-kyun": {
+    "speech": 4.059,
+    "file": 4.74
+  },
+  "s6p5-cheekh": {
+    "speech": 2.567,
+    "file": 3.037
+  },
+  "s6p5-tabadla": {
+    "speech": 5.813,
+    "file": 6.302
+  },
+  "s6p5-sachvan": {
+    "speech": 4.476,
+    "file": 4.622
+  },
+  "s6p5-mera": {
+    "speech": 3.975,
+    "file": 4.048
+  },
+  "s6p5-hosh": {
+    "speech": 2.386,
+    "file": 2.458
+  },
+  "s6p5-kursi": {
+    "speech": 3.589,
+    "file": 3.662
+  },
+  "s6p5-koshish": {
+    "speech": 5.754,
+    "file": 5.767
+  },
+  "s6p5-kafan": {
+    "speech": 5.74,
+    "file": 5.839
+  },
+  "s6p5-chant-a": {
+    "speech": 6.5,
+    "file": 7.964
+  },
+  "s6p5-bagal": {
+    "speech": 3.042,
+    "file": 3.117
+  },
+  "s6p5-purkhe": {
+    "speech": 4.097,
+    "file": 4.23
+  },
+  "s6p5-pret": {
+    "speech": 0.778,
+    "file": 0.846
+  },
+  "s6p5-nahi": {
+    "speech": 4.158,
+    "file": 4.256
+  },
+  "s6p5-meramanu": {
+    "speech": 0.97,
+    "file": 0.984
+  },
+  "s6p5-haath": {
+    "speech": 5.392,
+    "file": 5.519
+  },
+  "s6p5-pair": {
+    "speech": 2.449,
+    "file": 2.46
+  },
+  "s6p5-ramnaam": {
+    "speech": 1.367,
+    "file": 1.519
+  },
+  "s6p5-chant-b": {
+    "speech": 6.497,
+    "file": 8.088
+  },
+  "s6p5-char": {
+    "speech": 1.408,
+    "file": 2.067
+  },
+  "s6p5-peeche": {
+    "speech": 3.69,
+    "file": 3.824
+  },
+  "s6p5-dekha": {
+    "speech": 1.371,
+    "file": 1.569
+  },
+  "s6p5-log": {
+    "speech": 3.062,
+    "file": 3.216
+  },
+  "s6p5-agar": {
+    "speech": 5.765,
+    "file": 5.929
+  },
+  "s6p5-ghumana": {
+    "speech": 0.886,
+    "file": 1.016
+  },
+  "s6p5-jaana": {
+    "speech": 1.883,
+    "file": 2.018
+  },
+  "s6p5-cta": {
+    "speech": 5.924,
+    "file": 6.04
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "s6p5-recap": {
+    "speech": 2.516,
+    "file": 2.676
+  },
+  "s6p5-hook2": {
+    "speech": 5.579,
+    "file": 5.71
+  },
+  "s6p5-chita": {
+    "speech": 4.272,
+    "file": 4.421
+  },
+  "s6p5-amma-aaj": {
+    "speech": 11.537,
+    "file": 11.88
+  },
+  "s6p5-sfx-thaali": {
+    "speech": 0.643,
+    "file": 0.859
+  },
+  "s6p5-sfx-thump": {
+    "speech": 1.1,
+    "file": 1.193
+  },
+  "s6p5-sfx-chhann": {
+    "speech": 0.71,
+    "file": 0.71
+  },
+  "s6p5-kuchh": {
+    "speech": 3.189,
+    "file": 3.343
+  },
+  "s6p5-diya": {
+    "speech": 3.11,
+    "file": 3.28
+  },
+  "s6p5-maa-q": {
+    "speech": 0.635,
+    "file": 0.699
+  },
+  "s6p5-bhaap": {
+    "speech": 3.063,
+    "file": 3.227
+  },
+  "s6p5-ghuma": {
+    "speech": 3.553,
+    "file": 3.646
+  },
+  "s6p5-ghadi": {
+    "speech": 3.641,
+    "file": 3.818
+  },
+  "s6p5-rahat": {
+    "speech": 4.104,
+    "file": 4.238
+  },
+  "s6p5-chant-far": {
+    "speech": 3.6,
+    "file": 5.109
+  },
+  "s6p5-dhaaga2": {
+    "speech": 3.951,
+    "file": 4.102
+  },
+  "s6p5-chant-door": {
+    "speech": 3.4,
+    "file": 3.562
+  },
+  "s6p5-pret5": {
+    "speech": 2.864,
+    "file": 2.952
+  },
+  "s6p5-chhodo": {
+    "speech": 2.181,
+    "file": 2.394
+  },
+  "s6p5-maa-kis2": {
+    "speech": 2.552,
+    "file": 3.016
+  },
+  "s6p5-papase": {
+    "speech": 3.9,
+    "file": 4.012
+  },
+  "s6p5-mare": {
+    "speech": 5.523,
+    "file": 5.537
+  },
+  "s6p5-paanch": {
+    "speech": 3.063,
+    "file": 3.063
+  },
+  "s6p5-lucknow": {
+    "speech": 3.112,
+    "file": 3.112
+  },
+  "s6p5-mare-the": {
+    "speech": 4.363,
+    "file": 4.497
+  },
+  "s6p5-hosh": {
+    "speech": 2.386,
+    "file": 2.458
+  },
+  "s6p5-kursi": {
+    "speech": 3.589,
+    "file": 3.662
+  },
+  "s6p5-jaane": {
+    "speech": 6.213,
+    "file": 6.936
+  },
+  "s6p5-papa-khol": {
+    "speech": 3.286,
+    "file": 3.299
+  },
+  "s6p5-chant-room": {
+    "speech": 5.2,
+    "file": 5.914
+  },
+  "s6p5-cta2": {
+    "speech": 2.555,
+    "file": 2.686
+  }
+}

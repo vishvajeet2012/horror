@@ -1,0 +1,32 @@
+{
+  "_note": "Story 4 (सुरंग 33) Part 3 'बड़ोग' audio source of truth (story text: surang-33-story.md). Starts on Part 2's last line (a fresh take of its last sentence, whispered). Narrator = Apvarg, tunnel echo a little louder again (surang 0.38). Dhaniram and Apvarg talk outside the railway quarter at Barog (outdoor). The copy whispers in the taxi from the back seat that turns out to be empty (whisper-around).",
+  "composition": "S4P3",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/part3",
+  "voices": {
+    "NARRATOR": { "id": "2f4654989a3147b0a775db4f9a13ae74", "name": "janam (Apvarg)", "speed": 0.9 },
+    "DISHU": { "id": "6e596a1d9dab47f6b130983b8db64ab9", "name": "Sweety Banaras", "speed": 1 },
+    "DHANIRAM": { "id": "e196010bae9b4f358c668a50ff66f746", "name": "Amit ji (old storyteller)", "speed": 0.9 }
+  },
+  "segments": [
+    { "id": "s4p3-recap", "scene": "recap", "voice": "DISHU", "fx": "whisper-around", "pauseBefore": 0.4, "emotion": "calm, cold, slow whisper, almost tender", "text": "जो चीज़ अँधेरे से बनी हो… उसकी परछाईं नहीं होती।" },
+    { "id": "s4p3-hook", "scene": "taxi", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.38, "pauseBefore": 1.0, "emotion": "low, determined, a little scared", "text": "अगली सुबह, दिशु के जागने से पहले… मैं टैक्सी लेकर बड़ोग पहुँच गया। ट्रेन वाले वो बूढ़े अंकल… वहीं उतरे थे।" },
+    { "id": "s4p3-quarter", "scene": "quarter", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.38, "pauseBefore": 3.0, "emotion": "slow, calm storyteller", "text": "रेलवे क्वार्टर के बाहर वही अंकल बैठे थे। धनीराम। चालीस साल इसी सुरंग में गैंगमैन रहे।" },
+    { "id": "s4p3-diya", "scene": "uncle", "voice": "DHANIRAM", "fx": "outdoor", "pauseBefore": 1.0, "emotion": "old man, without looking up, quiet, knowing, sad", "text": "तूने हाथ दे दिया ना?" },
+    { "id": "s4p3-andar", "scene": "uncle", "voice": "NARRATOR", "fx": "outdoor", "pauseBefore": 0.7, "emotion": "young man, desperate, pleading", "text": "वो दिशु नहीं है, अंकल। असली दिशु… अभी भी अंदर है।" },
+    { "id": "s4p3-barog", "scene": "legend", "voice": "DHANIRAM", "fx": "outdoor", "pauseBefore": 1.0, "emotion": "old storyteller, slow, grave, telling an old legend", "text": "कहते हैं, अंग्रेज़ इंजीनियर बड़ोग ने इसी पहाड़ पर ख़ुद को गोली मार ली थी। तब से ये सुरंग कभी ख़ाली नहीं रहती।" },
+    { "id": "s4p3-maangti", "scene": "uncle2", "voice": "DHANIRAM", "fx": "outdoor", "pauseBefore": 1.2, "emotion": "old man, low, ominous", "text": "सर्दियों में अँधेरे में हाथ माँगती है। जो हाथ दे… उसके साथ कोई और बाहर आता है।" },
+    { "id": "s4p3-paanch", "scene": "rules", "voice": "DHANIRAM", "fx": "outdoor", "pauseBefore": 0.9, "emotion": "old man, slow, serious, counting", "text": "पाँच रातें। पाँचवीं रात तीन बजकर तैंतीस मिनट तक असली को वापस नहीं लाया… तो वो हमेशा के लिए सुरंग की हो जाएगी।" },
+    { "id": "s4p3-wapas", "scene": "walkin", "voice": "DHANIRAM", "fx": "outdoor", "pauseBefore": 0.9, "emotion": "old man, slow, instructing, grave", "text": "वापस लाना है, तो नकली को साथ लेकर पैदल अंदर जाना। अँधेरे में दोनों हाथ माँगेंगी… सही हाथ पकड़ना।" },
+    { "id": "s4p3-ek", "scene": "oneout", "voice": "DHANIRAM", "fx": "outdoor", "pauseBefore": 1.2, "emotion": "old man, very slow, heavy warning, almost a whisper", "text": "और याद रख… एक बाहर आएगी… तो एक अंदर रहेगा।" },
+    { "id": "s4p3-kaise", "scene": "uncle3", "voice": "NARRATOR", "fx": "outdoor", "pauseBefore": 1.6, "emotion": "young man, quiet, unsettled question", "text": "आपको ये सब कैसे पता?" },
+    { "id": "s4p3-bhai", "scene": "uncle3", "voice": "DHANIRAM", "fx": "outdoor", "pauseBefore": 1.0, "emotion": "old man remembering, voice heavy with guilt", "text": "चालीस साल पहले… मेरा छोटा भाई मेरे साथ था। सुरंग में मैंने उसका हाथ पकड़ा था।" },
+    { "id": "s4p3-chaubis", "scene": "brother", "voice": "DHANIRAM", "fx": "outdoor", "pauseBefore": 3.2, "emotion": "old man, broken voice, barely holding back tears", "text": "चालीस साल हो गए… वो आज भी चौबीस का है।" },
+    { "id": "s4p3-himmat", "scene": "uncle4", "voice": "DHANIRAM", "fx": "outdoor", "pauseBefore": 3.0, "emotion": "old man, ashamed, quiet, slow", "text": "मैं उसे वापस नहीं ला पाया। क्योंकि अंदर रुकने की हिम्मत… मुझमें नहीं थी।" },
+    { "id": "s4p3-wapsi", "scene": "road", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.38, "pauseBefore": 2.0, "emotion": "low, uneasy storyteller", "text": "वापसी में टैक्सी सुरंग के ऊपर वाली सड़क से गुज़री।" },
+    { "id": "s4p3-bata", "scene": "mirror", "voice": "DISHU", "fx": "whisper-around", "pauseBefore": 2.2, "emotion": "soft, amused, cold whisper right behind his ear", "text": "धनीराम अंकल ने सब बता दिया ना? तो सोच लो, अपवर्ग… अंदर कौन रहेगा? वो… या तुम?" },
+    { "id": "s4p3-khaali", "scene": "seat", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.38, "pauseBefore": 1.4, "emotion": "terrified whisper", "text": "मैंने पलटकर देखा। पिछली सीट ख़ाली थी।" },
+    { "id": "s4p3-cta", "scene": "cta", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.38, "pauseBefore": 3.6, "tail": 1.8, "emotion": "slow, low, asking the listener", "text": "आप अपवर्ग की जगह होते… तो किसे अंदर छोड़ते? कमेंट करो। भाग चार के लिए फ़ॉलो करो… हॉन्टेड टून्स।", "captionText": "आप अपवर्ग की जगह होते… तो किसे अंदर छोड़ते? कमेंट करो। Follow करो… @hauntedtoons.horror" }
+  ]
+}

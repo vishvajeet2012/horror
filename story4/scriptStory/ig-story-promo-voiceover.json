@@ -1,0 +1,13 @@
+{
+  "_note": "Instagram Story promo (~15s) asking viewers of 'जवाब मत देना' to watch Story 4 'सुरंग 33' on the page. All lines are Part 1 takes (reuse); the tail holds the jumpscare and the end card.",
+  "composition": "IGS4",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/ig-story",
+  "voices": {},
+  "segments": [
+    { "id": "igs4-cold", "scene": "cold", "voice": "DISHU", "fx": "tunnel", "reuse": "story4/voiceover/part1/fx/s4p1-cold.wav", "pauseBefore": 0.2, "text": "अपवर्ग… मेरा हाथ पकड़…" },
+    { "id": "igs4-hook", "scene": "tunnel", "voice": "NARRATOR", "fx": "narrator-surang", "reuse": "story4/voiceover/part1/fx/s4p1-hook.wav", "pauseBefore": 0.2, "text": "कालका-शिमला टॉय ट्रेन जब सुरंग नंबर तैंतीस में घुसती है… तो ढाई मिनट तक घुप्प अँधेरा रहता है।" },
+    { "id": "igs4-badal", "scene": "copy", "voice": "NARRATOR", "fx": "narrator-surang", "reuse": "story4/voiceover/part1/fx/s4p1-badal.wav", "pauseBefore": 0.2, "tail": 3.8, "text": "उन ढाई मिनटों में… दिशु बदल गई।" }
+  ]
+}

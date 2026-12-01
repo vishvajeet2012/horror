@@ -1,0 +1,134 @@
+{
+  "s6p6-recap": {
+    "speech": 5.523,
+    "file": 5.537
+  },
+  "s6p6-hook": {
+    "speech": 5.232,
+    "file": 5.444
+  },
+  "s6p6-daav": {
+    "speech": 4.304,
+    "file": 4.381
+  },
+  "s6p6-paanch": {
+    "speech": 3.222,
+    "file": 3.403
+  },
+  "s6p6-cheekh": {
+    "speech": 2.567,
+    "file": 3.037
+  },
+  "s6p6-mera": {
+    "speech": 3.975,
+    "file": 4.048
+  },
+  "s6p6-hosh": {
+    "speech": 2.386,
+    "file": 2.458
+  },
+  "s6p6-bhaap": {
+    "speech": 3.335,
+    "file": 3.428
+  },
+  "s6p6-chutki": {
+    "speech": 4.512,
+    "file": 5.212
+  },
+  "s6p6-twist": {
+    "speech": 6.852,
+    "file": 7.001
+  },
+  "s6p6-zinda": {
+    "speech": 3.904,
+    "file": 4.036
+  },
+  "s6p6-pret": {
+    "speech": 3.499,
+    "file": 3.621
+  },
+  "s6p6-nahi": {
+    "speech": 4.158,
+    "file": 4.256
+  },
+  "s6p6-haath": {
+    "speech": 5.392,
+    "file": 5.519
+  },
+  "s6p6-ruke": {
+    "speech": 4.725,
+    "file": 4.88
+  },
+  "s6p6-pair": {
+    "speech": 2.449,
+    "file": 2.46
+  },
+  "s6p6-meramanu": {
+    "speech": 0.97,
+    "file": 0.984
+  },
+  "s6p6-purkhe": {
+    "speech": 4.097,
+    "file": 4.23
+  },
+  "s6p6-kyun": {
+    "speech": 7.451,
+    "file": 7.589
+  },
+  "s6p6-ramnaam": {
+    "speech": 1.367,
+    "file": 1.519
+  },
+  "s6p6-chant-a": {
+    "speech": 7.384,
+    "file": 7.627
+  },
+  "s6p6-chant-b": {
+    "speech": 6.497,
+    "file": 6.733
+  },
+  "s6p6-chant-c": {
+    "speech": 7.384,
+    "file": 7.627
+  },
+  "s6p6-ginti": {
+    "speech": 3.725,
+    "file": 4.23
+  },
+  "s6p6-char": {
+    "speech": 1.408,
+    "file": 2.067
+  },
+  "s6p6-bas": {
+    "speech": 2.695,
+    "file": 2.865
+  },
+  "s6p6-bhaari": {
+    "speech": 4.054,
+    "file": 4.193
+  },
+  "s6p6-nahibhaaga": {
+    "speech": 1.625,
+    "file": 1.799
+  },
+  "s6p6-lakeer": {
+    "speech": 3.065,
+    "file": 3.19
+  },
+  "s6p6-muskaan": {
+    "speech": 4.074,
+    "file": 4.194
+  },
+  "s6p6-subah": {
+    "speech": 7.505,
+    "file": 7.584
+  },
+  "s6p6-hukum": {
+    "speech": 7.15,
+    "file": 7.317
+  },
+  "s6p6-chant-far": {
+    "speech": 2.239,
+    "file": 3.839
+  }
+}

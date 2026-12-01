@@ -1,0 +1,29 @@
+{
+  "_note": "Story 6 (चौथा कंधा) trailer (~58s), before Part 1. Nothing that gives away the twist: no Papa, no Maa, no Chutki (their voices are not cast yet). Cold open: bamboo creak and a far chant with no footsteps; the hook to the viewer over a cot with its feet to the door; the lane by day; Amma's rule from her window; the night lane, the bier on three shoulders with the fourth pole dragging; the register with Manu's name struck out; the three heads turn (the film song's chorus comes back exactly on this hit, very low); a whisper 'कंधा…'; title and end card. The chant is two voices (PITAR deep + PITAR2 old) layered as overlays, reused for the night scene with 'source'.",
+  "composition": "IGS6",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/ig-story",
+  "voices": {
+    "NARRATOR": { "id": "2f4654989a3147b0a775db4f9a13ae74", "name": "janam (Manu, first person)", "speed": 0.9 },
+    "AMMA": { "id": "3f2fd929173049bc95de9b3ef49e4f23", "name": "Old crying India woman (Amma at the upstairs window)", "speed": 0.88 },
+    "BABU": { "id": "e196010bae9b4f358c668a50ff66f746", "name": "Amit ji (the register munshi at Manikarnika)", "speed": 0.88 },
+    "PITAR": { "id": "015e4f0be89c4c7b834ac30876597fc0", "name": "Viraj (deep): the bearers' chant and whisper", "speed": 0.8 },
+    "PITAR2": { "id": "e196010bae9b4f358c668a50ff66f746", "name": "Amit ji: second layer of the chant", "speed": 0.8 }
+  },
+  "segments": [
+    { "id": "t6-hook1", "scene": "hook", "voice": "NARRATOR", "fx": "ear", "pan": 0, "pauseBefore": 2.6, "emotion": "very low, slow, intimate, asking the listener directly in the dark, a little menacing", "text": "अभी… आप लेटे हुए हो ना? आपके पैर किस तरफ़ हैं?" },
+    { "id": "t6-chant-a", "scene": "hook", "voice": "PITAR", "fx": "far", "overlay": { "ref": "t6-hook1", "edge": "start", "offset": -2.4 }, "maxLen": 6.5, "emotion": "slow heavy monotone chant of men carrying a funeral bier at night, low, flat, no emotion", "text": "राम… नाम… सत्य है… राम… नाम… सत्य है…" },
+    { "id": "t6-chant-b", "scene": "hook", "voice": "PITAR2", "fx": "far", "overlay": { "ref": "t6-hook1", "edge": "start", "offset": -2.25 }, "maxLen": 6.5, "emotion": "slow heavy monotone chant of old men carrying a funeral bier at night, low, flat", "text": "राम… नाम… सत्य है… राम… नाम… सत्य है…" },
+    { "id": "t6-hook2", "scene": "hook", "voice": "NARRATOR", "pauseBefore": 0.9, "emotion": "low, slow, a quiet warning", "text": "अगर दरवाज़े की तरफ़ हैं… तो घुमा लो। ऐसे सिर्फ़ मुर्दों को लिटाते हैं।" },
+    { "id": "t6-gali", "scene": "gali", "voice": "NARRATOR", "pauseBefore": 1.7, "emotion": "low storyteller, uneasy", "text": "बनारस में एक गली है… जहाँ हर दुकान पर कफ़न बिकता है।" },
+    { "id": "t6-amma1", "scene": "amma", "voice": "AMMA", "fx": "above", "pauseBefore": 1.0, "emotion": "very old woman at a window, slow, flat, eerie, warning a stranger", "text": "रात को इस गली से एक अर्थी गुज़रती है… जिसे तीन लोग उठाते हैं।" },
+    { "id": "t6-amma2", "scene": "amma", "voice": "AMMA", "fx": "above", "pauseBefore": 0.5, "emotion": "very old woman, slow, low, ominous", "text": "और सुन… उसे देखना मत।" },
+    { "id": "t6-arthi", "scene": "night", "voice": "NARRATOR", "pauseBefore": 3.2, "emotion": "terrified whisper", "text": "मैंने देखा। चौथे कंधे की जगह… ख़ाली थी।" },
+    { "id": "t6-chant-c", "scene": "night", "voice": "PITAR", "fx": "far", "source": "t6-chant-a", "overlay": { "ref": "t6-arthi", "edge": "start", "offset": -2.9 }, "maxLen": 6.5, "text": "राम… नाम… सत्य है… राम… नाम… सत्य है…" },
+    { "id": "t6-chant-d", "scene": "night", "voice": "PITAR2", "fx": "far", "source": "t6-chant-b", "overlay": { "ref": "t6-arthi", "edge": "start", "offset": -2.75 }, "maxLen": 6.5, "text": "राम… नाम… सत्य है… राम… नाम… सत्य है…" },
+    { "id": "t6-babu", "scene": "register", "voice": "BABU", "fx": "room", "pauseBefore": 1.8, "emotion": "old clerk at a cremation ghat, low, slow, grave, a quiet verdict", "text": "ये एंट्री… वही पूरी करेगा, जिसका नाम कटा है।" },
+    { "id": "t6-dekha", "scene": "turn", "voice": "NARRATOR", "pauseBefore": 1.2, "emotion": "shaking whisper, barely breathing", "text": "और फिर… तीनों ने एक साथ… मेरी तरफ़ देखा।" },
+    { "id": "t6-kandha", "scene": "kandha", "voice": "PITAR", "fx": "whisper-around", "pauseBefore": 2.8, "maxLen": 2.2, "emotion": "deep raspy whisper, very slow, right at your ear", "text": "कंधा…", "tail": 8.2 }
+  ]
+}

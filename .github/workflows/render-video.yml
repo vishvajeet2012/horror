@@ -109,3 +109,4 @@ jobs:
             out/${{ inputs.composition }}-instagram.mp4
           if-no-files-found: error
           retention-days: 7
+

@@ -1,0 +1,33 @@
+{
+  "_note": "Story 4 (सुरंग 33) Part 2 'परछाईं' audio source of truth (story text: surang-33-story.md). Starts on Part 1's last moment (recap = Part 1 fx wavs). Narrator = Apvarg, the tunnel echo a little louder than Part 1 (surang 0.3). The copy: flat and too calm in the room (cabin), whispering at the foot of his bed (whisper-around). Real Dishu on the 3:33 call from inside the tunnel (phone-tunnel). The 3:33 reel replays her Part 1 tunnel take.",
+  "composition": "S4P2",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/part2",
+  "voices": {
+    "NARRATOR": { "id": "2f4654989a3147b0a775db4f9a13ae74", "name": "janam (Apvarg)", "speed": 0.9 },
+    "DISHU": { "id": "6e596a1d9dab47f6b130983b8db64ab9", "name": "Sweety Banaras", "speed": 1 }
+  },
+  "segments": [
+    { "id": "s4p2-recap1", "scene": "recap", "voice": "DISHU", "fx": "phone-tunnel", "reuse": "story4/voiceover/part1/fx/s4p1-call.wav", "pauseBefore": 0.4, "text": "अपवर्ग… मैं अभी भी सुरंग में हूँ… यहाँ बहुत अँधेरा है…" },
+    { "id": "s4p2-recap2", "scene": "recap2", "voice": "DISHU", "fx": "whisper-around", "reuse": "story4/voiceover/part1/fx/s4p1-rakh.wav", "pauseBefore": 0.4, "text": "फ़ोन रख दो, अपवर्ग। वो मैं नहीं हूँ।" },
+    { "id": "s4p2-hook", "scene": "dawn", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.3, "pauseBefore": 1.0, "emotion": "tired, low, uneasy storyteller", "text": "उस रात मैं सो नहीं पाया। सुबह मैंने तय किया… आज दिशु को ग़ौर से देखूँगा।" },
+    { "id": "s4p2-maggi", "scene": "maggi", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.3, "pauseBefore": 3.0, "emotion": "slow, noticing something wrong", "text": "दिशु को मैगी से प्यार था। उस सुबह उसने प्लेट को छुआ तक नहीं।" },
+    { "id": "s4p2-kutte", "scene": "dogs", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.3, "pauseBefore": 0.8, "emotion": "slow, uneasy", "text": "दिशु कुत्तों से डरती थी। मॉल रोड पर पहाड़ी कुत्ते उसे देखकर रोते हुए पीछे हट गए।" },
+    { "id": "s4p2-gandh", "scene": "smell", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.3, "pauseBefore": 1.2, "emotion": "low, creeped out whisper", "text": "उसके पास से गीले पत्थर और कोयले के धुएँ की गंध आती थी।" },
+    { "id": "s4p2-theek", "scene": "okay", "voice": "NARRATOR", "fx": "cabin", "pauseBefore": 0.9, "emotion": "young man, worried, gentle question", "text": "दिशु… तू ठीक है?" },
+    { "id": "s4p2-haan", "scene": "okay", "voice": "DISHU", "fx": "cabin", "pauseBefore": 0.8, "emotion": "sweet but flat, far too calm, smiling", "text": "हाँ अपवर्ग। मैं बिल्कुल ठीक हूँ।" },
+    { "id": "s4p2-hansi", "scene": "laugh", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.3, "pauseBefore": 0.9, "emotion": "slow, sad, then cold", "text": "दिशु हमेशा नाक से ख्र्र करके हँसती थी। ये दिशु… बिना आवाज़ के हँसती थी।" },
+    { "id": "s4p2-video", "scene": "mall", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.3, "pauseBefore": 2.2, "emotion": "low, secretive", "text": "शाम को मैंने चुपके से उसकी वीडियो बनाई।" },
+    { "id": "s4p2-parchhai", "scene": "mall", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.3, "pauseBefore": 2.0, "emotion": "slow, horrified whisper", "text": "लैंप के नीचे मेरी परछाईं साफ़ थी। दिशु की… कोई परछाईं नहीं थी।" },
+    { "id": "s4p2-333", "scene": "night", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.3, "pauseBefore": 2.4, "emotion": "slow, tense whisper", "text": "रात तीन बजकर तैंतीस मिनट। फ़ोन फिर बजा।" },
+    { "id": "s4p2-log", "scene": "people", "voice": "DISHU", "fx": "phone-tunnel", "pauseBefore": 2.0, "emotion": "young woman whispering in the dark, scared, weak", "text": "अपवर्ग… यहाँ और भी लोग हैं। सब किसी का इंतज़ार कर रहे हैं।" },
+    { "id": "s4p2-paanch", "scene": "call", "voice": "DISHU", "fx": "phone-tunnel", "pauseBefore": 0.8, "emotion": "young woman, terrified, trembling whisper", "text": "एक अंकल कहते हैं… पाँचवीं रात के बाद… मैं भी इनमें से एक हो जाऊँगी।" },
+    { "id": "s4p2-battery", "scene": "battery", "voice": "DISHU", "fx": "phone-tunnel", "pauseBefore": 0.8, "emotion": "crying, exhausted, alone", "text": "[crying] मेरे फ़ोन में एक परसेंट बैटरी है… दो दिन से।" },
+    { "id": "s4p2-reel", "scene": "reel", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.3, "pauseBefore": 2.0, "emotion": "low, frightened whisper", "text": "दो मिनट बाद दिशु के इंस्टाग्राम पर नई रील आई। टाइम… तीन बजकर तैंतीस।" },
+    { "id": "s4p2-reelvoice", "scene": "reel", "voice": "DISHU", "fx": "tunnel", "reuse": "story4/voiceover/part1/fx/s4p1-right.wav", "pauseBefore": 1.4, "text": "अपवर्ग… मेरा हाथ पकड़…" },
+    { "id": "s4p2-likha", "scene": "msg", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.3, "pauseBefore": 5.2, "emotion": "cold, flat whisper", "text": "स्क्रीन पर बस इतना लिखा था।" },
+    { "id": "s4p2-mat", "scene": "foot", "voice": "DISHU", "fx": "whisper-around", "pauseBefore": 2.6, "emotion": "calm, cold, slow whisper from the foot of his bed, almost tender", "text": "तुमने मॉल रोड पर मेरी परछाईं ढूँढी थी ना? मत ढूँढो, अपवर्ग। जो चीज़ अँधेरे से बनी हो… उसकी परछाईं नहीं होती।" },
+    { "id": "s4p2-cta", "scene": "cta", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.3, "pauseBefore": 2.2, "tail": 1.8, "emotion": "slow, low, asking the listener", "text": "असली दिशु कौन है… फ़ोन वाली, या कमरे वाली? कमेंट करो। भाग तीन के लिए फ़ॉलो करो… हॉन्टेड टून्स।", "captionText": "असली दिशु कौन है… फ़ोन वाली, या कमरे वाली? कमेंट करो। Follow करो… @hauntedtoons.horror" }
+  ]
+}

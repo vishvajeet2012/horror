@@ -1,0 +1,37 @@
+{
+  "_note": "Story 5 (उतारा) Part 3 'गुड्डी' audio source of truth (story text: utaara-story.md). First-person NARRATOR = Ankit (janam). Recap reuses Part 2's 'शुक्रिया भैया'. No sleepwalking set piece here: the dread is the Ojha's ritual — ash circle, seven lemons turning black one by one ('चट्'), the rule cut off at 'जिन—', then SHE speaks through him: her humming (Part 2's take), her cry (chudail-rona) and her laugh (chudail-hansi), all through the 'demon' preset so a deep second voice runs under hers. Pauses hold: u3-raatein (title), u3-guddi1 (फेरे 5/7), u3-nimbu (lemons), u3-gun (the voice breaks, the head drops and rises), u3-behosh (dark, light back), u3-bua (door creak), u3-cta (her ghoonghat on the stairs, ⚡).",
+  "composition": "S5P3",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/part3",
+  "voices": {
+    "NARRATOR": { "id": "2f4654989a3147b0a775db4f9a13ae74", "name": "janam (Ankit, first person)", "speed": 0.9 },
+    "GUDDI": { "id": "4d7609058bd34213b1378b29efbde1f1", "name": "Girl hindi (Guddi)", "speed": 0.95 },
+    "OJHA": { "id": "e196010bae9b4f358c668a50ff66f746", "name": "Amit ji (old storyteller; Ojha baba)", "speed": 0.9 },
+    "BUA": { "id": "6e596a1d9dab47f6b130983b8db64ab9", "name": "Sweety Banaras (Bua)", "speed": 0.95 },
+    "VO": { "id": "9132b0d28b73481a83a14117753e5ede", "name": "the bride's bala (recordings only in this part)", "speed": 0.9 }
+  },
+  "segments": [
+    { "id": "u3-recap", "scene": "recap", "voice": "GUDDI", "reuse": "story5/voiceover/part2/fx/u2-shukriya.wav", "pauseBefore": 0.15, "text": "शुक्रिया भैया।" },
+    { "id": "u3-hook", "scene": "hook", "voice": "NARRATOR", "pauseBefore": 1, "emotion": "low, slow, asking the listener a dark question", "text": "जिसकी बला उतारी जाती है… उसे पता होता है?" },
+    { "id": "u3-raatein", "scene": "nights", "voice": "NARRATOR", "pauseBefore": 2.2, "emotion": "exhausted, haunted", "text": "अगली दो रातें… मेरी आँख फिर उसी पीपल के नीचे खुली।" },
+    { "id": "u3-guddi1", "scene": "roof", "voice": "GUDDI", "fx": "outdoor", "pauseBefore": 2.2, "emotion": "young woman crying softly, scared, confessing a secret", "text": "छह महीने से… मैं रात को नींद में पीपल तक चली जाती थी। शादी के गीत गाती थी। किसी और की आवाज़ में।" },
+    { "id": "u3-guddi2", "scene": "roof", "voice": "GUDDI", "fx": "outdoor", "pauseBefore": 0.6, "emotion": "young woman, tearful, relieved but guilty", "text": "फिर हल्दी से पहली रात… माँ ओझा बाबा के पास गईं। और उसके बाद… सब ठीक हो गया।" },
+    { "id": "u3-theek", "scene": "roof", "voice": "NARRATOR", "pauseBefore": 0.8, "emotion": "quiet, bitter", "text": "सब ठीक हो गया था। उसके लिए।" },
+    { "id": "u3-nazar", "scene": "roof", "voice": "NARRATOR", "pauseBefore": 0.7, "emotion": "uneasy, quiet", "text": "मैंने खिड़की वाली बात पूछनी चाही… वो नज़र चुराकर नीचे चली गई।" },
+    { "id": "u3-mandir", "scene": "temple", "voice": "NARRATOR", "pauseBefore": 1.4, "emotion": "low, tense storyteller", "text": "शाम को मैं गाँव के बाहर… ओझा बाबा के टूटे मंदिर पहुँचा।" },
+    { "id": "u3-ojha1", "scene": "temple", "voice": "OJHA", "fx": "room", "pauseBefore": 0.8, "emotion": "old village exorcist, grave, low, slow", "text": "ये उतारा मैंने ही बाँधा था। किसके कहने पर… वो मत पूछ।" },
+    { "id": "u3-ojha2", "scene": "circle", "voice": "OJHA", "fx": "room", "pauseBefore": 0.7, "emotion": "old exorcist, commanding, low", "text": "बैठ जा। अब देख… बला कहाँ बैठी है।" },
+    { "id": "u3-nimbu", "scene": "circle", "voice": "NARRATOR", "pauseBefore": 3.4, "emotion": "terrified whisper", "text": "नींबू एक-एक करके काले पड़ने लगे। जैसे कोई… मेरे चारों तरफ़ घूम रहा हो।" },
+    { "id": "u3-niyam", "scene": "ojha", "voice": "OJHA", "fx": "room", "pauseBefore": 0.8, "emotion": "old exorcist, fast, frightened, chanting urgently", "text": "बला वहीं लौटती है… जहाँ से उतारी गई… जिन" },
+    { "id": "u3-gun", "scene": "possessed", "voice": "VO", "fx": "demon", "rms": -16, "sfx": "story5/voiceover/part2/u2-geet.mp3", "pauseBefore": 3.0, "noCaption": true, "maxLen": 3.6, "text": "(बाबा के मुँह से औरत की गुनगुनाहट)" },
+    { "id": "u3-awaaz", "scene": "possessed", "voice": "NARRATOR", "pauseBefore": 0.3, "emotion": "horrified whisper", "text": "बाबा के मुँह से… किसी औरत की आवाज़ आ रही थी।" },
+    { "id": "u3-rona", "scene": "grab", "voice": "VO", "fx": "demon", "rms": -16, "sfx": "soundeffect/human/chudail-rona.mp3", "pauseBefore": 0.7, "noCaption": true, "maxLen": 2.8, "text": "(रोना)" },
+    { "id": "u3-hansi", "scene": "grab", "voice": "VO", "fx": "demon", "rms": -15, "sfx": "soundeffect/human/chudail-hansi.mp3", "pauseBefore": 0.0, "noCaption": true, "maxLen": 2.4, "text": "(हँसी)" },
+    { "id": "u3-behosh", "scene": "after", "voice": "NARRATOR", "pauseBefore": 2.8, "emotion": "shaken, slow", "text": "रोशनी लौटी तो बाबा ज़मीन पर बेहोश पड़े थे। और राख के बीच… एक आलता लगे पैर का निशान था।" },
+    { "id": "u3-jin", "scene": "after", "voice": "NARRATOR", "pauseBefore": 0.8, "emotion": "haunted, questioning", "text": "बाबा की बात अधूरी रह गई। जिन… जिन क्या?", "captionText": "बाबा की बात अधूरी रह गई। \"जिन…\" जिन क्या?" },
+    { "id": "u3-thaali", "scene": "thaali", "voice": "NARRATOR", "pauseBefore": 1.8, "emotion": "slow, dawning suspicion", "text": "घर लौटा तो बुआ की पूजा की थाली में… वही काला धागा था। और उसका एक घुँघरू ग़ायब था।" },
+    { "id": "u3-bua", "scene": "door", "voice": "BUA", "fx": "room", "pauseBefore": 2.6, "emotion": "middle-aged woman, flat, far too calm, slow, no warmth", "text": "खाना खा ले, अंकित। रात लंबी है।" },
+    { "id": "u3-cta", "scene": "cta", "voice": "NARRATOR", "pauseBefore": 3.4, "tail": 2, "emotion": "slow, low, asking the listener", "text": "उतारा किसने रखा था? कमेंट करो। फ़ॉलो करो… हॉन्टेड टून्स।", "captionText": "उतारा किसने रखा था? कमेंट करो। Follow करो… @hauntedtoons.horror" }
+  ]
+}

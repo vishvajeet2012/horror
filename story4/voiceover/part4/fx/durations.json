@@ -1,0 +1,102 @@
+{
+  "s4p4-recap": {
+    "speech": 4.207,
+    "file": 4.207
+  },
+  "s4p4-hook": {
+    "speech": 5.123,
+    "file": 6.496
+  },
+  "s4p4-tiffin": {
+    "speech": 8.187,
+    "file": 8.204
+  },
+  "s4p4-seekh": {
+    "speech": 3.582,
+    "file": 4.969
+  },
+  "s4p4-yaad": {
+    "speech": 6.533,
+    "file": 6.572
+  },
+  "s4p4-fark": {
+    "speech": 2.671,
+    "file": 4.011
+  },
+  "s4p4-333": {
+    "speech": 1.625,
+    "file": 2.873
+  },
+  "s4p4-bhool": {
+    "speech": 7.765,
+    "file": 9.265
+  },
+  "s4p4-haath1": {
+    "speech": 2.73,
+    "file": 4.104
+  },
+  "s4p4-haath2": {
+    "speech": 2.243,
+    "file": 4.097
+  },
+  "s4p4-haath3": {
+    "speech": 2.044,
+    "file": 2.044
+  },
+  "s4p4-bhoolrahi": {
+    "speech": 1.048,
+    "file": 2.399
+  },
+  "s4p4-dastak": {
+    "speech": 2.619,
+    "file": 3.992
+  },
+  "s4p4-dost": {
+    "speech": 1.892,
+    "file": 1.892
+  },
+  "s4p4-tay": {
+    "speech": 2.618,
+    "file": 3.921
+  },
+  "s4p4-nishan": {
+    "speech": 6.276,
+    "file": 7.457
+  },
+  "s4p4-muskura": {
+    "speech": 1.625,
+    "file": 2.817
+  },
+  "s4p4-chal": {
+    "speech": 8.09,
+    "file": 9.453
+  },
+  "s4p4-sau": {
+    "speech": 3.42,
+    "file": 4.685
+  },
+  "s4p4-dark1": {
+    "speech": 2.73,
+    "file": 2.744
+  },
+  "s4p4-dark2": {
+    "speech": 2.243,
+    "file": 4.097
+  },
+  "s4p4-dark3": {
+    "speech": 2.044,
+    "file": 3.876
+  },
+  "s4p4-door": {
+    "speech": 1.075,
+    "file": 2.527
+  },
+  "s4p4-paas": {
+    "speech": 1.214,
+    "file": 1.273
+  },
+  "s4p4-cta": {
+    "speech": 3.788,
+    "file": 5.032
+  }
+}

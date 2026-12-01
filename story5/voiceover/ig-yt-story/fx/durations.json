@@ -1,0 +1,22 @@
+{
+  "uy-call": {
+    "speech": 0.998,
+    "file": 2.462
+  },
+  "uy-intro": {
+    "speech": 5.231,
+    "file": 5.297
+  },
+  "uy-upload": {
+    "speech": 8.448,
+    "file": 8.546
+  },
+  "uy-nani": {
+    "speech": 9.586,
+    "file": 9.586
+  },
+  "uy-cta": {
+    "speech": 5.465,
+    "file": 5.637
+  }
+}

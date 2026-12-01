@@ -1,0 +1,41 @@
+{
+  "_note": "Story 5 (उतारा) Part 5 'सातवाँ फेरा' — FINALE — audio source of truth (story text: utaara-story.md). First-person NARRATOR = Ankit (janam); lines spoken TO someone sit in the room (fx room), the mandap is open courtyard (outdoor). Recap reuses Part 4's alta line and her laugh. The Ojha finishes the rule. The mandap: the pandit's mantras run under it (u5-mantra, an overlay, cut dead when Guddi leaves the pheras), a synthesized shehnai (foley/shehnai-wedding.wav), her humming at his ear (Part 2's take); Guddi screams, Bua refuses, the fingers open, the doll goes into Bua's hands; three seconds of nothing; the chunri moves to Bua's wrist. Dawn: the vidaai, Guddi's real 'शुक्रिया भैया।'. The crossroads: Bua walking pheras round the peepal with her — both turn, the same smile, her laugh circling the head ⚡. Last frame: a new utaara, 'अगला कौन?'. CTA is only the last line (no 'comment / follow' spoken), the rest is on the end card. Pauses hold: u5-hook (the recap's ⚡), u5-hosh (title), u5-pair (the mandap at night), u5-guddi1 (her sixth phera, she turns and runs), u5-nahi (the tug of war), u5-kya (the hands open, the doll, 3 sec of silence), u5-pandit (Guddi back at the fire), u5-shukriya (the vidaai), u5-lauti (the crossroads), u5-hansi (they stop, they turn), u5-cta (black, the new utaara).",
+  "composition": "S5P5",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/part5",
+  "voices": {
+    "NARRATOR": { "id": "2f4654989a3147b0a775db4f9a13ae74", "name": "janam (Ankit, first person)", "speed": 0.9 },
+    "OJHA": { "id": "e196010bae9b4f358c668a50ff66f746", "name": "Amit ji (old storyteller; Ojha baba)", "speed": 0.9 },
+    "GUDDI": { "id": "4d7609058bd34213b1378b29efbde1f1", "name": "Girl hindi (Guddi)", "speed": 0.95 },
+    "BUA": { "id": "6e596a1d9dab47f6b130983b8db64ab9", "name": "Sweety Banaras (Bua)", "speed": 0.95 },
+    "PANDIT": { "id": "94fa06d5e47b47e283ed5a1ecc6060ca", "name": "शांत पुरुष आवाज़ (user pick in Story 2; the wedding pandit)", "speed": 0.9 },
+    "VO": { "id": "9132b0d28b73481a83a14117753e5ede", "name": "the bride's bala (recordings only in this part)", "speed": 0.9 }
+  },
+  "segments": [
+    { "id": "u5-recap1", "scene": "recap", "voice": "NARRATOR", "reuse": "story5/voiceover/part4/fx/u4-alta.wav", "pauseBefore": 0.15, "text": "वो मेरे पैरों में आलता लगा रही थी।" },
+    { "id": "u5-recap2", "scene": "recap", "voice": "VO", "reuse": "story5/voiceover/part4/fx/u4-hansi.wav", "pauseBefore": 0.4, "noCaption": true, "text": "(हँसी)" },
+    { "id": "u5-hook", "scene": "hook", "voice": "NARRATOR", "pauseBefore": 1, "emotion": "low, slow, intimate dread, telling the listener", "text": "आज सातवाँ फेरा है। गुड्डी का भी… और मेरा भी।" },
+    { "id": "u5-hosh", "scene": "temple", "voice": "NARRATOR", "pauseBefore": 2.2, "emotion": "low, tense storyteller", "text": "शाम को ओझा बाबा को होश आया। उन्होंने मेरा हाथ पकड़ा… और अपनी अधूरी बात पूरी की।" },
+    { "id": "u5-ojha", "scene": "ojha", "voice": "OJHA", "fx": "room", "pauseBefore": 0.8, "emotion": "old exorcist, weak but certain, slow, grave", "text": "बला वहीं लौटती है… जहाँ से उतारी गई। जिन हाथों ने उतारी… उन्हीं हाथों में।" },
+    { "id": "u5-haath", "scene": "hands", "voice": "NARRATOR", "pauseBefore": 1.2, "emotion": "slow, cold, realising", "text": "गुड्डी के पास नहीं। जिन हाथों ने उतारा था… बुआ के हाथ।" },
+    { "id": "u5-pair", "scene": "mandap", "voice": "NARRATOR", "pauseBefore": 3.6, "emotion": "tense whisper, losing control of his body", "text": "मेरे पैर अपने आप चौराहे की तरफ़ मुड़ने लगे।" },
+    { "id": "u5-mantra", "voice": "PANDIT", "fx": "outdoor", "rms": -25, "overlay": { "ref": "u5-pair", "edge": "start", "offset": -3.2 }, "noCaption": true, "maxLen": 16, "emotion": "old priest chanting Sanskrit mantras at a wedding fire, steady, calm rhythm", "text": "ॐ अग्नये स्वाहा… इदं अग्नये इदं न मम। ॐ प्रजापतये स्वाहा… इदं प्रजापतये इदं न मम। ॐ भूः स्वाहा… ॐ भुवः स्वाहा… ॐ स्वः स्वाहा…" },
+    { "id": "u5-gun", "scene": "mandap", "voice": "VO", "fx": "ear", "pan": -0.7, "sfx": "story5/voiceover/part2/u2-geet.mp3", "pauseBefore": 0.4, "noCaption": true, "maxLen": 3.2, "text": "(कान के पास गुनगुनाहट)" },
+    { "id": "u5-khamba", "scene": "pull", "voice": "NARRATOR", "pauseBefore": 0.4, "emotion": "panicked whisper, struggling", "text": "चुनरी मुझे खींच रही थी। मैंने मंडप का खंभा पकड़ा… हाथ फिसल गया।" },
+    { "id": "u5-guddi1", "scene": "guddi", "voice": "GUDDI", "fx": "outdoor", "pauseBefore": 2.8, "emotion": "young woman screaming in panic, desperate", "text": "भैया, मत छोड़ना!" },
+    { "id": "u5-nahi", "scene": "bua", "voice": "BUA", "fx": "outdoor", "pauseBefore": 2.6, "emotion": "middle-aged woman, terrified, backing away, refusing, fast whisper", "text": "नहीं… नहीं…" },
+    { "id": "u5-guddi2", "scene": "bua", "voice": "GUDDI", "fx": "outdoor", "pauseBefore": 0.6, "emotion": "young woman crying, pleading with her mother", "text": "माँ… अपने हाथ खोलो।" },
+    { "id": "u5-ungli", "scene": "fingers", "voice": "NARRATOR", "pauseBefore": 0.6, "emotion": "strained, determined whisper", "text": "मैंने बुआ की उँगलियाँ… एक-एक करके खोलीं।" },
+    { "id": "u5-kya", "scene": "doll", "voice": "BUA", "fx": "outdoor", "pauseBefore": 4.2, "emotion": "middle-aged woman, horrified whisper, trembling", "text": "अंकित… ये तूने क्या किया…" },
+    { "id": "u5-chunri", "scene": "swap", "voice": "NARRATOR", "pauseBefore": 0.8, "emotion": "hushed, awed, scared", "text": "मेरी कलाई की चुनरी खुली… और बुआ की कलाई पर लिपट गई।" },
+    { "id": "u5-pandit", "scene": "phera7", "voice": "PANDIT", "fx": "outdoor", "pauseBefore": 2.0, "emotion": "calm old priest, announcing slowly at the wedding fire", "text": "सातवाँ फेरा…" },
+    { "id": "u5-uska", "scene": "phera7", "voice": "NARRATOR", "pauseBefore": 0.8, "emotion": "quiet, relieved, soft", "text": "इस बार सातवाँ फेरा… सिर्फ़ गुड्डी का था।" },
+    { "id": "u5-shukriya", "scene": "vidaai", "voice": "GUDDI", "fx": "outdoor", "pauseBefore": 3.0, "emotion": "young bride crying and smiling, grateful, soft", "text": "शुक्रिया भैया।" },
+    { "id": "u5-sach", "scene": "vidaai", "voice": "NARRATOR", "pauseBefore": 1.0, "emotion": "warm, emotional, quiet", "text": "इस बार… ये सच में गुड्डी थी।" },
+    { "id": "u5-nishaan", "scene": "after", "voice": "NARRATOR", "pauseBefore": 1.2, "emotion": "quiet, relieved, then uneasy", "text": "मेरी कलाई का निशान… सुबह तक मिट गया। पर बुआ… कहीं नहीं थी।" },
+    { "id": "u5-lauti", "scene": "cross", "voice": "NARRATOR", "pauseBefore": 3.6, "emotion": "slow, low, cold whisper", "text": "बला वहीं लौट गई थी… जहाँ से उतारी गई थी।" },
+    { "id": "u5-hansi", "scene": "twins", "voice": "VO", "fx": "whisper-around", "rms": -16, "sfx": "soundeffect/human/chudail-hansi.mp3", "pauseBefore": 2.6, "noCaption": true, "maxLen": 2.4, "text": "(हँसी)" },
+    { "id": "u5-cta", "scene": "end", "voice": "NARRATOR", "pauseBefore": 4.4, "tail": 4.2, "emotion": "slow, low, a final quiet warning to the listener", "text": "अगली बार चौराहे पर कुछ पड़ा दिखे… तो सोचना। उतारा कभी ख़त्म नहीं होता… बस किसी और का हो जाता है।" }
+  ]
+}

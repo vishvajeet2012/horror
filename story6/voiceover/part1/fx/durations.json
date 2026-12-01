@@ -1,0 +1,142 @@
+{
+  "s6p1-hook1": {
+    "speech": 3.788,
+    "file": 3.788
+  },
+  "s6p1-chant-a": {
+    "speech": 6.5,
+    "file": 7.964
+  },
+  "s6p1-hook2": {
+    "speech": 4.134,
+    "file": 4.238
+  },
+  "s6p1-hamesha": {
+    "speech": 3.057,
+    "file": 3.201
+  },
+  "s6p1-gali2": {
+    "speech": 6.852,
+    "file": 6.945
+  },
+  "s6p1-amma1": {
+    "speech": 4.572,
+    "file": 4.99
+  },
+  "s6p1-amma2": {
+    "speech": 5.259,
+    "file": 5.584
+  },
+  "s6p1-amma3": {
+    "speech": 6.45,
+    "file": 6.974
+  },
+  "s6p1-amma4": {
+    "speech": 3.075,
+    "file": 3.523
+  },
+  "s6p1-raat": {
+    "speech": 4.482,
+    "file": 4.629
+  },
+  "s6p1-sojaa": {
+    "speech": 1.171,
+    "file": 1.178
+  },
+  "s6p1-thande": {
+    "speech": 5.356,
+    "file": 5.417
+  },
+  "s6p1-maa": {
+    "speech": 4.564,
+    "file": 5.076
+  },
+  "s6p1-kutte": {
+    "speech": 4.057,
+    "file": 4.196
+  },
+  "s6p1-awaaz": {
+    "speech": 5.53,
+    "file": 5.713
+  },
+  "s6p1-chant-b": {
+    "speech": 6.497,
+    "file": 8.088
+  },
+  "s6p1-chant-far-a": {
+    "speech": 6.5,
+    "file": 7.964
+  },
+  "s6p1-chant-out-a": {
+    "speech": 6.5,
+    "file": 6.698
+  },
+  "s6p1-chant-out-b": {
+    "speech": 6.497,
+    "file": 6.733
+  },
+  "s6p1-chutki": {
+    "speech": 3.906,
+    "file": 4.64
+  },
+  "s6p1-teen": {
+    "speech": 6.482,
+    "file": 6.61
+  },
+  "s6p1-chant-out-c": {
+    "speech": 6.497,
+    "file": 6.733
+  },
+  "s6p1-chant-out-d": {
+    "speech": 6.5,
+    "file": 6.698
+  },
+  "s6p1-sir": {
+    "speech": 3.796,
+    "file": 3.941
+  },
+  "s6p1-door": {
+    "speech": 3.002,
+    "file": 3.102
+  },
+  "s6p1-chant-go": {
+    "speech": 3.789,
+    "file": 4.052
+  },
+  "s6p1-chant-gone": {
+    "speech": 6.497,
+    "file": 8.088
+  },
+  "s6p1-khaat": {
+    "speech": 1.759,
+    "file": 1.825
+  },
+  "s6p1-maa2": {
+    "speech": 5.877,
+    "file": 6.394
+  },
+  "s6p1-papa": {
+    "speech": 3.286,
+    "file": 3.299
+  },
+  "s6p1-pair": {
+    "speech": 3.009,
+    "file": 3.12
+  },
+  "s6p1-chant-door": {
+    "speech": 2.789,
+    "file": 2.957
+  },
+  "s6p1-ramnaam": {
+    "speech": 2.096,
+    "file": 2.096
+  },
+  "s6p1-cta2": {
+    "speech": 3.069,
+    "file": 3.216
+  },
+  "s6p1-chant-loop": {
+    "speech": 2.789,
+    "file": 4.224
+  }
+}

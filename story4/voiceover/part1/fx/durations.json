@@ -1,0 +1,102 @@
+{
+  "s4p1-cold": {
+    "speech": 2.817,
+    "file": 4.328
+  },
+  "s4p1-hook": {
+    "speech": 5.33,
+    "file": 6.276
+  },
+  "s4p1-badal": {
+    "speech": 2.528,
+    "file": 3.574
+  },
+  "s4p1-intro": {
+    "speech": 6.637,
+    "file": 7.817
+  },
+  "s4p1-vlog": {
+    "speech": 6.998,
+    "file": 7.498
+  },
+  "s4p1-uncle": {
+    "speech": 5.545,
+    "file": 6.718
+  },
+  "s4p1-niyam": {
+    "speech": 5.722,
+    "file": 5.803
+  },
+  "s4p1-movie": {
+    "speech": 4.071,
+    "file": 4.166
+  },
+  "s4p1-khaali": {
+    "speech": 2.468,
+    "file": 2.593
+  },
+  "s4p1-ghusi": {
+    "speech": 2.85,
+    "file": 3.932
+  },
+  "s4p1-right": {
+    "speech": 2.817,
+    "file": 4.328
+  },
+  "s4p1-daayin": {
+    "speech": 3.36,
+    "file": 4.486
+  },
+  "s4p1-left": {
+    "speech": 5.042,
+    "file": 5.042
+  },
+  "s4p1-baayin": {
+    "speech": 3.955,
+    "file": 5.131
+  },
+  "s4p1-pakda": {
+    "speech": 3.686,
+    "file": 4.833
+  },
+  "s4p1-thanda": {
+    "speech": 2.2,
+    "file": 3.237
+  },
+  "s4p1-bahar": {
+    "speech": 5.177,
+    "file": 6.185
+  },
+  "s4p1-daayi": {
+    "speech": 1.563,
+    "file": 1.651
+  },
+  "s4p1-nahi": {
+    "speech": 0.996,
+    "file": 1.054
+  },
+  "s4p1-gira": {
+    "speech": 4.488,
+    "file": 5.583
+  },
+  "s4p1-333": {
+    "speech": 5.87,
+    "file": 6.95
+  },
+  "s4p1-bed": {
+    "speech": 2.458,
+    "file": 3.456
+  },
+  "s4p1-call": {
+    "speech": 5.506,
+    "file": 6.839
+  },
+  "s4p1-rakh": {
+    "speech": 4.451,
+    "file": 4.451
+  },
+  "s4p1-cta": {
+    "speech": 5.747,
+    "file": 6.664
+  }
+}

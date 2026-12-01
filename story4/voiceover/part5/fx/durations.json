@@ -1,0 +1,98 @@
+{
+  "s4p5-recap1": {
+    "speech": 1.075,
+    "file": 2.527
+  },
+  "s4p5-recap2": {
+    "speech": 1.214,
+    "file": 1.273
+  },
+  "s4p5-hook": {
+    "speech": 3.743,
+    "file": 5.114
+  },
+  "s4p5-andhera": {
+    "speech": 4.626,
+    "file": 5.929
+  },
+  "s4p5-left": {
+    "speech": 2.327,
+    "file": 4.044
+  },
+  "s4p5-right": {
+    "speech": 3.291,
+    "file": 4.907
+  },
+  "s4p5-phirse": {
+    "speech": 4.732,
+    "file": 5.883
+  },
+  "s4p5-yaad": {
+    "speech": 4.32,
+    "file": 5.714
+  },
+  "s4p5-battery": {
+    "speech": 3.689,
+    "file": 5.088
+  },
+  "s4p5-baayin": {
+    "speech": 3.87,
+    "file": 5.234
+  },
+  "s4p5-pagal": {
+    "speech": 3.598,
+    "file": 3.598
+  },
+  "s4p5-bhaage": {
+    "speech": 6.48,
+    "file": 7.88
+  },
+  "s4p5-takhna": {
+    "speech": 5.702,
+    "file": 6.995
+  },
+  "s4p5-niyam": {
+    "speech": 4.502,
+    "file": 4.751
+  },
+  "s4p5-dhakel": {
+    "speech": 5.071,
+    "file": 6.397
+  },
+  "s4p5-cheekh": {
+    "speech": 1.374,
+    "file": 1.624
+  },
+  "s4p5-roti": {
+    "speech": 4.622,
+    "file": 6.006
+  },
+  "s4p5-ghar": {
+    "speech": 1.633,
+    "file": 1.9
+  },
+  "s4p5-lipat": {
+    "speech": 1.423,
+    "file": 2.809
+  },
+  "s4p5-train": {
+    "speech": 4.785,
+    "file": 6.095
+  },
+  "s4p5-thande": {
+    "speech": 3.284,
+    "file": 3.333
+  },
+  "s4p5-sach": {
+    "speech": 8.238,
+    "file": 9.637
+  },
+  "s4p5-agar": {
+    "speech": 4.63,
+    "file": 6.025
+  },
+  "s4p5-main": {
+    "speech": 1.419,
+    "file": 1.419
+  }
+}

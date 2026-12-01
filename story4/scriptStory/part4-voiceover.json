@@ -1,0 +1,39 @@
+{
+  "_note": "Story 4 (सुरंग 33) Part 4 'भूलना' audio source of truth (story text: surang-33-story.md). Starts on Part 3's last line (a fresh whispered take). Narrator = Apvarg, tunnel echo louder again (surang 0.46). The copy by candlelight (cabin) — now she laughs with Dishu's snort; at his ear (ear); in the tunnel, the jumpscare (demon). Real Dishu on the 3:33 call (phone-tunnel), forgetting her name; from deep inside the tunnel (far). The tunnel's 'हाथ दो…' is a chorus of overlays: Dishu, Dhaniram and — a hint for the finale — Apvarg himself; the second chorus re-uses the same takes through other fx (source).",
+  "composition": "S4P4",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/part4",
+  "voices": {
+    "NARRATOR": { "id": "2f4654989a3147b0a775db4f9a13ae74", "name": "janam (Apvarg)", "speed": 0.9 },
+    "DISHU": { "id": "6e596a1d9dab47f6b130983b8db64ab9", "name": "Sweety Banaras", "speed": 1 },
+    "DHANIRAM": { "id": "e196010bae9b4f358c668a50ff66f746", "name": "Amit ji (old storyteller)", "speed": 0.9 }
+  },
+  "segments": [
+    { "id": "s4p4-recap", "scene": "recap", "voice": "DISHU", "fx": "whisper-around", "pauseBefore": 0.4, "emotion": "soft, amused, cold whisper right behind his ear", "text": "अंदर कौन रहेगा? वो… या तुम?" },
+    { "id": "s4p4-hook", "scene": "storm", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.46, "pauseBefore": 1.2, "emotion": "low, heavy, trapped", "text": "चौथे दिन शिमला में इतनी बर्फ़ गिरी… कि सारे रास्ते बंद हो गए। और होटल की बिजली चली गई।" },
+    { "id": "s4p4-tiffin", "scene": "candle", "voice": "DISHU", "fx": "cabin", "pauseBefore": 3.4, "emotion": "warm and playful, exactly like an old friend remembering school, then a laugh with a little snort", "text": "याद है अपवर्ग… पाँचवीं क्लास में तूने मेरा टिफ़िन बारिश में फेंक दिया था… क्योंकि उसमें करेला था? [laughs with a little snort]" },
+    { "id": "s4p4-seekh", "scene": "learn", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.46, "pauseBefore": 1.0, "emotion": "slow, chilled whisper", "text": "वो हँसी… बिल्कुल दिशु वाली थी। वो सीख रही थी।" },
+    { "id": "s4p4-yaad", "scene": "closer", "voice": "DISHU", "fx": "cabin", "pauseBefore": 0.9, "emotion": "soft, persuasive, intimate, a little sad, far too calm", "text": "मेरे पास उसकी हर याद है। वो अँधेरे में है… मैं यहाँ हूँ। क्या फ़र्क़ पड़ता है?" },
+    { "id": "s4p4-fark", "scene": "both", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.46, "pauseBefore": 1.4, "emotion": "slow, ashamed, quiet", "text": "एक पल के लिए… मुझे सच में फ़र्क़ नहीं पड़ा।" },
+    { "id": "s4p4-333", "scene": "ring", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.46, "pauseBefore": 2.2, "emotion": "slow, tense whisper", "text": "तीन बजकर तैंतीस मिनट।" },
+    { "id": "s4p4-bhool", "scene": "call", "voice": "DISHU", "fx": "phone-tunnel", "pauseBefore": 2.6, "emotion": "very weak, confused and lost, slow, frightened, as if half asleep", "text": "हेलो…? तुम… अपवर्ग हो ना? मुझे… मेरा नाम याद नहीं आ रहा…" },
+    { "id": "s4p4-haath1", "voice": "DISHU", "fx": "tunnel", "pan": -0.6, "noCaption": true, "maxLen": 3.6, "overlay": { "ref": "s4p4-bhool", "edge": "end", "offset": 0.3 }, "emotion": "hungry, begging whisper from the dark", "text": "हाथ दो… हाथ दो…" },
+    { "id": "s4p4-haath2", "voice": "DHANIRAM", "fx": "tunnel", "pan": 0.6, "noCaption": true, "maxLen": 3.6, "overlay": { "ref": "s4p4-bhool", "edge": "end", "offset": 0.65 }, "emotion": "old man, hungry, begging whisper from the dark", "text": "हाथ दो… हाथ दो…" },
+    { "id": "s4p4-haath3", "voice": "NARRATOR", "fx": "whisper-around", "noCaption": true, "maxLen": 3.6, "overlay": { "ref": "s4p4-bhool", "edge": "end", "offset": 1.0 }, "emotion": "young man, hungry, begging whisper from the dark", "text": "हाथ दो… हाथ दो…" },
+    { "id": "s4p4-bhoolrahi", "scene": "forget", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.46, "pauseBefore": 4.2, "emotion": "broken, quiet", "text": "वो मुझे भूल रही थी।" },
+    { "id": "s4p4-dastak", "scene": "window", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.46, "pauseBefore": 2.6, "emotion": "frozen whisper", "text": "खिड़की पर दस्तक हुई। हम दूसरी मंज़िल पर थे।" },
+    { "id": "s4p4-dost", "scene": "people", "voice": "DISHU", "fx": "ear", "pan": -0.6, "pauseBefore": 3.0, "emotion": "soft, almost tender whisper right at his ear", "text": "ये भी कभी किसी के दोस्त थे।" },
+    { "id": "s4p4-tay", "scene": "decide", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.46, "pauseBefore": 3.4, "emotion": "low, shaken, then firm", "text": "उस रात मैंने तय कर लिया… मैं उसे वापस लाऊँगा।" },
+    { "id": "s4p4-nishan", "scene": "wrist", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.46, "pauseBefore": 2.4, "emotion": "slow, creeped out whisper", "text": "सुबह मेरी कलाई पर उँगलियों के नीले निशान थे… बर्फ़ जैसे ठंडे। रात भर किसी ने मेरा हाथ पकड़ रखा था।" },
+    { "id": "s4p4-muskura", "scene": "smile", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.46, "pauseBefore": 1.0, "emotion": "cold whisper", "text": "और दिशु… मुस्कुरा रही थी।" },
+    { "id": "s4p4-chal", "scene": "drive", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.46, "pauseBefore": 2.6, "emotion": "low, determined, uneasy", "text": "बर्फ़ रुकते ही, आधी रात को… मैं उसे लेकर बड़ोग चल पड़ा। उसने एक बार भी मना नहीं किया। बल्कि… पूरे रास्ते वो मुस्कुराती रही।" },
+    { "id": "s4p4-sau", "scene": "walk", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.46, "pauseBefore": 2.6, "emotion": "tense whisper, then a gasp", "text": "सुरंग के अंदर सौ क़दम… और मेरी टॉर्च बुझ गई।" },
+    { "id": "s4p4-dark1", "voice": "DISHU", "source": "s4p4-haath1", "fx": "whisper-around", "noCaption": true, "maxLen": 3.6, "overlay": { "ref": "s4p4-sau", "edge": "end", "offset": 0.8 } },
+    { "id": "s4p4-dark2", "voice": "DHANIRAM", "source": "s4p4-haath2", "fx": "tunnel", "pan": -0.8, "noCaption": true, "maxLen": 3.6, "overlay": { "ref": "s4p4-sau", "edge": "end", "offset": 1.15 } },
+    { "id": "s4p4-dark3", "voice": "NARRATOR", "source": "s4p4-haath3", "fx": "tunnel", "pan": 0.8, "noCaption": true, "maxLen": 3.6, "overlay": { "ref": "s4p4-sau", "edge": "end", "offset": 1.5 } },
+    { "id": "s4p4-door", "scene": "far", "voice": "DISHU", "fx": "far", "pauseBefore": 4.4, "emotion": "young woman screaming his name from very far away inside a tunnel, desperate", "text": "अपवर्ग!" },
+    { "id": "s4p4-paas", "scene": "jump", "voice": "DISHU", "fx": "demon", "pauseBefore": 1.6, "emotion": "the same voice right in his ear, sharp, hungry, a loud whisper-scream", "text": "अपवर्ग!" },
+    { "id": "s4p4-cta", "scene": "cta", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.46, "pauseBefore": 2.8, "tail": 2.0, "emotion": "slow, low, ominous", "text": "कल… आख़िरी भाग। फ़ॉलो करो… हॉन्टेड टून्स।", "captionText": "कल… आख़िरी भाग। Follow करो… @hauntedtoons.horror" }
+  ]
+}

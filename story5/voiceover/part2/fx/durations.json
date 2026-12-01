@@ -1,0 +1,98 @@
+{
+  "u2-recap1": {
+    "speech": 3.217,
+    "file": 3.391
+  },
+  "u2-recap2": {
+    "speech": 2.4,
+    "file": 2.891
+  },
+  "u2-hook": {
+    "speech": 3.892,
+    "file": 3.958
+  },
+  "u2-haldi": {
+    "speech": 6.427,
+    "file": 6.594
+  },
+  "u2-takiya": {
+    "speech": 3.588,
+    "file": 3.699
+  },
+  "u2-dadi1": {
+    "speech": 3.931,
+    "file": 4.667
+  },
+  "u2-dadi2": {
+    "speech": 4.242,
+    "file": 5.008
+  },
+  "u2-kalaai": {
+    "speech": 5.095,
+    "file": 5.206
+  },
+  "u2-naam": {
+    "speech": 4.527,
+    "file": 4.658
+  },
+  "u2-guddi": {
+    "speech": 5.867,
+    "file": 6.043
+  },
+  "u2-rassi": {
+    "speech": 2.46,
+    "file": 2.598
+  },
+  "u2-aangan": {
+    "speech": 5.222,
+    "file": 5.397
+  },
+  "u2-geet": {
+    "speech": 5.515,
+    "file": 7.083
+  },
+  "u2-geet-b": {
+    "speech": 5.019,
+    "file": 6.577
+  },
+  "u2-geet-c": {
+    "speech": 6.122,
+    "file": 7.677
+  },
+  "u2-khaali": {
+    "speech": 3.948,
+    "file": 4.075
+  },
+  "u2-kaan": {
+    "speech": 2.6,
+    "file": 2.695
+  },
+  "u2-rona": {
+    "speech": 2.8,
+    "file": 2.823
+  },
+  "u2-hansi": {
+    "speech": 2.6,
+    "file": 3.1
+  },
+  "u2-subah": {
+    "speech": 3.741,
+    "file": 3.866
+  },
+  "u2-teen": {
+    "speech": 1.747,
+    "file": 1.919
+  },
+  "u2-wapas": {
+    "speech": 6.98,
+    "file": 7.063
+  },
+  "u2-shukriya": {
+    "speech": 1.053,
+    "file": 1.299
+  },
+  "u2-cta": {
+    "speech": 4.163,
+    "file": 4.283
+  }
+}

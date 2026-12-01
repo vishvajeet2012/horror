@@ -1,0 +1,19 @@
+{
+  "_note": "Story 5 (उतारा) Instagram trailer (~45s), before Part 1 is out. Nothing at the crossroads but the peepal; no title, no wedding, nothing that says whose story it is. Bua's call is Part 1's take (reuse); the second half of Part 1's bus line comes from its dry take, trimmed after '…हाईवे पर उतारा।' (af atrim) so it gets the same narrator processing. New: Ankit alone on the last bus, and the conductor (Viraj, deep) putting him off before the village — 'रात को… ये बस उस चौराहे से नहीं जाती।' — both in the bus (cabin). Pauses hold: t5-bua (the bell and the peepal in a flash, Bua's name on the phone), t5-akela (the bus stand at 9:30, boarding), t5-c1 (the bus brakes hard in the dark), t5-gaon (the door, he steps down, the bus pulls away); the tail holds the peepal, the lightning and the end card.",
+  "composition": "IGS5",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/ig-story",
+  "voices": {
+    "NARRATOR": { "id": "2f4654989a3147b0a775db4f9a13ae74", "name": "janam (Ankit, first person)", "speed": 0.9 },
+    "CONDUCTOR": { "id": "015e4f0be89c4c7b834ac30876597fc0", "name": "Viraj (deep, smooth) — the bus conductor", "speed": 0.95 }
+  },
+  "segments": [
+    { "id": "t5-bua", "scene": "call", "voice": "BUA", "fx": "phone", "reuse": "story5/voiceover/part1/fx/u1-bua.wav", "pauseBefore": 2.4, "text": "अंकित, आज ही आ जा… आख़िरी बस से। सब तेरा इंतज़ार कर रहे हैं।" },
+    { "id": "t5-akela", "scene": "bus", "voice": "NARRATOR", "pauseBefore": 3.4, "emotion": "low, uneasy, quiet storyteller", "text": "आख़िरी बस में… मेरे अलावा कोई नहीं था।" },
+    { "id": "t5-c1", "scene": "stop", "voice": "CONDUCTOR", "fx": "cabin", "pauseBefore": 2.2, "emotion": "gruff tired bus conductor at night, flat, not looking at him", "text": "रामपुरा वाले… यहीं उतर जाओ।" },
+    { "id": "t5-a1", "scene": "stop", "voice": "NARRATOR", "fx": "cabin", "pauseBefore": 0.6, "emotion": "young man, surprised, a little scared", "text": "यहीं? अभी तो गाँव आया भी नहीं।" },
+    { "id": "t5-c2", "scene": "stop", "voice": "CONDUCTOR", "fx": "cabin", "pauseBefore": 1.0, "emotion": "low, serious, a quiet warning, a little afraid himself", "text": "रात को… ये बस उस चौराहे से नहीं जाती।" },
+    { "id": "t5-gaon", "scene": "highway", "voice": "NARRATOR", "sfx": "story5/voiceover/part1/u1-bus.mp3", "af": "atrim=start=3.0", "pauseBefore": 2.6, "tail": 12.2, "text": "गाँव तीन किलोमीटर था। बीच में सरसों के खेत… और एक चौराहा।" }
+  ]
+}

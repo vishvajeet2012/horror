@@ -1,0 +1,38 @@
+{
+  "_note": "Story 4 (सुरंग 33) Part 5 'एक अंदर, एक बाहर' (FINALE) audio source of truth (story text: surang-33-story.md). Recap = Part 4's two 'अपवर्ग!' (far, demon). Narrator = Apvarg; the tunnel echo is strong now (surang 0.55) and at the reveal it is unmistakable (surang 1.0) — he has been telling all of this from inside the tunnel. In the dark the real Dishu is on his LEFT this time, the copy on his right (tunnel, panned). Dhaniram's rule comes back from Part 3 (reuse). The thing that walks out wearing Apvarg's face speaks in his voice (outdoor). The last line is his voice doubled by the tunnel (whisper-around). The end card is text only (tail).",
+  "composition": "S4P5",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/part5",
+  "voices": {
+    "NARRATOR": { "id": "2f4654989a3147b0a775db4f9a13ae74", "name": "janam (Apvarg)", "speed": 0.9 },
+    "DISHU": { "id": "6e596a1d9dab47f6b130983b8db64ab9", "name": "Sweety Banaras", "speed": 1 },
+    "DHANIRAM": { "id": "e196010bae9b4f358c668a50ff66f746", "name": "Amit ji (old storyteller)", "speed": 0.9 }
+  },
+  "segments": [
+    { "id": "s4p5-recap1", "scene": "recap", "voice": "DISHU", "fx": "far", "reuse": "story4/voiceover/part4/fx/s4p4-door.wav", "pauseBefore": 0.4, "text": "अपवर्ग!" },
+    { "id": "s4p5-recap2", "scene": "recap2", "voice": "DISHU", "fx": "demon", "reuse": "story4/voiceover/part4/fx/s4p4-paas.wav", "pauseBefore": 0.9, "text": "अपवर्ग!" },
+    { "id": "s4p5-hook", "scene": "hook", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.55, "pauseBefore": 1.4, "emotion": "slow, low, grave storyteller", "text": "आख़िरी भाग। आज आपको पता चलेगा… सुरंग से कौन बाहर आया।" },
+    { "id": "s4p5-andhera", "scene": "dark", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.55, "pauseBefore": 3.2, "emotion": "panicked whisper", "text": "घुप्प अँधेरा। चारों तरफ़ से हाथ… मेरे कपड़े, मेरे बाल खींच रहे थे।" },
+    { "id": "s4p5-left", "scene": "two", "voice": "DISHU", "fx": "tunnel", "pan": -0.75, "pauseBefore": 1.0, "emotion": "young woman crying in the dark, desperate, exhausted", "text": "अपवर्ग… मेरा हाथ पकड़…" },
+    { "id": "s4p5-right", "scene": "two", "voice": "DISHU", "fx": "tunnel", "pan": 0.75, "pauseBefore": 0.6, "emotion": "the same voice, softer, sweet and cold, pleading", "text": "अपवर्ग… मेरा हाथ पकड़…" },
+    { "id": "s4p5-phirse", "scene": "two", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.55, "pauseBefore": 0.8, "emotion": "trembling whisper", "text": "फिर वही। दो आवाज़ें… दोनों दिशु की। पिछली बार मैंने ग़लत हाथ पकड़ा था।" },
+    { "id": "s4p5-yaad", "scene": "memory", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.55, "pauseBefore": 1.0, "emotion": "sudden realisation, whisper", "text": "तभी याद आया… जो चीज़ अँधेरे से बनी हो, उसकी परछाईं नहीं होती।" },
+    { "id": "s4p5-battery", "scene": "phone", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.55, "pauseBefore": 1.0, "emotion": "tense, quick whisper", "text": "मेरे फ़ोन में एक परसेंट बैटरी थी। एक फ़्लैश… बस एक।" },
+    { "id": "s4p5-baayin", "scene": "flash", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.55, "pauseBefore": 2.8, "emotion": "breathless whisper, then relief", "text": "बाईं वाली की परछाईं थी। मैंने उसका हाथ पकड़ा… गरम था।" },
+    { "id": "s4p5-pagal", "scene": "real", "voice": "DISHU", "fx": "ear", "pan": -0.4, "pauseBefore": 0.8, "emotion": "crying and laughing at once, relieved, exhausted", "text": "तू आ गया… पागल… [laughs through tears with a little snort]" },
+    { "id": "s4p5-bhaage", "scene": "run", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.55, "pauseBefore": 1.8, "emotion": "running, breathless, urgent", "text": "हम भागे। पीछे से वो चीख़ी… सैकड़ों आवाज़ों में। आगे… सुरंग का मुँह। सुबह की पहली रोशनी।" },
+    { "id": "s4p5-takhna", "scene": "out", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.55, "pauseBefore": 0.8, "emotion": "fast, then frozen with fear", "text": "दिशु रोशनी में पहले निकली। मैं बस एक क़दम पीछे था… कि किसी ठंडे हाथ ने मेरा टखना पकड़ लिया।" },
+    { "id": "s4p5-niyam", "scene": "rule", "voice": "DHANIRAM", "fx": "outdoor", "reuse": "story4/voiceover/part3/fx/s4p3-ek.wav", "pauseBefore": 1.0, "text": "और याद रख… एक बाहर आएगी… तो एक अंदर रहेगा।" },
+    { "id": "s4p5-dhakel", "scene": "push", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.55, "pauseBefore": 0.8, "emotion": "slow, quiet, decided, heartbreaking", "text": "दिशु ने पलटकर मेरा हाथ पकड़ना चाहा। मैंने… उसे रोशनी की तरफ़ धकेल दिया।" },
+    { "id": "s4p5-cheekh", "scene": "push", "voice": "DISHU", "fx": "outdoor", "pauseBefore": 0.5, "emotion": "screaming his name, crying, heartbroken", "text": "अपवर्ग!!" },
+    { "id": "s4p5-roti", "scene": "morning", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.55, "pauseBefore": 2.6, "emotion": "slow, sad storyteller", "text": "दिशु बाहर बर्फ़ में बैठी रोती रही… पूरे दस मिनट। फिर सुरंग से क़दमों की आवाज़ आई।" },
+    { "id": "s4p5-ghar", "scene": "walkout", "voice": "NARRATOR", "fx": "outdoor", "pauseBefore": 2.6, "emotion": "young man, warm and calm, far too calm, smiling", "text": "चल… घर चलते हैं।" },
+    { "id": "s4p5-lipat", "scene": "hug", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.55, "pauseBefore": 0.9, "emotion": "quiet, aching", "text": "दिशु दौड़कर उससे लिपट गई।" },
+    { "id": "s4p5-train", "scene": "train", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 0.55, "pauseBefore": 2.2, "emotion": "slow, low, ominous", "text": "वापसी की ट्रेन एक छोटी सुरंग में घुसी। अँधेरा हुआ… और दिशु ने उसका हाथ पकड़ा।" },
+    { "id": "s4p5-thande", "scene": "dark2", "voice": "DISHU", "fx": "cabin", "pauseBefore": 1.0, "emotion": "soft, confused, a little scared", "text": "अपवर्ग… तेरे हाथ इतने ठंडे क्यों हैं?" },
+    { "id": "s4p5-sach", "scene": "reveal", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 1.0, "pauseBefore": 3.6, "emotion": "slow, hollow, sad and calm, speaking from very far inside the dark", "text": "जो दिशु के साथ घर लौटा… वो मैं नहीं था। मैं आज भी सुरंग नंबर तैंतीस में हूँ। ये पूरी कहानी… मैं आपको यहीं से सुना रहा था।" },
+    { "id": "s4p5-agar", "scene": "warn", "voice": "NARRATOR", "fx": "narrator-surang", "surang": 1.0, "pauseBefore": 1.4, "emotion": "slow whisper, warning the listener", "text": "अगर कभी कालका-शिमला ट्रेन में… अँधेरे में कोई हाथ माँगे… तो मत देना।" },
+    { "id": "s4p5-main", "scene": "last", "voice": "NARRATOR", "fx": "whisper-around", "pauseBefore": 1.6, "tail": 8.5, "emotion": "very close, cold whisper right at your ear", "text": "…हो सकता है वो मैं होऊँ।" }
+  ]
+}

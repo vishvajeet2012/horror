@@ -1,0 +1,39 @@
+{
+  "_note": "Story 4 (सुरंग 33) Part 1 'दो हाथ' audio source of truth (story text: surang-33-story.md). HauntedToons branding (@hauntedtoons.horror): the narrator says the brand in the CTA, the caption shows the handle. Narrator = Apvarg (janam) with a faint tunnel echo (fx narrator-surang: he is telling this from inside the tunnel). DISHU = Sweety Banaras: vlog through the phone mic (footage), in the train (cabin), in the tunnel (tunnel = far, echoing, panned by pan; ear = right at the left ear), on the 3:33 call from inside the tunnel (phone-tunnel); the copy whispers (whisper-around). s4p1-cold is the right-side take again (source).",
+  "composition": "S4P1",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/part1",
+  "voices": {
+    "NARRATOR": { "id": "2f4654989a3147b0a775db4f9a13ae74", "name": "janam (Apvarg; narrator of Story 1-3)", "speed": 0.9 },
+    "DISHU": { "id": "6e596a1d9dab47f6b130983b8db64ab9", "name": "Sweety Banaras (Maa in Story 1, Sunita in Story 3)", "speed": 1 },
+    "DHANIRAM": { "id": "e196010bae9b4f358c668a50ff66f746", "name": "Amit ji (old storyteller, Babuji in Story 3)", "speed": 0.9 }
+  },
+  "segments": [
+    { "id": "s4p1-cold", "scene": "cold", "voice": "DISHU", "source": "s4p1-right", "fx": "tunnel", "pan": 0, "pauseBefore": 1.0, "emotion": "young woman in total darkness, scared whisper, pleading", "text": "अपवर्ग… मेरा हाथ पकड़…" },
+    { "id": "s4p1-hook", "scene": "cold", "voice": "NARRATOR", "fx": "narrator-surang", "pauseBefore": 0.7, "emotion": "low, slow, tense storyteller", "text": "कालका-शिमला टॉय ट्रेन जब सुरंग नंबर तैंतीस में घुसती है… तो ढाई मिनट तक घुप्प अँधेरा रहता है।" },
+    { "id": "s4p1-badal", "scene": "cold", "voice": "NARRATOR", "fx": "narrator-surang", "pauseBefore": 0.5, "emotion": "slow, ominous whisper", "text": "उन ढाई मिनटों में… दिशु बदल गई।" },
+    { "id": "s4p1-intro", "scene": "shimla", "voice": "NARRATOR", "fx": "narrator-surang", "pauseBefore": 2.7, "emotion": "warm, calm storytelling, a little nostalgic", "text": "मैं अपवर्ग। और ये दिशु पांडे… स्कूल से मेरी सबसे अच्छी दोस्त। दिसंबर में हम पहली बार अकेले शिमला निकले।" },
+    { "id": "s4p1-vlog", "scene": "vlog", "voice": "DISHU", "fx": "footage", "pauseBefore": 0.4, "emotion": "cheerful young woman filming a travel vlog on her phone, excited, laughing", "text": "हेलो दोस्तों! टॉय ट्रेन, बर्फ़… और ये बोरिंग अपवर्ग! [laughs with a little snort]" },
+    { "id": "s4p1-uncle", "scene": "uncle", "voice": "NARRATOR", "fx": "narrator-surang", "pauseBefore": 0.7, "emotion": "calm storyteller, slightly uneasy", "text": "सामने की सीट पर रेलवे की पुरानी वर्दी में एक बूढ़े अंकल थे। सुरंग से पहले उन्होंने बस इतना कहा…" },
+    { "id": "s4p1-niyam", "scene": "uncle", "voice": "DHANIRAM", "fx": "cabin", "pauseBefore": 0.5, "emotion": "old railway man, slow, low, serious warning", "text": "बच्चो… सुरंग में अँधेरा हो, और कोई हाथ माँगे… तो मत देना।" },
+    { "id": "s4p1-movie", "scene": "laugh", "voice": "DISHU", "fx": "cabin", "pauseBefore": 0.5, "emotion": "young woman laughing it off, playful", "text": "[laughing] अंकल, हॉरर मूवी मत बनाओ!" },
+    { "id": "s4p1-khaali", "scene": "eyes", "voice": "DHANIRAM", "fx": "cabin", "pauseBefore": 0.7, "emotion": "old man, very quiet, looking only at the boy, grave", "text": "सुरंग कभी ख़ाली नहीं रहती, बेटा।" },
+    { "id": "s4p1-ghusi", "scene": "tunnel", "voice": "NARRATOR", "fx": "narrator-surang", "pauseBefore": 1.3, "emotion": "low, tense", "text": "ट्रेन सुरंग में घुसी… और डिब्बे की बत्ती चली गई।" },
+    { "id": "s4p1-right", "scene": "dark", "voice": "DISHU", "fx": "tunnel", "pan": 0.75, "pauseBefore": 1.3, "emotion": "young woman in total darkness, scared whisper, pleading", "text": "अपवर्ग… मेरा हाथ पकड़…" },
+    { "id": "s4p1-daayin", "scene": "dark", "voice": "NARRATOR", "fx": "narrator-surang", "pauseBefore": 0.6, "emotion": "scared whisper", "text": "दिशु मेरी दाईं तरफ़ थी। मैं हाथ बढ़ाने ही वाला था, कि…" },
+    { "id": "s4p1-left", "scene": "dark", "voice": "DISHU", "fx": "ear", "pan": -0.85, "pauseBefore": 0.3, "emotion": "young woman whispering right into his ear, urgent, cold", "text": "अपवर्ग… मेरा हाथ पकड़… जल्दी…" },
+    { "id": "s4p1-baayin", "scene": "dark", "voice": "NARRATOR", "fx": "narrator-surang", "pauseBefore": 0.6, "emotion": "terrified whisper", "text": "…बाईं तरफ़ से भी वही आवाज़ आई। बाईं तरफ़… जहाँ सिर्फ़ खिड़की थी।" },
+    { "id": "s4p1-pakda", "scene": "hands", "voice": "NARRATOR", "fx": "narrator-surang", "pauseBefore": 2.0, "emotion": "slow, trembling whisper", "text": "दोनों आवाज़ें दिशु की थीं। और मैंने… बायाँ हाथ पकड़ लिया।" },
+    { "id": "s4p1-thanda", "scene": "hands", "voice": "NARRATOR", "fx": "narrator-surang", "pauseBefore": 1.0, "emotion": "barely a whisper, horrified", "text": "वो हाथ… बर्फ़ जैसा ठंडा था।" },
+    { "id": "s4p1-bahar", "scene": "out", "voice": "NARRATOR", "fx": "narrator-surang", "pauseBefore": 1.1, "emotion": "slow, uneasy", "text": "ट्रेन बाहर निकली। दिशु मेरी बाईं तरफ़ बैठी थी… मेरा हाथ थामे… मुस्कुराती हुई।" },
+    { "id": "s4p1-daayi", "scene": "out", "voice": "NARRATOR", "fx": "cabin", "pauseBefore": 0.6, "emotion": "young man, confused, quiet question", "text": "तू तो दाईं तरफ़ बैठी थी ना?" },
+    { "id": "s4p1-nahi", "scene": "out", "voice": "DISHU", "fx": "cabin", "pauseBefore": 0.9, "emotion": "flat, cold, slow, smiling without warmth", "text": "नहीं तो।" },
+    { "id": "s4p1-gira", "scene": "phoneTrack", "voice": "NARRATOR", "fx": "narrator-surang", "pauseBefore": 0.9, "emotion": "low, uneasy storyteller", "text": "उसका फ़ोन सुरंग में गिर गया था। और पूरे रास्ते… वो एक बार भी नहीं हँसी।" },
+    { "id": "s4p1-333", "scene": "night", "voice": "NARRATOR", "fx": "narrator-surang", "pauseBefore": 1.2, "emotion": "slow, tense whisper", "text": "उस रात… ठीक तीन बजकर तैंतीस मिनट पर… मेरा फ़ोन बजा। स्क्रीन पर… दिशु।" },
+    { "id": "s4p1-bed", "scene": "night", "voice": "NARRATOR", "fx": "narrator-surang", "pauseBefore": 0.9, "emotion": "frightened whisper", "text": "और दिशु… सामने वाले बेड पर सो रही थी।" },
+    { "id": "s4p1-call", "scene": "call", "voice": "DISHU", "fx": "phone-tunnel", "pauseBefore": 1.2, "emotion": "young woman crying and terrified, alone in the dark, on a bad phone line", "text": "[crying] अपवर्ग… मैं अभी भी सुरंग में हूँ… यहाँ बहुत अँधेरा है…" },
+    { "id": "s4p1-rakh", "scene": "above", "voice": "DISHU", "fx": "whisper-around", "pauseBefore": 3.1, "emotion": "calm, cold, slow whisper right above his face", "text": "फ़ोन रख दो, अपवर्ग। वो मैं नहीं हूँ।" },
+    { "id": "s4p1-cta", "scene": "cta", "voice": "NARRATOR", "fx": "narrator-surang", "pauseBefore": 2.0, "tail": 1.8, "emotion": "slow, low, asking the listener, a little smile at the end", "text": "आप कौन सा हाथ पकड़ते… दायाँ या बायाँ? कमेंट करो। फ़ॉलो करो… हॉन्टेड टून्स।", "captionText": "आप कौन सा हाथ पकड़ते… दायाँ या बायाँ? कमेंट करो। Follow करो… @hauntedtoons.horror" }
+  ]
+}

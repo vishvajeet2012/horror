@@ -1,0 +1,69 @@
+{
+  "_note": "Instagram Story (~22s) posted after Story 6 (चौथा कंधा), announcing उतारा (Story 5) Full Story (8:40) on YouTube with dedicated Instagram Link Sticker CTA slot, set in Story 1's environment and voices.",
+  "composition": "IGS5YT",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/ig-yt-story",
+  "voices": {
+    "NARRATOR": {
+      "id": "2f4654989a3147b0a775db4f9a13ae74",
+      "name": "janam (Aaru)",
+      "speed": 0.92
+    },
+    "NANI": {
+      "id": "3f2fd929173049bc95de9b3ef49e4f23",
+      "name": "Old crying India woman (Nani)",
+      "speed": 0.92
+    }
+  },
+  "segments": [
+    {
+      "id": "uy-call",
+      "scene": "door",
+      "voice": "MAA",
+      "fx": "far",
+      "reuse": "story1/voiceover/part1/fx/s00-hook-call.wav",
+      "pauseBefore": 0.1,
+      "noCaption": true,
+      "text": "आरू…"
+    },
+    {
+      "id": "uy-intro",
+      "scene": "door",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 0.35,
+      "emotion": "low, tense warning whisper, urgent",
+      "text": "चौथा कंधा देखकर सो मत जाना… आज रात बाहर चौराहे पर सिंदूर, नींबू और एक गुड़िया रखी है।"
+    },
+    {
+      "id": "uy-upload",
+      "scene": "youtube",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 0.3,
+      "emotion": "breathless, haunted storytelling urgency",
+      "text": "एक लड़के ने गलती से उसे लाँघ दिया… और उस रात से कोई हर रात… उसके साथ सात फेरे ले रही है! उतारा की पूरी कहानी YouTube पर आ गई है।"
+    },
+    {
+      "id": "uy-nani",
+      "scene": "photo",
+      "voice": "NANI",
+      "fx": "whisper-around",
+      "pauseBefore": 0.35,
+      "emotion": "very old woman, slow sinister whisper with chilling dread",
+      "text": "पर याद रखना… असली बला चौराहे पर नहीं… घर के अंदर इंतज़ार कर रही है। सातवाँ फेरा… आज रात पूरा होगा।"
+    },
+    {
+      "id": "uy-cta",
+      "scene": "end",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 0.55,
+      "tail": 1.6,
+      "emotion": "low, dark, compelling whisper",
+      "text": "सातवें फेरे से पहले कौन मरेगा? नीचे लिंक पर क्लिक करो… और YouTube पर पूरी कहानी देखो!"
+    }
+  ]
+}
+

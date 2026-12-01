@@ -1,0 +1,36 @@
+{
+  "_note": "Story 5 (उतारा) Part 1 'चौराहा' audio source of truth (story text: utaara-story.md). HauntedToons branding (@hauntedtoons.horror): the narrator says the brand in the CTA, the caption shows the handle. First-person NARRATOR = Ankit (janam). BUA only on the phone. 'वो' (the bride's bala) never speaks: she laughs and hums. Her laugh is soundeffect/human/chudail-hansi.mp3 (user-picked Fish take, Female Hindi Advertisement voice): from up in the peepal (above), and at the jumpscare circling the head (whisper-around, overlay).",
+  "composition": "S5P1",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/part1",
+  "voices": {
+    "NARRATOR": { "id": "2f4654989a3147b0a775db4f9a13ae74", "name": "janam (Ankit, first person)", "speed": 0.9 },
+    "BUA": { "id": "6e596a1d9dab47f6b130983b8db64ab9", "name": "Sweety Banaras (Maa in Story 1)", "speed": 1 },
+    "DADI": { "id": "3f2fd929173049bc95de9b3ef49e4f23", "name": "Old crying India woman (Nani in Story 1)", "speed": 0.95 },
+    "VO": { "id": "9132b0d28b73481a83a14117753e5ede", "name": "हिंदी कथावाचक महिला (the bride's bala: only giggles and hums)", "speed": 0.9 }
+  },
+  "segments": [
+    { "id": "u1-hook", "scene": "hook", "voice": "NARRATOR", "pauseBefore": 0.15, "emotion": "low, slow, intimate, telling the listener a secret in the dark", "text": "आपकी दादी-नानी ने भी कहा होगा… चौराहे पर पड़ी कोई चीज़… कभी मत लाँघना।" },
+    { "id": "u1-maine", "scene": "hook", "voice": "NARRATOR", "pauseBefore": 1.2, "emotion": "haunted, quiet, a shiver in the voice", "text": "मैंने लाँघी थी। और उस रात से… मैं हर रात किसी के साथ… फेरे ले रहा हूँ।" },
+    { "id": "u1-shaadi", "scene": "day", "voice": "NARRATOR", "pauseBefore": 2.2, "emotion": "warm, calm storytelling", "text": "बुआ की बेटी गुड्डी की शादी थी। बुआ ने फ़ोन पर ज़िद की…" },
+    { "id": "u1-bua", "scene": "day", "voice": "BUA", "fx": "phone", "pauseBefore": 0.3, "emotion": "warm aunt on the phone, insisting, a little too eager", "text": "अंकित, आज ही आ जा… आख़िरी बस से। सब तेरा इंतज़ार कर रहे हैं।" },
+    { "id": "u1-bus", "scene": "highway", "voice": "NARRATOR", "pauseBefore": 0.8, "emotion": "storyteller, the mood turning uneasy", "text": "बस ने मुझे रात पौने बारह बजे हाईवे पर उतारा। गाँव तीन किलोमीटर था। बीच में सरसों के खेत… और एक चौराहा।" },
+    { "id": "u1-ghanti", "scene": "peepal", "voice": "NARRATOR", "pauseBefore": 1.8, "emotion": "low, uneasy whisper", "text": "चौराहे पर पुराना पीपल था। हवा बिल्कुल नहीं चल रही थी… फिर भी उसकी एक घंटी बजी।" },
+    { "id": "u1-utaara", "scene": "utaara", "voice": "NARRATOR", "pauseBefore": 1.0, "emotion": "slow, uneasy, describing something you should not look at", "text": "पीपल के नीचे… उतारा रखा था। सिंदूर, नींबू, सुइयाँ… और एक गुड़िया। उसके बाल… असली थे।" },
+    { "id": "u1-phone", "scene": "utaara", "voice": "NARRATOR", "pauseBefore": 0.8, "emotion": "tense, quick", "text": "मैं किनारे से निकल ही रहा था… कि माँ का फ़ोन बजा।" },
+    { "id": "u1-hansi", "scene": "dark", "voice": "VO", "fx": "above", "rms": -16, "pauseBefore": 4.2, "noCaption": true, "maxLen": 3.2, "sfx": "soundeffect/human/chudail-hansi.mp3", "text": "(हँसी, पीपल के ऊपर से)" },
+    { "id": "u1-chup", "scene": "dark", "voice": "NARRATOR", "pauseBefore": 0.6, "emotion": "breathless, terrified whisper", "text": "झींगुर एक साथ चुप हो गए। और पीपल के ऊपर से… कोई हँसी।" },
+    { "id": "u1-payal", "scene": "path", "voice": "NARRATOR", "pauseBefore": 1.6, "emotion": "scared, walking fast, whispering", "text": "मैं तेज़ चलने लगा। और मेरे हर क़दम के साथ… पीछे से एक पायल बजती।" },
+    { "id": "u1-ruka", "scene": "path", "voice": "NARRATOR", "pauseBefore": 2.2, "emotion": "frozen, terrified whisper", "text": "मैं रुका… तो पीछे वाले क़दम भी रुक गए।" },
+    { "id": "u1-ghar", "scene": "home", "voice": "NARRATOR", "pauseBefore": 3.4, "emotion": "out of breath, uneasy", "text": "घर पहुँचा तो बिजली गई हुई थी। दादी लालटेन लिए खड़ी थीं… और मेरे पैरों को घूर रही थीं।" },
+    { "id": "u1-dadi", "scene": "home", "voice": "DADI", "fx": "room", "pauseBefore": 0.8, "emotion": "very old woman, terrified, trembling whisper", "text": "ये सिंदूर… तूने उतारा लाँघा?" },
+    { "id": "u1-raat", "scene": "night", "voice": "NARRATOR", "pauseBefore": 2.0, "emotion": "low, slow whisper", "text": "उस रात… दूर कहीं कोई औरत… शादी का गीत गुनगुना रही थी।" },
+    { "id": "u1-gun", "scene": "night", "voice": "VO", "fx": "far", "rms": -19, "pauseBefore": 0.4, "noCaption": true, "maxLen": 5.0, "emotion": "a woman far away in the dark humming a slow, sad old wedding tune, no words", "text": "[humming softly] हम्म… हम्म्… हम्म… हम्म्म…" },
+    { "id": "u1-aankh", "scene": "peepal2", "voice": "NARRATOR", "pauseBefore": 1.4, "emotion": "confused, frightened whisper, cold", "text": "मेरी आँख खुली… तो मैं चौराहे पर था। नंगे पैर।" },
+    { "id": "u1-chunri", "scene": "peepal2", "voice": "NARRATOR", "pauseBefore": 1.0, "emotion": "trembling whisper", "text": "मेरी कलाई पर एक लाल चुनरी बँधी थी। और उसका दूसरा सिरा… अँधेरे में कोई थामे हुए था।" },
+    { "id": "u1-nishaan", "scene": "peepal2", "voice": "NARRATOR", "pauseBefore": 1.2, "emotion": "horrified whisper, barely breathing", "text": "मिट्टी में पीपल के चारों तरफ़… पैरों के निशान थे। मेरे… और किसी के छोटे-छोटे, आलता लगे पैर।" },
+    { "id": "u1-hansi2", "voice": "VO", "fx": "whisper-around", "rms": -16, "sfx": "soundeffect/human/chudail-hansi.mp3", "overlay": { "ref": "u1-nishaan", "edge": "end", "offset": 2.2 }, "noCaption": true, "maxLen": 2.4, "text": "(हँसी, कान के चारों तरफ़)" },
+    { "id": "u1-cta", "scene": "cta", "voice": "NARRATOR", "pauseBefore": 5.4, "tail": 2.0, "emotion": "slow, low, asking the listener, a little smile at the end", "text": "आपके गाँव में उतारे को क्या कहते हैं? कमेंट करो। फ़ॉलो करो… हॉन्टेड टून्स।", "captionText": "आपके गाँव में उतारे को क्या कहते हैं? कमेंट करो। Follow करो… @hauntedtoons.horror" }
+  ]
+}

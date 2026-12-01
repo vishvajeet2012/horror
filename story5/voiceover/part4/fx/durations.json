@@ -1,0 +1,78 @@
+{
+  "u4-recap": {
+    "speech": 4.224,
+    "file": 4.811
+  },
+  "u4-hook": {
+    "speech": 1.786,
+    "file": 1.946
+  },
+  "u4-sawaal": {
+    "speech": 2.198,
+    "file": 3.001
+  },
+  "u4-bua1": {
+    "speech": 4.574,
+    "file": 5.046
+  },
+  "u4-bua2": {
+    "speech": 4.22,
+    "file": 4.767
+  },
+  "u4-bus": {
+    "speech": 2.682,
+    "file": 3.227
+  },
+  "u4-maafi": {
+    "speech": 1.425,
+    "file": 1.914
+  },
+  "u4-guddi1": {
+    "speech": 6.114,
+    "file": 6.702
+  },
+  "u4-kisne": {
+    "speech": 1.907,
+    "file": 2.478
+  },
+  "u4-guddi2": {
+    "speech": 3.351,
+    "file": 3.955
+  },
+  "u4-behen": {
+    "speech": 2.408,
+    "file": 2.519
+  },
+  "u4-khushboo": {
+    "speech": 3.391,
+    "file": 3.513
+  },
+  "u4-laqwa": {
+    "speech": 3.125,
+    "file": 3.227
+  },
+  "u4-alta": {
+    "speech": 1.91,
+    "file": 1.972
+  },
+  "u4-gun": {
+    "speech": 4,
+    "file": 4.744
+  },
+  "u4-rona": {
+    "speech": 2.8,
+    "file": 3.469
+  },
+  "u4-hansi": {
+    "speech": 2.4,
+    "file": 2.891
+  },
+  "u4-phere": {
+    "speech": 3.588,
+    "file": 3.767
+  },
+  "u4-cta": {
+    "speech": 5.597,
+    "file": 5.726
+  }
+}

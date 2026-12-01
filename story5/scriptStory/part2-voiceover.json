@@ -1,0 +1,39 @@
+{
+  "_note": "Story 5 (उतारा) Part 2 'फेरे' audio source of truth (story text: utaara-story.md). First-person NARRATOR = Ankit (janam). Recap reuses Part 1's takes. 'वो' never speaks: the courtyard wedding song is her humming layered three times at different pitches (u2-geet + overlays b/c, from far off), then the same humming right at his ear (ear), her sob (sfx chudail-rona.mp3) and her laugh circling the head (sfx chudail-hansi.mp3, whisper-around) — both user-picked Fish takes. The 'Guddi' at the window is really her: Guddi's take pitched a semitone down (af) — Part 4 says Guddi was asleep. Pauses hold: u2-haldi (title), u2-aangan (the dholak thaap, the humming coming in), u2-kaan (the song stops dead), u2-subah (lantern dies, cut to dawn), u2-cta (her ghoonghat behind Guddi, ⚡).",
+  "composition": "S5P2",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/part2",
+  "voices": {
+    "NARRATOR": { "id": "2f4654989a3147b0a775db4f9a13ae74", "name": "janam (Ankit, first person)", "speed": 0.9 },
+    "DADI": { "id": "3f2fd929173049bc95de9b3ef49e4f23", "name": "Old crying India woman (Nani in Story 1)", "speed": 0.95 },
+    "GUDDI": { "id": "4d7609058bd34213b1378b29efbde1f1", "name": "Girl hindi (young bride-to-be)", "speed": 0.95 },
+    "VO": { "id": "9132b0d28b73481a83a14117753e5ede", "name": "हिंदी कथावाचक महिला (the bride's bala: only hums; laughs/sobs are recordings)", "speed": 0.9 }
+  },
+  "segments": [
+    { "id": "u2-recap1", "scene": "recap", "voice": "NARRATOR", "reuse": "story5/voiceover/part1/fx/u1-aankh.wav", "pauseBefore": 0.15, "text": "मेरी आँख खुली… तो मैं चौराहे पर था। नंगे पैर।" },
+    { "id": "u2-recap2", "scene": "recap", "voice": "VO", "reuse": "story5/voiceover/part1/fx/u1-hansi2.wav", "pauseBefore": 0.3, "noCaption": true, "text": "(हँसी)" },
+    { "id": "u2-hook", "scene": "hook", "voice": "NARRATOR", "pauseBefore": 0.8, "emotion": "low, slow, intimate, asking the listener in the dark", "text": "आप कभी नींद में चले हो? मैं हर रात चलता हूँ… उसी चौराहे तक।" },
+    { "id": "u2-haldi", "scene": "haldi", "voice": "NARRATOR", "pauseBefore": 2.2, "emotion": "tired, uneasy storyteller", "text": "सुबह घर में हल्दी की रस्म थी। सब गा रहे थे, हँस रहे थे… और मेरे पैरों में अब भी चौराहे की मिट्टी थी।" },
+    { "id": "u2-takiya", "scene": "pillow", "voice": "NARRATOR", "pauseBefore": 0.9, "emotion": "slow, chilled, disbelieving", "text": "जो गुड़िया मैं चौराहे पर छोड़ आया था… वो मेरे तकिए के नीचे थी।" },
+    { "id": "u2-dadi1", "scene": "dadi", "voice": "DADI", "fx": "room", "pauseBefore": 1.0, "emotion": "very old woman, frightened, slow, low warning", "text": "ये कुँवारी दुल्हन की बला है, बेटा। इसे फेरे चाहिए।" },
+    { "id": "u2-dadi2", "scene": "dadi", "voice": "DADI", "fx": "room", "pauseBefore": 0.6, "emotion": "very old woman, trembling whisper", "text": "सात फेरे पूरे हुए… तो तू हमेशा के लिए इसका।" },
+    { "id": "u2-kalaai", "scene": "wrist", "voice": "NARRATOR", "pauseBefore": 0.8, "emotion": "quiet, uneasy", "text": "मेरी कलाई पर चुनरी का निशान था। लाल… जैसे किसी ने रात भर कसकर पकड़े रखा हो।" },
+    { "id": "u2-naam", "scene": "shard", "voice": "NARRATOR", "pauseBefore": 1.4, "emotion": "low, tense", "text": "दिन में मैं चौराहे पर गया। हाँडी के एक टुकड़े के अंदर… सिंदूर से एक नाम लिखा था।" },
+    { "id": "u2-guddi", "scene": "shard", "voice": "NARRATOR", "pauseBefore": 1.6, "emotion": "shocked, slow", "text": "गुड्डी। जिसकी शादी थी। और काले धागे में बँधा था… एक छोटा सा चाँदी का घुँघरू।" },
+    { "id": "u2-rassi", "scene": "rope", "voice": "NARRATOR", "pauseBefore": 1.6, "emotion": "determined but scared", "text": "उस रात मैंने ख़ुद को रस्सी से खाट पर बाँध लिया।" },
+    { "id": "u2-aangan", "scene": "aangan", "voice": "NARRATOR", "pauseBefore": 4.0, "emotion": "very low whisper", "text": "आधी रात के बाद… आँगन में कोई शादी का गीत गुनगुना रहा था। कई औरतें… एक साथ।" },
+    { "id": "u2-geet", "voice": "VO", "fx": "far", "rms": -19, "overlay": { "ref": "u2-aangan", "edge": "start", "offset": -2.4 }, "noCaption": true, "maxLen": 9.0, "emotion": "several village women humming together far away in the dark, a slow sad old wedding tune, no words", "text": "[humming softly] हम्म… हम्म्… हम्म… हम्म्म… हम्म… हम्म्… हम्म… हम्म्म…" },
+    { "id": "u2-geet-b", "voice": "VO", "fx": "far", "rms": -21, "source": "u2-geet", "af": "asetrate=48510,aresample=44100", "overlay": { "ref": "u2-aangan", "edge": "start", "offset": -2.25 }, "noCaption": true, "maxLen": 8.2, "text": "(गुनगुनाहट, ऊँची)" },
+    { "id": "u2-geet-c", "voice": "VO", "fx": "far", "rms": -21, "source": "u2-geet", "af": "asetrate=39690,aresample=44100", "overlay": { "ref": "u2-aangan", "edge": "start", "offset": -2.1 }, "noCaption": true, "maxLen": 9.0, "text": "(गुनगुनाहट, नीची)" },
+    { "id": "u2-khaali", "scene": "aangan", "voice": "NARRATOR", "pauseBefore": 0.5, "emotion": "terrified whisper", "text": "मैंने सिर उठाकर देखा… आँगन ख़ाली था। पूरा घर सो रहा था।" },
+    { "id": "u2-kaan", "scene": "ear", "voice": "VO", "fx": "ear", "pan": -0.85, "source": "u2-geet", "pauseBefore": 3.2, "noCaption": true, "maxLen": 2.6, "text": "(कान के पास गुनगुनाहट)" },
+    { "id": "u2-rona", "scene": "ear", "voice": "VO", "fx": "ear", "pan": -0.6, "sfx": "soundeffect/human/chudail-rona.mp3", "rms": -17, "pauseBefore": 0.1, "noCaption": true, "maxLen": 2.8, "text": "(रोना)" },
+    { "id": "u2-hansi", "scene": "ear", "voice": "VO", "fx": "whisper-around", "sfx": "soundeffect/human/chudail-hansi.mp3", "rms": -16, "pauseBefore": 0.0, "noCaption": true, "maxLen": 2.6, "text": "(हँसी)" },
+    { "id": "u2-subah", "scene": "dawn", "voice": "NARRATOR", "pauseBefore": 2.6, "emotion": "exhausted, frightened whisper", "text": "आँख खुली… तो मैं फिर पीपल के नीचे था। रस्सी टूटी पड़ी थी।" },
+    { "id": "u2-teen", "scene": "dawn", "voice": "NARRATOR", "pauseBefore": 0.8, "emotion": "barely a whisper", "text": "और इस बार… तीन फेरे।" },
+    { "id": "u2-wapas", "scene": "window", "voice": "NARRATOR", "pauseBefore": 2.4, "emotion": "uneasy, slow", "text": "मैं गाँव लौटा। ऊपर वाली खिड़की पर… गुड्डी खड़ी थी। मेहंदी लगे हाथ… और चेहरे पर अजीब सी शांति।" },
+    { "id": "u2-shukriya", "scene": "window", "voice": "GUDDI", "fx": "outdoor", "af": "asetrate=41630,aresample=44100", "pauseBefore": 1.2, "emotion": "young woman, very calm, slow, a still smile, almost a whisper", "text": "शुक्रिया भैया।" },
+    { "id": "u2-cta", "scene": "cta", "voice": "NARRATOR", "pauseBefore": 3.6, "tail": 2, "emotion": "slow, low, asking the listener", "text": "गुड्डी को सब पता था? कमेंट करो। फ़ॉलो करो… हॉन्टेड टून्स।", "captionText": "गुड्डी को सब पता था? कमेंट करो। Follow करो… @hauntedtoons.horror" }
+  ]
+}

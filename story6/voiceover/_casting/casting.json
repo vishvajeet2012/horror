@@ -1,0 +1,18 @@
+{
+  "_note": "Story 6 casting samples. PAPA (Arvind, 48, soft, tired, dead from before Part 1; never answers Maa): two candidates from voices already used in the project. CHUTKI (8, thin sweet voice, knows everything, says little): two child voices. Listen and pick; then set the ids in story6/scriptStory/partN-voiceover.json.",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": ".",
+  "voices": {
+    "PAPA_SHANT": { "id": "94fa06d5e47b47e283ed5a1ecc6060ca", "name": "शांत पुरुष आवाज़ (Story 2 Gangaram / Story 5 pandit)", "speed": 0.88 },
+    "PAPA_EXPLAIN": { "id": "7db45f836fc541ab8993d0d1b9edea3c", "name": "Papa Explain (Story 2 Sunny)", "speed": 0.88 },
+    "KID_SWEET": { "id": "945bff296ae44c5583b0bb413cc23aab", "name": "Kid sweet (Story 2 Munia)", "speed": 0.95 },
+    "KID_CHILD": { "id": "fd0a0640763447f287aab78e92a787ec", "name": "Child (Story 3 Didi)", "speed": 0.95 }
+  },
+  "segments": [
+    { "id": "papa-shantPurush", "voice": "PAPA_SHANT", "emotion": "tired middle-aged father, soft, flat, half asleep", "text": "मनु… दरवाज़ा खोल दे। … तेरी माँ से कहना… मुझे भूख नहीं है।" },
+    { "id": "papa-papaExplain", "voice": "PAPA_EXPLAIN", "emotion": "tired middle-aged father, soft, flat, half asleep", "text": "मनु… दरवाज़ा खोल दे। … तेरी माँ से कहना… मुझे भूख नहीं है।" },
+    { "id": "chutki-kidSweet", "voice": "KID_SWEET", "emotion": "eight-year-old girl, quiet, too calm, crying a little", "text": "भैया… वो तुम्हें बुला रहे हैं। … छोड़ो भैया! किसी को तो कंधा देना है!" },
+    { "id": "chutki-child", "voice": "KID_CHILD", "emotion": "eight-year-old girl, quiet, too calm, crying a little", "text": "भैया… वो तुम्हें बुला रहे हैं। … छोड़ो भैया! किसी को तो कंधा देना है!" }
+  ]
+}

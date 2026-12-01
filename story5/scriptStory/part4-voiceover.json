@@ -1,0 +1,34 @@
+{
+  "_note": "Story 5 (उतारा) Part 4 'बुआ' audio source of truth (story text: utaara-story.md). First-person NARRATOR = Ankit (janam); his lines spoken TO Bua/Guddi sit in the room with them (fx room), his storytelling stays dry. Recap reuses Part 3's 'खाना खा ले, अंकित। रात लंबी है।' — and Ankit's first line answers it ('हाँ बुआ…'). Bua confesses and cries; Guddi: it wasn't her at the window, 'give my bala back'. The dread is sleep paralysis: the scent of henna, a payal inside the room, she sits at his feet painting alta on them; her humming (Part 2's take, in the room), her sob (chudail-rona), and her laugh circling the head (chudail-hansi, whisper-around) as the veil lifts on a smile like Bua's ⚡. Pauses hold: u4-hook (her ghoonghat on the stairs after the recap, ⚡), u4-sawaal (title), u4-bua1 (Bua's hands stop), u4-kisne (2 sec of silence), u4-khushboo (Guddi looks back at something behind him), u4-laqwa / u4-alta (the payal comes closer), u4-phere (black, his alta feet, the wrist, फेरे 6/7), u4-cta (the mandap going up, Bua not looking at him).",
+  "composition": "S5P4",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/part4",
+  "voices": {
+    "NARRATOR": { "id": "2f4654989a3147b0a775db4f9a13ae74", "name": "janam (Ankit, first person)", "speed": 0.9 },
+    "BUA": { "id": "6e596a1d9dab47f6b130983b8db64ab9", "name": "Sweety Banaras (Bua)", "speed": 0.95 },
+    "GUDDI": { "id": "4d7609058bd34213b1378b29efbde1f1", "name": "Girl hindi (Guddi)", "speed": 0.95 },
+    "VO": { "id": "9132b0d28b73481a83a14117753e5ede", "name": "the bride's bala (recordings only in this part)", "speed": 0.9 }
+  },
+  "segments": [
+    { "id": "u4-recap", "scene": "recap", "voice": "BUA", "reuse": "story5/voiceover/part3/fx/u3-bua.wav", "pauseBefore": 0.15, "text": "खाना खा ले, अंकित। रात लंबी है।" },
+    { "id": "u4-hook", "scene": "hook", "voice": "NARRATOR", "pauseBefore": 2, "emotion": "low, slow, asking the listener a dark question", "text": "अपनों पर कितना भरोसा है आपको?" },
+    { "id": "u4-sawaal", "scene": "kitchen", "voice": "NARRATOR", "fx": "room", "pauseBefore": 2.2, "emotion": "quiet, steady, hurt, asking his aunt to her face", "text": "हाँ बुआ… उतारा आपने रखा था?" },
+    { "id": "u4-bua1", "scene": "kitchen", "voice": "BUA", "fx": "room", "pauseBefore": 2.2, "emotion": "middle-aged woman, voice breaking, starting to cry, guilty", "text": "ओझा बाबा ने कहा था… किसी न किसी को तो लाँघना होगा।" },
+    { "id": "u4-bua2", "scene": "kitchen", "voice": "BUA", "fx": "room", "pauseBefore": 0.5, "emotion": "middle-aged woman sobbing, pleading, desperate", "text": "मेरी बेटी की शादी है, अंकित। मैं क्या करती…" },
+    { "id": "u4-bus", "scene": "kitchen", "voice": "NARRATOR", "fx": "room", "pauseBefore": 1.0, "emotion": "quiet, bitter, hurt", "text": "और आख़िरी बस से… मुझे इसीलिए बुलाया था।" },
+    { "id": "u4-maafi", "scene": "kitchen", "voice": "BUA", "fx": "room", "pauseBefore": 1.0, "emotion": "middle-aged woman, broken whisper, ashamed", "text": "मुझे माफ़ कर देना।" },
+    { "id": "u4-guddi1", "scene": "guddi", "voice": "GUDDI", "fx": "room", "pauseBefore": 2.4, "emotion": "young woman, trembling, scared, whispering a secret", "text": "भैया… उस रात खिड़की पर… मैं नहीं थी। मैं तो दादी के पास सो रही थी।" },
+    { "id": "u4-kisne", "scene": "guddi", "voice": "NARRATOR", "fx": "room", "pauseBefore": 2.2, "emotion": "slow, chilled whisper", "text": "तो शुक्रिया भैया… किसने कहा था?", "captionText": "तो \"शुक्रिया भैया\"… किसने कहा था?" },
+    { "id": "u4-guddi2", "scene": "hands", "voice": "GUDDI", "fx": "room", "pauseBefore": 1.4, "emotion": "young woman crying, begging softly", "text": "ये मेरी बला है, भैया। मुझे वापस दे दो।" },
+    { "id": "u4-behen", "scene": "hands", "voice": "NARRATOR", "pauseBefore": 1.0, "emotion": "soft, sad, protective", "text": "अपनी बहन को… मैं वो कैसे लौटा देता?" },
+    { "id": "u4-khushboo", "scene": "night", "voice": "NARRATOR", "pauseBefore": 3.6, "emotion": "low, slow, uneasy whisper", "text": "उस रात कमरे में मेहंदी की ख़ुशबू भर गई। शादी वाली।" },
+    { "id": "u4-laqwa", "scene": "frozen", "voice": "NARRATOR", "pauseBefore": 2.6, "emotion": "terrified whisper, breathless", "text": "मैं हिल नहीं पा रहा था। सिर्फ़ मेरी आँखें घूम रही थीं।" },
+    { "id": "u4-alta", "scene": "feet", "voice": "NARRATOR", "pauseBefore": 2.4, "emotion": "trembling, terrified whisper", "text": "वो मेरे पैरों में आलता लगा रही थी।" },
+    { "id": "u4-gun", "scene": "feet", "voice": "VO", "fx": "room", "rms": -19, "sfx": "story5/voiceover/part2/u2-geet.mp3", "pauseBefore": 1.0, "noCaption": true, "maxLen": 4.0, "text": "(पैरों के पास गुनगुनाहट)" },
+    { "id": "u4-rona", "scene": "feet", "voice": "VO", "fx": "room", "rms": -17, "sfx": "soundeffect/human/chudail-rona.mp3", "pauseBefore": 0.1, "noCaption": true, "maxLen": 2.8, "text": "(रोना)" },
+    { "id": "u4-hansi", "scene": "lift", "voice": "VO", "fx": "whisper-around", "rms": -16, "sfx": "soundeffect/human/chudail-hansi.mp3", "pauseBefore": 0.0, "noCaption": true, "maxLen": 2.4, "text": "(हँसी)" },
+    { "id": "u4-phere", "scene": "morning", "voice": "NARRATOR", "pauseBefore": 4.6, "emotion": "exhausted, quiet dread", "text": "आज रात गुड्डी के फेरे हैं। और आज रात… मेरा सातवाँ फेरा।" },
+    { "id": "u4-cta", "scene": "cta", "voice": "NARRATOR", "pauseBefore": 3.8, "tail": 2, "emotion": "slow, low, asking the listener for help", "text": "गुड्डी कहती है उसे लौटा दूँ। मैं क्या करूँ? कमेंट करो। फ़ॉलो करो… हॉन्टेड टून्स।", "captionText": "गुड्डी कहती है उसे लौटा दूँ। मैं क्या करूँ? कमेंट करो। Follow करो… @hauntedtoons.horror" }
+  ]
+}
