@@ -271,6 +271,8 @@ export const s8ScareDip = (t: number, scares: readonly number[]) => {
   return d;
 };
 
+export const S8SliceContext = React.createContext<{ from: number; to: number; fadeIn?: number; fadeOut?: number } | null>(null);
+
 export const S8Cue: React.FC<{
   src: string;
   at: number;
@@ -282,6 +284,7 @@ export const S8Cue: React.FC<{
   fadeOut?: number;
   loop?: boolean;
 }> = ({ src, at, until, vol, duck, scares = [], fadeIn = 0.04, fadeOut = 0.25, loop }) => {
+  const slice = React.useContext(S8SliceContext);
   const from = Math.max(0, Math.round(at * 30));
   const dur = until ? Math.max(1, Math.round((until - at) * 30)) : undefined;
   const hit = s8IsHit(src);
@@ -297,22 +300,35 @@ export const S8Cue: React.FC<{
           const total = dur ? dur / 30 : 99;
           const fi = fadeIn > 0 ? Math.min(1, lt / fadeIn) : 1;
           const fo = fadeOut > 0 && until ? Math.min(1, (total - lt) / fadeOut) : 1;
+          const sFi = slice?.fadeIn ?? 0.3;
+          const sFo = slice?.fadeOut ?? 0.35;
+          const sEnv = slice
+            ? (sFi > 0 ? Math.min(1, Math.max(0, (tAbs - slice.from) / sFi)) : tAbs >= slice.from ? 1 : 0) *
+              (sFo > 0 ? Math.min(1, Math.max(0, (slice.to - tAbs) / sFo)) : tAbs <= slice.to ? 1 : 0)
+            : 1;
           const bedGain = bed ? S8_BED_GAIN * s8ScareDip(tAbs, scares) : 1;
           const dk = hit ? 1 : duck(tAbs);
-          return Math.min(1, vol * bedGain * fi * fo * dk);
+          const v = vol * bedGain * fi * fo * sEnv * dk;
+          return Number.isFinite(v) ? Math.min(1, Math.max(0, v)) : 0;
         }}
       />
     </Sequence>
   );
 };
 
-export const S8VoiceTracks: React.FC<{ tlData: TimelineData }> = ({ tlData }) => (
-  <>
-    {tlData.segments.map((seg) => (
-      <Sequence key={seg.id} from={Math.max(0, Math.round(seg.start * 30))}>
-        <Html5Audio src={staticFile(seg.file)} volume={1} />
-      </Sequence>
-    ))}
-  </>
-);
+export const S8VoiceTracks: React.FC<{ tlData: TimelineData }> = ({ tlData }) => {
+  const slice = React.useContext(S8SliceContext);
+  const segs = slice
+    ? tlData.segments.filter((seg) => seg.end > slice.from + 0.05 && seg.start < slice.to - 0.05)
+    : tlData.segments;
+  return (
+    <>
+      {segs.map((seg) => (
+        <Sequence key={seg.id} from={Math.max(0, Math.round(seg.start * 30))}>
+          <Html5Audio src={staticFile(seg.file)} volume={1} />
+        </Sequence>
+      ))}
+    </>
+  );
+};
 

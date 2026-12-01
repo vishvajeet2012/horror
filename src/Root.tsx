@@ -160,6 +160,8 @@ import { S5FULL_FPS, S5FULL_FRAMES, YtS5Full } from './yt/s5-full/Full';
 import { S2FULL_FPS, S2FULL_FRAMES, YtS2Full } from './yt/s2-full/Full';
 import { YtS6Full, S6FULL_FPS, S6FULL_FRAMES } from './yt/s6-full/Full';
 import { YtS6FullThumb } from './yt/s6-full/Thumb';
+import { S8FULL_FPS, S8FULL_FRAMES, YtS8Full } from './yt/s8-full/Full';
+import { YtS8FullThumb } from './yt/s8-full/Thumb';
 import { YtS6Part1 } from './yt/s6p1/Part1';
 import { YtS6Part2 } from './yt/s6p2/Part2';
 import { YtS6Part3 } from './yt/s6p3/Part3';
@@ -290,6 +292,8 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="YTS6P6" component={YtS6Part6} width={YT.width} height={YT.height} fps={s6p6.fps} durationInFrames={s6p6.durationInFrames} />
     <Composition id="YTS6Full" component={YtS6Full} width={YT.width} height={YT.height} fps={S6FULL_FPS} durationInFrames={S6FULL_FRAMES} />
     <Composition id="YTS6FullThumb" component={YtS6FullThumb} width={YT.width} height={YT.height} fps={30} durationInFrames={1} />
+    <Composition id="YTS8Full" component={YtS8Full} width={YT.width} height={YT.height} fps={S8FULL_FPS} durationInFrames={S8FULL_FRAMES} />
+    <Composition id="YTS8FullThumb" component={YtS8FullThumb} width={YT.width} height={YT.height} fps={30} durationInFrames={1} />
     <Composition id="YTS2Full" component={YtS2Full} width={YT.width} height={YT.height} fps={S2FULL_FPS} durationInFrames={S2FULL_FRAMES} />
     <Composition id="YTS2FullThumb" component={YtS2FullThumb} width={YT.width} height={YT.height} fps={30} durationInFrames={1} />
     <Composition id="YTS1FullThumb" component={YtS1FullThumb} width={YT.width} height={YT.height} fps={30} durationInFrames={1} />

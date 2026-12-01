@@ -55,7 +55,7 @@ export const K = {
   cta: s('s8p4-cta').start,
 };
 
-const Shot: React.FC<{ t: number }> = ({ t }) => {
+export const Shot: React.FC<{ t: number }> = ({ t }) => {
   if (t >= SEAM) return <S8RecapScene t={t - SEAM} part={4} />;
   if (t < K.hook) return <S8RecapScene t={t} part={4} />;
   if (t < K.haath) {
@@ -94,7 +94,7 @@ const Shot: React.FC<{ t: number }> = ({ t }) => {
   return <S8EndBg t={t} />;
 };
 
-const SoundDesign: React.FC = () => {
+export const SoundDesign: React.FC = () => {
   const F = 'soundeffect/foley/';
   const H = 'soundeffect/human/';
   const I = 'soundeffect/impacts/';
