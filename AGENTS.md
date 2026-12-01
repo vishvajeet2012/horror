@@ -125,7 +125,7 @@ Nayi story likhne ya kisi story ko sudhaarne se pehle ye padho. Retention rules 
 
   Mechanics bhi dohraane se bacho (kisi doosri story mein nahi): naam ×3 pukarna (S1), kathputli (S2), surang (S4), utaara (S5), arthi + pairon ki disha (S6), parchhaaiyan ginna (S7). **Ulta niyam** (S6) ab kisi nayi story mein nahi. Ek hi story ke naye chapter (jaise S1 Chapter 2) mein us story ka apna mechanic chal sakta hai.
 - **Pakki lore sheet:** series bible mein shuru mein hi niyam likho (kaun kab kya kar sakta hai, kaun nahi). Har part un niyamon ke andar chale. Kahani mein jhol mile to viewer ka dar toot jata hai.
-- **Ending saaf samajh aaye (STRICT, Nov 2026).** Logon ko Story 5 ki ending achhi nahi lagi aur samajh bhi nahi aayi. Wajah:
+- **Ending saaf, logical aur IMPOSING ho (STRICT — har story par lagu, Reels + YouTube).** Logon ko Story 5 ki ending achhi nahi lagi aur samajh bhi nahi aayi. Wajah:
   - Ojha ka naya niyam ("बला वहीं लौटती है… जिन हाथों ने उतारी") aakhri part mein pehli baar aaya.
   - Ek saath teen twist the: Bua = Guddi ki maa, bala Bua ke haath lauti, aur "इस बार ये सच में गुड्डी थी".
   - Bua ka *kyun* kabhi saaf nahi kaha gaya.
@@ -155,11 +155,16 @@ Nayi story likhne ya kisi story ko sudhaarne se pehle ye padho. Retention rules 
   11. **Climax aur aakhri line mein awaaz par koi shak na ho:** chorus ya dhundhli awaaz nahi, har line ka bolne wala screen par dikhe, aur narrator ka aakhri hukum aam awaaz mein ho.
   12. **Ending ki chaabi** (naam, nishaan, shot) static ya blur ke neeche mat chhupao. Jo saboot sirf dikhaya gaya ho, wo finale ke aakhri minute se pehle ek baar bola bhi jaye.
   13. **Finale mein koi naya rishta ya backstory nahi.** Har rishte ka shabd (मौसी, नानी, बुआ…) family tree se milao.
+  14. **Ending ALWAYS Imposing (HAR story par lagu — Reels, Chapter 1/2, YouTube, Real Survival sab par):** Villain ki haar ya puzzle solve hone ke baad `"माँ बच गईं / सो जा / अब सब ठीक है"` jaisi soft-comfort happy relief par kahani kabhi khatam mat karo. Climax aur aakhri 20–30s hamesha **bhaari, chha jaane wala darr (imposing dread)** chhodein — jaise mit-ta na ho aisa nishaan, wapas uga hua khatra, ya aisi haqeeqat jo dikhaye ki shikaar abhi poora nahi chhoota. Lekin ye darr **purane rules ke andar** nikle (bina kisi aakhri-second naye lore ke).
+  15. **Clarity Remedy Check (production se pehle zaroori):** Review mein kisi bhi part ki **Clarity < 9** aaye to pehle plot-hole theek (remedy) karo, tab render:
+      - Timeline mein lamba khaali gap (jaise 1964 → 1984 ke 20 saal) bina 1-line wajah ke na chhodein.
+      - Camera props aur scene aapas mein na takrayein (e.g. kamre mein roshni/laalten pehle se ho to 4% phone torch blackout illogical na lage).
+      - Purane pakke rule (*"पोटली जली तो वो भी जलेगी"*) ko finale ke aakhri 20s mein *"बस एक भूख जलाई थी"* jaise unmentioned loophole se mat kaato.
 
 ### Likhne aur jaanchne ka tareeka (zaroori)
 1. Pehle **series bible** likho: lore sheet, poore parts ka naksha, teaser chain, raaz/clue map, kirdaar aur awaazein, aur visual/audio niyam.
-2. Har part ki **ek hi saaf, seedhi script** ho (`partNN-script.md`). **Purane text ke upar patch tables mat chipkao (v2/v3/v4)**, kyunki video banane wala agent purana-naya mila deta hai. Badlaav ho to poori file dobara saaf likho.
-3. **Production se pehle independent review zaroori hai:** ek **naya agent** jisne story nahi likhi, har part ko Dar / Suspense / Intezaar / Thrill / Clarity par 1–10 de. **Har part har category mein ≥ 9** aaye, tabhi video banana shuru karo. Kam aaye to fix karke dobara review. Part 1 ko upar wale **"Part 1 ka formula"** aur **"S1 P1 ki awaaz ka nuskha"** ke against bhi jaancho.
+2. Har part ki **ek hi saaf, seedhi script** ho (`partNN-script.md`). **Purane text ke upar patch tables mat chipkao (v2/v3/v4)**, kyunki video banane wala agent purana-naya mila deta hai. Badlaav ho to poori file dobara saaf likho aur `partN-voiceover.json` se 100% sync rakho.
+3. **Production se pehle independent review zaroori hai:** ek **naya agent** jisne story nahi likhi, har part ko Dar / Suspense / Intezaar / Thrill / Clarity par 1–10 de. **Har part har category mein ≥ 9** aaye (khaaskar Clarity ≥ 9 aur Ending Imposing pass ho), tabhi video banana shuru karo. Kam aaye to clarity remedy karke dobara review. Part 1 ko upar wale **"Part 1 ka formula"** aur **"S1 P1 ki awaaz ka nuskha"** ke against bhi jaancho.
 4. Review ke nambar aur bache hue risk user ko imaandaari se batao. Pakki "hit" ki guarantee koi nahi deta, upload ke baad ka data hi aakhri faisla karta hai.
 5. **Purani story ka koi part dobara banao (v2) to** us story ki lore aur **aage ke bane hue parts se mel zaroori** hai: niyam, kaun kya dekh sakta hai, agle part ka recap (jo awaaz reuse hoti hai), agle part ka pehla seen. Agla part kuch reuse karta hai to wo line/awaaz mat badlo.
 
@@ -186,6 +191,8 @@ Instagram insights se skip rate aur avg watch time upar wali table mein jodo (st
   - "Ulta niyam" yahan sirf **beech ka reveal** hai aur P8/P9 tak chhupa rahega (P2 mein "भैया बु…" jaisa misdirect). Final twist: Munni mein naya ghar.
   - P1 mein Munni ki aakhri line ke neeche bahut halki Dadi ki awaaz hai (user ka faisla). Dadi ki saaf awaaz P7 se pehle nahi.
   - Story 8 ka naam: "नाख़ून मत काटना".
+- **Story 8 "नाख़ून मत काटना" (Ch.1 P1–P5 complete; Ch.2 P6–P10 planned):**
+  - Ch.1 (P1–P5) ka Clarity audit + Imposing Ending review: P2 1964→1984 20-saal gap, P1 4% phone-vs-lantern logic, aur P5 `"सो जा, आरू"` + `"एक भूख जलाई है"` (vs *"पोटली जली तो वो भी जलेगी"*) rule-gap noted. Ch.2 (P6–P10) aur kisi bhi P5 v3 re-cut par **Rules 14 & 15** strictly lagu rahenge.
 - **Story 1 Chapter 2 "बरसी"** (P6–P15, 10 parts, narrator Maa): scripts `story1/scriptStory/chapter2/` mein hain. Independent review par ~8.5 aaya, ≥ 9 nahi, isliye fixes baaki hain. Finale ke end card par agli kahani ka naam user dega.
 - **Story 6 "चौथा कंधा":**
   - **P1 v2** ban gaya (Nov 2026, 2:18; user ne ~2:16 length manzoor ki). Script: `story6/scriptStory/part01-script.md`.
