@@ -1,0 +1,82 @@
+{
+  "s8p5-recap": {
+    "speech": 3.145,
+    "file": 3.395
+  },
+  "s8p5-hook": {
+    "speech": 2.753,
+    "file": 2.838
+  },
+  "s8p5-nani-paaya": {
+    "speech": 6.576,
+    "file": 6.59
+  },
+  "s8p5-nani-potli": {
+    "speech": 6.945,
+    "file": 6.958
+  },
+  "s8p5-bees": {
+    "speech": 3.638,
+    "file": 3.8
+  },
+  "s8p5-maa-andar": {
+    "speech": 3.952,
+    "file": 3.961
+  },
+  "s8p5-unnees": {
+    "speech": 2.97,
+    "file": 2.97
+  },
+  "s8p5-dar": {
+    "speech": 3.05,
+    "file": 3.202
+  },
+  "s8p5-maa-le": {
+    "speech": 4.498,
+    "file": 4.511
+  },
+  "s8p5-twist": {
+    "speech": 7.584,
+    "file": 7.597
+  },
+  "s8p5-kyun": {
+    "speech": 5.356,
+    "file": 5.36
+  },
+  "s8p5-angootha": {
+    "speech": 2.495,
+    "file": 2.626
+  },
+  "s8p5-lautey": {
+    "speech": 4.264,
+    "file": 4.416
+  },
+  "s8p5-nani-ungli": {
+    "speech": 3.582,
+    "file": 3.782
+  },
+  "s8p5-maa-bachi": {
+    "speech": 5.104,
+    "file": 5.21
+  },
+  "s8p5-so-ja": {
+    "speech": 2.718,
+    "file": 2.732
+  },
+  "s8p5-ch2-ash": {
+    "speech": 6.431,
+    "file": 6.473
+  },
+  "s8p5-ch2-nani": {
+    "speech": 6.192,
+    "file": 6.199
+  },
+  "s8p5-hukm": {
+    "speech": 5.413,
+    "file": 5.566
+  },
+  "s8p5-cta": {
+    "speech": 4.149,
+    "file": 4.15
+  }
+}

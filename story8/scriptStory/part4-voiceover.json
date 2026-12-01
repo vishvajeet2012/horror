@@ -1,0 +1,216 @@
+{
+  "_note": "Story 8 (नाख़ून मत काटना) Part 4 'सौदा' audio source of truth (part04-script.md v2).",
+  "composition": "S8P4",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/part4",
+  "voices": {
+    "NARRATOR": {
+      "id": "2f4654989a3147b0a775db4f9a13ae74",
+      "name": "janam (Aaru)",
+      "speed": 0.9
+    },
+    "MAA": {
+      "id": "6e596a1d9dab47f6b130983b8db64ab9",
+      "name": "Sweety Banaras (Maa)",
+      "speed": 0.92
+    },
+    "NANI": {
+      "id": "3f2fd929173049bc95de9b3ef49e4f23",
+      "name": "Old crying India woman (Nani)",
+      "speed": 0.88
+    },
+    "NAKHCHUNI": {
+      "id": "faa5fe03240642f28593f994a022712c",
+      "name": "Deep Horror (Nakhchuni)",
+      "speed": 0.85
+    }
+  },
+  "segments": [
+    {
+      "id": "s8p4-recap",
+      "scene": "recap",
+      "voice": "MAA",
+      "sfx": "story8/voiceover/part3/fx/s8p3-le.wav",
+      "pauseBefore": 0.15,
+      "text": "ले…"
+    },
+    {
+      "id": "s8p4-hook",
+      "scene": "hook",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pan": 0.15,
+      "pauseBefore": 0.35,
+      "rms": -17.5,
+      "emotion": "grave urgent whisper",
+      "text": "आज रात कोई अपना… आधी रात को बाहर जाए… तो पीछे मत जाना।"
+    },
+    {
+      "id": "s8p4-kisse",
+      "scene": "maa",
+      "voice": "NARRATOR",
+      "pauseBefore": 1.65,
+      "emotion": "angry frightened confrontation",
+      "text": "माँ… तुम बाहर किससे बात कर रही थीं?"
+    },
+    {
+      "id": "s8p4-maa-usse",
+      "scene": "maa",
+      "voice": "MAA",
+      "fx": "close",
+      "pauseBefore": 0.35,
+      "emotion": "breaking guilty trembling whisper looking at floor",
+      "text": "उससे। …मैंने कहा, ले जा… पर इसे छोड़ दे।"
+    },
+    {
+      "id": "s8p4-ise",
+      "scene": "maa",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.4,
+      "emotion": "shaken confused horror questioning mother",
+      "text": "“इसे”। मुझे। माँ उससे मेरी जान माँग रही थीं… या मेरा सौदा कर रही थीं?"
+    },
+    {
+      "id": "s8p4-nani-bees",
+      "scene": "rules",
+      "voice": "NANI",
+      "fx": "close",
+      "pauseBefore": 0.5,
+      "emotion": "heavy urgent doom explaining rule 20",
+      "text": "बीस पूरे होते ही… वो तेरा हाथ पकड़कर तुझे ले जाएगी। और बीसवाँ लेने… वो पोटली साथ लाएगी। बीसवाँ उसी में जाता है।"
+    },
+    {
+      "id": "s8p4-nani-rok",
+      "scene": "rules",
+      "voice": "NANI",
+      "fx": "close",
+      "pauseBefore": 0.4,
+      "emotion": "low dark lore explaining monthly amavasya bargain",
+      "text": "हर अमावस कोई अपना… अपना एक नाख़ून उसे दे… तो वो रुकी रहती है। पर जिस रात तू ख़ुद काटे… वो रोक टूट जाती है।"
+    },
+    {
+      "id": "s8p4-nani-sauda",
+      "scene": "rules",
+      "voice": "NANI",
+      "fx": "close",
+      "pauseBefore": 0.35,
+      "emotion": "cold stark distinction",
+      "text": "दिया हुआ नाख़ून सौदा होता है। कटा हुआ… क़ब्ज़ा।"
+    },
+    {
+      "id": "s8p4-kaun",
+      "scene": "rules",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.35,
+      "emotion": "urgent breathless question",
+      "text": "कौन देता था, नानी?"
+    },
+    {
+      "id": "s8p4-soja",
+      "scene": "rules",
+      "voice": "NANI",
+      "fx": "close",
+      "pauseBefore": 0.45,
+      "emotion": "shutting conversation down softly turning flame low",
+      "text": "सो जा।"
+    },
+    {
+      "id": "s8p4-haath",
+      "scene": "pull",
+      "voice": "NARRATOR",
+      "pauseBefore": 1.1,
+      "emotion": "paralyzed astonishment watching blackened hands descend",
+      "text": "रात दो बजे… माँ फिर अपनी खाट पर नहीं थीं। और मेरे हाथ… मुझसे पूछे बिना… खाट से उतरने लगे।"
+    },
+    {
+      "id": "s8p4-ladna",
+      "scene": "js1",
+      "voice": "NARRATOR",
+      "pauseBefore": 4.2,
+      "emotion": "gritted bruised resolve dragged along mud",
+      "text": "मैंने लड़ना छोड़ दिया। ये हाथ उसके थे… तो ये उसी के पास ले जाएँगे। पोटली के पास।"
+    },
+    {
+      "id": "s8p4-kadi",
+      "scene": "kothri",
+      "voice": "NARRATOR",
+      "pauseBefore": 5.6,
+      "emotion": "alert whispered dread seeing pouch hung lower",
+      "text": "पोटली… इस बार नीचे, कड़ी से लटक रही थी।"
+    },
+    {
+      "id": "s8p4-photo",
+      "scene": "kothri",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.8,
+      "emotion": "cold stunned shock seeing bandaged hands in old photo",
+      "text": "उसके पास एक पुरानी तस्वीर ठुकी थी। माँ… और उनकी गोद में मैं। और माँ की उँगलियों पर… तब भी पट्टियाँ थीं।"
+    },
+    {
+      "id": "s8p4-unnees",
+      "scene": "kat19",
+      "voice": "NAKHCHUNI",
+      "fx": "ear",
+      "pan": 0.1,
+      "pauseBefore": 15.6,
+      "rms": -16.8,
+      "emotion": "pleased chilling final count after burst snip",
+      "text": "उन्नीस।"
+    },
+    {
+      "id": "s8p4-aag",
+      "scene": "fireback",
+      "voice": "NARRATOR",
+      "pauseBefore": 2.4,
+      "emotion": "breathless panic as Nani wards creature off with fire",
+      "text": "नानी चूल्हे की आग लेकर आईं। वो पीछे हटी… पर पोटली फिर ले गई। और माँ… कहीं नहीं थीं।"
+    },
+    {
+      "id": "s8p4-ek",
+      "scene": "fireback",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.7,
+      "emotion": "terrified quiet looking at lone pink thumb",
+      "text": "पैरों के बाक़ी आठ भी जा चुके थे। अब सिर्फ़ दाहिने हाथ का अँगूठा… मेरा था।"
+    },
+    {
+      "id": "s8p4-amavas",
+      "scene": "cliff",
+      "voice": "NANI",
+      "fx": "close",
+      "pauseBefore": 1.4,
+      "emotion": "panting urgent final night warning",
+      "text": "कल अमावस है। कल वो आख़िरी लेने… ख़ुद अंदर आएगी। पोटली साथ लाएगी।"
+    },
+    {
+      "id": "s8p4-chulha",
+      "scene": "cliff",
+      "voice": "NANI",
+      "fx": "close",
+      "pauseBefore": 0.55,
+      "emotion": "desperate solemn promise",
+      "text": "वो पोटली चूल्हे में गई… तो सब लौटेगा। आग में गया नाख़ून… उसका नहीं होता।"
+    },
+    {
+      "id": "s8p4-kal",
+      "scene": "cliff",
+      "voice": "NANI",
+      "fx": "close",
+      "pauseBefore": 4.2,
+      "emotion": "haunted whisper staring at black line creeping up thumb",
+      "text": "कल।"
+    },
+    {
+      "id": "s8p4-cta",
+      "scene": "cta",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pauseBefore": 2.8,
+      "tail": 1.8,
+      "emotion": "whisper",
+      "text": "आख़िरी भाग… ठीक यहीं से। फ़ॉलो कर लो।",
+      "captionText": "आख़िरी भाग… ठीक यहीं से। Follow कर लो।"
+    }
+  ]
+}

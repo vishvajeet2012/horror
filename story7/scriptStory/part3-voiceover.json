@@ -1,0 +1,494 @@
+{
+  "_note": "Story 7 (बत्ती मत बुझाना) Part 3 'तीन दीये' audio source of truth (script: part03-script.md v6 FINAL; bible: series-bible.md). Picture is PNG-only (src/s7p3/Part3.tsx, images story7/visuals/part3 + trailer3). Recap reuses P2's processed Munni take s7p2-teesri.wav. Wall chorus (deewar ke qaidi) = CHACHI whisper-around + BAPU far + a pitched-down copy; Maa is in the room, so her voice is never in the chorus. Pauses carry the beats: s7p3-dadi-baith = Maa strikes the match and lights three diyas; s7p3-gin1 = the wind stops (1.5s); s7p3-chorus1-a = JS1 (the wall bulges on 'सात?'); s7p3-takhna = JS2 (the shadow hand slides 2s, grabs the ankle, seeti); s7p3-nahi = JS3 (knocks stop, 1.5s silence, relief breath, the seventh shadow lunges, a diya dies, black); s7p3-munni-bhaiya = in the black the small shadow slides back, Munni gasps; s7p3-subah = Maa's match close-up, the diya relit, the seventh shadow over sleeping Munni, sub-hit, the match burns out.",
+  "composition": "S7P3",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/part3",
+  "voices": {
+    "NARRATOR": {
+      "id": "2f4654989a3147b0a775db4f9a13ae74",
+      "name": "janam (Deepu, first person)",
+      "speed": 0.9
+    },
+    "DADI": {
+      "id": "3f2fd929173049bc95de9b3ef49e4f23",
+      "name": "Old crying India woman (Dhapu Dadi)",
+      "speed": 0.88
+    },
+    "MUNNI": {
+      "id": "945bff296ae44c5583b0bb413cc23aab",
+      "name": "Kid sweet (Munni, 8)",
+      "speed": 0.85
+    },
+    "MAA": {
+      "id": "6e596a1d9dab47f6b130983b8db64ab9",
+      "name": "Sweety Banaras (Maa / Sugna)",
+      "speed": 0.95
+    },
+    "CHACHA": {
+      "id": "e196010bae9b4f358c668a50ff66f746",
+      "name": "Amit ji (Bheru Chacha)",
+      "speed": 0.9
+    },
+    "CHACHI": {
+      "id": "9132b0d28b73481a83a14117753e5ede",
+      "name": "हिंदी कथावाचक महिला (wall chorus layer 1)",
+      "speed": 0.9
+    },
+    "BAPU": {
+      "id": "015e4f0be89c4c7b834ac30876597fc0",
+      "name": "Viraj deep (wall chorus layer 2)",
+      "speed": 0.9
+    }
+  },
+  "segments": [
+    {
+      "id": "s7p3-recap",
+      "scene": "recap",
+      "voice": "MUNNI",
+      "fx": "close",
+      "reuse": "story7/voiceover/part2/fx/s7p2-teesri.wav",
+      "pauseBefore": 0.15,
+      "text": "तीसरी… रात…"
+    },
+    {
+      "id": "s7p3-hook",
+      "scene": "hook",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pan": -0.3,
+      "pauseBefore": 0.4,
+      "rms": -18,
+      "emotion": "low, slow, right at the listener's ear, a warning for right now",
+      "text": "अभी… अपने पीछे की दीवार की तरफ़ मत देखना। चाहे कुछ भी सुनाई दे।"
+    },
+    {
+      "id": "s7p3-dadi-jala",
+      "scene": "rasm",
+      "voice": "DADI",
+      "fx": "room",
+      "pauseBefore": 1.7,
+      "emotion": "very old grandmother, quiet command to her daughter-in-law",
+      "text": "सुगना, दीये जला।"
+    },
+    {
+      "id": "s7p3-dadi-baith",
+      "scene": "rasm",
+      "voice": "DADI",
+      "fx": "room",
+      "pauseBefore": 1.6,
+      "emotion": "very old grandmother, grave and slow, instructing her grandson",
+      "text": "आज आख़िरी रात है। तू दीवार की तरफ़ पीठ करके बैठ… और अंदर की खटखटाहट गिन।"
+    },
+    {
+      "id": "s7p3-dadi-chhah",
+      "scene": "rasm",
+      "voice": "DADI",
+      "fx": "room",
+      "pauseBefore": 0.4,
+      "emotion": "very old grandmother, hopeful but grave",
+      "text": "छह गिने… तो मुन्नी लौट आएगी।"
+    },
+    {
+      "id": "s7p3-dadi-mat",
+      "scene": "rasm",
+      "voice": "DADI",
+      "fx": "close",
+      "pauseBefore": 0.4,
+      "emotion": "very old grandmother gripping his chin, stern whisper right in front of his face",
+      "text": "पर दीवार की तरफ़ मत देखना। चाहे कुछ भी सुनाई दे।"
+    },
+    {
+      "id": "s7p3-chacha",
+      "scene": "rasm",
+      "voice": "CHACHA",
+      "fx": "room",
+      "pauseBefore": 0.6,
+      "emotion": "a frightened man trying to sound brave, voice shaking",
+      "text": "मैं दरवाज़े पे हूँ, दीपू।"
+    },
+    {
+      "id": "s7p3-n1",
+      "scene": "gin1",
+      "voice": "NARRATOR",
+      "pauseBefore": 1.6,
+      "emotion": "counting one number in a scared, careful whisper, eyes shut",
+      "text": "एक…"
+    },
+    {
+      "id": "s7p3-n2",
+      "scene": "gin1",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.8,
+      "emotion": "counting one number in a scared, careful whisper, eyes shut",
+      "text": "दो…"
+    },
+    {
+      "id": "s7p3-n3",
+      "scene": "gin1",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.8,
+      "emotion": "counting one number in a scared, careful whisper, eyes shut",
+      "text": "तीन…"
+    },
+    {
+      "id": "s7p3-n4",
+      "scene": "gin1",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.8,
+      "emotion": "counting one number in a scared, careful whisper, eyes shut",
+      "text": "चार…"
+    },
+    {
+      "id": "s7p3-n5",
+      "scene": "gin1",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.8,
+      "emotion": "counting one number in a scared, careful whisper, eyes shut",
+      "text": "पाँच…"
+    },
+    {
+      "id": "s7p3-n6",
+      "scene": "gin1",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.8,
+      "emotion": "counting one number in a scared, careful whisper, eyes shut",
+      "text": "छह।"
+    },
+    {
+      "id": "s7p3-phir",
+      "scene": "gin1",
+      "voice": "DADI",
+      "fx": "room",
+      "pauseBefore": 0.7,
+      "emotion": "very old grandmother, tense, insisting",
+      "text": "फिर से गिन।"
+    },
+    {
+      "id": "s7p3-m1",
+      "scene": "gin2",
+      "voice": "NARRATOR",
+      "source": "s7p3-n1",
+      "pauseBefore": 0.9,
+      "text": "एक…"
+    },
+    {
+      "id": "s7p3-m2",
+      "scene": "gin2",
+      "voice": "NARRATOR",
+      "source": "s7p3-n2",
+      "pauseBefore": 0.65,
+      "text": "दो…"
+    },
+    {
+      "id": "s7p3-m3",
+      "scene": "gin2",
+      "voice": "NARRATOR",
+      "source": "s7p3-n3",
+      "pauseBefore": 0.65,
+      "text": "तीन…"
+    },
+    {
+      "id": "s7p3-m4",
+      "scene": "gin2",
+      "voice": "NARRATOR",
+      "source": "s7p3-n4",
+      "pauseBefore": 0.65,
+      "text": "चार…"
+    },
+    {
+      "id": "s7p3-m5",
+      "scene": "gin2",
+      "voice": "NARRATOR",
+      "source": "s7p3-n5",
+      "pauseBefore": 0.65,
+      "text": "पाँच…"
+    },
+    {
+      "id": "s7p3-m6",
+      "scene": "gin2",
+      "voice": "NARRATOR",
+      "source": "s7p3-n6",
+      "pauseBefore": 0.65,
+      "text": "छह…"
+    },
+    {
+      "id": "s7p3-saat",
+      "scene": "gin2",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.8,
+      "emotion": "voice catching, confused and terrified, a question",
+      "text": "…सात?"
+    },
+    {
+      "id": "s7p3-chorus1-a",
+      "scene": "wall",
+      "voice": "CHACHI",
+      "fx": "whisper-around",
+      "pauseBefore": 3,
+      "rms": -22,
+      "maxLen": 3,
+      "noCaption": true,
+      "emotion": "many voices whispering from inside a wall, counting slowly, hollow",
+      "text": "…आठ… नौ…"
+    },
+    {
+      "id": "s7p3-chorus1-b",
+      "voice": "BAPU",
+      "fx": "far",
+      "rms": -25,
+      "maxLen": 3,
+      "overlay": {
+        "ref": "s7p3-chorus1-a",
+        "edge": "start",
+        "offset": 0.08
+      },
+      "noCaption": true,
+      "emotion": "whispering from inside a wall, counting, hollow",
+      "text": "…आठ… नौ…"
+    },
+    {
+      "id": "s7p3-chorus1-c",
+      "voice": "CHACHI",
+      "source": "s7p3-chorus1-a",
+      "fx": "far",
+      "af": "asetrate=36750,aresample=44100",
+      "rms": -27,
+      "maxLen": 3,
+      "overlay": {
+        "ref": "s7p3-chorus1-a",
+        "edge": "start",
+        "offset": 0.15
+      },
+      "noCaption": true,
+      "text": ""
+    },
+    {
+      "id": "s7p3-koi",
+      "scene": "wall",
+      "voice": "NARRATOR",
+      "pauseBefore": 1.2,
+      "emotion": "shaking, barely a whisper",
+      "text": "छह के बाद भी… कोई गिन रहा था। दीवार के अंदर से।"
+    },
+    {
+      "id": "s7p3-lau",
+      "scene": "wall",
+      "voice": "NARRATOR",
+      "pauseBefore": 2.4,
+      "emotion": "low, dread growing",
+      "text": "दीयों की लौ… दीवार की तरफ़ खिंचने लगी। बिना हवा के।"
+    },
+    {
+      "id": "s7p3-mat-dekh",
+      "scene": "wall",
+      "voice": "DADI",
+      "fx": "room",
+      "pauseBefore": 1.4,
+      "emotion": "sharp and fast, frightened and commanding",
+      "text": "दीवार की तरफ़ मत देख! गिनता रह!"
+    },
+    {
+      "id": "s7p3-takhna",
+      "scene": "takhna",
+      "voice": "NARRATOR",
+      "pauseBefore": 7.2,
+      "emotion": "breathless, terrified",
+      "text": "किसी ने मेरी परछाईं का टख़ना पकड़ा… और उसे दीवार की तरफ़ खींचा।"
+    },
+    {
+      "id": "s7p3-gin3",
+      "scene": "gin3",
+      "voice": "NARRATOR",
+      "pauseBefore": 2.5,
+      "emotion": "voice breaking, counting fast in panic",
+      "text": "एक… दो… तीन…"
+    },
+    {
+      "id": "s7p3-chorusm-a",
+      "scene": "gin3",
+      "voice": "CHACHI",
+      "fx": "whisper-around",
+      "pauseBefore": 1.2,
+      "rms": -22,
+      "maxLen": 5.5,
+      "noCaption": true,
+      "emotion": "many voices whispering from inside a wall, counting on by themselves, slow and hollow",
+      "text": "…चार… पाँच… छह… सात… आठ… नौ…"
+    },
+    {
+      "id": "s7p3-chorusm-b",
+      "voice": "BAPU",
+      "fx": "far",
+      "rms": -25,
+      "maxLen": 5.5,
+      "overlay": {
+        "ref": "s7p3-chorusm-a",
+        "edge": "start",
+        "offset": 0.1
+      },
+      "noCaption": true,
+      "emotion": "whispering from inside a wall, counting, hollow",
+      "text": "…चार… पाँच… छह… सात… आठ… नौ…"
+    },
+    {
+      "id": "s7p3-chorus2-a",
+      "scene": "gin3",
+      "voice": "CHACHI",
+      "fx": "whisper-around",
+      "pauseBefore": 1.2,
+      "rms": -21,
+      "maxLen": 3.6,
+      "noCaption": true,
+      "emotion": "many voices whispering from inside a wall, counting fast, surrounding",
+      "text": "…दस… ग्यारह… बारह…"
+    },
+    {
+      "id": "s7p3-chorus2-b",
+      "voice": "BAPU",
+      "fx": "far",
+      "rms": -24,
+      "maxLen": 3.6,
+      "overlay": {
+        "ref": "s7p3-chorus2-a",
+        "edge": "start",
+        "offset": 0.06
+      },
+      "noCaption": true,
+      "emotion": "whispering from inside a wall, counting fast",
+      "text": "…दस… ग्यारह… बारह…"
+    },
+    {
+      "id": "s7p3-chorus2-c",
+      "voice": "CHACHI",
+      "source": "s7p3-chorus2-a",
+      "fx": "far",
+      "af": "asetrate=36750,aresample=44100",
+      "rms": -26,
+      "maxLen": 3.6,
+      "overlay": {
+        "ref": "s7p3-chorus2-a",
+        "edge": "start",
+        "offset": 0.12
+      },
+      "noCaption": true,
+      "text": ""
+    },
+    {
+      "id": "s7p3-gin3b",
+      "voice": "NARRATOR",
+      "overlay": {
+        "ref": "s7p3-chorus2-a",
+        "edge": "start",
+        "offset": 0.02
+      },
+      "rms": -20,
+      "noCaption": true,
+      "emotion": "counting fast together with the voices, panicking",
+      "text": "…दस… ग्यारह… बारह…"
+    },
+    {
+      "id": "s7p3-terah",
+      "scene": "gin3",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.8,
+      "emotion": "a breathless whisper",
+      "text": "…तेरह…"
+    },
+    {
+      "id": "s7p3-nahi",
+      "scene": "js3",
+      "voice": "DADI",
+      "pauseBefore": 3.6,
+      "emotion": "screaming in panic, an ordinary old woman's scream",
+      "text": "नहीं!!"
+    },
+    {
+      "id": "s7p3-munni-bhaiya",
+      "scene": "laut",
+      "voice": "MUNNI",
+      "pauseBefore": 2.4,
+      "emotion": "a little girl crying out loud, alive again, sobbing",
+      "text": "भैया!"
+    },
+    {
+      "id": "s7p3-maa",
+      "scene": "laut",
+      "voice": "MAA",
+      "pauseBefore": 0.4,
+      "emotion": "running to hug her daughter, crying with relief",
+      "text": "मुन्नी… मेरी बच्ची…"
+    },
+    {
+      "id": "s7p3-dadi-laut",
+      "scene": "laut",
+      "voice": "DADI",
+      "fx": "room",
+      "pauseBefore": 0.4,
+      "emotion": "very old grandmother, trembling, hands joined, crying with relief",
+      "text": "लौट आई… मेरी बच्ची लौट आई…"
+    },
+    {
+      "id": "s7p3-saatvi",
+      "scene": "ginti",
+      "voice": "NARRATOR",
+      "pauseBefore": 2,
+      "emotion": "low, uneasy, the relief draining away",
+      "text": "मुन्नी लौट आई थी। पर दीवार पर… सातवीं परछाईं फिर खड़ी थी।"
+    },
+    {
+      "id": "s7p3-thand",
+      "scene": "cliff",
+      "voice": "MUNNI",
+      "fx": "close",
+      "pauseBefore": 1.6,
+      "emotion": "a little girl sobbing and whispering, clinging to her brother",
+      "text": "भैया… दीवार के अंदर बहुत ठंड थी। बहुत सारे लोग थे…"
+    },
+    {
+      "id": "s7p3-ladki",
+      "scene": "cliff",
+      "voice": "MUNNI",
+      "fx": "close",
+      "pauseBefore": 0.5,
+      "emotion": "a little girl whispering, scared",
+      "text": "…और एक लड़की थी। बिल्कुल दादी जैसी।"
+    },
+    {
+      "id": "s7p3-dhakka",
+      "scene": "cliff",
+      "voice": "MUNNI",
+      "fx": "close",
+      "pauseBefore": 0.5,
+      "emotion": "a little girl whispering very softly, falling asleep",
+      "text": "वो मुझे… धक्का दे रही थी।"
+    },
+    {
+      "id": "s7p3-dadi-jala2",
+      "scene": "cliff",
+      "voice": "DADI",
+      "fx": "room",
+      "pauseBefore": 1,
+      "emotion": "a tired ordinary old woman, gentle",
+      "text": "सुगना… बुझा दीया फिर जला।"
+    },
+    {
+      "id": "s7p3-subah",
+      "scene": "reveal",
+      "voice": "NARRATOR",
+      "pauseBefore": 4.4,
+      "emotion": "slow, low, dread",
+      "text": "सातवीं परछाईं… मुन्नी के ऊपर खड़ी थी। सुबह तक।"
+    },
+    {
+      "id": "s7p3-cta",
+      "scene": "cta",
+      "voice": "NARRATOR",
+      "pauseBefore": 1.2,
+      "tail": 1.4,
+      "emotion": "whisper",
+      "text": "भाग 4… ठीक यहीं से शुरू होगा। फ़ॉलो कर लो।",
+      "captionText": "भाग 4… ठीक यहीं से शुरू होगा। Follow कर लो।"
+    }
+  ]
+}

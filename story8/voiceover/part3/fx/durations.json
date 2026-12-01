@@ -1,0 +1,62 @@
+{
+  "s8p3-recap": {
+    "speech": 2.575,
+    "file": 2.66
+  },
+  "s8p3-hook": {
+    "speech": 3.162,
+    "file": 3.252
+  },
+  "s8p3-nani": {
+    "speech": 8.311,
+    "file": 8.325
+  },
+  "s8p3-chaar": {
+    "speech": 4.923,
+    "file": 5.072
+  },
+  "s8p3-takatak": {
+    "speech": 6.643,
+    "file": 6.732
+  },
+  "s8p3-seedhi": {
+    "speech": 4.476,
+    "file": 4.58
+  },
+  "s8p3-deewar": {
+    "speech": 2.943,
+    "file": 3.061
+  },
+  "s8p3-potli": {
+    "speech": 9.716,
+    "file": 9.844
+  },
+  "s8p3-phenk": {
+    "speech": 8.785,
+    "file": 10.343
+  },
+  "s8p3-ginti": {
+    "speech": 2.438,
+    "file": 2.453
+  },
+  "s8p3-gin": {
+    "speech": 3.165,
+    "file": 3.268
+  },
+  "s8p3-phir": {
+    "speech": 5.763,
+    "file": 5.838
+  },
+  "s8p3-khaali": {
+    "speech": 1.773,
+    "file": 1.91
+  },
+  "s8p3-le": {
+    "speech": 1.099,
+    "file": 2.665
+  },
+  "s8p3-cta": {
+    "speech": 3.195,
+    "file": 3.263
+  }
+}

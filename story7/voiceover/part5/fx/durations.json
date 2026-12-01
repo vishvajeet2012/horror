@@ -1,0 +1,98 @@
+{
+  "s7p5-recap": {
+    "speech": 2.524,
+    "file": 2.692
+  },
+  "s7p5-hook": {
+    "speech": 5.438,
+    "file": 5.528
+  },
+  "s7p5-nazar": {
+    "speech": 4.335,
+    "file": 4.348
+  },
+  "s7p5-jaag": {
+    "speech": 6.137,
+    "file": 6.137
+  },
+  "s7p5-tel": {
+    "speech": 3.588,
+    "file": 3.815
+  },
+  "s7p5-munni1": {
+    "speech": 3.217,
+    "file": 3.231
+  },
+  "s7p5-rakh": {
+    "speech": 2.738,
+    "file": 2.836
+  },
+  "s7p5-munni2": {
+    "speech": 6.542,
+    "file": 6.556
+  },
+  "s7p5-lori1": {
+    "speech": 3.342,
+    "file": 4.903
+  },
+  "s7p5-kaun": {
+    "speech": 3.838,
+    "file": 4.007
+  },
+  "s7p5-lori2": {
+    "speech": 2.973,
+    "file": 3.329
+  },
+  "s7p5-lori3": {
+    "speech": 4.733,
+    "file": 4.733
+  },
+  "s7p5-lori3-drop": {
+    "speech": 1.526,
+    "file": 1.54
+  },
+  "s7p5-sheesha": {
+    "speech": 3.957,
+    "file": 4.104
+  },
+  "s7p5-lori4": {
+    "speech": 4.4,
+    "file": 4.944
+  },
+  "s7p5-telkhatm": {
+    "speech": 1.425,
+    "file": 1.606
+  },
+  "s7p5-teeli": {
+    "speech": 1.42,
+    "file": 1.509
+  },
+  "s7p5-ungli": {
+    "speech": 4.059,
+    "file": 4.161
+  },
+  "s7p5-bikhar": {
+    "speech": 1.803,
+    "file": 1.861
+  },
+  "s7p5-phunkaar": {
+    "speech": 4.726,
+    "file": 4.871
+  },
+  "s7p5-garv": {
+    "speech": 2.987,
+    "file": 3.172
+  },
+  "s7p5-maachis": {
+    "speech": 3.58,
+    "file": 3.664
+  },
+  "s7p5-lori5": {
+    "speech": 1.256,
+    "file": 2.726
+  },
+  "s7p5-cta": {
+    "speech": 3.073,
+    "file": 3.182
+  }
+}

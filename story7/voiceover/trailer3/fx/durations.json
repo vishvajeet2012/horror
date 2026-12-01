@@ -1,0 +1,46 @@
+{
+  "t3-hook": {
+    "speech": 2.871,
+    "file": 2.963
+  },
+  "t3-dadi1": {
+    "speech": 3.908,
+    "file": 3.919
+  },
+  "t3-dadi2": {
+    "speech": 2.148,
+    "file": 2.161
+  },
+  "t3-count": {
+    "speech": 3.842,
+    "file": 3.958
+  },
+  "t3-saat": {
+    "speech": 0.549,
+    "file": 0.717
+  },
+  "t3-chorus-a": {
+    "speech": 3,
+    "file": 3.5
+  },
+  "t3-chorus-b": {
+    "speech": 2.27,
+    "file": 3.708
+  },
+  "t3-chorus-c": {
+    "speech": 3,
+    "file": 4.353
+  },
+  "t3-shout": {
+    "speech": 2.498,
+    "file": 2.498
+  },
+  "t3-munni": {
+    "speech": 1.819,
+    "file": 1.906
+  },
+  "t3-cta": {
+    "speech": 1.489,
+    "file": 1.595
+  }
+}

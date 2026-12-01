@@ -1,0 +1,190 @@
+{
+  "s7p3-recap": {
+    "speech": 3.393,
+    "file": 3.405
+  },
+  "s7p3-hook": {
+    "speech": 4.482,
+    "file": 4.554
+  },
+  "s7p3-dadi-jala": {
+    "speech": 1.478,
+    "file": 2.276
+  },
+  "s7p3-dadi-baith": {
+    "speech": 8.238,
+    "file": 8.899
+  },
+  "s7p3-dadi-chhah": {
+    "speech": 2.579,
+    "file": 3.16
+  },
+  "s7p3-dadi-mat": {
+    "speech": 4.021,
+    "file": 4.032
+  },
+  "s7p3-chacha": {
+    "speech": 2.463,
+    "file": 3.231
+  },
+  "s7p3-n1": {
+    "speech": 0.506,
+    "file": 0.644
+  },
+  "s7p3-n2": {
+    "speech": 0.519,
+    "file": 0.674
+  },
+  "s7p3-n3": {
+    "speech": 0.542,
+    "file": 0.741
+  },
+  "s7p3-n4": {
+    "speech": 0.386,
+    "file": 0.502
+  },
+  "s7p3-n5": {
+    "speech": 0.399,
+    "file": 0.551
+  },
+  "s7p3-n6": {
+    "speech": 0.398,
+    "file": 0.543
+  },
+  "s7p3-phir": {
+    "speech": 1.179,
+    "file": 1.742
+  },
+  "s7p3-m1": {
+    "speech": 0.506,
+    "file": 0.644
+  },
+  "s7p3-m2": {
+    "speech": 0.519,
+    "file": 0.674
+  },
+  "s7p3-m3": {
+    "speech": 0.542,
+    "file": 0.741
+  },
+  "s7p3-m4": {
+    "speech": 0.386,
+    "file": 0.502
+  },
+  "s7p3-m5": {
+    "speech": 0.399,
+    "file": 0.551
+  },
+  "s7p3-m6": {
+    "speech": 0.398,
+    "file": 0.543
+  },
+  "s7p3-saat": {
+    "speech": 0.501,
+    "file": 0.706
+  },
+  "s7p3-chorus1-a": {
+    "speech": 2.072,
+    "file": 2.072
+  },
+  "s7p3-chorus1-b": {
+    "speech": 0.929,
+    "file": 2.24
+  },
+  "s7p3-chorus1-c": {
+    "speech": 2.475,
+    "file": 4.008
+  },
+  "s7p3-koi": {
+    "speech": 3.22,
+    "file": 3.291
+  },
+  "s7p3-lau": {
+    "speech": 3.853,
+    "file": 3.986
+  },
+  "s7p3-mat-dekh": {
+    "speech": 3.294,
+    "file": 3.966
+  },
+  "s7p3-takhna": {
+    "speech": 3.952,
+    "file": 4.105
+  },
+  "s7p3-gin3": {
+    "speech": 2.157,
+    "file": 2.341
+  },
+  "s7p3-chorusm-a": {
+    "speech": 4.94,
+    "file": 4.942
+  },
+  "s7p3-chorusm-b": {
+    "speech": 4.767,
+    "file": 6.361
+  },
+  "s7p3-chorus2-a": {
+    "speech": 2.856,
+    "file": 2.861
+  },
+  "s7p3-chorus2-b": {
+    "speech": 2.797,
+    "file": 4.335
+  },
+  "s7p3-chorus2-c": {
+    "speech": 3.422,
+    "file": 5.012
+  },
+  "s7p3-gin3b": {
+    "speech": 2.041,
+    "file": 2.195
+  },
+  "s7p3-terah": {
+    "speech": 0.505,
+    "file": 0.604
+  },
+  "s7p3-nahi": {
+    "speech": 1.097,
+    "file": 1.097
+  },
+  "s7p3-munni-bhaiya": {
+    "speech": 1.164,
+    "file": 1.327
+  },
+  "s7p3-maa": {
+    "speech": 2.99,
+    "file": 3.089
+  },
+  "s7p3-dadi-laut": {
+    "speech": 4.492,
+    "file": 5.017
+  },
+  "s7p3-saatvi": {
+    "speech": 4.267,
+    "file": 4.38
+  },
+  "s7p3-thand": {
+    "speech": 6.871,
+    "file": 6.885
+  },
+  "s7p3-ladki": {
+    "speech": 4.049,
+    "file": 4.062
+  },
+  "s7p3-dhakka": {
+    "speech": 2.602,
+    "file": 2.616
+  },
+  "s7p3-dadi-jala2": {
+    "speech": 2.57,
+    "file": 3.289
+  },
+  "s7p3-subah": {
+    "speech": 3.731,
+    "file": 3.839
+  },
+  "s7p3-cta": {
+    "speech": 2.867,
+    "file": 3.052
+  }
+}

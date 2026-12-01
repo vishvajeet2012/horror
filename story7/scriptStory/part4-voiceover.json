@@ -1,0 +1,321 @@
+{
+  "_note": "Story 7 (बत्ती मत बुझाना) Part 4 'ढाणी की बत्तियाँ' audio source of truth (script: part04-script.md v6 FINAL; bible: series-bible.md). Picture is PNG-only (src/s7p4/Part4.tsx, images story7/visuals/part4 + part3 + trailer3). Recap reuses Part 3's Munni take s7p3-ladki. RAMDEV KAKA = Amit ji pitched down (khaali: he repeats Deepu in Deepu's own rhythm). KHAALI LOG = chorus layers (whisper-around + far + ear). s7p4-oont is the camel's bellow (JS1), built from monster-scream pitched down. Pauses carry the beats: s7p4-pehra = title gap; s7p4-dhani1 = door opens, the wind; s7p4-kadam = the second shadow on the sand + the extra step; s7p4-parivaar = JS1 (push-in, the eye in the crack, the bellow, seeti, the kundi); s7p4-bhaaga = JS2 (the shadow head turns, the hands) + black + the chase; s7p4-pair = JS3 (false scare, then the five pairs of feet, door 'धड़ाम'); s7p4-haath = the kundi, the count, the raised hand, 1s; s7p4-munni2 = the knocks inside the wall (cliffhanger).",
+  "composition": "S7P4",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/part4",
+  "voices": {
+    "NARRATOR": {
+      "id": "2f4654989a3147b0a775db4f9a13ae74",
+      "name": "janam (Deepu, first person)",
+      "speed": 0.9
+    },
+    "DADI": {
+      "id": "3f2fd929173049bc95de9b3ef49e4f23",
+      "name": "Old crying India woman (Dhapu Dadi)",
+      "speed": 0.88
+    },
+    "MUNNI": {
+      "id": "945bff296ae44c5583b0bb413cc23aab",
+      "name": "Kid sweet (Munni, 8)",
+      "speed": 0.85
+    },
+    "RAMDEV": {
+      "id": "e196010bae9b4f358c668a50ff66f746",
+      "name": "Amit ji pitched down (Ramdev Kaka, khaali)",
+      "speed": 0.88
+    },
+    "CHACHI": {
+      "id": "9132b0d28b73481a83a14117753e5ede",
+      "name": "हिंदी कथावाचक महिला (khaali log chorus layer 1)",
+      "speed": 0.9
+    },
+    "BAPU": {
+      "id": "015e4f0be89c4c7b834ac30876597fc0",
+      "name": "Viraj deep (khaali log chorus layer 2)",
+      "speed": 0.9
+    }
+  },
+  "segments": [
+    {
+      "id": "s7p4-recap",
+      "scene": "recap",
+      "voice": "MUNNI",
+      "fx": "close",
+      "reuse": "story7/voiceover/part3/fx/s7p3-ladki.wav",
+      "pauseBefore": 0.15,
+      "text": "…और एक लड़की थी। बिल्कुल दादी जैसी।"
+    },
+    {
+      "id": "s7p4-hook",
+      "scene": "hook",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pan": 0.3,
+      "pauseBefore": 0.4,
+      "rms": -18,
+      "emotion": "low, slow, right at the listener's ear, telling them what to check tonight",
+      "text": "आज रात खिड़की से देखना… जिस घर में रात भर बत्ती जलती है… वहाँ कोई सोता नहीं।"
+    },
+    {
+      "id": "s7p4-pehra",
+      "scene": "pehra",
+      "voice": "NARRATOR",
+      "pauseBefore": 1.9,
+      "emotion": "low storyteller, slow, uneasy",
+      "text": "वो सातवीं परछाईं… मुन्नी के ऊपर… सुबह तक हिली नहीं। जैसे पहरा दे रही हो।"
+    },
+    {
+      "id": "s7p4-dadi-tel",
+      "scene": "tel",
+      "voice": "DADI",
+      "fx": "close",
+      "pauseBefore": 0.9,
+      "emotion": "very old grandmother, panicking, shaking the lantern",
+      "text": "तेल ख़त्म हो रहा है! भैरू… रामदेव के घर जा। मिट्टी का तेल ले आ।"
+    },
+    {
+      "id": "s7p4-chal",
+      "scene": "tel",
+      "voice": "NARRATOR",
+      "pauseBefore": 1,
+      "emotion": "quiet, decided, scared",
+      "text": "चाचा काँप रहे थे। तो मैंने डिबरी उठाई… और अकेला चल पड़ा।"
+    },
+    {
+      "id": "s7p4-dhani1",
+      "scene": "ret",
+      "voice": "NARRATOR",
+      "pauseBefore": 2.2,
+      "emotion": "slow, uneasy, looking around in the dark",
+      "text": "पूरी ढाणी में… हर झोंपड़े में लालटेन जल रही थी। रात के दो बजे भी।"
+    },
+    {
+      "id": "s7p4-dhani2",
+      "scene": "ret",
+      "voice": "NARRATOR",
+      "pauseBefore": 1.4,
+      "emotion": "low, a chill creeping in",
+      "text": "जैसे सबको… एक ही नियम सिखाया गया हो।"
+    },
+    {
+      "id": "s7p4-kadam",
+      "scene": "kadam",
+      "voice": "NARRATOR",
+      "pauseBefore": 6,
+      "emotion": "frozen whisper, barely breathing",
+      "text": "मैं रुका… और रेत पर… एक क़दम और पड़ा।"
+    },
+    {
+      "id": "s7p4-parivaar",
+      "scene": "ghar",
+      "voice": "NARRATOR",
+      "pauseBefore": 6.6,
+      "emotion": "terrified whisper, slow",
+      "text": "रामदेव काका का पूरा परिवार… लालटेन के चारों तरफ़ बैठा था। जागते हुए। और किसी की… परछाईं नहीं थी।"
+    },
+    {
+      "id": "s7p4-tel1",
+      "scene": "ghar",
+      "voice": "NARRATOR",
+      "pauseBefore": 1.2,
+      "emotion": "afraid, small voice",
+      "text": "काका… तेल चाहिए था…"
+    },
+    {
+      "id": "s7p4-kaka",
+      "scene": "ghar",
+      "voice": "RAMDEV",
+      "fx": "room",
+      "af": "asetrate=39690,aresample=44100,atempo=1.11",
+      "pauseBefore": 0.5,
+      "emotion": "flat, empty, repeating exactly in the same rhythm, no feeling",
+      "text": "काका… तेल चाहिए था…"
+    },
+    {
+      "id": "s7p4-chorus1-a",
+      "scene": "ghar",
+      "voice": "CHACHI",
+      "fx": "whisper-around",
+      "pauseBefore": 0.3,
+      "rms": -22,
+      "maxLen": 3.4,
+      "noCaption": true,
+      "emotion": "many empty voices repeating flatly, coming closer",
+      "text": "…तेल चाहिए था… तेल… तेल…"
+    },
+    {
+      "id": "s7p4-chorus1-b",
+      "voice": "BAPU",
+      "fx": "far",
+      "rms": -25,
+      "maxLen": 3.4,
+      "overlay": {
+        "ref": "s7p4-chorus1-a",
+        "edge": "start",
+        "offset": 0.08
+      },
+      "noCaption": true,
+      "emotion": "flat, empty, repeating",
+      "text": "…तेल चाहिए था… तेल… तेल…"
+    },
+    {
+      "id": "s7p4-chorus1-c",
+      "voice": "CHACHI",
+      "source": "s7p4-chorus1-a",
+      "fx": "far",
+      "af": "asetrate=36750,aresample=44100",
+      "rms": -27,
+      "maxLen": 3.4,
+      "overlay": {
+        "ref": "s7p4-chorus1-a",
+        "edge": "start",
+        "offset": 0.15
+      },
+      "noCaption": true,
+      "text": ""
+    },
+    {
+      "id": "s7p4-parson",
+      "scene": "ghar",
+      "voice": "NARRATOR",
+      "pauseBefore": 1,
+      "emotion": "whisper, understanding something terrible",
+      "text": "परसों रात… इनकी लालटेन बुझी थी। और फिर… तीलियाँ जली थीं।"
+    },
+    {
+      "id": "s7p4-saikdon",
+      "scene": "deewar",
+      "voice": "NARRATOR",
+      "pauseBefore": 1.6,
+      "emotion": "horrified whisper",
+      "text": "उनकी दीवार पर… सैकड़ों परछाइयाँ थीं। जैसे पूरी ढाणी… उस दीवार में बंद हो।"
+    },
+    {
+      "id": "s7p4-chorus2-a",
+      "scene": "pichha",
+      "voice": "CHACHI",
+      "fx": "ear",
+      "pan": -0.8,
+      "pauseBefore": 7.2,
+      "rms": -21,
+      "noCaption": true,
+      "emotion": "flat empty whisper right at the ear, repeating",
+      "text": "बत्ती… बत्ती… बत्ती…"
+    },
+    {
+      "id": "s7p4-chorus2-b",
+      "voice": "BAPU",
+      "fx": "ear",
+      "pan": 0.8,
+      "rms": -22,
+      "overlay": {
+        "ref": "s7p4-chorus2-a",
+        "edge": "start",
+        "offset": 0.35
+      },
+      "noCaption": true,
+      "emotion": "flat empty whisper right at the ear, repeating",
+      "text": "बत्ती… बत्ती… बत्ती…"
+    },
+    {
+      "id": "s7p4-chorus2-c",
+      "voice": "CHACHI",
+      "source": "s7p4-chorus2-a",
+      "fx": "whisper-around",
+      "af": "asetrate=37485,aresample=44100",
+      "rms": -26,
+      "overlay": {
+        "ref": "s7p4-chorus2-a",
+        "edge": "start",
+        "offset": 0.7
+      },
+      "noCaption": true,
+      "text": ""
+    },
+    {
+      "id": "s7p4-bhaaga",
+      "scene": "pichha",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.6,
+      "emotion": "running, panting, terrified",
+      "text": "मैं भागा। और जब भी मेरी डिबरी काँपती… वो एक क़दम और पास आ जाते।"
+    },
+    {
+      "id": "s7p4-munni1",
+      "scene": "rahat",
+      "voice": "MUNNI",
+      "fx": "door",
+      "pauseBefore": 6.2,
+      "emotion": "sleepy little girl from inside the house, relieved",
+      "text": "भैया…? आ गए?"
+    },
+    {
+      "id": "s7p4-pahunch",
+      "scene": "rahat",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.5,
+      "emotion": "panting, relieved",
+      "text": "बस… पहुँच गया।"
+    },
+    {
+      "id": "s7p4-pair",
+      "scene": "pair",
+      "voice": "NARRATOR",
+      "pauseBefore": 6,
+      "emotion": "panting, horrified whisper",
+      "text": "उनके पैर… मेरे पैरों के पास थे। और ज़मीन पर… सिर्फ़ मेरी परछाईं।"
+    },
+    {
+      "id": "s7p4-gina",
+      "scene": "cliff",
+      "voice": "NARRATOR",
+      "pauseBefore": 2.6,
+      "emotion": "out of breath, trying to calm down",
+      "text": "घर पहुँचकर मैंने गिना। सब ठीक था।"
+    },
+    {
+      "id": "s7p4-haath",
+      "scene": "cliff",
+      "voice": "NARRATOR",
+      "pauseBefore": 2,
+      "emotion": "very slow, very quiet, dread",
+      "text": "फिर मैंने हाथ उठाया… और मेरी परछाईं ने… एक पल बाद उठाया।"
+    },
+    {
+      "id": "s7p4-munni2",
+      "scene": "cliff",
+      "voice": "MUNNI",
+      "fx": "close",
+      "pauseBefore": 4.6,
+      "emotion": "a little girl waking, whispering from her quilt, terrified",
+      "text": "भैया… ये मैं नहीं हूँ।"
+    },
+    {
+      "id": "s7p4-oont",
+      "voice": "NARRATOR",
+      "sfx": "public/soundeffect/human/monster-scream.mp3",
+      "af": "asetrate=24255,aresample=44100,atempo=0.75",
+      "fx": "far",
+      "rms": -17,
+      "maxLen": 3.2,
+      "overlay": {
+        "ref": "s7p4-parivaar",
+        "edge": "start",
+        "offset": -4
+      },
+      "noCaption": true,
+      "text": ""
+    },
+    {
+      "id": "s7p4-cta",
+      "scene": "cta",
+      "voice": "NARRATOR",
+      "pauseBefore": 3,
+      "tail": 1.4,
+      "emotion": "whisper",
+      "text": "भाग 5… ठीक यहीं से शुरू होगा। फ़ॉलो कर लो।",
+      "captionText": "भाग 5… ठीक यहीं से शुरू होगा। Follow कर लो।"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "s7p2-recap": {
+    "speech": 4.375,
+    "file": 4.926
+  },
+  "s7p2-recap-old": {
+    "speech": 1.232,
+    "file": 1.867
+  },
+  "s7p2-recap-old2": {
+    "speech": 2.433,
+    "file": 3.18
+  },
+  "s7p2-hook": {
+    "speech": 4.108,
+    "file": 4.108
+  },
+  "s7p2-shaam": {
+    "speech": 3.231,
+    "file": 3.329
+  },
+  "s7p2-nahibani": {
+    "speech": 2.698,
+    "file": 2.863
+  },
+  "s7p2-echo": {
+    "speech": 1.121,
+    "file": 1.7
+  },
+  "s7p2-teen": {
+    "speech": 5.687,
+    "file": 5.701
+  },
+  "s7p2-aata": {
+    "speech": 4.007,
+    "file": 4.098
+  },
+  "s7p2-khaali": {
+    "speech": 5.076,
+    "file": 5.685
+  },
+  "s7p2-lori": {
+    "speech": 6.847,
+    "file": 6.847
+  },
+  "s7p2-lori-munni": {
+    "speech": 7.05,
+    "file": 7.839
+  },
+  "s7p2-dadilori": {
+    "speech": 4.011,
+    "file": 4.598
+  },
+  "s7p2-kahan": {
+    "speech": 2.358,
+    "file": 2.509
+  },
+  "s7p2-maa": {
+    "speech": 5.422,
+    "file": 5.909
+  },
+  "s7p2-dekh": {
+    "speech": 2.826,
+    "file": 2.952
+  },
+  "s7p2-saans": {
+    "speech": 3.589,
+    "file": 3.713
+  },
+  "s7p2-baal": {
+    "speech": 3.103,
+    "file": 3.232
+  },
+  "s7p2-aadhi": {
+    "speech": 4.106,
+    "file": 4.259
+  },
+  "s7p2-bhaiya": {
+    "speech": 0.978,
+    "file": 1.052
+  },
+  "s7p2-likha": {
+    "speech": 6.226,
+    "file": 6.459
+  },
+  "s7p2-soi": {
+    "speech": 3.319,
+    "file": 3.381
+  },
+  "s7p2-dheemi": {
+    "speech": 2.515,
+    "file": 2.693
+  },
+  "s7p2-pakda": {
+    "speech": 4.305,
+    "file": 4.441
+  },
+  "s7p2-andhera": {
+    "speech": 2.308,
+    "file": 2.459
+  },
+  "s7p2-teesri": {
+    "speech": 3.393,
+    "file": 3.405
+  },
+  "s7p2-cta": {
+    "speech": 3.587,
+    "file": 3.718
+  }
+}

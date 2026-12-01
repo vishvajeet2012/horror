@@ -1,0 +1,62 @@
+{
+  "s8p1-hook": {
+    "speech": 5.858,
+    "file": 5.942
+  },
+  "s8p1-gaon": {
+    "speech": 9.438,
+    "file": 9.548
+  },
+  "s8p1-niyam": {
+    "speech": 9.907,
+    "file": 9.907
+  },
+  "s8p1-saath": {
+    "speech": 5.615,
+    "file": 5.736
+  },
+  "s8p1-ekbaje": {
+    "speech": 4.683,
+    "file": 4.802
+  },
+  "s8p1-chubh": {
+    "speech": 4.969,
+    "file": 5.117
+  },
+  "s8p1-nau": {
+    "speech": 6.274,
+    "file": 6.414
+  },
+  "s8p1-ek": {
+    "speech": 0.517,
+    "file": 0.59
+  },
+  "s8p1-maa": {
+    "speech": 4.37,
+    "file": 4.37
+  },
+  "s8p1-kaagaz": {
+    "speech": 4,
+    "file": 4.149
+  },
+  "s8p1-mutthi": {
+    "speech": 3.269,
+    "file": 3.44
+  },
+  "s8p1-ugaa": {
+    "speech": 4.311,
+    "file": 4.369
+  },
+  "s8p1-hilaai": {
+    "speech": 1.8,
+    "file": 1.876
+  },
+  "s8p1-badli": {
+    "speech": 6.414,
+    "file": 6.428
+  },
+  "s8p1-cta": {
+    "speech": 3.213,
+    "file": 3.299
+  }
+}

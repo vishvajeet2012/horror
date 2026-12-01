@@ -1,0 +1,90 @@
+{
+  "s8p2-recap": {
+    "speech": 5.196,
+    "file": 5.378
+  },
+  "s8p2-hook": {
+    "speech": 4.158,
+    "file": 4.217
+  },
+  "s8p2-chaunsath": {
+    "speech": 10.741,
+    "file": 11.206
+  },
+  "s8p2-haq": {
+    "speech": 6.12,
+    "file": 6.134
+  },
+  "s8p2-aag": {
+    "speech": 3.131,
+    "file": 3.133
+  },
+  "s8p2-jalaa": {
+    "speech": 3.375,
+    "file": 3.561
+  },
+  "s8p2-gussa": {
+    "speech": 3.2,
+    "file": 3.212
+  },
+  "s8p2-ungli": {
+    "speech": 2.31,
+    "file": 2.456
+  },
+  "s8p2-maa-jali": {
+    "speech": 2.673,
+    "file": 2.687
+  },
+  "s8p2-kundi": {
+    "speech": 8.241,
+    "file": 8.252
+  },
+  "s8p2-baandh": {
+    "speech": 2.29,
+    "file": 2.296
+  },
+  "s8p2-diya-n": {
+    "speech": 1.008,
+    "file": 1.634
+  },
+  "s8p2-diya-m": {
+    "speech": 2.512,
+    "file": 3.146
+  },
+  "s8p2-socha": {
+    "speech": 2.721,
+    "file": 2.813
+  },
+  "s8p2-neend": {
+    "speech": 2.381,
+    "file": 2.532
+  },
+  "s8p2-chaar": {
+    "speech": 0.73,
+    "file": 0.756
+  },
+  "s8p2-maa-haath": {
+    "speech": 2.385,
+    "file": 2.396
+  },
+  "s8p2-darwaza": {
+    "speech": 6.874,
+    "file": 7.05
+  },
+  "s8p2-maa-zameen": {
+    "speech": 3.131,
+    "file": 3.141
+  },
+  "s8p2-raakh": {
+    "speech": 2.596,
+    "file": 2.596
+  },
+  "s8p2-paanch": {
+    "speech": 0.683,
+    "file": 0.73
+  },
+  "s8p2-cta": {
+    "speech": 3.163,
+    "file": 3.231
+  }
+}

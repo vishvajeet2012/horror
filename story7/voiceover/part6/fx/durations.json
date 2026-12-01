@@ -1,0 +1,106 @@
+{
+  "s7p6-recap": {
+    "speech": 2.642,
+    "file": 2.787
+  },
+  "s7p6-hook": {
+    "speech": 4.684,
+    "file": 4.754
+  },
+  "s7p6-aaye": {
+    "speech": 4.367,
+    "file": 4.592
+  },
+  "s7p6-ginta": {
+    "speech": 6.663,
+    "file": 7.325
+  },
+  "s7p6-aath": {
+    "speech": 3.265,
+    "file": 3.845
+  },
+  "s7p6-mazak": {
+    "speech": 1.693,
+    "file": 2.254
+  },
+  "s7p6-khatra": {
+    "speech": 2.702,
+    "file": 2.809
+  },
+  "s7p6-maachis": {
+    "speech": 6.251,
+    "file": 6.262
+  },
+  "s7p6-bapu-out": {
+    "speech": 1.829,
+    "file": 2.069
+  },
+  "s7p6-dadi-khush": {
+    "speech": 2.873,
+    "file": 3.519
+  },
+  "s7p6-dargaya": {
+    "speech": 0.54,
+    "file": 0.8
+  },
+  "s7p6-peeth": {
+    "speech": 4.32,
+    "file": 4.457
+  },
+  "s7p6-soja": {
+    "speech": 3.918,
+    "file": 4.708
+  },
+  "s7p6-chacha": {
+    "speech": 3.028,
+    "file": 3.754
+  },
+  "s7p6-lambi": {
+    "speech": 3.011,
+    "file": 3.122
+  },
+  "s7p6-dosir": {
+    "speech": 2.375,
+    "file": 2.464
+  },
+  "s7p6-badki1": {
+    "speech": 5.347,
+    "file": 5.452
+  },
+  "s7p6-badki2": {
+    "speech": 2.151,
+    "file": 2.264
+  },
+  "s7p6-badki3": {
+    "speech": 6.498,
+    "file": 6.625
+  },
+  "s7p6-kaanp": {
+    "speech": 1.782,
+    "file": 1.92
+  },
+  "s7p6-khinch": {
+    "speech": 4.627,
+    "file": 4.685
+  },
+  "s7p6-pagal": {
+    "speech": 2.513,
+    "file": 2.513
+  },
+  "s7p6-ishara": {
+    "speech": 5.594,
+    "file": 5.731
+  },
+  "s7p6-battery": {
+    "speech": 0.877,
+    "file": 1.086
+  },
+  "s7p6-rukma": {
+    "speech": 4.596,
+    "file": 5.311
+  },
+  "s7p6-cta": {
+    "speech": 3.008,
+    "file": 3.138
+  }
+}

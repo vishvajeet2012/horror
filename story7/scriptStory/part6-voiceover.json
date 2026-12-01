@@ -1,0 +1,263 @@
+{
+  "_note": "Story 7 (बत्ती मत बुझाना) Part 6 'ट्रक की रोशनी' audio source of truth (script: part06-script.md v6 FINAL; bible: series-bible.md). Recap reuses first half of Part 5's s7p5-phunkaar ('अँधेरे में… किसी ने ग़ुस्से से फुफकारा।'). Pauses carry the beats: s7p6-aaye = title gap (<=2.2s); s7p6-peeth = JS1 false scare (Bapu 'डर गया?') + wall headlight sweep + truck horn; s7p6-dosir = huge ceiling shadows + Dadi two heads + ankle thread; s7p6-badki1 = JS2 2s tinnitus silence + silent scream + 0.5s dead silence; s7p6-pagal = flicker build; s7p6-ishara = Bapu slap + JS3 strobe Chachi ripped out + engine cough + 0.5s black + 'चाची: रात 1/3' + Chachi shadow 'शश्श्श' + finger pointing to corner lantern; s7p6-rukma = engine cutoff 'खटक' + final flicker Chachi empty body sitting upright + headlight dies.",
+  "composition": "S7P6",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/part6",
+  "voices": {
+    "NARRATOR": {
+      "id": "2f4654989a3147b0a775db4f9a13ae74",
+      "name": "janam (Deepu, first person)",
+      "speed": 0.9
+    },
+    "DADI": {
+      "id": "3f2fd929173049bc95de9b3ef49e4f23",
+      "name": "Old crying India woman (Dhapu Dadi)",
+      "speed": 0.88
+    },
+    "BAPU": {
+      "id": "015e4f0be89c4c7b834ac30876597fc0",
+      "name": "Viraj (deep, truck driver father)",
+      "speed": 0.95
+    },
+    "CHACHA": {
+      "id": "e196010bae9b4f358c668a50ff66f746",
+      "name": "Amit ji (Bhairu Chacha)",
+      "speed": 0.9
+    },
+    "CHACHI": {
+      "id": "9132b0d28b73481a83a14117753e5ede",
+      "name": "हिंदी कथावाचक महिला (Rukma Chachi)",
+      "speed": 0.92
+    }
+  },
+  "segments": [
+    {
+      "id": "s7p6-recap",
+      "scene": "recap",
+      "voice": "NARRATOR",
+      "sfx": "story7/voiceover/part5/s7p5-phunkaar.mp3",
+      "af": "atrim=0:2.82",
+      "pauseBefore": 0.15,
+      "text": "अँधेरे में… किसी ने ग़ुस्से से फुफकारा।"
+    },
+    {
+      "id": "s7p6-hook",
+      "scene": "hook",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pan": 0.25,
+      "pauseBefore": 0.45,
+      "rms": -18,
+      "emotion": "low, slow, right at the listener's ear, a warning for tonight",
+      "text": "आज रात कोई गाड़ी गुज़रे… और रोशनी कमरे में घूमे… तो दीवार मत देखना।"
+    },
+    {
+      "id": "s7p6-aaye",
+      "scene": "bapu",
+      "voice": "NARRATOR",
+      "pauseBefore": 1.85,
+      "emotion": "low storyteller, uneasy, recounting the sixth night",
+      "text": "छठी रात बापू लौटे। ट्रक में तेल लेकर। मैंने उन्हें सब बताना चाहा…"
+    },
+    {
+      "id": "s7p6-ginta",
+      "scene": "bapu",
+      "voice": "BAPU",
+      "fx": "room",
+      "pauseBefore": 0.55,
+      "emotion": "tired truck driver father chuckling, dismissive, counting fast to tease his son",
+      "text": "परछाइयाँ? चल, मैं गिनता हूँ… एक… दो… तीन… चार… पाँच…"
+    },
+    {
+      "id": "s7p6-aath",
+      "scene": "bapu",
+      "voice": "BAPU",
+      "fx": "room",
+      "pauseBefore": 0.4,
+      "emotion": "man counting aloud, last number dropping into sudden puzzled silence",
+      "text": "…छह… सात… आठ।"
+    },
+    {
+      "id": "s7p6-mazak",
+      "scene": "bapu",
+      "voice": "BAPU",
+      "fx": "room",
+      "pauseBefore": 1.15,
+      "emotion": "forcing a chuckle, trying to brush off unease",
+      "text": "अम्मा की ओढ़नी की परछाईं होगी।"
+    },
+    {
+      "id": "s7p6-khatra",
+      "scene": "bapu",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.65,
+      "emotion": "quiet, urgent whisper to himself, remembering last night",
+      "text": "कल रात… चाची की परछाईं आधी निकल चुकी थी।"
+    },
+    {
+      "id": "s7p6-maachis",
+      "scene": "maachis",
+      "voice": "DADI",
+      "fx": "close",
+      "pauseBefore": 1.0,
+      "emotion": "very old grandmother whispering gently yet seriously right beside him",
+      "text": "माचिस संभाल के रख, दीपू… अँधेरे में मैंने तेरे हाथ में दी थी।"
+    },
+    {
+      "id": "s7p6-bapu-out",
+      "scene": "maachis",
+      "voice": "BAPU",
+      "fx": "outdoor",
+      "pauseBefore": 1.0,
+      "emotion": "loud confident father calling from outside beside an idling truck",
+      "text": "रोशनी रहेगी… सब ठीक।"
+    },
+    {
+      "id": "s7p6-dadi-khush",
+      "scene": "maachis",
+      "voice": "DADI",
+      "fx": "room",
+      "pauseBefore": 0.45,
+      "emotion": "very old grandmother pleased, warm approval",
+      "text": "शाबाश। रोशनी रहनी चाहिए।"
+    },
+    {
+      "id": "s7p6-dargaya",
+      "scene": "js1",
+      "voice": "BAPU",
+      "fx": "door",
+      "pauseBefore": 2.9,
+      "emotion": "playful father laughing at the doorway after startling his family",
+      "text": "डर गया?"
+    },
+    {
+      "id": "s7p6-peeth",
+      "scene": "js1",
+      "voice": "NARRATOR",
+      "pauseBefore": 4.9,
+      "emotion": "breathless, frozen whisper, stunned by what flashed on the wall",
+      "text": "उस एक पल में… बापू की परछाईं की पीठ पर… कोई और चढ़ा था।"
+    },
+    {
+      "id": "s7p6-soja",
+      "scene": "chachi",
+      "voice": "CHACHI",
+      "fx": "room",
+      "pauseBefore": 2.1,
+      "emotion": "gentle tired aunt smiling softly, caring for her nephew",
+      "text": "दीपू… तू भी सो जा। आँखें लाल हैं।"
+    },
+    {
+      "id": "s7p6-chacha",
+      "scene": "chachi",
+      "voice": "CHACHA",
+      "fx": "room",
+      "pauseBefore": 0.7,
+      "emotion": "quiet protective husband whispering softly in the night",
+      "text": "रुकमा, तू सो जा। मैं जाग रहा हूँ।"
+    },
+    {
+      "id": "s7p6-lambi",
+      "scene": "dosir",
+      "voice": "NARRATOR",
+      "pauseBefore": 2.8,
+      "emotion": "low, awed, unsettled whisper",
+      "text": "ट्रक की रोशनी में… सबकी परछाइयाँ छत तक लंबी हो गईं।"
+    },
+    {
+      "id": "s7p6-dosir",
+      "scene": "dosir",
+      "voice": "NARRATOR",
+      "pauseBefore": 4.0,
+      "emotion": "frightened whisper, staring at the wall in shock",
+      "text": "दादी की परछाईं के… दो सिर थे।"
+    },
+    {
+      "id": "s7p6-badki1",
+      "scene": "js2",
+      "voice": "NARRATOR",
+      "pauseBefore": 7.6,
+      "emotion": "shaking breathless whisper after a jump scare",
+      "text": "वही ओढ़नी… वही चोटी। मुन्नी ने कहा था… दादी जैसी लड़की।"
+    },
+    {
+      "id": "s7p6-badki2",
+      "scene": "js2",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.6,
+      "emotion": "cold whisper, realizing the name",
+      "text": "दादी की बड़ी बहन… बड़की।"
+    },
+    {
+      "id": "s7p6-badki3",
+      "scene": "js2",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.7,
+      "emotion": "terrified whisper, hushed urgency",
+      "text": "वो जोंक की तरह… दादी की परछाईं से चिपकी थी। कल रात… उसी ने दादी की परछाईं खींच ली थी।"
+    },
+    {
+      "id": "s7p6-kaanp",
+      "scene": "battery",
+      "voice": "NARRATOR",
+      "pauseBefore": 3.4,
+      "emotion": "urgent uneasy whisper as headlights start stuttering",
+      "text": "फिर ट्रक की बत्ती… काँपने लगी।"
+    },
+    {
+      "id": "s7p6-khinch",
+      "scene": "battery",
+      "voice": "NARRATOR",
+      "pauseBefore": 3.0,
+      "emotion": "fast anxious breathing, terrified whisper",
+      "text": "रोशनी काँप रही थी… और हर काँप पर… चाची की परछाईं खिंच रही थी।"
+    },
+    {
+      "id": "s7p6-pagal",
+      "scene": "battery",
+      "voice": "BAPU",
+      "fx": "close",
+      "pauseBefore": 2.4,
+      "emotion": "startled angry father grabbing his son's arm sharply",
+      "text": "पागल है? बत्ती को हाथ मत लगाना!"
+    },
+    {
+      "id": "s7p6-ishara",
+      "scene": "cliff",
+      "voice": "NARRATOR",
+      "pauseBefore": 12.6,
+      "emotion": "stunned terrified whisper from the floor, barely breathing",
+      "text": "चाची की परछाईं ने… मुझे चुप रहने का इशारा किया। फिर… लालटेन की तरफ़ उँगली उठाई।"
+    },
+    {
+      "id": "s7p6-battery",
+      "scene": "cliff",
+      "voice": "BAPU",
+      "fx": "door",
+      "pauseBefore": 2.4,
+      "emotion": "sleepy father muttering outside as the truck shuts off",
+      "text": "बैटरी गई…"
+    },
+    {
+      "id": "s7p6-rukma",
+      "scene": "cliff",
+      "voice": "CHACHA",
+      "fx": "room",
+      "pauseBefore": 5.2,
+      "emotion": "trembling husband in total darkness, scared, pleading softly",
+      "text": "रुकमा…? रुकमा, लेट जा…"
+    },
+    {
+      "id": "s7p6-cta",
+      "scene": "cta",
+      "voice": "NARRATOR",
+      "pauseBefore": 4.2,
+      "tail": 1.8,
+      "emotion": "whisper",
+      "text": "भाग 7… ठीक यहीं से शुरू होगा। फ़ॉलो कर लो।",
+      "captionText": "भाग 7… ठीक यहीं से शुरू होगा। Follow कर लो।"
+    }
+  ]
+}
+

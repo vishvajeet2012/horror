@@ -1,0 +1,163 @@
+{
+  "_note": "Story 8 (नाख़ून मत काटना) Part 3 'पोटली' audio source of truth (part03-script.md v2).",
+  "composition": "S8P3",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/part3",
+  "voices": {
+    "NARRATOR": {
+      "id": "2f4654989a3147b0a775db4f9a13ae74",
+      "name": "janam (Aaru)",
+      "speed": 0.9
+    },
+    "MAA": {
+      "id": "6e596a1d9dab47f6b130983b8db64ab9",
+      "name": "Sweety Banaras (Maa)",
+      "speed": 0.92
+    },
+    "NANI": {
+      "id": "3f2fd929173049bc95de9b3ef49e4f23",
+      "name": "Old crying India woman (Nani)",
+      "speed": 0.88
+    },
+    "NAKHCHUNI": {
+      "id": "faa5fe03240642f28593f994a022712c",
+      "name": "Deep Horror (Nakhchuni)",
+      "speed": 0.85
+    }
+  },
+  "segments": [
+    {
+      "id": "s8p3-recap",
+      "scene": "recap",
+      "voice": "NARRATOR",
+      "sfx": "story8/voiceover/part2/fx/s8p2-raakh.wav",
+      "pauseBefore": 0.15,
+      "text": "वो राख में… जले हुए नाख़ून ढूँढ रही थी।"
+    },
+    {
+      "id": "s8p3-hook",
+      "scene": "hook",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pan": 0.15,
+      "pauseBefore": 0.35,
+      "rms": -17.5,
+      "emotion": "low urgent warning at ear",
+      "text": "आज रात छत से टक-टक सुनाई दे… तो ऊपर मत जाना।"
+    },
+    {
+      "id": "s8p3-nani",
+      "scene": "night3",
+      "voice": "NANI",
+      "fx": "close",
+      "pauseBefore": 1.65,
+      "emotion": "tired haunted prophecy",
+      "text": "हर रात वो पिछली रात से ज़्यादा ले जाएगी, आरू। और जितने नाख़ून उसके पास… उतना तू उसका।"
+    },
+    {
+      "id": "s8p3-chaar",
+      "scene": "night3",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.6,
+      "emotion": "uneasy suspicion noticing Maa avoiding gaze",
+      "text": "पाँच नाख़ून अब मेरे नहीं थे। और माँ… पूरी शाम… मुझसे नज़रें चुरा रही थीं।"
+    },
+    {
+      "id": "s8p3-takatak",
+      "scene": "takatak",
+      "voice": "NARRATOR",
+      "pauseBefore": 1.8,
+      "emotion": "alert whispered dread looking out toward straw loft",
+      "text": "रात दो बजे… पीछे वाली भूसे की कोठरी की छत से टक-टक आने लगी। जैसे कोई लंबा नाख़ून… लकड़ी पर चल रहा हो।"
+    },
+    {
+      "id": "s8p3-seedhi",
+      "scene": "takatak",
+      "voice": "NARRATOR",
+      "pauseBefore": 6.6,
+      "emotion": "firm fearful determination placing ladder",
+      "text": "कुंडी बाहर से लगाकर… मैं लालटेन लेकर कोठरी तक गया। और सीढ़ी लगा दी।"
+    },
+    {
+      "id": "s8p3-deewar",
+      "scene": "potli",
+      "voice": "NARRATOR",
+      "pauseBefore": 11.4,
+      "emotion": "stunned breathless whisper after red string bells scare",
+      "text": "दीवार में… सैकड़ों नाख़ून धँसे हुए थे।"
+    },
+    {
+      "id": "s8p3-potli",
+      "scene": "potli",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.7,
+      "emotion": "chilled recognition examining red pouch contents",
+      "text": "ऊपर मेरे पाँच नाख़ून थे। और उनके नीचे… किसी औरत के पतले नाख़ून… मेहँदी लगे… सैकड़ों। जैसे कोई बरसों से… यहाँ एक-एक करके रख रहा हो।"
+    },
+    {
+      "id": "s8p3-phenk",
+      "scene": "potli",
+      "voice": "NANI",
+      "fx": "far",
+      "pauseBefore": 0.65,
+      "emotion": "urgent desperate shouting from distant window",
+      "text": "आरू! पोटली नीचे ला… चूल्हे में! पोटली जली… तो उसके सारे नाख़ून लौट जाएँगे… और वो भी उसी आग में जलेगी!"
+    },
+    {
+      "id": "s8p3-ginti",
+      "scene": "darkcount",
+      "voice": "NAKHCHUNI",
+      "fx": "ear",
+      "pan": -0.2,
+      "pauseBefore": 12.0,
+      "rms": -17.0,
+      "emotion": "slow clinical raspy count in dead darkness",
+      "text": "…नौ… दस… ग्यारह।"
+    },
+    {
+      "id": "s8p3-gin",
+      "scene": "darkcount",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.7,
+      "emotion": "panting helpless blind terror",
+      "text": "मैं कुछ देख नहीं पा रहा था… बस गिन पा रहा था।"
+    },
+    {
+      "id": "s8p3-phir",
+      "scene": "fall",
+      "voice": "NARRATOR",
+      "pauseBefore": 4.2,
+      "emotion": "bruised stunned panic staring at hand and foot black nails under moon",
+      "text": "पोटली… फिर उसके पास थी। हाथ की नौ उँगलियों के बाद… वो मेरे पैरों के दो नाख़ून भी काट ले गई थी।"
+    },
+    {
+      "id": "s8p3-khaali",
+      "scene": "cliff",
+      "voice": "NARRATOR",
+      "pauseBefore": 2.4,
+      "emotion": "hollow frozen shock peering through back door",
+      "text": "माँ की खाट… ख़ाली थी।"
+    },
+    {
+      "id": "s8p3-le",
+      "scene": "cliff",
+      "voice": "MAA",
+      "fx": "far",
+      "pauseBefore": 1.6,
+      "emotion": "fearless resigned eerie whisper facing misty field wall",
+      "text": "ले…"
+    },
+    {
+      "id": "s8p3-cta",
+      "scene": "cta",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pauseBefore": 8.0,
+      "tail": 1.8,
+      "emotion": "whisper",
+      "text": "भाग 4… ठीक यहीं से शुरू होगा। फ़ॉलो कर लो।",
+      "captionText": "भाग 4… ठीक यहीं से शुरू होगा। Follow कर लो।"
+    }
+  ]
+}

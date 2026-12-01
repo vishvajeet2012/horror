@@ -1,0 +1,86 @@
+{
+  "s8p4-recap": {
+    "speech": 1.651,
+    "file": 1.725
+  },
+  "s8p4-hook": {
+    "speech": 3.947,
+    "file": 4.03
+  },
+  "s8p4-kisse": {
+    "speech": 2.496,
+    "file": 2.551
+  },
+  "s8p4-maa-usse": {
+    "speech": 4.75,
+    "file": 4.759
+  },
+  "s8p4-ise": {
+    "speech": 5.008,
+    "file": 5.145
+  },
+  "s8p4-nani-bees": {
+    "speech": 10.552,
+    "file": 10.566
+  },
+  "s8p4-nani-rok": {
+    "speech": 9.459,
+    "file": 9.472
+  },
+  "s8p4-nani-sauda": {
+    "speech": 4.602,
+    "file": 4.613
+  },
+  "s8p4-kaun": {
+    "speech": 1.466,
+    "file": 1.702
+  },
+  "s8p4-soja": {
+    "speech": 1.083,
+    "file": 1.097
+  },
+  "s8p4-haath": {
+    "speech": 6.226,
+    "file": 6.36
+  },
+  "s8p4-ladna": {
+    "speech": 5.181,
+    "file": 5.301
+  },
+  "s8p4-kadi": {
+    "speech": 3.268,
+    "file": 3.378
+  },
+  "s8p4-photo": {
+    "speech": 6.848,
+    "file": 7.011
+  },
+  "s8p4-unnees": {
+    "speech": 0.943,
+    "file": 0.963
+  },
+  "s8p4-aag": {
+    "speech": 6.252,
+    "file": 6.32
+  },
+  "s8p4-ek": {
+    "speech": 4.218,
+    "file": 4.364
+  },
+  "s8p4-amavas": {
+    "speech": 7.735,
+    "file": 7.735
+  },
+  "s8p4-chulha": {
+    "speech": 6.146,
+    "file": 6.16
+  },
+  "s8p4-kal": {
+    "speech": 0.902,
+    "file": 0.916
+  },
+  "s8p4-cta": {
+    "speech": 2.513,
+    "file": 2.597
+  }
+}

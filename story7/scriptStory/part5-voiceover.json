@@ -1,0 +1,253 @@
+{
+  "_note": "Story 7 (बत्ती मत बुझाना) Part 5 'एक पल देर' audio source of truth (script: part05-script.md v6 FINAL; bible: series-bible.md). Picture is PNG-only (src/s7p5/Part5.tsx, images story7/visuals/part5 + part4 + part3 + trailer3). Recap = the second half of Part 4's raw s7p4-haath take (sfx + atrim): '…और मेरी परछाईं ने… एक पल बाद उठाया।'. MAA here is the nakal (the lullaby in Maa's voice from the corner): far -> above (over his face) -> close (nearer) -> cut mid-line in the glass -> one faint line at the end. Chachi's breath, the hiss, the crawl and the matchbox are SFX. Pauses carry the beats: s7p5-nazar = title gap; s7p5-lori1 = everyone asleep, the lantern low; s7p5-lori2 = JS1 build (flame shivers, the shadow in the ceiling corner); s7p5-lori3 = JS1 hit + 0.5s black; s7p5-telkhatm = JS2 (the girl in the glass jumps closer, the lantern dies); s7p5-ungli = the matchbox in the dark; s7p5-phunkaar = the three blows on the embers, JS3, the razai 'धप', black; s7p5-maachis = the crawl, the matchbox pressed into his palm.",
+  "composition": "S7P5",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/part5",
+  "voices": {
+    "NARRATOR": {
+      "id": "2f4654989a3147b0a775db4f9a13ae74",
+      "name": "janam (Deepu, first person)",
+      "speed": 0.9
+    },
+    "DADI": {
+      "id": "3f2fd929173049bc95de9b3ef49e4f23",
+      "name": "Old crying India woman (Dhapu Dadi)",
+      "speed": 0.88
+    },
+    "MUNNI": {
+      "id": "945bff296ae44c5583b0bb413cc23aab",
+      "name": "Kid sweet (Munni, 8)",
+      "speed": 0.85
+    },
+    "MAA": {
+      "id": "6e596a1d9dab47f6b130983b8db64ab9",
+      "name": "Sweety Banaras (Maa's voice, the nakal lullaby)",
+      "speed": 0.85
+    }
+  },
+  "segments": [
+    {
+      "id": "s7p5-recap",
+      "scene": "recap",
+      "voice": "NARRATOR",
+      "sfx": "story7/voiceover/part4/s7p4-haath.mp3",
+      "af": "atrim=1.56",
+      "pauseBefore": 0.15,
+      "text": "…और मेरी परछाईं ने… एक पल बाद उठाया।"
+    },
+    {
+      "id": "s7p5-hook",
+      "scene": "hook",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pan": 0.3,
+      "pauseBefore": 0.45,
+      "rms": -18,
+      "emotion": "low, slow, right at the listener's ear, a warning for tonight",
+      "text": "आज रात अगर माँ की आवाज़ में लोरी सुनाई दे… और माँ बगल में सो रही हों… तो आँखें मत खोलना।"
+    },
+    {
+      "id": "s7p5-nazar",
+      "scene": "nazar",
+      "voice": "DADI",
+      "fx": "close",
+      "pauseBefore": 1.9,
+      "emotion": "very old grandmother, slow and hard, staring past him at the wall",
+      "text": "जिसकी परछाईं देर से चले… उस पर उसकी नज़र है।"
+    },
+    {
+      "id": "s7p5-jaag",
+      "scene": "nazar",
+      "voice": "DADI",
+      "fx": "close",
+      "pauseBefore": 0.5,
+      "emotion": "very old grandmother, stern, an order",
+      "text": "आज रात तू जागेगा… और जब-जब अँधेरा हो… तीली तू जलाएगा।"
+    },
+    {
+      "id": "s7p5-tel",
+      "scene": "nazar",
+      "voice": "NARRATOR",
+      "pauseBefore": 1.3,
+      "emotion": "low storyteller, uneasy",
+      "text": "तेल थोड़ा बचा था। और माचिस में… बस पाँच तीलियाँ।"
+    },
+    {
+      "id": "s7p5-munni1",
+      "scene": "munni",
+      "voice": "MUNNI",
+      "fx": "close",
+      "pauseBefore": 1,
+      "emotion": "a little girl whispering, brave but scared",
+      "text": "भैया… मैं भी जागूँगी।"
+    },
+    {
+      "id": "s7p5-rakh",
+      "scene": "munni",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.8,
+      "emotion": "gentle, soft, to his little sister",
+      "text": "ये रख ले। अँधेरा हो… तो जला देना।"
+    },
+    {
+      "id": "s7p5-munni2",
+      "scene": "munni",
+      "voice": "MUNNI",
+      "fx": "close",
+      "pauseBefore": 1.6,
+      "emotion": "a little girl whispering very slowly, looking at the wall, eerie",
+      "text": "भैया… दीवार वाले रात भर खटखटाते हैं… कुछ माँगते हैं।"
+    },
+    {
+      "id": "s7p5-lori1",
+      "scene": "lori",
+      "voice": "MAA",
+      "fx": "far",
+      "pauseBefore": 3.2,
+      "rms": -24,
+      "emotion": "a mother softly singing a slow lullaby from a dark corner, sweet, sleepy",
+      "text": "सो जा दीपू… सो जा…"
+    },
+    {
+      "id": "s7p5-kaun",
+      "scene": "lori",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.6,
+      "emotion": "frightened whisper",
+      "text": "माँ मेरे बगल में सो रही थीं। तो लोरी… कोने से कौन गा रहा था?"
+    },
+    {
+      "id": "s7p5-lori2",
+      "scene": "js1",
+      "voice": "MAA",
+      "fx": "above",
+      "pauseBefore": 1.7,
+      "rms": -20,
+      "emotion": "a mother singing a slow lullaby softly, very close, right above",
+      "text": "सो जा… सो जा दीपू…"
+    },
+    {
+      "id": "s7p5-lori3",
+      "scene": "after1",
+      "voice": "MAA",
+      "fx": "close",
+      "pauseBefore": 4.4,
+      "rms": -21,
+      "emotion": "a mother singing a lullaby softly, nearer, coaxing, too sweet",
+      "text": "सो जा दीपू… आँखें बंद कर ले…"
+    },
+    {
+      "id": "s7p5-lori3-drop",
+      "voice": "MAA",
+      "fx": "close",
+      "source": "s7p5-lori3",
+      "af": "atrim=0:1.2,asetrate=30000,aresample=44100",
+      "rms": -24,
+      "overlay": {
+        "ref": "s7p5-lori3",
+        "edge": "end",
+        "offset": 0.05
+      },
+      "noCaption": true,
+      "text": ""
+    },
+    {
+      "id": "s7p5-sheesha",
+      "scene": "after1",
+      "voice": "NARRATOR",
+      "pauseBefore": 4.2,
+      "emotion": "quiet, determined, scared",
+      "text": "मैंने आँखें बंद नहीं कीं। मैंने लालटेन के शीशे में… पीछे देखा।"
+    },
+    {
+      "id": "s7p5-lori4",
+      "scene": "js2",
+      "voice": "MAA",
+      "fx": "room",
+      "pauseBefore": 3.8,
+      "rms": -22,
+      "maxLen": 4.4,
+      "noCaption": true,
+      "emotion": "a mother singing a slow lullaby from the corner of the room",
+      "text": "सो जा दीपू… सो जा… चंदा आया… सो जा…"
+    },
+    {
+      "id": "s7p5-telkhatm",
+      "scene": "js2",
+      "voice": "NARRATOR",
+      "pauseBefore": 2.6,
+      "emotion": "breathless, a gasp",
+      "text": "तेल ख़त्म।"
+    },
+    {
+      "id": "s7p5-teeli",
+      "scene": "andhera",
+      "voice": "NARRATOR",
+      "pauseBefore": 1.6,
+      "emotion": "whisper in the dark, shaking hands",
+      "text": "मैंने तीली निकाली…"
+    },
+    {
+      "id": "s7p5-ungli",
+      "scene": "andhera",
+      "voice": "NARRATOR",
+      "pauseBefore": 2.8,
+      "emotion": "trembling, terrified",
+      "text": "तीली घिसने ही वाला था… कि किसी की ठंडी उँगलियाँ… मेरी कलाई पर आ गईं।"
+    },
+    {
+      "id": "s7p5-bikhar",
+      "scene": "andhera",
+      "voice": "NARRATOR",
+      "pauseBefore": 2.6,
+      "emotion": "whisper, despair",
+      "text": "तीलियाँ… अँधेरे में बिखर गईं।"
+    },
+    {
+      "id": "s7p5-phunkaar",
+      "scene": "phunkaar",
+      "voice": "NARRATOR",
+      "pauseBefore": 14.5,
+      "emotion": "whisper in the dark, breathless",
+      "text": "अँधेरे में… किसी ने ग़ुस्से से फुफकारा। और चाची की साँस… लौट आई।"
+    },
+    {
+      "id": "s7p5-garv",
+      "scene": "phunkaar",
+      "voice": "NARRATOR",
+      "pauseBefore": 4,
+      "emotion": "proud and tearful, voice breaking",
+      "text": "दादी ने अपनी जान पर खेलकर… चाची को बचा लिया।"
+    },
+    {
+      "id": "s7p5-maachis",
+      "scene": "cliff",
+      "voice": "NARRATOR",
+      "pauseBefore": 11,
+      "emotion": "terrified whisper, barely breathing",
+      "text": "किसी ने… अँधेरे में… मुझे माचिस थमा दी।"
+    },
+    {
+      "id": "s7p5-lori5",
+      "scene": "cliff",
+      "voice": "MAA",
+      "fx": "far",
+      "pauseBefore": 1.8,
+      "rms": -29,
+      "noCaption": true,
+      "emotion": "a mother singing one line of a lullaby very softly far away",
+      "text": "सो जा दीपू…"
+    },
+    {
+      "id": "s7p5-cta",
+      "scene": "cta",
+      "voice": "NARRATOR",
+      "pauseBefore": 1.6,
+      "tail": 1.6,
+      "emotion": "whisper",
+      "text": "भाग 6… ठीक यहीं से शुरू होगा। फ़ॉलो कर लो।",
+      "captionText": "भाग 6… ठीक यहीं से शुरू होगा। Follow कर लो।"
+    }
+  ]
+}

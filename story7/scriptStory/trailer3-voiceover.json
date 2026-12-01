@@ -1,0 +1,150 @@
+{
+  "_note": "Story 7 (बत्ती मत बुझाना) Part 3 trailer, 30s, PNG-only picture (src/s7t3/Trailer.tsx, images in story7/visuals/trailer3). No spoilers: Munni's return and the seventh shadow's real purpose are not shown. A wall knock (SFX) is the first sound at 0.1s; the hook voice follows.",
+  "composition": "S7T3",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/trailer3",
+  "voices": {
+    "NARRATOR": {
+      "id": "2f4654989a3147b0a775db4f9a13ae74",
+      "name": "janam (Deepu)",
+      "speed": 0.9
+    },
+    "DADI": {
+      "id": "3f2fd929173049bc95de9b3ef49e4f23",
+      "name": "Old crying India woman (Dhapu Dadi)",
+      "speed": 0.9
+    },
+    "MUNNI": {
+      "id": "945bff296ae44c5583b0bb413cc23aab",
+      "name": "Kid sweet (Munni)",
+      "speed": 0.85
+    },
+    "MAA": {
+      "id": "6e596a1d9dab47f6b130983b8db64ab9",
+      "name": "Sweety Banaras (wall chorus layer 1)",
+      "speed": 0.9
+    },
+    "CHACHI": {
+      "id": "9132b0d28b73481a83a14117753e5ede",
+      "name": "हिंदी कथावाचक महिला (wall chorus layer 2)",
+      "speed": 0.9
+    }
+  },
+  "segments": [
+    {
+      "id": "t3-hook",
+      "scene": "hook",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pan": -0.4,
+      "pauseBefore": 0.3,
+      "rms": -18,
+      "emotion": "low, slow, right at the listener's ear, a warning",
+      "text": "अभी… अपने पीछे की दीवार की तरफ़ मत देखना।"
+    },
+    {
+      "id": "t3-dadi1",
+      "scene": "dadi",
+      "voice": "DADI",
+      "fx": "close",
+      "pauseBefore": 0.6,
+      "emotion": "very old grandmother, grave, slow, whispering to her grandson",
+      "text": "छह गिने… तो मुन्नी लौट आएगी।"
+    },
+    {
+      "id": "t3-dadi2",
+      "scene": "dadi",
+      "voice": "DADI",
+      "fx": "close",
+      "pauseBefore": 0.3,
+      "emotion": "very old grandmother, stern, slow, gripping his chin",
+      "text": "पर दीवार की तरफ़ मत देखना।"
+    },
+    {
+      "id": "t3-count",
+      "scene": "count",
+      "voice": "NARRATOR",
+      "pauseBefore": 1.6,
+      "emotion": "counting slowly and carefully in a scared whisper, eyes shut",
+      "text": "एक… दो… तीन… चार… पाँच… छह…"
+    },
+    {
+      "id": "t3-saat",
+      "scene": "saat",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.7,
+      "emotion": "voice catching, confused and terrified, a question",
+      "text": "…सात?"
+    },
+    {
+      "id": "t3-chorus-a",
+      "scene": "chorus",
+      "voice": "MAA",
+      "fx": "whisper-around",
+      "pauseBefore": 1.2,
+      "rms": -22,
+      "noCaption": true,
+      "emotion": "many voices whispering from inside a wall, counting slowly, hollow",
+      "text": "…आठ… नौ… दस…",
+      "maxLen": 3
+    },
+    {
+      "id": "t3-chorus-b",
+      "voice": "CHACHI",
+      "fx": "far",
+      "rms": -25,
+      "overlay": {
+        "ref": "t3-chorus-a",
+        "edge": "start",
+        "offset": 0.08
+      },
+      "noCaption": true,
+      "emotion": "whispering from inside a wall, counting, hollow",
+      "text": "…आठ… नौ… दस…"
+    },
+    {
+      "id": "t3-chorus-c",
+      "voice": "MUNNI",
+      "source": "t3-chorus-a",
+      "fx": "far",
+      "af": "asetrate=36750,aresample=44100",
+      "rms": -27,
+      "overlay": {
+        "ref": "t3-chorus-a",
+        "edge": "start",
+        "offset": 0.15
+      },
+      "noCaption": true,
+      "text": "",
+      "maxLen": 3
+    },
+    {
+      "id": "t3-shout",
+      "scene": "shout",
+      "voice": "DADI",
+      "pauseBefore": 0.4,
+      "emotion": "shouting sharply, frightened and commanding",
+      "text": "दीवार की तरफ़ मत देख! गिनता रह!"
+    },
+    {
+      "id": "t3-munni",
+      "scene": "munni",
+      "voice": "MUNNI",
+      "fx": "ear",
+      "pan": 0.5,
+      "pauseBefore": 1.6,
+      "emotion": "a little girl whispering from far inside a cold wall, lost",
+      "text": "भैया…"
+    },
+    {
+      "id": "t3-cta",
+      "scene": "end",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.5,
+      "tail": 1.4,
+      "emotion": "whisper",
+      "text": "भाग 3… आज रात।"
+    }
+  ]
+}
