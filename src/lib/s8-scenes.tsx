@@ -413,15 +413,17 @@ export const S8FistPaperAndLineScene: React.FC<{
         <rect x={0} y={1080} width={1080} height={840} fill="#020203" opacity={0.75} />
         {/* Only the pull is shown (repetition budget: no third grey-hand reveal): the bandage strip on Maa's
             fingertip is drawn taut, straight down into the black under the cot, and twitches. */}
-        <path
-          d={`M 688 1290 Q ${694 + pull} ${1480 + g * 40} ${700 + pull * 1.5} 1920`}
-          stroke="#cbbd9f"
-          strokeWidth={9 + g * 3}
-          fill="none"
-          strokeLinecap="round"
-          opacity={0.85}
-        />
-        <path d={`M 688 1290 Q ${694 + pull} ${1480 + g * 40} ${700 + pull * 1.5} 1920`} stroke="#7a1a1f" strokeWidth={2} fill="none" opacity={0.6} />
+        {(() => {
+          const sag = (1 - g) * 90;
+          const d = `M 637 1232 C ${600 - sag} ${1420} ${660 + pull - sag * 0.5} ${1640} ${652 + pull * 1.5} 1920`;
+          return (
+            <g>
+              <rect x={622} y={1212} width={32} height={34} rx={10} fill="#d6cbb8" stroke="#6e5a46" strokeWidth={2} transform="rotate(-25 637 1229)" />
+              <path d={d} stroke="#cbbd9f" strokeWidth={16} fill="none" strokeLinecap="round" opacity={0.9} />
+              <path d={d} stroke="#8a7a5e" strokeWidth={3} strokeDasharray="10 14" fill="none" opacity={0.7} />
+            </g>
+          );
+        })()}
         <rect x={0} y={1460} width={1080} height={460} fill="#010102" opacity={0.6 + g * 0.2} />
       </g>
     );
@@ -524,14 +526,11 @@ export const S8FistPaperAndLineScene: React.FC<{
         stroke="#4f171d"
         strokeWidth={4.5}
       />
-      {/* Bony crooked darkened hand & razor pinky claw lunging diagonally straight at carotid throat */}
-      <g transform={`translate(${660 - k * 145} ${1640 - k * 660}) rotate(${-22 + k * 14}) scale(${1.15 + k * 0.3})`}>
-        <path d="M -52 160 L -44 -20 C -58 -85 -46 -135 0 -150 C 46 -135 58 -85 44 -20 L 52 160 Z" fill="#5f5a56" stroke="#2a2524" strokeWidth={4} />
-        <path d="M -22 -140 L -18 -385 Q 0 -415 18 -385 L 22 -140 Z" fill="#6b6561" stroke="#2c2725" strokeWidth={3.5} />
-        {/* grey mottled skin = the Nakhchuni's own hand, never Aaru's brown one */}
-        <path d="M -58 -60 L -96 -250 Q -84 -270 -70 -252 L -36 -80 Z" fill="#59544f" stroke="#2a2524" strokeWidth={3} />
-        {/* Glistening obsidian pointed claw */}
-        <path d="M -15 -382 Q 2 -530 15 -382 Q 0 -362 -15 -382 Z" fill="#020203" stroke={S8_RED} strokeWidth={2.5} />
+      {/* Only a black, red-rimmed nail-claw stabbing out of the dark at the throat (no hand: repetition budget) */}
+      <g transform={`translate(${640 - k * 120} ${1700 - k * 760}) rotate(${-24 + k * 12}) scale(${1.4 + k * 0.6})`}>
+        <ellipse cx={0} cy={60} rx={90} ry={140} fill="#000" opacity={0.85} />
+        <path d="M -26 40 Q -8 -230 0 -330 Q 10 -230 26 40 Q 0 70 -26 40 Z" fill="#020203" stroke={S8_RED} strokeWidth={3.5} />
+        <path d="M -6 -40 Q 0 -220 4 -300" stroke="#6a1a20" strokeWidth={2} fill="none" opacity={0.8} />
       </g>
     </g>
   );

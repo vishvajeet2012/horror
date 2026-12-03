@@ -56,6 +56,7 @@ export const K = {
   phone: s('s8p1-ek').end + 0.2,
   maa: s('s8p1-maa').start - 0.3,
   kaagaz: s('s8p1-kaagaz').start - 0.2,
+  hila: s('s8p1-hila').start,
   js2: s('s8p1-mutthi').start - 2.8,
   mutthi: s('s8p1-mutthi').start - 0.25,
   ugaa: s('s8p1-ugaa').start - 0.2,
@@ -203,6 +204,9 @@ export const SoundDesign: React.FC = () => {
 
       {/* JS2: Paper blast in clenched fist + chitin rasp + dragging line `|` */}
       <Cue src={`${F}paper-rip.wav`} at={K.kaagaz + 1.8} vol={0.68} duck={duck} />
+      {/* no dead air before JS2: tak-tak from under the cot, then the paper moves inside the fist */}
+      <Cue src={`${F}nail-scratch.wav`} at={s('s8p1-kaagaz').end + 1.4} until={K.hila - 0.3} vol={0.5} duck={duck} />
+      <Cue src={`${F}paper-rip.wav`} at={K.hila + 1.6} vol={0.4} duck={duck} />
       <Cue src={`${F}papers-windstorm.mp3`} at={K.js2 + 0.4} until={K.mutthi} vol={0.62} duck={duck} fadeOut={0.4} />
       {/* 🤫 JS2: the paper bursts in silence, the sub-hit lands 0.4s later */}
       <Cue src={`${I}sub-boom.wav`} at={K.js2 + 0.4} vol={1.0} duck={duck} />
@@ -232,7 +236,7 @@ export const S8Part1: React.FC = () => {
   const hit1 = t >= K.js1 && t < K.js1 + 0.45;
   const hit2 = t >= K.js2 && t < K.js2 + 0.45;
   const hit3 = t >= K.js3 && t < K.js3 + 0.45;
-  const hitG = t >= K.dono && t < K.dono + 0.3;
+  const hitG = (t >= K.dono && t < K.dono + 0.3) || (t >= K.hila + 1.6 && t < K.hila + 1.8);
   const shake = hit1 || hit2 || hit3 ? 28 : hitG ? 14 : 2;
   const camPush =
     t >= K.cuts && t < K.phone
@@ -269,7 +273,7 @@ export const S8Part1: React.FC = () => {
       <Vignette strength={0.84} />
       <Grain opacity={0.1} />
       {!inEnd && t < SEAM && (
-        <Captions t={t} tl={tl} hidden={['s8p1-hook', 's8p1-open', 's8p1-loop']} top={t < K.title ? 1280 : t >= K.relief && t < K.black ? 380 : 1140} />
+        <Captions t={t} tl={tl} hidden={['s8p1-hook', 's8p1-open', 's8p1-loop']} top={t < K.title ? 1280 : (t >= K.relief && t < K.black) || (t >= K.kaagaz && t < K.js2) ? 380 : 1140} />
       )}
       <S8HookOverlay
         t={t}
@@ -279,7 +283,7 @@ export const S8Part1: React.FC = () => {
         end={END}
         cta={K.cta}
         line1="आज रात… नाख़ून मत काटना।"
-        line2Red="सारे पूरे हैं ना?"
+        line2Red="सारे हैं ना?"
       />
       <S8TitleCard
         t={t}

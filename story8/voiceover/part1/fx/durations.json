@@ -43,6 +43,10 @@
     "speech": 4,
     "file": 4.149
   },
+  "s8p1-hila": {
+    "speech": 2.514,
+    "file": 2.563
+  },
   "s8p1-mutthi": {
     "speech": 3.269,
     "file": 3.44
@@ -64,16 +68,16 @@
     "file": 3.403
   },
   "s8p1-maa-ungli": {
-    "speech": 5.64,
-    "file": 5.645
+    "speech": 3.957,
+    "file": 3.966
   },
   "s8p1-dono": {
     "speech": 2.141,
     "file": 2.168
   },
   "s8p1-ek-around": {
-    "speech": 0.517,
-    "file": 0.517
+    "speech": 3.198,
+    "file": 3.198
   },
   "s8p1-cta": {
     "speech": 3.213,

@@ -51,7 +51,8 @@ export const K = {
   maaLe: s('s8p5-maa-le').start - 0.2,
   unwrap: s('s8p5-maa-le').start + 1.2,
   twist: s('s8p5-twist').start - 0.4,
-  twistEnd: s('s8p5-twist').end,
+  // choir/rumble rise only after the twist + Nani's 'उँगली खींचने आती थी' line (no music on the twist lines)
+  twistEnd: s('s8p5-khinch').end,
   ch2naniEnd: s('s8p5-ch2-nani').end,
   kyun: s('s8p5-kyun').start - 0.2,
   js2: s('s8p5-kyun').end + 0.6,

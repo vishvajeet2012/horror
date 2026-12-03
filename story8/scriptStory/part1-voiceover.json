@@ -127,10 +127,19 @@
       "text": "मैंने बाक़ी नौ नाख़ून एक काग़ज़ में लपेटे… और मुट्ठी में भींचकर लेट गया।"
     },
     {
+      "id": "s8p1-hila",
+      "scene": "relief",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pauseBefore": 4,
+      "emotion": "frozen whisper, feeling something move inside his closed fist",
+      "text": "फिर… मुट्ठी के अंदर… काग़ज़ हिला।"
+    },
+    {
       "id": "s8p1-mutthi",
       "scene": "js2",
       "voice": "NARRATOR",
-      "pauseBefore": 15.8,
+      "pauseBefore": 9.4,
       "emotion": "fast panting shock after paper burst inside fist",
       "text": "मैंने मुट्ठी नहीं खोली। काग़ज़… मेरे हाथ में ही रहा।"
     },
@@ -176,7 +185,7 @@
       "pan": 0.3,
       "pauseBefore": 3.4,
       "emotion": "half asleep, mildly annoyed, completely ordinary sleepy mumble",
-      "text": "आरू… सो जा। मेरी उँगली क्यों खींच रहा है?"
+      "text": "आरू… मेरी उँगली क्यों खींच रहा है?"
     },
     {
       "id": "s8p1-dono",
@@ -191,11 +200,10 @@
       "id": "s8p1-ek-around",
       "voice": "NAKHCHUNI",
       "fx": "whisper-around",
-      "sfx": "story8/voiceover/part1/s8p1-ek.mp3",
       "text": "…एक।",
       "scene": "cliff",
       "pauseBefore": 1.2,
-      "emotion": "same count, now circling his head"
+      "emotion": "slow, wet, hungry, savoring, a breath before it, much closer than before"
     },
     {
       "id": "s8p1-cta",
