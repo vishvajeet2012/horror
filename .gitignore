@@ -5,6 +5,7 @@ __pycache__/
 .server/
 .env
 .env.*
+*instabox.env
 *.key
 *.pem
 

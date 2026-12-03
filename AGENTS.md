@@ -1,16 +1,32 @@
-# AGENTS.md — GitHub Render & Story Production Guide (for any AI agent)
+# AGENTS.md — Cloud Render (InstaBox VM + GitHub) & Story Production Guide (for any AI agent)
 
 > ⚠️ **Koi bhi reel / part likhne, edit karne ya render karne se pehle neeche [Reel retention rules (STRICT)](#reel-retention-rules-strict) padho.** Ye rules optional nahi hain. Koi rule todna ho to pehle user se poochho.
 
-## GitHub & Video Rendering Rules (STRICT)
+## Hardcoded Video Rendering Rule (STRICT — NO LOCAL PC RENDER)
+
+- **STRICT / HARDCODED RULE — Local Windows PC par KABHI `.mp4` / full video render MAT CHALAO:**
+  - `npx remotion render` ya `npm run render:*` kabhi user ke local Windows PC par mat chalao (PC freeze/hang aur `G:` drive full hone se bachane ke liye — jab tak user explicitly *"mere PC par render karo"* na bole).
+  - **Har video render sirf InstaBox Cloud VM (`vishvajeet-free`) par hi karo** (`4 vCPU / 8 GB RAM / 20 GB /data`, `maxRunMinutes` up to `480` min). Lambi YouTube videos (`YTS8Full`, `RS1`, `RP1`) bhi yahan bina timeout poori render hoti hain (GitHub Actions `60m` timeout par lambi videos cancel ho jati hain — `YTS8Full` run `#46720043517` `15,151/19,022` par ruka tha).
+- **InstaBox Cloud VM (`vishvajeet-free`) Render Pipeline:**
+  1. **Auth:** `C:\Users\ritik\Downloads\InstaBox\instabox.env` se `INSTABOX_API_KEY` shell memory mein load karo (**kabhi API key print, log, commit ya kisi service mein mat bhejo**). CLI check: `npx -y instabox@latest whoami`.
+  2. **Wake VM:** `npx -y instabox@latest resume vishvajeet-free` (VM par chal rahe doosre background jobs jaise `playit` / Minecraft ko disturb ya auto-suspend mat karo jab tak user na kahe).
+  3. **Sync Repo on VM (`/data/workspace/horror`):** `git clone --depth 1 https://github.com/vishvajeet2012/horror.git /data/workspace/horror` (ya `git pull origin main`; code pehle `github-main:main` par push ho). `export TMPDIR=/data/tmp`, `npm ci`, `npx remotion browser ensure`, `npm run sync` (`python3-numpy` aur Chromium libs installed hon).
+  4. **Detached Cloud Render (`--background`):** `npx -y instabox@latest exec --background vishvajeet-free --cwd /data/workspace/horror -- ...` se VM ke andar render chalao:
+     `npx remotion render <ID> /data/tmp/<ID>-raw.mp4 --gl=angle --video-bitrate=16M --concurrency=4 --timeout=180000`
+     *(Chhote `2–3 min` Instagram Reels ke liye chaho to GitHub Actions `render-video.yml` use kar sakte ho, par default InstaBox VM hi hai.)*
+  5. **In-Place Audio Master + `audio_check.py` on VM:** `mv /data/tmp/<ID>-raw.mp4 out/<ID>.mp4 && node tools/master-audio.mjs out/<ID>.mp4 out/<ID>.mp4 && rm -f out/*-mastered.wav` ke baad `python3 -I tools/audio_check.py out/<ID>.mp4 <timeline.json> <scares...>` zaroor pass karo (`bed 8–16 dB under voice`, `0 digital silence`, `scares >= +10 dB`).
+  6. **Download to PC:** `npx -y instabox@latest pull vishvajeet-free /data/workspace/horror/out/<ID>.mp4 "C:\Users\ritik\Downloads\InstaBox\"` se final mastered MP4 (aur thumbnail PNG) local `InstaBox` folder mein lao, aur VM ka `/data/tmp` clean karo.
+- **Chhote preview PNG stills (`tools/stills.mjs`) ke liye:** Sirf light frame checks local par chal sakte hain, aur `STILLS_BUNDLE_DIR=D:\s8yt_tmp` + `TEMP=D:\s8yt_tmp` set karke chalao (`G:` par nahi); check ke baad temp delete karo.
+
+## GitHub & Secrets Rules (STRICT)
 
 - **Public GitHub repo:** `github` remote → `https://github.com/vishvajeet2012/horror.git` (`main` branch).
-- **STRICT rule — Videos GitHub par NA jaayein, par video GitHub par hi bane:**
-  - Koi bhi rendered video (`*.mp4`, `*.mov`, `*.mkv`, `*.webm`, `*.avi`, `out/`, `story*/video/`), generated stills/covers (`story*/stills/`, `real-*/**/stills/`, `story6/covers/`), ya secrets (`.env`, `.env.*`, `.server/`, `*.key`, `*.pem`) **kabhi** commit ya GitHub par push mat karo.
-  - Video render karne ke liye **GitHub Actions** ([render-video.yml](.github/workflows/render-video.yml)) use karo: GitHub par **Actions → Render Video (GitHub) → Run workflow** dabao, composition ID (`S8P1`, `S8P2`, `RP1`, `RS1`, etc.) daalo, aur rendered MP4 artifact download karo.
+- **STRICT rule — Videos aur secrets kabhi GitHub par NA jaayein:**
+  - Koi bhi rendered video (`*.mp4`, `*.mov`, `*.mkv`, `*.webm`, `*.avi`, `out/`, `story*/video/`), generated stills/covers (`story*/stills/`, `real-*/**/stills/`, `story6/covers/`), ya secrets (`.env`, `.env.*`, `instabox.env`, `.server/`, `*.key`, `*.pem`) **kabhi** commit ya GitHub par push mat karo.
+  - Fallback cloud render (chhote reels ke liye): GitHub Actions ([render-video.yml](.github/workflows/render-video.yml)).
 - **Voiceover / TTS & Code Push workflow:**
   - Local machine par code, scripts, timelines (`src/generated/*.json`), sound effects/music (`sound/`, `soundeffect/`), aur Fish TTS voiceovers (`story*/voiceover/`, `real-*/voiceover/`) taiyaar karke `github-main` branch par commit karo aur `git push github github-main:main` chalao.
-  - `.env` (`FISH_API_KEY`) aur `.server/` sirf local machine par rehte hain — kabhi public branch mein commit/push mat karo. Private server deploy `origin` remote ko force-push ya overwrite kiye bina alag rakho.
+  - `.env` (`FISH_API_KEY`), `C:\Users\ritik\Downloads\InstaBox\instabox.env` (`INSTABOX_API_KEY`), aur `.server/` kabhi public branch mein commit/push mat karo. Private server deploy `origin` remote ko force-push ya overwrite kiye bina alag rakho.
 
 ## Server / Environment rules for AI agents
 
@@ -180,7 +196,7 @@ Nayi story likhne ya kisi story ko sudhaarne se pehle ye padho. Retention rules 
 3. Ek bhi check fail ho to **render mat karo**. Pehle theek karo.
 4. Purana render overwrite karna ho to pehle `-v1` (ya agla number) naam se backup rakho.
    Naya part ya nayi story ho to uska `story*/voiceover/partN/fx` folder `tools/sync-public.mjs` ki `SOURCES` list mein jodo. Warna `npm run sync` uski awaazein `public/` mein copy nahi karega aur render 404 ("Error while downloading …wav") par fail hoga. S6 P3 ke saath yahi hua tha.
-5. Is machine (`C:\Users\pc`) par NVIDIA encoder `h264_nvenc` crash karta hai (render kuch frames ke baad "write EOF" deta hai). Isliye `--hardware-acceleration=if-possible` aur `tools/instagram.mjs --gpu` **mat** lagao. Jin `render:*` / `instagram:*` scripts mein ye flags hain (jaise `render:s5p1`), unhe bina flag ke seedhe chalao: `npx remotion render SXPY <out.mp4> --gl=angle --video-bitrate=16M --concurrency=3 --timeout=120000`, phir `node tools/instagram.mjs <out.mp4>`.
+5. **(Sirf agar user explicitly local PC render maange — warna ALWAYS InstaBox VM `vishvajeet-free` par render karo):** Is machine (`C:\Users\pc`) par NVIDIA encoder `h264_nvenc` crash karta hai (render kuch frames ke baad "write EOF" deta hai). Isliye local fallback par `--hardware-acceleration=if-possible` aur `tools/instagram.mjs --gpu` **mat** lagao (`npx remotion render SXPY <out.mp4> --gl=angle --video-bitrate=16M --concurrency=3 --timeout=120000` aur `TEMP=D:\s8yt_tmp`), phir `node tools/instagram.mjs <out.mp4>`.
 
 ### Upload ke baad
 Instagram insights se skip rate aur avg watch time upar wali table mein jodo (story, part, version). Agla faisla isi data se hoga, andaze se nahi.
@@ -192,7 +208,8 @@ Instagram insights se skip rate aur avg watch time upar wali table mein jodo (st
   - P1 mein Munni ki aakhri line ke neeche bahut halki Dadi ki awaaz hai (user ka faisla). Dadi ki saaf awaaz P7 se pehle nahi.
   - Story 8 ka naam: "नाख़ून मत काटना".
 - **Story 8 "नाख़ून मत काटना" (Ch.1 P1–P5 Option 1 Imposing Finale locked; Ch.2 P6–P10 planned):**
-  - **Ch.1 Option 1 Imposing Finale locked (Dec 2026):** `S8P5` + `YTS8Full` mein cozy `"सो जा, आरू"` aur `"एक भूख जलाई है"` hata diya gaya. Naya ant: potli neeli aag mein jali (2s jhoothi rahat, 19 kaale nakhoon gire) → Maa ke jale haath par muskaan nahi → Nani ki 60-saal kaali ungli phir kaali ugi → 1964 ash nail saabut → Nani (*"हमने उसे मारा नहीं, आरू… चौंसठ से जिसने उसे बाहर रोक रखा था… आज हमने वो आख़िरी बंधन जला दिया!"*) → JS4 `"…बीस।"` 💥 + crimson flash + black → hukm.
+  - **Ch.1 ending v3 (Dec 2026, user: "fix all" after independent review):** Option 1 ka "raakh mein 1964 nakhoon saabut" + "…बीस" hata diya, kyunki wo niyam 1/15 todta tha (P2 ke hisaab se wo nakhoon nakhchuni ke paas tha; potli jali to sab lautna tha). Naya ant (sirf purane niyam): potli neeli aag mein jali, aag zameen par daud kar darwaze par khadi nakhchuni tak gayi (wo chulhe ke paas nahi aati), wo jalti hui andhere mein ghisat kar bhaagi → 19 nakhoon gire (jhoothi rahat) → Maa ke jale haath par muskaan nahi → Nani ki 60-saal kaali ungli phir kaali ugi → bahar jhulsi ungli par ek kaala nakhoon → Nani (*"सब लौट आए… पर मेरा चौंसठ वाला नहीं। वो उसने पोटली में रखा ही नहीं था… जितने नाख़ून उसके पास… उतना तू उसका।"*) → JS4 P1 wala `"…एक।"` (ginti phir shuru) 💥 → hukm. **YTS8Full abhi bhi purani Option 1 ending par hai; use dobara banana baaki hai.**
+  - **Creature v2 (Dec 2026):** `NakhchuniSilhouette` / `NakhchuniHand` (`src/lib/s8-art.tsx`): grey mottled skin, jodon wali lambi ungliyan, laalten rim; poora chehra kabhi nahi (P4 mein sirf neeche ka aadha chehra, nakhoon-daant). Frame 0 har part ka apna (`S8RecapScene`), P1 frame 0 mein chhupi grey ungli (Easter egg). P2/P4 ke lore ke neeche `S8TensionBeats`.
   - **Ch.2 (P6–P10) ke liye Clarity checks:** P1–P4 ke bache notes (P2 `1964→1984` 20-saal gap aur P1 `4%` phone-vs-lantern) Ch.2 / v3 mein saaf rakhein; har part **Rules 14 & 15** paas kare.
 - **Story 1 Chapter 2 "बरसी"** (P6–P15, 10 parts, narrator Maa): scripts `story1/scriptStory/chapter2/` mein hain. Independent review par ~8.5 aaya, ≥ 9 nahi, isliye fixes baaki hain. Finale ke end card par agli kahani ka naam user dega.
 - **Story 6 "चौथा कंधा":**
