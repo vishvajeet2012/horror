@@ -230,7 +230,7 @@ export const S8Part2: React.FC = () => {
         seam={SEAM}
         end={END}
         cta={K.cta}
-        line1="सोने से पहले अपने नाख़ून देख लेना…"
+        line1="आज रात सोने से पहले… नाख़ून देख लेना।"
         line2Red="कोई काला तो नहीं?"
         top={380}
       />

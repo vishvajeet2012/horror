@@ -1,125 +1,87 @@
-# नाख़ून मत काटना — भाग 3/5: "पोटली" · 🔴 रात 3/5 · v2
+# नाख़ून मत काटना — PART 3: "पोटली"
 
-**Length:** ≈ 2:50 | 9:16 | 🎧 | Lore: `series-bible.md` (v2)
-**Title card:** नाख़ून मत काटना · PART 3 · 🔴 रात 3/5 · pill **नाख़ून 5/20**
-**P2 ka cliffhanger:** aangan ki raakh mein jhuki peeth ruk-ti hai; kaan mein "…पाँच।"; freeze.
-**P2 teaser:** "वो नाख़ून ले जाकर… रखती कहाँ है?" → **saaf jawab (~1:00):** ghar ke peeche **bhoose ki kothri ki atari** mein, laal dhaage wali **potli** mein.
+> Ye file production ke saath 1:1 hai: `part3-voiceover.json` (lines) + `src/generated/S8P3.json` (time) + `src/s8p3/Part3.tsx` (shots, sound, cards). Times seconds mein (0.1s tak). Kuch badle to poori file dobara likho, upar patch mat chipkao.
+
+**Length:** **2:05.4** (125.35s) | 9:16 | 🎧 | Lore: `series-bible.md`
+**Hook text (frame 0 se, `top` 380, ~6.1s par laal pop):** **रात में छत से टक-टक सुनाई दे…** · laal: **तो ऊपर मत जाना।** (hook captions hidden)
+**Title card (7.4–8.7s, 1.3s):** PART 3 · **नाख़ून मत काटना** · पोटली · counter **🔴 नाख़ून: 5/20**
+**Ginti on screen (pill, 8.7s se):** **🔴 नाख़ून: 5/20** → andhere ke "कट" ke saath **6 … 11** (79.6–87.0s, viewer gine) → **🔴 नाख़ून: 11/20** (87.0s se).
+**P2 cliffhanger se judav:** recap = P2 ki "वो राख में…" line; P2 end-card sawaal "वो नाख़ून ले जाकर… रखती कहाँ है?" ka jawab 52–66s: bhoose ki kothri ki atari, laal dhaage wali **potli**.
 **Takeaway dar:** aaj raat **chhat se tak-tak** sunai de to viewer upar dekhega.
-**Nightmare image (cover):** atari ke andhere mein laalten ke saamne latakte **sainkdon laal dhaage**, har dhaage ke sire par ek nakhoon, ghanti ki tarah.
-**Ginti on screen:** नाख़ून 4/20 (title) → atari ke andhere mein "कट" ke saath **5…11** (sirf awaaz + counter, viewer gine) → ant **11/20**.
-**Daav par:** Aaru · Maa (shak gehra).
-**Aaru ka kadam:** tak-tak ka peecha karke akela atari chadhta hai; potli dhoondhta hai aur neeche phenkne ki koshish karta hai.
-**Jump scares (alag-alag):** JS1 ~0:53 💥 nakhoon ki ghantiyaan ek saath bajti hain · JS2 ~1:38 💥 laalten tootti hai, peeth par bhaari bojh, kaan mein cheekh (sirf awaaz + kaala) · 🤫 1:40–1:57 andhere mein ginti · JS3 (cliffhanger) ~2:32 💥 Maa ke peeche lambi aakriti uthti hai
+**Nightmare image (cover, frame 0 bhi):** atari ki deewar mein dhanse **sainkdon mehndi lage nakhoon**.
+**Daav par:** Aaru · Maa (shak gehra: khaat khaali, khet mein "ले…").
+**Aaru ka kadam:** tak-tak ka peecha karke akela atari chadhta hai; potli neeche laane ki koshish karta hai.
+**Danger voice ka safar:** "…पाँच।" `far` 0.15s → "…पाँच।" `door` 33.6s (kothri ki chhat se) → "…नौ… दस… ग्यारह।" `ear` 87.2s → "…पाँच।" `far` loop.
+**Niyam:** potli (naya) · "पोटली जली… तो वो भी उसी आग में जलेगी" pehli baar poora (`s8p3-phenk`) · niyam 1 dohraaya (`s8p3-nani`).
 **Twist clue (P5):** potli mein "किसी औरत के पतले नाख़ून… मेहँदी लगे… सैकड़ों" (bola + dikha).
-**Niyam:** 3 (potli jalegi to wo bhi) pehli baar poora · 7 (potli) naya.
 
----
+## Jump scares
+| # | Time | Type | Kya |
+|---|---|---|---|
+| JS1 | **45.8s** | 💥 | atari mein laalten padte hi shahteer se latakte **sainkdon laal dhaage, har sire par nakhoon**, bina hawa ke ek saath jhoom kar khanakte hain · `ghunghroo-chhan` + `glass-hit-suspense` + `sub-boom`, shake, laal flash 0.35 |
+| JS2 | **77.0s** | 💥 | laalten haath se chhoot kar **toot-ti, bujhti** hai → andhera · `glass-crack` + `hard-horror-hit` + `big-cinematic-impact` + `sub-boom`, safed flash 0.4 → andhere mein ginti |
+| JS3 | **115.0s** | 💥 cliffhanger | ~3.2s sannate ke baad kohre mein ghutno par baithi Maa ke **theek peeche ek lambi dubli nakhchuni uthti** hai, Maa se do guna oonchi · `thriller-impact-swell` → `hard-horror-hit` + `epic-whoosh-impact` + `sub-boom` + `chudail-hansi`, laal flash 0.38 → 116.8s kaala |
 
-## RECAP + HOOK — frame 0 se (0:00 – ~0:09)
-🖼️ **Frame 0:** khule darwaze se aangan: raakh mein jhuki dhoosar peeth (P2 ka shot), pill **पिछले भाग में…**
-🅰️ Frame 0 se (`top` ~400): **आज रात छत से टक-टक सुनाई दे…** (safed) · laal pop: **तो ऊपर मत जाना।**
-- **NARRATOR** (reuse `s8p2-raakh`, **0.15s**): वो राख में… जले हुए नाख़ून ढूँढ रही थी।
-- **NARRATOR** (`s8p3-hook`, `ear`, ~4s): आज रात छत से टक-टक सुनाई दे… तो ऊपर मत जाना।
-*(Recap ≤ 6s ✓, hook captions hidden.)*
+## Beat-by-beat
+| t (s) | id | Voice / fx | Line ya beat | Visual | Sound |
+|---|---|---|---|---|---|
+| 0.0 | — | — | [frame 0] | **Recap shot P3:** atari ki deewar, sainkdon mehndi lage nakhoon + hook text | `scary-woods-night` |
+| 0.15–0.8 | `s8p3-open` | NAKHCHUNI · `far` | …पाँच। | same | P2 take `s8p2-paanch.mp3` |
+| 1.2–3.8 | `s8p3-recap` | NARRATOR | वो राख में… जले हुए नाख़ून ढूँढ रही थी। | same | reuse `s8p2-raakh.wav` |
+| 4.1–7.3 | `s8p3-hook` | NARRATOR · `ear` | आज रात छत से टक-टक सुनाई दे… तो ऊपर मत जाना। | kamra (P2 wala, chhat ka dhabba, 4 kate nakhoon); ~6.1s laal pop | — |
+| 7.4–8.7 | — | — | [TITLE] | title card | `sub-boom`; `drone-terror-ambience` + `fright-night` music |
+| 8.9–17.2 | `s8p3-nani` | NANI · `close` | हर रात वो पिछली रात से ज़्यादा ले जाएगी, आरू। और जितने नाख़ून उसके पास… उतना तू उसका। | same kamra; pill **🔴 नाख़ून: 5/20** | — |
+| 17.8–22.8 | `s8p3-chaar` | NARRATOR | पाँच नाख़ून अब मेरे नहीं थे। और माँ… पूरी शाम… मुझसे नज़रें चुरा रही थीं। | same | — |
+| 24.4 | — | — | [kothri] | ghar ke peeche bhoose ki kothri, upar atari | `wood-tak` loop (tak-tak); 26.8s se `nail-scratch` |
+| 24.6–31.2 | `s8p3-takatak` | NARRATOR | रात दो बजे… पीछे वाली भूसे की कोठरी की छत से टक-टक आने लगी। जैसे कोई लंबा नाख़ून… लकड़ी पर चल रहा हो। | same | — |
+| 33.6–34.3 | `s8p3-paanch-door` | NAKHCHUNI · `door` | …पाँच। | same | tak-tak 33.3s par ruk-ti hai; P2 take |
+| 36.3 | — | — | [seedhi] | seedhi, atari ke hatch ki taraf push-in | `creaky-wood`; 38.5s `old-door-lock` (kundi bahar se) |
+| 36.5–41.0 | `s8p3-seedhi` | NARRATOR | कुंडी बाहर से लगाकर… मैं लालटेन लेकर कोठरी तक गया। और सीढ़ी लगा दी। | same | — |
+| 41.0–45.8 | — | — | [taiyaari] | hatch ke andar andhera, laalten pehle | sirf creak + music |
+| **45.8** | — | — | **JS1 💥** | laal dhaagon ki nakhoon-ghantiyaan | upar table; music `fright-night` → `delirium-drone`; `ghunghroo-dance-above` |
+| 52.4–55.3 | `s8p3-deewar` | NARRATOR | दीवार में… सैकड़ों नाख़ून धँसे हुए थे। | deewar mein dhanse nakhoon | 52.8s `steel-clink` |
+| 56.0–65.7 | `s8p3-potli` | NARRATOR | ऊपर मेरे पाँच नाख़ून थे। और उनके नीचे… किसी औरत के पतले नाख़ून… मेहँदी लगे… सैकड़ों। जैसे कोई बरसों से… यहाँ एक-एक करके रख रहा हो। | kone mein laal dhaage wali potli, andar upar Aaru ke 5, neeche mehndi lage nakhoon | 59.0s se `chudail-hansi` dheemi |
+| 66.4–75.2 | `s8p3-phenk` | NANI · `far` | आरू! पोटली नीचे ला… चूल्हे में! पोटली जली… तो उसके सारे नाख़ून लौट जाएँगे… और वो भी उसी आग में जलेगी! | Aaru potli seene se lagaye hatch ki taraf; push-in | — |
+| **77.0** | — | — | **JS2 💥** | laalten girti, toot-ti → andhera | upar table |
+| 79.6–84.2 | — | — | [andhere mein कट] | andhera; pill **6 → 11** (laal) | `scissors-snip` ×6 (0.92s gap); 80.8s `single-heartbeat` |
+| 86.4 | — | — | — | — | `blood-gore-splash` |
+| 87.2–89.6 | `s8p3-ginti` | NAKHCHUNI · `ear` (baayein) | …नौ… दस… ग्यारह। | andhera; pill **🔴 नाख़ून: 11/20** | 88.5s `earth-thud` (bhoose par girna) |
+| 90.3–93.5 | `s8p3-gin` | NARRATOR | मैं कुछ देख नहीं पा रहा था… बस गिन पा रहा था। | andhera | — |
+| 97.5 | — | — | [girna] | chaand ki roshni, bhoose ka dher, khaali haath; haath + pair par 11 kaale nakhoon | `xanthos-drone` music |
+| 97.7–103.4 | `s8p3-phir` | NARRATOR | पोटली… फिर उसके पास थी। हाथ की नौ उँगलियों के बाद… वो मेरे पैरों के दो नाख़ून भी काट ले गई थी। | same | — |
+| 104.4–106.5 | `s8p3-nani-maa` | NANI · `door` | आरू… तेरी माँ कहाँ है? | same | aam, neend bhari awaaz (dar nahi) |
+| 107.1 | — | — | [khet] | kohre wala khet | `horror-choir-transition` + `dogs-howling-chorus` |
+| 107.3–109.1 | `s8p3-khaali` | NARRATOR | माँ की खाट… ख़ाली थी। | same, push-in | — |
+| 110.7–111.8 | `s8p3-le` | MAA · `far` | ले… | khet ke kinare Maa ghutno par, patti wala haath andhere ki taraf | music/choir/kutte 110.9–111.1s par cut |
+| 112.1–115.0 | — | — | **[sannata ~3.2s]** | Maa sthir | sirf hawa + `slow-heartbeat` |
+| **115.0** | — | — | **JS3 💥** | Maa ke peeche nakhchuni uthti hai | upar table |
+| 116.8–119.8 | — | — | [kaala] | kaala frame | `haunted-slow-orchestra` shuru |
+| 119.8–123.0 | `s8p3-cta` | NARRATOR · `ear`, whisper | भाग 4… ठीक यहीं से शुरू होगा। फ़ॉलो कर लो। | END CARD | caption: "…Follow कर लो।" |
+| 124.2–125.4 | `s8p3-loop` (124.4–125.1) | NAKHCHUNI · `far` | …पाँच। | **loop seam:** frame 0 recap shot + hook text, laal pop ke bina | `s8p2-paanch.mp3` (open wala hi take) |
 
-## TITLE (≤ 1.6s, ~0:10)
-🅰️ **नाख़ून मत काटना** · PART 3 · 🔴 रात 3/5 · pill **नाख़ून 4/20** · 🔊 `impacts/sub-boom.wav` + `risers/mysterious-swoosh.mp3`
+## Cliffhanger
+Potli phir uske paas, Aaru 11/20 → Nani ki saadhi awaaz "तेरी माँ कहाँ है?" → Maa ki khaat khaali → khet mein Maa andhere se kehti hain "ले…" → sannata → Maa ke peeche nakhchuni uthti hai. **Khula sawaal:** Maa khet mein kisse aur kya "ले…" keh rahi thi? (jawab P4 `s8p4-maa-usse`).
 
-## तीसरी रात (≈ 0:12 – 0:32)
-🖼️ Teesri raat. Chulha jal raha hai. Aaru ki chaar kaali ungliyan kapde mein lipti. Nani khaat par. Maa chulhe ke paas, peeth Aaru ki taraf.
-- **NANI** (`close`, thaki, ~7s): हर रात वो पिछली रात से ज़्यादा ले जाएगी, आरू। और जितने नाख़ून उसके पास… उतना तू उसका।
-🅰️ pill **नाख़ून 4/20** chamakta hai. *(Khatra ~0:19 ✓.)*
-- **NARRATOR** (~6s): पाँच नाख़ून अब मेरे नहीं थे। और माँ… पूरी शाम… मुझसे नज़रें चुरा रही थीं।
-🔊 `foley/dhuni-fire.wav`, jhingur, `drones/low-drone-loop.wav`.
+## Whisper CTA + End card
+- CTA (`s8p3-cta`): भाग 4… ठीक यहीं से शुरू होगा। फ़ॉलो कर लो।
+- End card (119.8s se): badge **🔴 नाख़ून: 11/20** · bada laal **PART 4 में…** · **माँ खेत में किससे बोलीं — “ले…”?** · comment: **क्या आपके घर में रात को नाख़ून काटना मना है? 👇** · @hauntedtoons.horror · [ FOLLOW करो · ताकि PART 4 मिस न हो ]
+- Watermark (`S8Brand`) 8.7s se end card tak.
 
-## टक-टक (≈ 0:32 – 0:50) — takeaway
-🖼️ Raat do baje. Ghar ke peeche **bhoose ki kothri**: uski kachchi chhat aur upar lakdi ki **atari**. Aaru khidki se dekhta hai.
-🔊 Kothri ki chhat se: **टक… टक… टक…** (`foley/nail-scratch.wav` + `ambience/termites.wav`, door se, upar) — ek jagah se doosri sarakti.
-- **NARRATOR** (~6s): रात दो बजे… पीछे वाली भूसे की कोठरी की छत से टक-टक आने लगी। जैसे कोई लंबा नाख़ून… लकड़ी पर चल रहा हो।
-- **NARRATOR** (pakka, ~4s): कुंडी बाहर से लगाकर… मैं लालटेन लेकर कोठरी तक गया। और सीढ़ी लगा दी।
-🔊 Bahar ki hawa `ambience/scary-wind.mp3`, seedhi `foley/creaky-wood.mp3` ×3, `human/strong-breathing.mp3`.
-
-## ⚡ JS1 · 💥 (≈ 0:53)
-🖼️ **Taiyaari (1.5s):** sir atari ke hatch se andar, laalten pehle. Kuch nahi. Sannata.
-🖼️ **Jhatka:** laalten ki roshni padte hi, chehre ke saamne shahteer se latakte **sainkdon laal dhaage**, har sire par ek nakhoon, **bina hawa ke ek saath** jhoom kar **khanak** uthte hain.
-🔊 `foley/steel-clink.wav` + `foley/ghunghroo-chhan.wav` (tez, ek saath) + `impacts/hard-horror-hit.mp3` + `impacts/sub-boom.wav` + shake + 0.2s safed flash (peak 0.4) → `human/tinnitus-ring.wav`.
-
-## पोटली (≈ 0:58 – 1:24) — P2 teaser ka jawab
-🖼️ Atari ki mitti ki deewar: **sainkdon chhoti chamakti cheezein**, beej ki tarah dhanse… nakhoon.
-- **NARRATOR** (~4s): दीवार में… सैकड़ों नाख़ून धँसे हुए थे।
-🖼️ Kone mein **laal dhaage wali potli**. Andar: upar **Aaru ke chaar nakhoon** (kinaare par khoon). Neeche **sainkdon patle, chhote nakhoon**, kinaaron par purani **mehndi** ka laal-bhoora rang.
-- **NARRATOR** (~7s): ऊपर मेरे पाँच नाख़ून थे। और उनके नीचे… किसी औरत के पतले नाख़ून… मेहँदी लगे… सैकड़ों। जैसे कोई बरसों से… यहाँ एक-एक करके रख रहा हो।
-🅰️ Band: **वो नाख़ून पोटली में रखती है।**
-- **NANI** (`far`, ghar ki khidki se, ghabraayi, ~6s): आरू! पोटली नीचे ला… चूल्हे में! पोटली जली… तो उसके सारे नाख़ून लौट जाएँगे… और वो भी उसी आग में जलेगी!
-🅰️ Band: **पोटली जली… तो वो भी जलेगी।**
-🔊 `drones/suspense-mystery-bass.mp3` uthta hai.
-
-## ⚡ JS2 · 💥 sirf awaaz (≈ 1:30 – 1:40)
-🖼️ Aaru potli seene se lagaye hatch ki taraf ghutno ke bal. Neeche bhoose par laalten ki roshni, raahat jaisi.
-🖼️ **Taiyaari (1.2s):** sannata. Laalten ki lau seedhi.
-🖼️ **Jhatka (~1:38):** **peeth par ek bhaari, thanda bojh** gira (camera neeche patakta hai), laalten haath se chhoot kar shahteer se takraati hai, **toot-ti hai, bujhti hai** → **kaala**.
-🔊 `foley/earth-thud.wav` + `glitch/glass-crack.wav` + `impacts/hard-horror-hit.mp3` + `soundeffect/human/chudail-rona.mp3` (cheekh ki tarah, **kaan ke andar**, 0.6s) + shake → kaala.
-
-## 🤫 अँधेरे में गिनती (≈ 1:40 – 1:57)
-🖼️ **Poora kaala.** Sirf top-right counter: **नाख़ून 4/20**.
-🔊 Aaru ki tez saans, bhoose par ghisatna, bojh uski peeth par. Phir laybaddh, bilkul paas: **कट** → 5 · **कट** → 6 · **कट** → 7 · **कट** → 8 · **कट** → 9 · **कट** → 10 · **कट** → 11 (`foley/scissors-snip.wav`, ≈0.9s gap; har kat par counter laal jhatke se).
-- **NAKHCHUNI** (`ear`, sirf aakhri teen par): …नौ… दस… ग्यारह।
-- **NARRATOR** (kaale mein, ~3s): मैं कुछ देख नहीं पा रहा था… बस गिन पा रहा था।
-
-## गिरना (≈ 1:57 – 2:12)
-🔊 Aaru laat maarta hai (`foley/earth-thud.wav`), hatch ki lakdi chatakti hai.
-🖼️ Wo atari se **neeche bhoose ke dher** mein girta hai. Chaand ki halki roshni. Haath **khaali**. Upar hatch ke andhere mein potli **upar kheench li jaati hai**.
-🔊 `foley/earth-thud.wav` + `human/head-knock.wav`, `human/tinnitus-ring.wav` 1.5s.
-- **NARRATOR** (~5s): पोटली… फिर उसके पास थी। हाथ की नौ उँगलियों के बाद… वो मेरे पैरों के दो नाख़ून भी काट ले गई थी।
-🖼️ Chaand mein uske haath + pair: **gyaarah kaale nakhoon (9 haath + 2 pair).**
-
-## ⚡ CLIFFHANGER · JS3 · 💥 (≈ 2:12 – 2:37)
-🖼️ Aaru kothri se nikalta hai. Ghar ka peeche ka darwaza **khula**. Andar jhaankta hai: **Maa ki khaat khaali.**
-- **NARRATOR** (~3s): माँ की खाट… ख़ाली थी।
-🖼️ Kohre wale khet ke kinare, andhere ki deewar ke saamne, **Maa ghutno par**, patti wala haath aage, pallu sir par.
-- **MAA** (`far` → `door`, fusfusa ke, andhere ki taraf, bina dar ke, ~2s): ले…
-🖼️ **Taiyaari (1.2s):** sannata, sirf hawa. Maa sthir.
-🖼️ **Jhatka (~2:32):** Maa ke **theek peeche**, kohre mein, ek **lambi, dubli aakriti** seedhi **uthti** hai, Maa se do guna oonchi, sir Aaru ki taraf jhukta hai.
-🔊 `impacts/hard-horror-hit.mp3` + `impacts/sub-boom.wav` + `soundeffect/human/chudail-hansi.mp3` (0.8s) + shake + 0.2s laal flash (peak 0.45) → **kaala**.
-
-## CTA + END CARD (≈ 2:37 – 2:50)
-- **NARRATOR** (`s8p3-cta`, `emotion: "whisper"`, ~3s): भाग 4… ठीक यहीं से शुरू होगा। फ़ॉलो कर लो।
-🅰️ End card: माँ उसके साथ है… या उसके ख़िलाफ़? · कमेंट करो 👇 · 🔴 रात 3/5 · **PART 4 में…** (bada laal) **माँ आधी रात को बाहर… किससे बात कर रही थीं?** · @hauntedtoons.horror · [ FOLLOW करो · ताकि PART 4 मिस न हो ]
-🖼️ **Loop seam:** aakhri 0.6s frame 0 (raakh mein jhuki peeth), laal pop ke bina; ambience: hawa + door tak-tak. Tail ≤ 2.0s.
-
----
+## Reuse (mat badlo)
+- `s8p2-paanch.mp3`: is part ka open, `s8p3-paanch-door`, loop.
+- `story8/voiceover/part3/s8p3-ginti.mp3` (1.8s ke baad wala "…ग्यारह।"): P4 open, P4 `s8p4-gyarah-door`, P4 loop.
+- `s8p3-le`: P4 ka recap.
 
 ## Post caption (Instagram)
 ```
 आज रात छत से टक-टक सुनाई दे… तो ऊपर मत जाना 🕯️ | Hindi Horror Story
-नाख़ून मत काटना | भाग 3/5 · पोटली 🎧 हेडफ़ोन लगाकर देखें
+नाख़ून मत काटना | PART 3 · पोटली 🎧 हेडफ़ोन लगाकर देखें
 
 भूसे की कोठरी की अटारी में सैकड़ों नाख़ून थे।
 और पोटली में… किसी औरत के मेहँदी लगे नाख़ून।
 
 भाग 4… ठीक यहीं से। Follow करो ताकि मिस न हो 🔔
-👇 कमेंट करो: माँ उसके साथ है… या उसके ख़िलाफ़?
+👇 कमेंट करो: क्या आपके घर में रात को नाख़ून काटना मना है?
 
 #hindihorror #horrorstory #bhootkikahani #horrorreels #nakhoonmatkatna
 ```
-
-## Voiceover takes
-| id | Voice | fx | Text |
-|---|---|---|---|
-| s8p3-recap | NARRATOR | narrator | reuse `story8/voiceover/part2/fx/s8p2-raakh.wav` |
-| s8p3-hook | NARRATOR | `ear` | आज रात छत से टक-टक सुनाई दे… तो ऊपर मत जाना। |
-| s8p3-nani | NANI | `close` | हर रात वो पिछली रात से ज़्यादा ले जाएगी, आरू। और जितने नाख़ून उसके पास… उतना तू उसका। |
-| s8p3-chaar | NARRATOR | narrator | चार उँगलियाँ अब मेरी नहीं थीं। और माँ… पूरी शाम… मुझसे नज़रें चुरा रही थीं। |
-| s8p3-takatak | NARRATOR | narrator | रात दो बजे… पीछे वाली भूसे की कोठरी की छत से टक-टक आने लगी। जैसे कोई लंबा नाख़ून… लकड़ी पर चल रहा हो। |
-| s8p3-seedhi | NARRATOR | narrator | कुंडी बाहर से लगाकर… मैं लालटेन लेकर कोठरी तक गया। और सीढ़ी लगा दी। |
-| s8p3-deewar | NARRATOR | narrator | दीवार में… सैकड़ों नाख़ून धँसे हुए थे। |
-| s8p3-potli | NARRATOR | narrator | ऊपर मेरे चार नाख़ून थे। और उनके नीचे… किसी औरत के पतले नाख़ून… मेहँदी लगे… सैकड़ों। जैसे कोई बरसों से… यहाँ एक-एक करके रख रहा हो। |
-| s8p3-phenk | NANI | `far` | आरू! पोटली नीचे ला… चूल्हे में! पोटली जली… तो उसके सारे नाख़ून लौट जाएँगे… और वो भी उसी आग में जलेगी! |
-| s8p3-ginti | NAKHCHUNI | `ear` | …नौ… दस… ग्यारह। |
-| s8p3-gin | NARRATOR | narrator | मैं कुछ देख नहीं पा रहा था… बस गिन पा रहा था। |
-| s8p3-phir | NARRATOR | narrator | पोटली… फिर उसके पास थी। और मेरी ग्यारह उँगलियाँ… अब मेरी नहीं थीं। |
-| s8p3-khaali | NARRATOR | narrator | माँ की खाट… ख़ाली थी। |
-| s8p3-le | MAA | `far` | ले… |
-| s8p3-cta | NARRATOR | narrator, `emotion: "whisper"` | भाग 4… ठीक यहीं से शुरू होगा। फ़ॉलो कर लो। |
-
-**P4 recap reuse (mat badlo):** `s8p3-le` + khet mein Maa ka shot.

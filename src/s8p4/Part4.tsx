@@ -60,8 +60,10 @@ export const K = {
 export const Shot: React.FC<{ t: number }> = ({ t }) => {
   if (t >= SEAM) return <S8RecapScene t={t - SEAM} part={4} />;
   if (t < K.hook) return <S8RecapScene t={t} part={4} />;
+  // no cliffhanger image (lone pink thumb) before its time: hook/confrontation over the P4 frame-0 shed, then the cot
+  if (t < K.rules) return <S8RecapScene t={t} part={4} />;
   if (t < K.haath) {
-    return <S8DragPhotoHalfFaceThumbScene t={t} mode="lone-thumb" progress={0} />;
+    return <S8DragPhotoHalfFaceThumbScene t={t} mode="self-drag" progress={0} />;
   }
   if (t < K.kadi) {
     return <S8DragPhotoHalfFaceThumbScene t={t} mode="self-drag" progress={s8Prog(t, K.haath, K.kadi)} />;
@@ -213,7 +215,7 @@ export const S8Part4: React.FC = () => {
         seam={SEAM}
         end={END}
         cta={K.cta}
-        line1="कोई अपना आधी रात बाहर जाए…"
+        line1="आज रात कोई अपना… बाहर जाए…"
         line2Red="तो पीछे मत जाना।"
         top={380}
       />

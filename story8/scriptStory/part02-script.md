@@ -1,146 +1,91 @@
-# नाख़ून मत काटना — भाग 2/5: "काली उँगली" · 🔴 रात 2/5 · v2
+# नाख़ून मत काटना — PART 2: "काली उँगली"
 
-**Length:** ≈ 2:48 | 9:16 | 🎧 | Lore: `series-bible.md` (v2)
-**Title card:** नाख़ून मत काटना · PART 2 · 🔴 रात 2/5 · pill **नाख़ून 1/20**
-**P1 ka cliffhanger:** kaali ungli Aaru ke gale ki taraf jhapati; Nani: "अब ये उँगली… उसकी है।"
-**P1 teaser:** "नानी की काली उँगली का राज़?" → **saaf jawab (~0:12–0:27):** 1964 mein Nani (20) ne raat ko nakhoon kaate, ek gaya; Amma ne baaki chulhe mein jalaaye; tab se wo ungli uski, aur **tab se wo is ghar ke khoon ke peeche hai.**
+> Ye file production ke saath 1:1 hai: `part2-voiceover.json` (lines) + `src/generated/S8P2.json` (time) + `src/s8p2/Part2.tsx` (shots, sound, cards). Times seconds mein (0.1s tak). Kuch badle to poori file dobara likho, upar patch mat chipkao.
+
+**Length:** **2:12.9** (132.91s) | 9:16 | 🎧 | Lore: `series-bible.md`
+**Hook text (frame 0 se, `top` 380, ~9.4s par laal pop):** **सोने से पहले अपने नाख़ून देख लेना…** · laal: **कोई काला तो नहीं?** (hook captions hidden)
+**Title card (10.7–12.1s, 1.3s):** PART 2 · **नाख़ून मत काटना** · काली उँगली · counter **🔴 नाख़ून: 1/20**
+**Ginti on screen (pill, 12.1s se):** `नाख़ून: 1/20` → **🔴 नाख़ून: 4/20** (97.6s, "चार।" par) → **🔴 नाख़ून: 5/20** (123.1s, JS3). Andhere ke teen "कट" (86.9/88.2/89.5s) pill nahi badalte, sirf awaaz + shot mein kate nakhoon badhte hain; "चार।" par 4/20 ek saath.
+**P1 cliffhanger se judav:** recap = P1 ki Nani line; P1 end-card sawaal "नानी की उँगली 60 साल से काली क्यों है?" ka jawab 12–31s (1964 + haq).
 **Takeaway dar:** viewer **apne nakhoon dekhega**: koi kaala to nahi?
-**Nightmare image (cover):** aangan ke chulhe ki thandi raakh mein jhuki ek lambi dubli dhoosar peeth, ribs ubhri hui, laalten ki aakhri roshni mein.
-**Ginti on screen:** नाख़ून 1/20 (title) → raat 3 baje kaale frame mein teen "कट": **2, 3, 4** → ant **4/20**.
+**Nightmare image (cover, frame 0 bhi):** aangan ke chulhe ki thandi raakh mein jhuki ek lambi dubli dhoosar peeth (sirf peeth).
 **Daav par:** Aaru · Maa (shak).
-**Aaru ka kadam:** nau nakhoon khud chulhe mein jalaata hai; Nani se haath khaat se bandhwata hai.
-**Jump scares (alag-alag):** JS1 ~0:57 💥 chulhe se cheekh · JS2 ~1:50 👁️ chhat ka "dhabba" · 🎭 ~2:00 Maa ke haath mein cutter (misdirect) · JS3 (cliffhanger) ~2:33 🤫 raakh mein peeth, "…पाँच।", sirf sub-hit, **freeze** (kaala nahi)
-**Twist clues (P5):** Maa: "चूल्हे से जल गई थीं।" · "आज भी दिया?" / "हाँ अम्मा… दिया।"
-**Niyam is part mein:** 3 (aag), 4 (ungliyan kundi kholti hain), 5 (andar aana), 6 (haq).
+**Aaru ka kadam:** bache nau nakhoon khud chulhe mein jalaata hai; Maa se pattiyon aur kheenchi ungli ka seedha sawaal karta hai.
+**Danger voice ka safar:** "…एक।" `far` 0.15s → "चार।" `close` 97.6s (chhat se girte hue) → "…पाँच।" `ear` 123.7s → "…एक।" `far` loop.
+**Niyam is part mein:** aag (`s8p2-chaunsath`, `s8p2-aag`), haq (`s8p2-haq`), ungliyan kundi kholti hain + andar tabhi aati hai jab kundi khule (`s8p2-kundi`).
+**Twist clues (P5):** Maa ki pattiyan + "चूल्हे से जल गई थीं।" · "आज भी दिया?" / "हाँ अम्मा… दिया।"
 
----
+## Jump scares
+| # | Time | Type | Kya |
+|---|---|---|---|
+| JS1 | **44.4s** | 💥 | aakhri nakhoon girne ke baad chulhe ki aag **neeli bhadakti** hai + cheekh · `fire-swoosh-burning` → `fire-explosion` + `creature-scream` + `horror-impact` + `sub-boom`, shake, neela flash 0.42; piano music isi par cut |
+| JS2 | **96.9s** | 👁️→💥 | jo kaala "dhabba" 65s se chhat ke kone mein dikh raha tha, wo chhat se **ukhad kar girta hai** · `horror-swish` → `hard-horror-hit` + `sub-boom` + `bone-breaking-echo`, laal flash 0.38 · 97.6s "चार।" |
+| JS3 | **123.1s** | 🤫 cliffhanger | ~3s sannate (sirf raakh kuredna) ke baad peeth ruk-ti hai; ek `scissors-snip` + `sub-boom` + `hollow-moan`, koi hard hit nahi, laal flash 0.4 · 123.7s kaan mein "…पाँच।" → 125.1s kaala |
 
-## RECAP + HOOK — frame 0 se (0:00 – ~0:09)
-🖼️ **Frame 0:** laalten mein Nani ka utha haath, chhoti ungli ka kaala nakhoon; peeche Aaru ka kaale nakhoon wala haath (P1 ka shot). Pill **पिछले भाग में…**
-🅰️ Frame 0 se (`top` ~400): **आज रात सोने से पहले… अपने नाख़ून देख लेना।** (safed) · laal pop: **कोई काला तो नहीं?**
-- **NANI** (reuse `s8p1-badli`, `close`, **0.15s**): वो तेरा नाख़ून ले नहीं गई, आरू… बदल गई। अब ये उँगली… उसकी है।
-- **NARRATOR** (`s8p2-hook`, `ear`, ~4s): आज रात सोने से पहले… अपने नाख़ून देख लेना। कोई काला तो नहीं?
-*(Recap ≤ 6s ✓, hook captions hidden.)*
+## Beat-by-beat
+| t (s) | id | Voice / fx | Line ya beat | Visual | Sound |
+|---|---|---|---|---|---|
+| 0.0 | — | — | [frame 0] | **Recap shot P2:** raakh mein jhuki dhoosar peeth + hook text | `terror-night-ambiance` |
+| 0.15–0.7 | `s8p2-open` | NAKHCHUNI · `far` | …एक। | same | P1 take `s8p1-ek.mp3` |
+| 1.0–6.2 | `s8p2-recap` | NANI | वो तेरा नाख़ून ले नहीं गई, आरू… बदल गई। अब ये उँगली… उसकी है। | same | reuse `s8p1-badli.wav` (0–5.2s) |
+| 6.5–10.6 | `s8p2-hook` | NARRATOR · `ear` | आज रात सोने से पहले… अपने नाख़ून देख लेना। कोई काला तो नहीं? | 1964 chulhe ka shot shuru (abhi grade nahi); ~9.4s laal pop | — |
+| 10.7–12.1 | — | — | [TITLE] | title card | `sub-boom`; `creepy-organ-drone` + `piano-horror` shuru |
+| 12.3–23.0 | `s8p2-chaunsath` | NANI · `memory` | चौंसठ में मैंने भी रात को नाख़ून काटे थे… एक कम निकला। अम्मा ने बाक़ी चूल्हे में डाल दिए। आग में गया नाख़ून… उसका नहीं होता। | **1964 sepia flashback** (grade: sepia 0.55, brightness 0.66, saturate 0.65): jawaan Nani, Amma nakhoon chulhe mein daalti hain, aag neeli | 16.9s tension beat: dhoosar ungli frame ke kinare se aakar ek baar thapthapati hai + `nail-scratch` |
+| 24.4 | — | — | [aaj] | chulhe ka shot (aaj raat) | 25.4s tension beat |
+| 24.6–30.7 | `s8p2-haq` | NANI · `close` | उस दिन से वो इस घर के ख़ून के पीछे है। उसे इस ख़ून का… एक बच्चा चाहिए। | same | 31.9s tension beat |
+| 38.0 | — | — | [jalaana] | Aaru kaagaz kholta hai, nakhoon chulhe mein | `campfire-crackles` |
+| 38.2–41.6 | `s8p2-jalaa` | NARRATOR | मैंने बचे हुए नौ नाख़ून… एक-एक करके आग में डाले। | har nakhoon par lau neeli | — |
+| **44.4** | — | — | **JS1 💥** | aag neeli bhadakti hai | upar table |
+| 48.8–52.0 | `s8p2-gussa` | NANI · `close` | जल गए। अब वो ग़ुस्से में है। | chulha | — |
+| 52.6–55.7 | `s8p2-aag` | NANI · `close` | वो चूल्हे की आग के पास नहीं आती। चूल्हा जलता रखना। | chulha | — |
+| 56.5 | — | — | [Maa] | Maa laalten liye, ungliyon ke siron par pattiyan | `dark-shadows` music + `fast-heartbeat` |
+| 56.7–61.2 | `s8p2-ungli` | NARRATOR | माँ… कल रात तुम्हारी उँगली… किसी ने खींची थी? और ये पट्टियाँ? | close: pattiyan | — |
+| 61.6–64.3 | `s8p2-maa-jali` | MAA · `close` | चूल्हे से जल गई थीं। तू सो जा। | Maa nazar churaati hain | — |
+| 64.9 | — | — | [baandhna] | kamra: Aaru khaat par; **chhat ke kone mein kaala "dhabba"** (👁️, koi zikr nahi) | `well-drip` loop |
+| 65.1–73.3 | `s8p2-kundi` | NANI · `close` | उसकी उँगलियाँ रात को… उसके लिए कुंडी खोलेंगी। और वो अंदर तभी आती है… जब कुंडी खुले। | same | — |
+| 73.7–76.0 | `s8p2-baandh` | NANI · `close` | इसलिए आज तेरे हाथ बँधेंगे। | laal dhaage se kalaaiyan khaat se bandhti hain | `thread-pull` |
+| 78.4–79.4 | `s8p2-diya-n` | NANI · `room` | आज भी दिया? | laalten dheemi, door kone mein do parchhaaiyan | `whispers` |
+| 79.8–82.3 | `s8p2-diya-m` | MAA · `room` | हाँ अम्मा… दिया। | same | — |
+| 82.7–85.5 | `s8p2-socha` | NARRATOR | मैंने सोचा… दिया जलाने की बात हो रही है। | same | — |
+| 85.7–91.0 | — | — | [kaala + teen कट] | andhera; shot mein kate nakhoon 1→2→3→4 | `scissors-snip` 86.9 / 88.2 / 89.5s |
+| 91.3–93.6 | `s8p2-neend` | NARRATOR | मेरी नींद… कैंची की आवाज़ से खुली। | andhera, nazar chhat ki taraf | `dark-shadows` cut (91.0s); sirf organ drone + drip |
+| **96.9** | — | — | **JS2 👁️→💥** | dhabba chhat se girta hai | upar table |
+| 97.6–98.4 | `s8p2-chaar` | NAKHCHUNI · `close` | चार। | girti kaali deh; pill **🔴 नाख़ून: 4/20** | — |
+| 100.8–103.2 | `s8p2-maa-haath` | MAA · `close` | आरू? हाथ क्यों खोल लिए? | same → 103.7s Maa darwaze ke paas, haath mein peetal ka cutter | — |
+| 103.9–110.7 | `s8p2-darwaza` | NARRATOR | पीछे का दरवाज़ा खुला था। गाँठ… और कुंडी… मेरी अपनी उँगलियों ने खोली थीं। और कैंची… माँ के हाथ में थी। | 🎭 misdirect: khula darwaza, khuli gaanth, Maa + cutter | `creaky-door-open`; 105.9s `steel-clink`; `torn-threads` music |
+| 111.1–114.3 | `s8p2-maa-zameen` | MAA · `close` | ज़मीन पे पड़ी थी। उठा ली। | Maa, thandi saadhi awaaz | — |
+| 117.3 | — | — | [aangan] | khule darwaze se aangan: raakh mein jhuki dhoosar peeth | `soil-shift` (raakh kuredna) |
+| 117.5–120.1 | `s8p2-raakh` | NARRATOR · `ear` | वो राख में… जले हुए नाख़ून ढूँढ रही थी। | same, dheema push-in | — |
+| 120.1–123.1 | — | — | **[sannata ~3s]** | same | music cut; sirf `soil-shift` + room tone |
+| **123.1** | — | — | **JS3 🤫** | peeth ruk-ti hai; pill **🔴 नाख़ून: 5/20** | upar table |
+| 123.7–124.3 | `s8p2-paanch` | NAKHCHUNI · `ear` (daayein) | …पाँच। | same | — |
+| 125.1–127.5 | — | — | [kaala] | kaala frame | `haunted-slow-orchestra` shuru |
+| 127.5–130.7 | `s8p2-cta` | NARRATOR · `ear`, whisper | भाग 3… ठीक यहीं से शुरू होगा। फ़ॉलो कर लो। | END CARD | caption: "…Follow कर लो।" |
+| 132.0–132.9 | `s8p2-loop` (132.1–132.6) | NAKHCHUNI · `far` | …एक। | **loop seam:** frame 0 recap shot + hook text, laal pop ke bina | `s8p1-ek.mp3` (open wala hi take) |
 
-## TITLE (≤ 1.6s, ~0:10)
-🅰️ **नाख़ून मत काटना** · PART 2 · 🔴 रात 2/5 · pill **नाख़ून 1/20** · 🔊 `impacts/sub-boom.wav` + `risers/horror-swish.mp3`
+## Cliffhanger
+Kundi aur gaanth Aaru ki apni ungliyon ne kholi, cutter Maa ke haath mein → aangan ki raakh mein jhuki peeth jale nakhoon dhoondh rahi hai → sannata → kaan mein "…पाँच।" (paanchva nakhoon chupke se kat gaya). **Khula sawaal:** wo nakhoon le jaakar rakhti kahan hai? (jawab P3: atari ki potli).
 
-## नानी का राज़ (≈ 0:12 – 0:24) — P1 teaser ka jawab (≤ 12s)
-🖼️ Usi raat, chulhe ke paas. Sepia flashback (graded, dark): jawaan Nani, laalten, ungliyan; unki Amma ek mutthi nakhoon chulhe mein daalti hain, aag neeli.
-- **NANI** (`memory`, dheemi, ~9s): चौंसठ में मैंने भी रात को नाख़ून काटे थे… एक कम निकला। अम्मा ने बाक़ी चूल्हे में डाल दिए। आग में गया नाख़ून… उसका नहीं होता।
-🅰️ Band: **आग में गया नाख़ून… उसका नहीं होता।**
-🔊 `music/haunted-slow-orchestra.mp3` bahut dheema, "होता" par cut.
-🖼️ **Tension beat (~0:22):** wapas aaj: Aaru ki kaali ungli **apne aap chulhe ki taraf jhapat-ti** hai… aur aag se ek inch pehle **jhatke se peeche** khinch jaati hai. 🔊 `foley/dhuni-fire.wav` chatak + `impacts/glass-hit-suspense.mp3`.
+## Whisper CTA + End card
+- CTA (`s8p2-cta`): भाग 3… ठीक यहीं से शुरू होगा। फ़ॉलो कर लो।
+- End card (127.5s se): badge **🔴 नाख़ून: 5/20** · bada laal **PART 3 में…** · **वो नाख़ून ले जाकर… रखती कहाँ है?** · comment: **माँ villain है? हाँ या ना 👇** · @hauntedtoons.horror · [ FOLLOW करो · ताकि PART 3 मिस न हो ]
+- Watermark (`S8Brand`) 12.1s se end card tak.
 
-## हक़ (≈ 0:24 – 0:36)
-- **NANI** (`close`, bhaari, ~7s): उस दिन से वो इस घर के ख़ून के पीछे है। उसे इस ख़ून का… एक बच्चा चाहिए।
-🅰️ Band: **उसे इस ख़ून का एक बच्चा चाहिए।** (niyam 6) · *(Khatra ~0:30 ✓.)*
-- **NANI** (~3s): वो चूल्हे की आग के पास नहीं आती। चूल्हा जलता रखना।
-🔊 `drones/low-drone-loop.wav`, `human/slow-heartbeat.mp3`.
-
-## जलाना (≈ 0:36 – 0:55) — hero ka kadam
-🖼️ Aaru kaagaz kholta hai: nau nakhoon. Ek-ek kar ke chulhe mein. Har nakhoon par aag **neeli** chamakti hai.
-- **NARRATOR** (pakka, ~4s): मैंने बचे हुए नौ नाख़ून… एक-एक करके आग में डाले।
-🔊 Har nakhoon par chhoti "फुस्स" (`risers/flame-out-swoosh.mp3` chhota) ×3 sunai dein.
-🖼️ **Taiyaari (1.5s):** aakhri nakhoon girta hai. Sannata. Aag dheemi.
-
-## ⚡ JS1 · 💥 (≈ 0:57)
-🖼️ **Jhatka:** chulhe ki aag **bhadak** kar upar uthti hai, aur ghar ke peeche, deewar ke us paar, ek **lambi gussail cheekh**. Raakh se chingaariyaan camera ki taraf.
-🔊 `soundeffect/human/chudail-rona.mp3` (gussail hissa, 0.8s, `door`) + `impacts/hard-horror-hit.mp3` + `impacts/sub-boom.wav` + shake + 0.2s naarangi flash (peak 0.45) → `human/tinnitus-ring.wav`.
-- **NANI** (`close`, haanfte, ~2s): जल गए। अब वो ग़ुस्से में है।
-
-## माँ की पट्टियाँ (≈ 1:02 – 1:12) — clue
-🖼️ Maa laalten liye aati hain. Laalten pakadte hue **ungliyon ke siron ki pattiyan** saaf dikhti hain; ek par halka laal daag.
-- **NARRATOR** (~3s): माँ… तुम्हारी उँगलियों में क्या हुआ?
-- **MAA** (`close`, jaldi se, nazar churaati, ~2.5s): चूल्हे से जल गई थीं। तू सो जा।
-
-## बँधे हाथ (≈ 1:12 – 1:27)
-- **NANI** (`close`, pakki, ~7s): उसकी उँगलियाँ रात को… उसके लिए कुंडी खोलेंगी। और वो अंदर तभी आती है… जब कुंडी खुले।
-🅰️ Band: **उसकी उँगलियाँ… उसके लिए कुंडी खोलेंगी।** (niyam 4, 5)
-- **NANI** (~2s): इसलिए आज तेरे हाथ बँधेंगे।
-🖼️ Nani laal dhaage se Aaru ki kalaaiyan khaat ki paatiyon se baandhti hain. Kaali ungli dhaage par kharochti hai.
-🖼️ **👁️ chhupa hua (sirf dikhta, koi zikr nahi):** Aaru jab peeth ke bal let-ta hai, laalten ke daayre ke kinare **chhat ke kone mein ek bada kaala "dhabba"**, seelan jaisa.
-🔊 `foley/thread-pull.wav` ×2, `foley/creaky-wood.mp3`.
-
-## "दिया" (≈ 1:27 – 1:37) — clue, double meaning
-🖼️ Laalten dheemi. Door kone mein Nani aur Maa ki parchhaaiyan, fusfusa rahi hain.
-- **NANI** (`room`, bahut dheemi): आज भी दिया?
-- **MAA** (`room`, aur dheemi): हाँ अम्मा… दिया।
-- **NARRATOR** (neend mein, ~3s): मैंने सोचा… दिया जलाने की बात हो रही है।
-
-## रात तीन बजे — कट (≈ 1:37 – 1:48)
-🖼️ **Kaala frame.** Sirf top-right counter: **नाख़ून 1/20**.
-🔊 Andhere mein door se lakdi ki **"खट"** (kundi khulna, `foley/old-door-lock.mp3`, peeche, baayein). Phir bilkul paas: **"कट।"** → **2/20** · **"कट।"** → **3/20** · **"कट।"** → **4/20** (`foley/scissors-snip.wav`).
-- **NARRATOR** (kaale mein, ~3s): मेरी नींद… कैंची की आवाज़ से खुली।
-
-## ⚡ JS2 · 👁️ (≈ 1:48 – 1:53)
-🖼️ Laalten Maa ki taraf se jalti hai. Aaru ki nazar seedhe upar: **chhat ka "dhabba" apni jagah se gaayab.** Laalten upar uthti hai…
-🖼️ **Jhatka (~1:50):** dhabba **theek uske upar** hai: chhat se chipki ek lambi dubli kaali deh, peeth neeche ki taraf, baal latakte. Roshni padte hi wo chhat se **ukhad kar** khaat ke peeche andhere mein gir jaati hai.
-- **NAKHCHUNI** (`ear`, girte hue, sookhi): चार।
-🔊 `impacts/hard-horror-hit.mp3` + `impacts/sub-boom.wav` + `foley/earth-thud.wav` + shake + 0.25s safed flash (peak 0.4) → 0.4s kaala.
-
-## माँ के हाथ में कैंची · 🎭 misdirect (≈ 1:55 – 2:15)
-🖼️ Laalten phir. Maa Aaru ki khaat ke paas khadi hain, aankhen khuli. **Patti wale haath mein Nani ka peetal ka cutter.** Aaru ke haath **khule**: laal dhaage ki gaanth **khuli hui**, dhaaga zameen par.
-- **MAA** (`close`, bilkul saadhi, neend bhari, ~3s): आरू? हाथ क्यों खोल लिए?
-🖼️ Aaru apne haath dekhta hai: **chaar kaale nakhoon.** Peeche ka darwaza **khula**, kundi latki hui.
-- **NARRATOR** (~5s): पीछे का दरवाज़ा खुला था। गाँठ… और कुंडी… मेरी अपनी उँगलियों ने खोली थीं। और कैंची… माँ के हाथ में थी।
-- **MAA** (thandi, ~2s): ज़मीन पे पड़ी थी। उठा ली।
-🔊 `human/single-heartbeat.mp3` ×2, `drones/suspense-mystery-bass.mp3`.
-
-## CLIFFHANGER · JS3 · 🤫 (≈ 2:15 – 2:36)
-🔊 Khule darwaze se aangan mein **raakh kuredne** ki awaaz (`foley/soil-shift.wav`).
-🖼️ Aaru darwaze se dekhta hai: aangan ke bahar wale chulhe ki thandi raakh, usme **ek lambi dubli dhoosar peeth** jhuki, kuch dhoondh rahi.
-- **NARRATOR** (fusfusa ke, ~4s): वो राख में… जले हुए नाख़ून ढूँढ रही थी।
-🖼️ **Taiyaari (2s):** sab sthir. Hawa bhi nahi. Sirf peeth ki dheemi saans.
-🖼️ **Jhatka (~2:33, bina hit):** peeth **ruk jaati hai**. Sir nahi mudta. Bilkul sannate mein, kaan ke paas:
-- **NAKHCHUNI** (`ear`, daayein, sookhi, bahut dheemi): …पाँच।
-🔊 Sirf `impacts/sub-boom.wav` (halka, neecha), aur picture **freeze** (laalten ki lau bhi ruk jaati hai) 1s. Kaala nahi.
-
-## CTA + END CARD (≈ 2:36 – 2:48)
-- **NARRATOR** (`s8p2-cta`, `emotion: "whisper"`, ~3s): भाग 3… ठीक यहीं से शुरू होगा। फ़ॉलो कर लो।
-🅰️ End card: कैंची माँ के हाथ में कैसे आई? · कमेंट करो 👇 · 🔴 रात 2/5 · **PART 3 में…** (bada laal) **वो नाख़ून ले जाकर… रखती कहाँ है?** · @hauntedtoons.horror · [ FOLLOW करो · ताकि PART 3 मिस न हो ]
-🖼️ **Loop seam:** aakhri 0.6s frame 0 (Nani ka kaala nakhoon), laal pop ke bina; ambience: chulhe ki chatak + jhingur. Tail ≤ 2.0s.
-
----
+## Reuse (mat badlo)
+- `s8p1-ek.mp3`: is part ka open + loop.
+- `story8/voiceover/part2/s8p2-paanch.mp3` ("…पाँच।"): P3 open, P3 `s8p3-paanch-door`, P3 loop.
+- `s8p2-raakh`: P3 ka recap.
 
 ## Post caption (Instagram)
 ```
 आज रात सोने से पहले… अपने नाख़ून देख लेना। कोई काला तो नहीं? 🕯️ | Hindi Horror Story
-नाख़ून मत काटना | भाग 2/5 · काली उँगली 🎧 हेडफ़ोन लगाकर देखें
+नाख़ून मत काटना | PART 2 · काली उँगली 🎧 हेडफ़ोन लगाकर देखें
 
 नानी ने हाथ खाट से बाँधे थे।
-रात तीन बजे… कैंची की आवाज़ से नींद खुली। और कैंची… माँ के हाथ में थी।
+रात को… कैंची की आवाज़ से नींद खुली। और कैंची… माँ के हाथ में थी।
 
 भाग 3… ठीक यहीं से। Follow करो ताकि मिस न हो 🔔
-👇 कमेंट करो: कैंची माँ के हाथ में कैसे आई?
+👇 कमेंट करो: माँ villain है? हाँ या ना
 
 #hindihorror #horrorstory #bhootkikahani #horrorreels #nakhoonmatkatna
 ```
-
-## Voiceover takes
-| id | Voice | fx | Text |
-|---|---|---|---|
-| s8p2-recap | NANI | `close` | reuse `story8/voiceover/part1/fx/s8p1-badli.wav` |
-| s8p2-hook | NARRATOR | `ear` | आज रात सोने से पहले… अपने नाख़ून देख लेना। कोई काला तो नहीं? |
-| s8p2-chaunsath | NANI | `memory` | चौंसठ में मैंने भी रात को नाख़ून काटे थे… एक कम निकला। अम्मा ने बाक़ी चूल्हे में डाल दिए। आग में गया नाख़ून… उसका नहीं होता। |
-| s8p2-haq | NANI | `close` | उस दिन से वो इस घर के ख़ून के पीछे है। उसे इस ख़ून का… एक बच्चा चाहिए। |
-| s8p2-aag | NANI | `close` | वो चूल्हे की आग के पास नहीं आती। चूल्हा जलता रखना। |
-| s8p2-jalaa | NARRATOR | narrator | मैंने बचे हुए नौ नाख़ून… एक-एक करके आग में डाले। |
-| s8p2-gussa | NANI | `close` | जल गए। अब वो ग़ुस्से में है। |
-| s8p2-ungli | NARRATOR | narrator | माँ… तुम्हारी उँगलियों में क्या हुआ? |
-| s8p2-maa-jali | MAA | `close` | चूल्हे से जल गई थीं। तू सो जा। |
-| s8p2-kundi | NANI | `close` | उसकी उँगलियाँ रात को… उसके लिए कुंडी खोलेंगी। और वो अंदर तभी आती है… जब कुंडी खुले। |
-| s8p2-baandh | NANI | `close` | इसलिए आज तेरे हाथ बँधेंगे। |
-| s8p2-diya-n | NANI | `room` | आज भी दिया? |
-| s8p2-diya-m | MAA | `room` | हाँ अम्मा… दिया। |
-| s8p2-socha | NARRATOR | narrator | मैंने सोचा… दिया जलाने की बात हो रही है। |
-| s8p2-neend | NARRATOR | narrator | मेरी नींद… कैंची की आवाज़ से खुली। |
-| s8p2-chaar | NAKHCHUNI | `ear` | चार। |
-| s8p2-maa-haath | MAA | `close` | आरू? हाथ क्यों खोल लिए? |
-| s8p2-darwaza | NARRATOR | narrator | पीछे का दरवाज़ा खुला था। गाँठ… और कुंडी… मेरी अपनी उँगलियों ने खोली थीं। और कैंची… माँ के हाथ में थी। |
-| s8p2-maa-zameen | MAA | `close` | ज़मीन पे पड़ी थी। उठा ली। |
-| s8p2-raakh | NARRATOR | narrator | वो राख में… जले हुए नाख़ून ढूँढ रही थी। |
-| s8p2-paanch | NAKHCHUNI | `ear` | …पाँच। |
-| s8p2-cta | NARRATOR | narrator, `emotion: "whisper"` | भाग 3… ठीक यहीं से शुरू होगा। फ़ॉलो कर लो। |
-
-**P3 recap reuse (mat badlo):** `s8p2-raakh` + aangan ka shot.

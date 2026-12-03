@@ -129,7 +129,7 @@ export const SoundDesign: React.FC = () => {
       <Cue src="sound/music/tapis-score.mp3" at={K.title} until={K.js1 + 0.2} vol={0.36} duck={duck} loop fadeIn={0.4} fadeOut={0.4} />
       <Cue src="sound/music/torn-threads.mp3" at={K.js1} until={K.twist} vol={0.28} duck={duck} loop fadeIn={0.3} fadeOut={0.4} />
       <Cue src="sound/drones/horror-choir-transition.mp3" at={K.twistEnd + 1.5} until={K.twistEnd + 6.0} vol={0.52} duck={duck} fadeIn={0.2} />
-      <Cue src="sound/music/delirium-drone.mp3" at={K.twist} until={K.lautey} vol={0.26} duck={duck} loop fadeIn={0.6} fadeOut={0.5} />
+      <Cue src="sound/music/delirium-drone.mp3" at={K.twistEnd + 0.4} until={K.lautey} vol={0.26} duck={duck} loop fadeIn={0.6} fadeOut={0.5} />
       <Cue src="sound/music/haunted-slow-orchestra.mp3" at={K.lautey} until={K.naniUngli + 0.3} vol={0.26} duck={duck} loop fadeIn={0.5} fadeOut={0.12} />
       <Cue src="sound/drones/horror-choir-transition.mp3" at={K.naniUngli} until={K.ch2naniEnd} vol={0.38} duck={duck} fadeIn={0.2} fadeOut={0.4} />
       <Cue src="sound/music/dark-shadows.mp3" at={K.naniUngli} until={K.ch2naniEnd} vol={0.28} duck={duck} loop fadeIn={0.25} fadeOut={0.3} />
