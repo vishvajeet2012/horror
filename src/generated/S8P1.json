@@ -1,7 +1,7 @@
 {
   "fps": 30,
-  "duration": 126.989,
-  "durationInFrames": 3810,
+  "duration": 142.081,
+  "durationInFrames": 4263,
   "segments": [
     {
       "id": "s8p1-open",
@@ -623,20 +623,119 @@
       ]
     },
     {
+      "id": "s8p1-mutthi2",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "relief",
+      "file": "story8/voiceover/part1/fx/s8p1-mutthi2.wav",
+      "overlay": false,
+      "start": 113.042,
+      "end": 116.327,
+      "fileDuration": 3.403,
+      "captions": [
+        {
+          "text": "मैंने वो",
+          "start": 113.042,
+          "end": 113.565
+        },
+        {
+          "text": "उँगली मुट्ठी में",
+          "start": 113.565,
+          "end": 114.61
+        },
+        {
+          "text": "भींच ली…",
+          "start": 114.61,
+          "end": 115.431
+        },
+        {
+          "text": "और वो",
+          "start": 115.431,
+          "end": 115.73
+        },
+        {
+          "text": "रुक गई।",
+          "start": 115.73,
+          "end": 116.327
+        }
+      ]
+    },
+    {
+      "id": "s8p1-maa-ungli",
+      "voice": "MAA",
+      "fx": "close",
+      "scene": "relief",
+      "file": "story8/voiceover/part1/fx/s8p1-maa-ungli.wav",
+      "overlay": false,
+      "start": 119.727,
+      "end": 125.367,
+      "fileDuration": 5.645,
+      "captions": [
+        {
+          "text": "आरू…",
+          "start": 119.727,
+          "end": 120.827
+        },
+        {
+          "text": "सो जा।",
+          "start": 120.827,
+          "end": 121.79
+        },
+        {
+          "text": "मेरी उँगली क्यों",
+          "start": 121.79,
+          "end": 123.716
+        },
+        {
+          "text": "खींच रहा है?",
+          "start": 123.716,
+          "end": 125.367
+        }
+      ]
+    },
+    {
+      "id": "s8p1-dono",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "grip",
+      "file": "story8/voiceover/part1/fx/s8p1-dono.wav",
+      "overlay": false,
+      "start": 126.067,
+      "end": 128.734,
+      "fileDuration": 2.74,
+      "captions": [
+        {
+          "text": "मेरे दोनों हाथ…",
+          "start": 126.067,
+          "end": 127.26
+        },
+        {
+          "text": "मेरी मुट्ठी में",
+          "start": 127.26,
+          "end": 128.173
+        },
+        {
+          "text": "बंद थे।",
+          "start": 128.173,
+          "end": 128.734
+        }
+      ]
+    },
+    {
       "id": "s8p1-ek-around",
       "voice": "NAKHCHUNI",
       "fx": "whisper-around",
       "scene": "cliff",
       "file": "story8/voiceover/part1/fx/s8p1-ek-around.wav",
       "overlay": false,
-      "start": 114.842,
-      "end": 115.359,
+      "start": 129.934,
+      "end": 130.451,
       "fileDuration": 0.517,
       "captions": [
         {
           "text": "…एक।",
-          "start": 114.842,
-          "end": 115.359
+          "start": 129.934,
+          "end": 130.451
         }
       ]
     },
@@ -647,29 +746,29 @@
       "scene": "cta",
       "file": "story8/voiceover/part1/fx/s8p1-cta.wav",
       "overlay": false,
-      "start": 121.559,
-      "end": 124.772,
+      "start": 136.651,
+      "end": 139.864,
       "fileDuration": 3.299,
       "captions": [
         {
           "text": "भाग 2…",
-          "start": 121.559,
-          "end": 122.248
+          "start": 136.651,
+          "end": 137.339
         },
         {
           "text": "ठीक यहीं से",
-          "start": 122.248,
-          "end": 122.936
+          "start": 137.339,
+          "end": 138.028
         },
         {
           "text": "शुरू होगा।",
-          "start": 122.936,
-          "end": 123.778
+          "start": 138.028,
+          "end": 138.869
         },
         {
           "text": "Follow कर लो।",
-          "start": 123.778,
-          "end": 124.772
+          "start": 138.869,
+          "end": 139.864
         }
       ]
     },
@@ -680,8 +779,8 @@
       "scene": "loop",
       "file": "story8/voiceover/part1/fx/s8p1-loop.wav",
       "overlay": false,
-      "start": 126.172,
-      "end": 126.689,
+      "start": 141.264,
+      "end": 141.781,
       "fileDuration": 2.061,
       "captions": []
     }
@@ -740,17 +839,32 @@
     {
       "id": "cliff",
       "start": 104.178,
-      "end": 115.709
+      "end": 112.192
+    },
+    {
+      "id": "relief",
+      "start": 112.192,
+      "end": 125.717
+    },
+    {
+      "id": "grip",
+      "start": 125.717,
+      "end": 129.084
+    },
+    {
+      "id": "cliff",
+      "start": 129.084,
+      "end": 130.801
     },
     {
       "id": "cta",
-      "start": 115.709,
-      "end": 125.122
+      "start": 130.801,
+      "end": 140.214
     },
     {
       "id": "loop",
-      "start": 125.122,
-      "end": 126.989
+      "start": 140.214,
+      "end": 142.081
     }
   ]
 }

@@ -161,13 +161,40 @@
       "text": "वो तेरा नाख़ून ले नहीं गई, आरू… बदल गई। अब ये उँगली… उसकी है।"
     },
     {
+      "id": "s8p1-mutthi2",
+      "scene": "relief",
+      "voice": "NARRATOR",
+      "pauseBefore": 1.2,
+      "emotion": "shaky exhale, relieved, plain everyday voice",
+      "text": "मैंने वो उँगली मुट्ठी में भींच ली… और वो रुक गई।"
+    },
+    {
+      "id": "s8p1-maa-ungli",
+      "scene": "relief",
+      "voice": "MAA",
+      "fx": "close",
+      "pan": 0.3,
+      "pauseBefore": 3.4,
+      "emotion": "half asleep, mildly annoyed, completely ordinary sleepy mumble",
+      "text": "आरू… सो जा। मेरी उँगली क्यों खींच रहा है?"
+    },
+    {
+      "id": "s8p1-dono",
+      "scene": "grip",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pauseBefore": 0.7,
+      "emotion": "terrified trembling whisper, barely breathing",
+      "text": "मेरे दोनों हाथ… मेरी मुट्ठी में बंद थे।"
+    },
+    {
       "id": "s8p1-ek-around",
       "voice": "NAKHCHUNI",
       "fx": "whisper-around",
       "sfx": "story8/voiceover/part1/s8p1-ek.mp3",
       "text": "…एक।",
       "scene": "cliff",
-      "pauseBefore": 3,
+      "pauseBefore": 1.2,
       "emotion": "same count, now circling his head"
     },
     {

@@ -62,7 +62,10 @@ export const K = {
   line: s('s8p1-ugaa').end + 0.2,
   hilaai: s('s8p1-hilaai').start - 0.2,
   badli: s('s8p1-badli').start - 0.2,
-  silence: s('s8p1-badli').end + 0.3,
+  relief: s('s8p1-mutthi2').start - 0.2,
+  silence: s('s8p1-mutthi2').end + 0.3,
+  maaUngli: s('s8p1-maa-ungli').start,
+  dono: s('s8p1-dono').start - 0.15,
   around: s('s8p1-ek-around').start,
   js3: s('s8p1-ek-around').end + 0.8,
   black: s('s8p1-ek-around').end + 2.5,
@@ -124,8 +127,14 @@ export const Shot: React.FC<{ t: number }> = ({ t }) => {
   if (t < K.badli) {
     return <S8FistPaperAndLineScene t={t} mode="scratch" lineLen={s8Prog(t, K.line, K.hilaai + 2.2)} />;
   }
-  if (t < K.js3) {
+  if (t < K.relief) {
     return <S8FistPaperAndLineScene t={t} mode="nani-match" />;
+  }
+  if (t < K.dono) {
+    return <S8FistPaperAndLineScene t={t} mode="clench" />;
+  }
+  if (t < K.js3) {
+    return <S8FistPaperAndLineScene t={t} mode="maa-grip" grip={s8Prog(t, K.dono, K.js3)} />;
   }
   if (t < K.black) {
     return <S8FistPaperAndLineScene t={t} mode="throat" lunge={s8Prog(t, K.js3 - 0.3, K.js3 + 0.65)} />;
@@ -161,6 +170,11 @@ export const SoundDesign: React.FC = () => {
       <Cue src="sound/drones/horror-choir-transition.mp3" at={K.badli - 0.6} until={K.silence} vol={0.48} duck={duck} fadeIn={0.2} fadeOut={0.3} />
       {/* S1P1 standard row 7: ~3s silence weapon (only heartbeat + breathing) before the count circles his head and JS3 */}
       <Cue src={`${H}slow-heartbeat.mp3`} at={K.silence} until={K.js3 - 0.1} vol={0.5} duck={duck} loop />
+      <Cue src={`${H}sleep-breathing.mp3`} at={K.silence} until={K.maaUngli} vol={0.3} duck={duck} />
+      {/* personal twist reveal: grey hand under Maa's cot holding her finger */}
+      <Cue src={`${I}glass-hit-suspense.mp3`} at={K.dono} vol={0.9} duck={duck} />
+      <Cue src={`${I}sub-boom.wav`} at={K.dono} vol={0.95} duck={duck} />
+      <Cue src={`${F}nail-scratch.wav`} at={K.dono + 0.4} until={K.js3 - 0.9} vol={0.4} duck={duck} />
 
       {/* Title card + 11 PM village blackout + sweeping mud room */}
       <Cue src={`${I}sub-boom.wav`} at={K.title} vol={0.62} duck={duck} />
@@ -195,7 +209,8 @@ export const SoundDesign: React.FC = () => {
       <Cue src={`${I}sub-boom.wav`} at={K.js2} vol={0.96} duck={duck} />
       <Cue src="sound/ambience/termites.wav" at={K.mutthi} until={K.line} vol={0.22} duck={duck} />
       <Cue src={`${F}nail-scratch.wav`} at={K.line} until={K.badli} vol={0.42} duck={duck} loop />
-      <Cue src={`${H}creepy-heavy-breathing.mp3`} at={K.hilaai} until={K.js3 - 0.1} vol={0.32} duck={duck} />
+      <Cue src={`${H}creepy-heavy-breathing.mp3`} at={K.hilaai} until={K.relief} vol={0.32} duck={duck} fadeOut={0.4} />
+      <Cue src={`${H}strong-breathing.mp3`} at={K.relief + 1.6} until={K.silence} vol={0.3} duck={duck} fadeOut={0.4} />
 
       {/* JS3: Throat lunge scream + hard low hit -> blackout -> whisper CTA + EndCard music */}
       <Cue src={`${R}thriller-impact-swell.mp3`} at={K.js3 - 0.85} until={K.js3 + 0.05} vol={0.78} duck={duck} />
@@ -217,7 +232,8 @@ export const S8Part1: React.FC = () => {
   const hit1 = t >= K.js1 && t < K.js1 + 0.45;
   const hit2 = t >= K.js2 && t < K.js2 + 0.45;
   const hit3 = t >= K.js3 && t < K.js3 + 0.45;
-  const shake = hit1 || hit2 || hit3 ? 28 : 2;
+  const hitG = t >= K.dono && t < K.dono + 0.3;
+  const shake = hit1 || hit2 || hit3 ? 28 : hitG ? 14 : 2;
   const camPush =
     t >= K.cuts && t < K.phone
       ? s8Prog(t, K.cuts, K.js1)
@@ -253,7 +269,7 @@ export const S8Part1: React.FC = () => {
       <Vignette strength={0.84} />
       <Grain opacity={0.1} />
       {!inEnd && t < SEAM && (
-        <Captions t={t} tl={tl} hidden={['s8p1-hook', 's8p1-open', 's8p1-loop']} top={t < K.title ? 1280 : 1140} />
+        <Captions t={t} tl={tl} hidden={['s8p1-hook', 's8p1-open', 's8p1-loop']} top={t < K.title ? 1280 : t >= K.dono && t < K.black ? 1560 : 1140} />
       )}
       <S8HookOverlay
         t={t}

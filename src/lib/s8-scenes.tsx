@@ -368,11 +368,63 @@ export const S8CotCutAndUnderBedScene: React.FC<{
 
 export const S8FistPaperAndLineScene: React.FC<{
   t: number;
-  mode: 'regrow' | 'scratch' | 'nani-match' | 'throat';
+  mode: 'regrow' | 'scratch' | 'nani-match' | 'clench' | 'maa-grip' | 'throat';
   burstPaper?: number;
   lineLen?: number;
   lunge?: number;
-}> = ({ t, mode, burstPaper = 0, lineLen = 0, lunge = 0 }) => {
+  grip?: number;
+}> = ({ t, mode, burstPaper = 0, lineLen = 0, lunge = 0, grip = 0 }) => {
+  // S1P1-standard false relief: Aaru crushes the black pinky inside his fist; it stops. Maa asleep, dim, behind.
+  if (mode === 'clench') {
+    const tremble = Math.sin(t * 23) * 2.2 + Math.sin(t * 9.7) * 1.4;
+    return (
+      <g>
+        <S8Room t={t} id="clch" lit={0.22} />
+        <g opacity={0.55}>
+          <S8Cot x={820} y={1520} t={t} occupant="maa" k={0.35} />
+        </g>
+        <rect width={1080} height={1920} fill="#030304" opacity={0.35} />
+        <g transform={`translate(${520 + tremble} 1180) scale(1.25)`}>
+          <ellipse cx={0} cy={60} rx={170} ry={130} fill="#6e4330" stroke="#1e100a" strokeWidth={6} />
+          {[-90, -30, 30, 90].map((kx, i) => (
+            <rect key={i} x={kx - 24} y={-35} width={48} height={95} rx={22} fill="#7c4d36" stroke="#24140d" strokeWidth={4} />
+          ))}
+          {/* the black nail tip still peeking out between the last knuckles */}
+          <path d="M 112 18 Q 132 30 124 52 Q 114 40 104 30 Z" fill="#050405" stroke="#5a1a20" strokeWidth={2} />
+        </g>
+      </g>
+    );
+  }
+
+  // Personal twist: Aaru's hands are both in his fist, yet something under Maa's cot is pulling her finger.
+  if (mode === 'maa-grip') {
+    const g = clamp01(grip);
+    const pull = Math.sin(t * 5.5) * 4 * g;
+    return (
+      <g>
+        <rect width={1080} height={1920} fill="#040305" />
+        <ellipse cx={600} cy={1150} rx={420} ry={360} fill="#e89e58" opacity={0.06 + g * 0.05} />
+        <g transform="translate(470 930) scale(2.7)">
+          <S8Cot x={0} y={0} t={t} occupant="maa" bandagedHandOut k={0.55} />
+        </g>
+        {/* deep shadow under the cot */}
+        <rect x={0} y={1080} width={1080} height={840} fill="#020203" opacity={0.75} />
+        <NakhchuniHand
+          id="mgrip"
+          x={560 + pull}
+          y={1560 - g * 170}
+          t={t}
+          s={1.35}
+          ang={180}
+          curl={0.35 + g * 0.45}
+          reach={0.7 + g * 0.35}
+          light={0.55 + g * 0.3}
+          rim="#e0a050"
+        />
+      </g>
+    );
+  }
+
   if (mode === 'regrow') {
     return (
       <g>
