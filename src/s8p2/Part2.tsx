@@ -28,7 +28,9 @@ export const tl = makeTimeline(typedData);
 const s = tl.seg;
 const END = tl.duration;
 const SEAM = s('s8p2-loop').start - 0.15; // S1P1 standard: frame-0 shot + far "…एक।" loop voice
-const duck = s8MakeDuck(typedData);
+// Mix fix (Dec 2026 audio_check: bed 7.4 dB under voice, STRICT is 8-16): every non-hit cue x0.8.
+const baseDuck = s8MakeDuck(typedData);
+const duck = (t: number) => baseDuck(t) * 0.8;
 
 export const K = {
   recap: s('s8p2-recap').start,
