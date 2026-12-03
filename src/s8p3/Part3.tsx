@@ -222,7 +222,7 @@ export const S8Part3: React.FC = () => {
         nextPart={4}
         badge="🔴 नाख़ून: 11/20"
         question="माँ खेत में किससे बोलीं — “ले…”?"
-        commentPrompt="क्या ऊपर की छत से आवाज़ आती है?"
+        commentPrompt="क्या आपके घर में रात को नाख़ून काटना मना है? 👇"
       />
       {!inEnd && t >= K.nani && <S8Brand />}
       <SoundDesign />

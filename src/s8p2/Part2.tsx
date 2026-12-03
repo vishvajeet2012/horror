@@ -9,7 +9,7 @@ import tlData from '../generated/S8P2.json';
 import { makeTimeline, type TimelineData } from '../lib/timeline';
 import { Camera, ColorFlash, Flicker, Grain, Vignette } from '../lib/effects';
 import { Captions } from '../lib/captions';
-import { S8EndBg, S8FlashbackBurnAndDhabbaScene, S8RecapScene } from '../lib/s8-scenes';
+import { S8EndBg, S8FlashbackBurnAndDhabbaScene, S8RecapScene, S8TensionBeats } from '../lib/s8-scenes';
 import {
   S8Brand,
   S8Cue,
@@ -117,6 +117,9 @@ export const Shot: React.FC<{ t: number }> = ({ t }) => {
   return <S8EndBg t={t} />;
 };
 
+// Tension beats under the lore lines (Dec 2026 review: lecture stretch, add a scare beat every ~8 s)
+const BEATS = [K.sepia + 4.6, K.haq + 0.8, s('s8p2-aag').end + 1.0];
+
 export const SoundDesign: React.FC = () => {
   const F = 'soundeffect/foley/';
   const H = 'soundeffect/human/';
@@ -127,6 +130,9 @@ export const SoundDesign: React.FC = () => {
   return (
     <>
       <S8VoiceTracks tlData={typedData} />
+      {BEATS.map((b) => (
+        <Cue key={`tb${b}`} src={`${F}nail-scratch.wav`} at={b + 0.2} vol={0.6} duck={duck} />
+      ))}
       <Cue src="sound/ambience/terror-night-ambiance.mp3" at={0} until={END} vol={0.18} duck={duck} loop />
       <Cue src="sound/drones/creepy-organ-drone.mp3" at={K.title} until={K.black} vol={0.15} duck={duck} loop />
       {/* Horror piano 1964 memory (snaps off on JS1) -> prowling horror strings -> heavy torn dread -> EndCard */}
@@ -207,6 +213,7 @@ export const S8Part2: React.FC = () => {
           >
             <svg width={1080} height={1920} viewBox="0 0 1080 1920">
               <Shot t={t} />
+              <S8TensionBeats t={t} at={BEATS} />
             </svg>
           </AbsoluteFill>
         </Camera>
@@ -248,7 +255,7 @@ export const S8Part2: React.FC = () => {
         nextPart={3}
         badge="🔴 नाख़ून: 5/20"
         question="वो नाख़ून ले जाकर… रखती कहाँ है?"
-        commentPrompt="कैंची माँ के हाथ में कैसे आई?"
+        commentPrompt="माँ villain है? हाँ या ना 👇"
       />
       {!inEnd && t >= K.sepia && <S8Brand />}
       <SoundDesign />

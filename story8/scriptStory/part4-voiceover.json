@@ -99,23 +99,6 @@
       "text": "दिया हुआ नाख़ून सौदा होता है। कटा हुआ… क़ब्ज़ा।"
     },
     {
-      "id": "s8p4-kaun",
-      "scene": "rules",
-      "voice": "NARRATOR",
-      "pauseBefore": 0.35,
-      "emotion": "urgent breathless question",
-      "text": "कौन देता था, नानी?"
-    },
-    {
-      "id": "s8p4-soja",
-      "scene": "rules",
-      "voice": "NANI",
-      "fx": "close",
-      "pauseBefore": 0.45,
-      "emotion": "shutting conversation down softly turning flame low",
-      "text": "सो जा।"
-    },
-    {
       "id": "s8p4-haath",
       "scene": "pull",
       "voice": "NARRATOR",

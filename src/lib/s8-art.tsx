@@ -192,7 +192,77 @@ export const S8Hand: React.FC<{
   );
 };
 
-// Nakhchuni Entity: Tall, impossibly thin, soot-ash silhouette; NEVER full face (only P4 half-face!)
+// ---------- Nakhchuni (creature v2, Dec 2026 review: "cartoonish, flat, sticker-like") ----------
+// Grey mottled skin (SVG turbulence), lantern rim on one side, soft dark edges, long three-jointed fingers with
+// curled yellow-grey nails that twitch. Never a full face; the P4 half-face is the lower face only.
+
+// Defs for the skin texture. Each user passes a unique id.
+export const NakhSkinDefs: React.FC<{ id: string; light?: number }> = ({ id, light = 1 }) => (
+  <defs>
+    <filter id={`nkTex-${id}`} x="-20%" y="-20%" width="140%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves={3} seed={7} result="n" />
+      <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.10  0 0 0 0 0.11  0 0 0 0 0.10  0 0 0 0.85 0" result="mot" />
+      <feComposite in="mot" in2="SourceGraphic" operator="in" result="mot2" />
+      <feMerge>
+        <feMergeNode in="SourceGraphic" />
+        <feMergeNode in="mot2" />
+      </feMerge>
+    </filter>
+    <filter id={`nkSoft-${id}`} x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="1.6" />
+    </filter>
+    <linearGradient id={`nkSkin-${id}`} x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stopColor="#5c615d" stopOpacity={0.95 * light} />
+      <stop offset="35%" stopColor="#3a3e3b" />
+      <stop offset="100%" stopColor="#0d0f0e" />
+    </linearGradient>
+  </defs>
+);
+
+// One long jointed hand: palm + four 3-segment fingers + thumb, curled nails. ang = pointing direction (deg,
+// 0 = down), curl = 0 straight .. 1 hooked toward the viewer, reach scales finger length.
+export const NakhchuniHand: React.FC<{
+  id: string; x: number; y: number; t: number; s?: number; ang?: number; curl?: number; reach?: number; light?: number; rim?: string;
+}> = ({ id, x, y, t, s = 1, ang = 0, curl = 0.3, reach = 1, light = 1, rim = '#c98a4a' }) => {
+  const fingers = [-36, -12, 12, 36];
+  return (
+    <g transform={`translate(${x} ${y}) rotate(${ang}) scale(${s})`}>
+      <NakhSkinDefs id={id} light={light} />
+      <g filter={`url(#nkTex-${id})`}>
+        {/* bony palm */}
+        <path d="M -48 -40 C -54 -10 -50 24 -40 40 L 40 40 C 50 24 54 -10 48 -40 Z" fill={`url(#nkSkin-${id})`} />
+        {fingers.map((fx, i) => {
+          const tw = Math.sin(t * (2.2 + i * 0.37) + i * 1.7) * 6 + noise2D(`nkf${id}${i}`, t * 0.9, i) * 5;
+          const L = (i === 1 || i === 2 ? 1.12 : 0.95) * 120 * reach;
+          const a1 = tw * 0.4, a2 = 14 * curl + tw * 0.6, a3 = 26 * curl + tw;
+          return (
+            <g key={i} transform={`translate(${fx} 36) rotate(${a1})`}>
+              <rect x={-9} y={0} width={18} height={L * 0.42} rx={8} fill={`url(#nkSkin-${id})`} />
+              <ellipse cx={0} cy={L * 0.42} rx={11} ry={8} fill="#2a2d2b" />
+              <g transform={`translate(0 ${L * 0.42}) rotate(${a2})`}>
+                <rect x={-8} y={0} width={16} height={L * 0.34} rx={7} fill={`url(#nkSkin-${id})`} />
+                <ellipse cx={0} cy={L * 0.34} rx={9.5} ry={7} fill="#262927" />
+                <g transform={`translate(0 ${L * 0.34}) rotate(${a3})`}>
+                  <rect x={-7} y={0} width={14} height={L * 0.26} rx={6} fill={`url(#nkSkin-${id})`} />
+                  {/* long curled nail, dirty yellow-grey */}
+                  <path d={`M -7 ${L * 0.22} C -9 ${L * 0.36} -2 ${L * 0.52} 6 ${L * 0.6} C 4 ${L * 0.46} 6 ${L * 0.34} 7 ${L * 0.22} Z`} fill="#b8ad8a" stroke="#4a4535" strokeWidth={1.5} />
+                </g>
+              </g>
+              <line x1={-8} y1={2} x2={-8} y2={L * 0.4} stroke={rim} strokeOpacity={0.45 * light} strokeWidth={2.5} strokeLinecap="round" />
+            </g>
+          );
+        })}
+        {/* thumb */}
+        <g transform={`translate(-46 -6) rotate(${48 + Math.sin(t * 1.7) * 4})`}>
+          <rect x={-8} y={0} width={16} height={70 * reach} rx={7} fill={`url(#nkSkin-${id})`} />
+          <path d={`M -7 ${62 * reach} C -8 ${78 * reach} -1 ${90 * reach} 5 ${94 * reach} C 4 ${82 * reach} 6 ${72 * reach} 7 ${62 * reach} Z`} fill="#b8ad8a" />
+        </g>
+      </g>
+    </g>
+  );
+};
+
+// Nakhchuni Entity: Tall, impossibly thin, grey-skinned; NEVER full face (only P4 half-face, lower face only)
 export const NakhchuniSilhouette: React.FC<{
   x: number;
   y: number;
@@ -202,50 +272,72 @@ export const NakhchuniSilhouette: React.FC<{
   hanging?: boolean;
   halfFace?: number;
   flaming?: number;
-}> = ({ x, y, t, s = 1, crouched = 0, hanging = false, halfFace = 0, flaming = 0 }) => {
+  light?: number; // 0 = pure silhouette, 1 = lantern rim + visible skin (phone-readable)
+}> = ({ x, y, t, s = 1, crouched = 0, hanging = false, halfFace = 0, flaming = 0, light = 0.8 }) => {
   const breathe = Math.sin(t * 2.6) * 5;
   const scY = hanging ? -s : s;
   const bend = lerp(1, 0.72, clamp01(crouched));
+  const id = `ns${Math.round(x)}${Math.round(y)}${hanging ? 'h' : ''}`;
+  const rim = flaming > 0.35 ? '#80c8ff' : '#d0904c';
+  const twitch = noise2D(`nsh${id}`, t * 1.3, 0) * 4;
   return (
     <g transform={`translate(${x} ${y}) scale(${s} ${scY})`}>
+      <NakhSkinDefs id={id} light={light} />
       {flaming > 0.05 && (
         <ellipse cx={0} cy={-380} rx={165} ry={390} fill="#3b9bff" opacity={0.42 * flaming} />
       )}
       <g transform={`scale(1 ${bend})`}>
-        {/* Hunched jagged rib torso */}
+        {/* soft dark aura so the outline never reads as a hard sticker */}
         <path
-          d={`M -52 0 L -36 -290 C -72 -410 -76 -515 -34 -560 C -48 -595 -36 -655 0 -660 C 36 -655 48 -595 34 -560 C 76 -515 72 -410 36 -290 L 52 0 Z`}
-          fill={flaming > 0.35 ? '#1b3e6e' : '#08090c'}
-          stroke={flaming > 0.35 ? '#80c8ff' : '#1b2029'}
-          strokeWidth={3}
+          d={`M -60 10 L -44 -290 C -82 -410 -86 -520 -40 -566 C -54 -600 -42 -664 0 -670 C 42 -664 54 -600 40 -566 C 86 -520 82 -410 44 -290 L 60 10 Z`}
+          fill="#000" opacity={0.55} filter={`url(#nkSoft-${id})`}
         />
-        {/* Impossibly long spidery arms & 12-inch razor claw fingers */}
-        <path d={`M -48 -515 Q -120 -420 -138 ${-240 + breathe}`} stroke="#07080b" strokeWidth={24} strokeLinecap="round" fill="none" />
-        <path d={`M 48 -515 Q 120 -420 138 ${-240 - breathe}`} stroke="#07080b" strokeWidth={24} strokeLinecap="round" fill="none" />
-        {[-1, 1].map((sd) =>
-          [-16, -6, 6, 16].map((dx, j) => (
-            <path
-              key={`${sd}-${j}`}
-              d={`M ${sd * 138 + dx} ${-240 + sd * breathe} L ${sd * 144 + dx * 1.4} ${-155 + sd * breathe}`}
-              stroke="#1f252e"
-              strokeWidth={4}
-              strokeLinecap="round"
-            />
-          )),
-        )}
-        {/* Matted hair hanging down past shoulders */}
-        <path d="M -38 -630 C -68 -550 -74 -440 -58 -360 L 58 -360 C 74 -440 68 -550 38 -630 Z" fill="#050608" opacity={0.9} />
-        {/* P4 JS2 ONLY: Half-face exposed in swinging lantern arc — hollow dark eyes & nail-teeth grin */}
+        {/* Hunched rib torso, mottled grey skin */}
+        <g filter={`url(#nkTex-${id})`}>
+          <path
+            d={`M -52 0 L -36 -290 C -72 -410 -76 -515 -34 -560 C -48 -595 -36 -655 0 -660 C 36 -655 48 -595 34 -560 C 76 -515 72 -410 36 -290 L 52 0 Z`}
+            fill={flaming > 0.35 ? '#1b3e6e' : `url(#nkSkin-${id})`}
+          />
+          {/* ribs and spine catching the light */}
+          {[0, 1, 2, 3, 4].map((k) => (
+            <path key={k} d={`M -40 ${-470 + k * 34} Q 0 ${-452 + k * 34} 40 ${-470 + k * 34}`} stroke="#6a6f6a" strokeOpacity={0.35 * light} strokeWidth={4} fill="none" />
+          ))}
+        </g>
+        <path d="M -36 -290 C -72 -410 -76 -515 -34 -560" stroke={rim} strokeOpacity={0.55 * light} strokeWidth={4} fill="none" strokeLinecap="round" />
+        {/* Impossibly long jointed arms: upper arm, elbow knot, forearm, then real jointed hands */}
+        {[-1, 1].map((sd) => {
+          const b = sd * breathe;
+          return (
+            <g key={sd}>
+              <path d={`M ${sd * 44} -515 L ${sd * 112} ${-400 + b}`} stroke={`url(#nkSkin-${id})`} strokeWidth={22} strokeLinecap="round" />
+              <circle cx={sd * 112} cy={-400 + b} r={14} fill="#2b2e2c" />
+              <path d={`M ${sd * 112} ${-400 + b} L ${sd * 136} ${-250 + b}`} stroke={`url(#nkSkin-${id})`} strokeWidth={18} strokeLinecap="round" />
+              <NakhchuniHand id={`${id}${sd}`} x={sd * 136} y={-250 + b} t={t + sd} s={0.55} ang={sd * -6} curl={0.55} light={light} rim={rim} />
+            </g>
+          );
+        })}
+        {/* Matted wet hair hanging past the shoulders, strands swaying */}
+        <path d="M -38 -630 C -68 -550 -74 -440 -58 -360 L 58 -360 C 74 -440 68 -550 38 -630 Z" fill="#050608" opacity={0.92} />
+        {Array.from({ length: 9 }).map((_, k) => (
+          <path key={k} d={`M ${-34 + k * 8.5} -600 q ${twitch + (k % 3) * 3} 120 ${(k % 2 ? 6 : -6) + twitch} 250`} stroke="#0b0c0e" strokeWidth={3} fill="none" />
+        ))}
+        {/* P4 JS2 ONLY: the LOWER half of the face in the lantern arc. No eyes (hair + shadow). A mouth far too wide,
+            cracked grey lips, and instead of teeth: rows of crooked cut fingernails. */}
         {halfFace > 0.1 && (
-          <g transform="translate(0 -590)" opacity={clamp01(halfFace)}>
-            <path d="M -38 -25 C -38 22 -18 52 0 54 C 18 52 38 22 38 -25 Z" fill="#3b3d42" />
-            <ellipse cx={-15} cy={-8} rx={9} ry={13} fill="#020305" />
-            <ellipse cx={15} cy={-8} rx={9} ry={13} fill="#020305" />
-            {/* Teeth made of sharp yellowed nail tips */}
-            <path d="M -22 22 Q 0 36 22 22 L 16 14 H -16 Z" fill="#070709" />
-            {[-14, -6, 2, 10].map((tx, i) => (
-              <polygon key={i} points={`${tx},16 ${tx + 4},28 ${tx + 7},16`} fill="#d8cca8" />
-            ))}
+          <g transform="translate(0 -560)" opacity={clamp01(halfFace)}>
+            <path d="M -46 -40 C -50 10 -30 52 0 58 C 30 52 50 10 46 -40 Z" fill={`url(#nkSkin-${id})`} filter={`url(#nkTex-${id})`} />
+            <path d="M -46 -40 C -50 10 -30 52 0 58" stroke="#d0904c" strokeOpacity={0.6} strokeWidth={3} fill="none" />
+            {/* hair falling over the eyes */}
+            <path d="M -50 -60 C -40 -30 -20 -18 0 -16 C 20 -18 40 -30 50 -60 Z" fill="#050608" />
+            {/* the over-wide mouth */}
+            <path d="M -40 10 C -24 30 24 30 40 10 C 24 22 -24 22 -40 10 Z" fill="#120607" stroke="#2d2a28" strokeWidth={2} />
+            {Array.from({ length: 11 }).map((_, k) => {
+              const tx = -34 + k * 6.8;
+              const up = k % 2 === 0;
+              return <path key={k} d={`M ${tx} ${up ? 12 : 26} l 3 ${up ? 9 : -9} l 3 ${up ? -9 : 9} Z`} fill="#c9bd96" stroke="#5a523d" strokeWidth={0.8} transform={`rotate(${(k % 3) * 7 - 7} ${tx + 3} 18)`} />;
+            })}
+            {/* cracks in the lips */}
+            <path d="M -18 9 l 2 -6 M 10 9 l -1 -7 M 22 27 l 3 5" stroke="#3a3330" strokeWidth={1.4} />
           </g>
         )}
       </g>

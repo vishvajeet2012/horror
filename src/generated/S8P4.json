@@ -1,7 +1,7 @@
 {
   "fps": 30,
-  "duration": 141.346,
-  "durationInFrames": 4241,
+  "duration": 137.997,
+  "durationInFrames": 4140,
   "segments": [
     {
       "id": "s8p4-recap",
@@ -343,96 +343,55 @@
       ]
     },
     {
-      "id": "s8p4-kaun",
-      "voice": "NARRATOR",
-      "fx": "narrator",
-      "scene": "rules",
-      "file": "story8/voiceover/part4/fx/s8p4-kaun.wav",
-      "overlay": false,
-      "start": 46.965,
-      "end": 48.431,
-      "fileDuration": 1.702,
-      "captions": [
-        {
-          "text": "कौन देता था,",
-          "start": 46.965,
-          "end": 47.79
-        },
-        {
-          "text": "नानी?",
-          "start": 47.79,
-          "end": 48.431
-        }
-      ]
-    },
-    {
-      "id": "s8p4-soja",
-      "voice": "NANI",
-      "fx": "close",
-      "scene": "rules",
-      "file": "story8/voiceover/part4/fx/s8p4-soja.wav",
-      "overlay": false,
-      "start": 48.881,
-      "end": 49.964,
-      "fileDuration": 1.097,
-      "captions": [
-        {
-          "text": "सो जा।",
-          "start": 48.881,
-          "end": 49.964
-        }
-      ]
-    },
-    {
       "id": "s8p4-haath",
       "voice": "NARRATOR",
       "fx": "narrator",
       "scene": "pull",
       "file": "story8/voiceover/part4/fx/s8p4-haath.wav",
       "overlay": false,
-      "start": 51.064,
-      "end": 57.29,
+      "start": 47.715,
+      "end": 53.941,
       "fileDuration": 6.36,
       "captions": [
         {
           "text": "रात दो बजे…",
-          "start": 51.064,
-          "end": 52.005
+          "start": 47.715,
+          "end": 48.656
         },
         {
           "text": "माँ फिर",
-          "start": 52.005,
-          "end": 52.44
+          "start": 48.656,
+          "end": 49.091
         },
         {
           "text": "अपनी खाट पर",
-          "start": 52.44,
-          "end": 53.091
+          "start": 49.091,
+          "end": 49.742
         },
         {
           "text": "नहीं थीं।",
-          "start": 53.091,
-          "end": 53.815
+          "start": 49.742,
+          "end": 50.466
         },
         {
           "text": "और मेरे हाथ…",
-          "start": 53.815,
-          "end": 54.829
+          "start": 50.466,
+          "end": 51.48
         },
         {
           "text": "मुझसे पूछे बिना…",
-          "start": 54.829,
-          "end": 56.132
+          "start": 51.48,
+          "end": 52.783
         },
         {
           "text": "खाट से",
-          "start": 56.132,
-          "end": 56.494
+          "start": 52.783,
+          "end": 53.145
         },
         {
           "text": "उतरने लगे।",
-          "start": 56.494,
-          "end": 57.29
+          "start": 53.145,
+          "end": 53.941
         }
       ]
     },
@@ -443,49 +402,49 @@
       "scene": "js1",
       "file": "story8/voiceover/part4/fx/s8p4-ladna.wav",
       "overlay": false,
-      "start": 61.49,
-      "end": 66.671,
+      "start": 58.141,
+      "end": 63.322,
       "fileDuration": 5.301,
       "captions": [
         {
           "text": "मैंने लड़ना",
-          "start": 61.49,
-          "end": 62.2
+          "start": 58.141,
+          "end": 58.851
         },
         {
           "text": "छोड़ दिया।",
-          "start": 62.2,
-          "end": 62.98
+          "start": 58.851,
+          "end": 59.631
         },
         {
           "text": "ये हाथ",
-          "start": 62.98,
-          "end": 63.335
+          "start": 59.631,
+          "end": 59.986
         },
         {
           "text": "उसके थे…",
-          "start": 63.335,
-          "end": 64.116
+          "start": 59.986,
+          "end": 60.767
         },
         {
           "text": "तो ये",
-          "start": 64.116,
-          "end": 64.4
+          "start": 60.767,
+          "end": 61.051
         },
         {
           "text": "उसी के पास",
-          "start": 64.4,
-          "end": 64.968
+          "start": 61.051,
+          "end": 61.619
         },
         {
           "text": "ले जाएँगे।",
-          "start": 64.968,
-          "end": 65.748
+          "start": 61.619,
+          "end": 62.399
         },
         {
           "text": "पोटली के पास।",
-          "start": 65.748,
-          "end": 66.671
+          "start": 62.399,
+          "end": 63.322
         }
       ]
     },
@@ -496,29 +455,29 @@
       "scene": "kothri",
       "file": "story8/voiceover/part4/fx/s8p4-kadi.wav",
       "overlay": false,
-      "start": 72.271,
-      "end": 75.539,
+      "start": 68.922,
+      "end": 72.19,
       "fileDuration": 3.378,
       "captions": [
         {
           "text": "पोटली…",
-          "start": 72.271,
-          "end": 73.179
+          "start": 68.922,
+          "end": 69.83
         },
         {
           "text": "इस बार नीचे,",
-          "start": 73.179,
-          "end": 73.996
+          "start": 69.83,
+          "end": 70.647
         },
         {
           "text": "कड़ी से लटक",
-          "start": 73.996,
-          "end": 74.813
+          "start": 70.647,
+          "end": 71.464
         },
         {
           "text": "रही थी।",
-          "start": 74.813,
-          "end": 75.539
+          "start": 71.464,
+          "end": 72.19
         }
       ]
     },
@@ -529,59 +488,59 @@
       "scene": "kothri",
       "file": "story8/voiceover/part4/fx/s8p4-photo.wav",
       "overlay": false,
-      "start": 76.339,
-      "end": 83.187,
+      "start": 72.99,
+      "end": 79.838,
       "fileDuration": 7.011,
       "captions": [
         {
           "text": "उसके पास",
-          "start": 76.339,
-          "end": 76.838
+          "start": 72.99,
+          "end": 73.489
         },
         {
           "text": "एक पुरानी तस्वीर",
-          "start": 76.838,
-          "end": 77.837
+          "start": 73.489,
+          "end": 74.488
         },
         {
           "text": "ठुकी थी।",
-          "start": 77.837,
-          "end": 78.479
+          "start": 74.488,
+          "end": 75.13
         },
         {
           "text": "माँ…",
-          "start": 78.479,
-          "end": 79.05
+          "start": 75.13,
+          "end": 75.701
         },
         {
           "text": "और उनकी गोद",
-          "start": 79.05,
-          "end": 79.692
+          "start": 75.701,
+          "end": 76.343
         },
         {
           "text": "में मैं।",
-          "start": 79.692,
-          "end": 80.334
+          "start": 76.343,
+          "end": 76.985
         },
         {
           "text": "और माँ की",
-          "start": 80.334,
-          "end": 80.833
+          "start": 76.985,
+          "end": 77.484
         },
         {
           "text": "उँगलियों पर…",
-          "start": 80.833,
-          "end": 81.903
+          "start": 77.484,
+          "end": 78.554
         },
         {
           "text": "तब भी",
-          "start": 81.903,
-          "end": 82.188
+          "start": 78.554,
+          "end": 78.839
         },
         {
           "text": "पट्टियाँ थीं।",
-          "start": 82.188,
-          "end": 83.187
+          "start": 78.839,
+          "end": 79.838
         }
       ]
     },
@@ -592,14 +551,14 @@
       "scene": "kat19",
       "file": "story8/voiceover/part4/fx/s8p4-unnees.wav",
       "overlay": false,
-      "start": 98.787,
-      "end": 99.73,
+      "start": 95.438,
+      "end": 96.381,
       "fileDuration": 0.963,
       "captions": [
         {
           "text": "उन्नीस।",
-          "start": 98.787,
-          "end": 99.73
+          "start": 95.438,
+          "end": 96.381
         }
       ]
     },
@@ -610,44 +569,44 @@
       "scene": "fireback",
       "file": "story8/voiceover/part4/fx/s8p4-aag.wav",
       "overlay": false,
-      "start": 102.13,
-      "end": 108.382,
+      "start": 98.781,
+      "end": 105.033,
       "fileDuration": 6.32,
       "captions": [
         {
           "text": "नानी चूल्हे की",
-          "start": 102.13,
-          "end": 103.08
+          "start": 98.781,
+          "end": 99.731
         },
         {
           "text": "आग लेकर आईं।",
-          "start": 103.08,
-          "end": 104.029
+          "start": 99.731,
+          "end": 100.68
         },
         {
           "text": "वो पीछे हटी…",
-          "start": 104.029,
-          "end": 105.137
+          "start": 100.68,
+          "end": 101.788
         },
         {
           "text": "पर पोटली फिर",
-          "start": 105.137,
-          "end": 105.929
+          "start": 101.788,
+          "end": 102.58
         },
         {
           "text": "ले गई।",
-          "start": 105.929,
-          "end": 106.483
+          "start": 102.58,
+          "end": 103.134
         },
         {
           "text": "और माँ…",
-          "start": 106.483,
-          "end": 107.274
+          "start": 103.134,
+          "end": 103.925
         },
         {
           "text": "कहीं नहीं थीं।",
-          "start": 107.274,
-          "end": 108.382
+          "start": 103.925,
+          "end": 105.033
         }
       ]
     },
@@ -658,39 +617,39 @@
       "scene": "fireback",
       "file": "story8/voiceover/part4/fx/s8p4-ek.wav",
       "overlay": false,
-      "start": 109.082,
-      "end": 113.3,
+      "start": 105.733,
+      "end": 109.951,
       "fileDuration": 4.364,
       "captions": [
         {
           "text": "पैरों के बाक़ी",
-          "start": 109.082,
-          "end": 109.849
+          "start": 105.733,
+          "end": 106.5
         },
         {
           "text": "आठ भी जा",
-          "start": 109.849,
-          "end": 110.232
+          "start": 106.5,
+          "end": 106.883
         },
         {
           "text": "चुके थे।",
-          "start": 110.232,
-          "end": 110.808
+          "start": 106.883,
+          "end": 107.459
         },
         {
           "text": "अब सिर्फ़ दाहिने",
-          "start": 110.808,
-          "end": 111.702
+          "start": 107.459,
+          "end": 108.353
         },
         {
           "text": "हाथ का अँगूठा…",
-          "start": 111.702,
-          "end": 112.725
+          "start": 108.353,
+          "end": 109.376
         },
         {
           "text": "मेरा था।",
-          "start": 112.725,
-          "end": 113.3
+          "start": 109.376,
+          "end": 109.951
         }
       ]
     },
@@ -701,34 +660,34 @@
       "scene": "cliff",
       "file": "story8/voiceover/part4/fx/s8p4-amavas.wav",
       "overlay": false,
-      "start": 114.7,
-      "end": 122.435,
+      "start": 111.351,
+      "end": 119.086,
       "fileDuration": 7.735,
       "captions": [
         {
           "text": "कल अमावस है।",
-          "start": 114.7,
-          "end": 116.197
+          "start": 111.351,
+          "end": 112.848
         },
         {
           "text": "कल वो",
-          "start": 116.197,
-          "end": 116.696
+          "start": 112.848,
+          "end": 113.347
         },
         {
           "text": "आख़िरी लेने…",
-          "start": 116.696,
-          "end": 118.568
+          "start": 113.347,
+          "end": 115.219
         },
         {
           "text": "ख़ुद अंदर आएगी।",
-          "start": 118.568,
-          "end": 120.439
+          "start": 115.219,
+          "end": 117.09
         },
         {
           "text": "पोटली साथ लाएगी।",
-          "start": 120.439,
-          "end": 122.435
+          "start": 117.09,
+          "end": 119.086
         }
       ]
     },
@@ -739,39 +698,39 @@
       "scene": "cliff",
       "file": "story8/voiceover/part4/fx/s8p4-chulha.wav",
       "overlay": false,
-      "start": 122.985,
-      "end": 129.131,
+      "start": 119.636,
+      "end": 125.782,
       "fileDuration": 6.16,
       "captions": [
         {
           "text": "वो पोटली चूल्हे",
-          "start": 122.985,
-          "end": 124.126
+          "start": 119.636,
+          "end": 120.777
         },
         {
           "text": "में गई…",
-          "start": 124.126,
-          "end": 125.004
+          "start": 120.777,
+          "end": 121.655
         },
         {
           "text": "तो सब लौटेगा।",
-          "start": 125.004,
-          "end": 126.146
+          "start": 121.655,
+          "end": 122.797
         },
         {
           "text": "आग में",
-          "start": 126.146,
-          "end": 126.585
+          "start": 122.797,
+          "end": 123.236
         },
         {
           "text": "गया नाख़ून…",
-          "start": 126.585,
-          "end": 127.814
+          "start": 123.236,
+          "end": 124.465
         },
         {
           "text": "उसका नहीं होता।",
-          "start": 127.814,
-          "end": 129.131
+          "start": 124.465,
+          "end": 125.782
         }
       ]
     },
@@ -782,14 +741,14 @@
       "scene": "cliff",
       "file": "story8/voiceover/part4/fx/s8p4-kal.wav",
       "overlay": false,
-      "start": 133.331,
-      "end": 134.233,
+      "start": 129.982,
+      "end": 130.884,
       "fileDuration": 0.916,
       "captions": [
         {
           "text": "कल।",
-          "start": 133.331,
-          "end": 134.233
+          "start": 129.982,
+          "end": 130.884
         }
       ]
     },
@@ -800,24 +759,24 @@
       "scene": "cta",
       "file": "story8/voiceover/part4/fx/s8p4-cta.wav",
       "overlay": false,
-      "start": 137.033,
-      "end": 139.546,
+      "start": 133.684,
+      "end": 136.197,
       "fileDuration": 2.597,
       "captions": [
         {
           "text": "आख़िरी भाग…",
-          "start": 137.033,
-          "end": 137.935
+          "start": 133.684,
+          "end": 134.586
         },
         {
           "text": "ठीक यहीं से।",
-          "start": 137.935,
-          "end": 138.708
+          "start": 134.586,
+          "end": 135.359
         },
         {
           "text": "Follow कर लो।",
-          "start": 138.708,
-          "end": 139.546
+          "start": 135.359,
+          "end": 136.197
         }
       ]
     }
@@ -841,42 +800,42 @@
     {
       "id": "rules",
       "start": 21.002,
-      "end": 50.314
+      "end": 46.965
     },
     {
       "id": "pull",
-      "start": 50.314,
-      "end": 57.64
+      "start": 46.965,
+      "end": 54.291
     },
     {
       "id": "js1",
-      "start": 57.64,
-      "end": 67.021
+      "start": 54.291,
+      "end": 63.672
     },
     {
       "id": "kothri",
-      "start": 67.021,
-      "end": 83.537
+      "start": 63.672,
+      "end": 80.188
     },
     {
       "id": "kat19",
-      "start": 83.537,
-      "end": 100.08
+      "start": 80.188,
+      "end": 96.731
     },
     {
       "id": "fireback",
-      "start": 100.08,
-      "end": 113.65
+      "start": 96.731,
+      "end": 110.301
     },
     {
       "id": "cliff",
-      "start": 113.65,
-      "end": 134.583
+      "start": 110.301,
+      "end": 131.234
     },
     {
       "id": "cta",
-      "start": 134.583,
-      "end": 141.346
+      "start": 131.234,
+      "end": 137.997
     }
   ]
 }

@@ -106,7 +106,7 @@
 
 ## CTA + END CARD (≈ 2:30 – 2:47)
 - **NARRATOR** (`s8p1-cta`, `emotion: "whisper"`, ~3s): भाग 2… ठीक यहीं से शुरू होगा। फ़ॉलो कर लो।
-🅰️ End card: अपने नाख़ून आज कहाँ फेंके? · कमेंट करो 👇 · 🔴 रात 1/5 · **PART 2 में…** (bada laal) **नानी की काली उँगली का राज़?** · @hauntedtoons.horror · [ FOLLOW करो · ताकि PART 2 मिस न हो ]
+🅰️ End card: अपने नाख़ून आज कहाँ फेंके? · कमेंट करो 👇 · 🔴 रात 1/5 · **PART 2 में…** (bada laal) **नानी की उँगली 60 साल से काली क्यों है?** · @hauntedtoons.horror · [ FOLLOW करो · ताकि PART 2 मिस न हो ]
 🖼️ **Loop seam:** aakhri 0.6s frame 0 (laalten mein haath + cutter), laal pop ke bina; ambience: jhingur + Nani ke kharraate. Tail ≤ 2.0s.
 
 ---

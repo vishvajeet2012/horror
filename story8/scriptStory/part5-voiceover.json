@@ -1,36 +1,211 @@
 {
-  "_note": "Story 8 (नाख़ून मत काटना) Part 5 'बीसवाँ नाख़ून' FINALE audio source of truth (part05-script.md v2).",
+  "_note": "Story 8 (नाख़ून मत काटना) Part 5 'बीसवाँ नाख़ून' FINALE audio source of truth (part05-script.md v2). Dec 2026 ending fix (review: '1964 ash nail' and '…बीस' broke rules 1/15): the 1964 nail was never in the potli (rule 1 + P2 'वो उँगली आज तक उसकी है'), she burns at the door and drags herself out, and the count restarts with P1's '…एक।'.",
   "composition": "S8P5",
   "model": "s2.1-pro-free",
   "emotionTags": true,
   "outDir": "../voiceover/part5",
   "voices": {
-    "NARRATOR": { "id": "2f4654989a3147b0a775db4f9a13ae74", "name": "janam (Aaru)", "speed": 0.9 },
-    "MAA": { "id": "6e596a1d9dab47f6b130983b8db64ab9", "name": "Sweety Banaras (Maa)", "speed": 0.92 },
-    "NANI": { "id": "3f2fd929173049bc95de9b3ef49e4f23", "name": "Old crying India woman (Nani)", "speed": 0.88 },
-    "NAKHCHUNI": { "id": "faa5fe03240642f28593f994a022712c", "name": "Deep Horror (Nakhchuni)", "speed": 0.85 }
+    "NARRATOR": {
+      "id": "2f4654989a3147b0a775db4f9a13ae74",
+      "name": "janam (Aaru)",
+      "speed": 0.9
+    },
+    "MAA": {
+      "id": "6e596a1d9dab47f6b130983b8db64ab9",
+      "name": "Sweety Banaras (Maa)",
+      "speed": 0.92
+    },
+    "NANI": {
+      "id": "3f2fd929173049bc95de9b3ef49e4f23",
+      "name": "Old crying India woman (Nani)",
+      "speed": 0.88
+    },
+    "NAKHCHUNI": {
+      "id": "faa5fe03240642f28593f994a022712c",
+      "name": "Deep Horror (Nakhchuni)",
+      "speed": 0.85
+    }
   },
   "segments": [
-    { "id": "s8p5-recap", "scene": "recap", "voice": "NANI", "sfx": "story8/voiceover/part4/fx/s8p4-amavas.wav", "af": "atrim=0:3.2", "pauseBefore": 0.15, "text": "कल अमावस है। कल वो आख़िरी लेने… ख़ुद अंदर आएगी।" },
-    { "id": "s8p5-hook", "scene": "hook", "voice": "NARRATOR", "fx": "ear", "pan": 0.15, "pauseBefore": 0.35, "rms": -17.5, "emotion": "low intense ear warning", "text": "आज रात नाख़ून कट जाएँ… तो गिनकर आग में डाल देना।" },
-    { "id": "s8p5-nani-paaya", "scene": "amavas", "voice": "NANI", "fx": "close", "pauseBefore": 1.65, "emotion": "firm hurried instruction tying red thread to hearth iron", "text": "आग के पास… तेरे हाथ तुझे कहीं नहीं ले जा पाएँगे। वो चूल्हे की आग के पास नहीं आती।" },
-    { "id": "s8p5-nani-potli", "scene": "amavas", "voice": "NANI", "fx": "close", "pauseBefore": 0.45, "emotion": "urgent clear plan reminder", "text": "आज वो पोटली साथ लाएगी। बीसवाँ उसी में जाता है। पोटली चूल्हे में गई… तो सब लौटेगा।" },
-    { "id": "s8p5-bees", "scene": "amavas", "voice": "NARRATOR", "pauseBefore": 0.45, "emotion": "tense whisper looking at 19 black nails", "text": "और बीस पूरे हुए… तो वो मुझे ले जाएगी। उसके पास उन्नीस थे।" },
-    { "id": "s8p5-maa-andar", "scene": "kundi", "voice": "MAA", "fx": "close", "pauseBefore": 14.4, "emotion": "trembling quiet bravery lifting door latch", "text": "उसे अंदर आने दो। पोटली के साथ।" },
-    { "id": "s8p5-unnees", "scene": "inside", "voice": "NAKHCHUNI", "fx": "whisper-around", "pauseBefore": 6.2, "rms": -17.5, "emotion": "circling dry hungry chanting in shadows", "text": "उन्नीस… उन्नीस… उन्नीस…" },
-    { "id": "s8p5-dar", "scene": "inside", "voice": "NARRATOR", "pauseBefore": 0.8, "emotion": "low trembling realization watching her stalk along wall", "text": "वो आग से डर रही थी। पर उसे सिर्फ़ एक नाख़ून चाहिए था।" },
-    { "id": "s8p5-maa-le", "scene": "maahands", "voice": "MAA", "fx": "close", "pauseBefore": 1.2, "emotion": "tender exhausted sacrificial plea opening bandages", "text": "हमेशा की तरह… मेरा ले। आरू को छोड़ दे।" },
-    { "id": "s8p5-twist", "scene": "twist", "voice": "NANI", "fx": "close", "pauseBefore": 3.4, "emotion": "heartbroken shattering revelation to grandson", "text": "बाईस साल से… हर अमावस… ये अपना एक नाख़ून उसे दे रही थी, तेरे बदले। और इन रातों में… रोज़।" },
-    { "id": "s8p5-kyun", "scene": "twist", "voice": "NANI", "fx": "close", "pauseBefore": 2.0, "emotion": "quiet sorrowful explanation", "text": "उसे इस ख़ून का एक बच्चा चाहिए था… माँ के नाख़ून बस उसकी भूख टाल रहे थे।" },
-    { "id": "s8p5-angootha", "scene": "thumb", "voice": "NARRATOR", "pauseBefore": 8.4, "emotion": "gritted fierce determination pulling pouch toward embers", "text": "मेरी सिर्फ़ एक उँगली… अब भी मेरी थी।" },
-    { "id": "s8p5-lautey", "scene": "nateeja", "voice": "NARRATOR", "pauseBefore": 19.5, "emotion": "exhausted shaken relief as blue flames swallow creature and black nails shed", "text": "पोटली जली… और उसकी चीख़ नीली आग में ग़ायब। मेरे उन्नीसों काले नाख़ून… गिरने लगे।" },
-    { "id": "s8p5-maa-bachi", "scene": "nateeja", "voice": "NARRATOR", "pauseBefore": 0.45, "emotion": "uneasy bewildered dread watching mother stare frozen without smiling", "text": "माँ के हाथ जल गए थे… पर वो मुस्कुराई नहीं। वो बस… नानी की उँगली देख रही थीं।" },
-    { "id": "s8p5-nani-ungli", "scene": "ch2seed", "voice": "NARRATOR", "pauseBefore": 0.9, "emotion": "cold jolting horror seeing pitch-black nail shoot back out", "text": "साठ साल बाद जो काली उँगली छूटी थी… उस पर फिर से काला नाख़ून उग आया!" },
-    { "id": "s8p5-ch2-ash", "scene": "ch2seed", "voice": "NARRATOR", "fx": "ear", "pauseBefore": 1.35, "emotion": "chilled trembling shock staring into cooling grey chulha ash", "text": "चूल्हे की ठंडी राख में… उन्नीस सौ चौंसठ वाला नानी का पहला नाख़ून… गला ही नहीं था।" },
-    { "id": "s8p5-ch2-nani", "scene": "ch2seed", "voice": "NANI", "fx": "close", "pauseBefore": 0.6, "emotion": "broken terrified realization staring at open threshold", "text": "हमने उसे मारा नहीं, आरू… चौंसठ से जिसने उसे बाहर रोक रखा था… आज हमने वो आख़िरी बंधन जला दिया!" },
-    { "id": "s8p5-ch2-bees", "scene": "ch2seed", "voice": "NAKHCHUNI", "fx": "whisper-around", "pauseBefore": 2.0, "rms": -16.5, "emotion": "ice-cold satisfied whisper circling inside head before strike", "text": "…बीस।" },
-    { "id": "s8p5-hukm", "scene": "hukm", "voice": "NARRATOR", "pauseBefore": 2.0, "emotion": "plain steady grim human voice speaking survival law", "text": "आज रात नाख़ून मत काटना। और कट जाएँ… तो गिनकर… सुबह से पहले आग में डाल देना।" },
-    { "id": "s8p5-cta", "scene": "cta", "voice": "NARRATOR", "fx": "ear", "pauseBefore": 1.4, "tail": 2.0, "emotion": "whisper", "text": "अध्याय दो… भाग छह… ठीक यहीं से शुरू होगा। फ़ॉलो कर लो।", "captionText": "Chapter 2 (भाग 6)… ठीक यहीं से। Follow कर लो।" }
+    {
+      "id": "s8p5-recap",
+      "scene": "recap",
+      "voice": "NANI",
+      "sfx": "story8/voiceover/part4/fx/s8p4-amavas.wav",
+      "af": "atrim=0:3.2",
+      "pauseBefore": 0.15,
+      "text": "कल अमावस है। कल वो आख़िरी लेने… ख़ुद अंदर आएगी।"
+    },
+    {
+      "id": "s8p5-hook",
+      "scene": "hook",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pan": 0.15,
+      "pauseBefore": 0.35,
+      "rms": -17.5,
+      "emotion": "low intense ear warning",
+      "text": "आज रात नाख़ून कट जाएँ… तो गिनकर आग में डाल देना।"
+    },
+    {
+      "id": "s8p5-nani-paaya",
+      "scene": "amavas",
+      "voice": "NANI",
+      "fx": "close",
+      "pauseBefore": 1.65,
+      "emotion": "firm hurried instruction tying red thread to hearth iron",
+      "text": "आग के पास… तेरे हाथ तुझे कहीं नहीं ले जा पाएँगे। वो चूल्हे की आग के पास नहीं आती।"
+    },
+    {
+      "id": "s8p5-nani-potli",
+      "scene": "amavas",
+      "voice": "NANI",
+      "fx": "close",
+      "pauseBefore": 0.45,
+      "emotion": "urgent clear plan reminder",
+      "text": "आज वो पोटली साथ लाएगी। बीसवाँ उसी में जाता है। पोटली चूल्हे में गई… तो सब लौटेगा।"
+    },
+    {
+      "id": "s8p5-bees",
+      "scene": "amavas",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.45,
+      "emotion": "tense whisper looking at 19 black nails",
+      "text": "और बीस पूरे हुए… तो वो मुझे ले जाएगी। उसके पास उन्नीस थे।"
+    },
+    {
+      "id": "s8p5-maa-andar",
+      "scene": "kundi",
+      "voice": "MAA",
+      "fx": "close",
+      "pauseBefore": 14.4,
+      "emotion": "trembling quiet bravery lifting door latch",
+      "text": "उसे अंदर आने दो। पोटली के साथ।"
+    },
+    {
+      "id": "s8p5-unnees",
+      "scene": "inside",
+      "voice": "NAKHCHUNI",
+      "fx": "whisper-around",
+      "pauseBefore": 6.2,
+      "rms": -17.5,
+      "emotion": "circling dry hungry chanting in shadows",
+      "text": "उन्नीस… उन्नीस… उन्नीस…"
+    },
+    {
+      "id": "s8p5-dar",
+      "scene": "inside",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.8,
+      "emotion": "low trembling realization watching her stalk along wall",
+      "text": "वो आग से डर रही थी। पर उसे सिर्फ़ एक नाख़ून चाहिए था।"
+    },
+    {
+      "id": "s8p5-maa-le",
+      "scene": "maahands",
+      "voice": "MAA",
+      "fx": "close",
+      "pauseBefore": 1.2,
+      "emotion": "tender exhausted sacrificial plea opening bandages",
+      "text": "हमेशा की तरह… मेरा ले। आरू को छोड़ दे।"
+    },
+    {
+      "id": "s8p5-twist",
+      "scene": "twist",
+      "voice": "NANI",
+      "fx": "close",
+      "pauseBefore": 3.4,
+      "emotion": "heartbroken shattering revelation to grandson",
+      "text": "बाईस साल से… हर अमावस… ये अपना एक नाख़ून उसे दे रही थी, तेरे बदले। और इन रातों में… रोज़।"
+    },
+    {
+      "id": "s8p5-kyun",
+      "scene": "twist",
+      "voice": "NANI",
+      "fx": "close",
+      "pauseBefore": 2.0,
+      "emotion": "quiet sorrowful explanation",
+      "text": "उसे इस ख़ून का एक बच्चा चाहिए था… माँ के नाख़ून बस उसकी भूख टाल रहे थे।"
+    },
+    {
+      "id": "s8p5-angootha",
+      "scene": "thumb",
+      "voice": "NARRATOR",
+      "pauseBefore": 8.4,
+      "emotion": "gritted fierce determination pulling pouch toward embers",
+      "text": "मेरी सिर्फ़ एक उँगली… अब भी मेरी थी।"
+    },
+    {
+      "id": "s8p5-lautey",
+      "scene": "nateeja",
+      "voice": "NARRATOR",
+      "pauseBefore": 19.5,
+      "emotion": "exhausted shaken relief as blue flames swallow creature and black nails shed",
+      "text": "पोटली जली… और उसकी चीख़ नीली आग में ग़ायब। मेरे उन्नीसों काले नाख़ून… गिरने लगे।"
+    },
+    {
+      "id": "s8p5-maa-bachi",
+      "scene": "nateeja",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.45,
+      "emotion": "uneasy bewildered dread watching mother stare frozen without smiling",
+      "text": "माँ के हाथ जल गए थे… पर वो मुस्कुराई नहीं। वो बस… नानी की उँगली देख रही थीं।"
+    },
+    {
+      "id": "s8p5-nani-ungli",
+      "scene": "ch2seed",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.9,
+      "emotion": "cold jolting horror seeing pitch-black nail shoot back out",
+      "text": "साठ साल बाद जो काली उँगली छूटी थी… उस पर फिर से काला नाख़ून उग आया!"
+    },
+    {
+      "id": "s8p5-ch2-ash",
+      "scene": "ch2seed",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pauseBefore": 1.35,
+      "emotion": "cold whisper, frozen, staring past the open door into the dark",
+      "text": "और दरवाज़े के बाहर… अँधेरे में… एक जली हुई उँगली उठी। उस पर एक काला नाख़ून था।"
+    },
+    {
+      "id": "s8p5-ch2-nani",
+      "scene": "ch2seed",
+      "voice": "NANI",
+      "fx": "close",
+      "pauseBefore": 0.6,
+      "emotion": "broken, terrified, quiet realization, almost whispering",
+      "text": "सब लौट आए… पर मेरा चौंसठ वाला नहीं। वो उसने पोटली में रखा ही नहीं था… जितने नाख़ून उसके पास… उतना तू उसका।"
+    },
+    {
+      "id": "s8p5-ch2-bees",
+      "scene": "ch2seed",
+      "voice": "NAKHCHUNI",
+      "fx": "whisper-around",
+      "pauseBefore": 2.0,
+      "rms": -16.5,
+      "emotion": "P1 take reused: the count starts again",
+      "text": "…एक।",
+      "reuse": "story8/voiceover/part1/fx/s8p1-ek.wav"
+    },
+    {
+      "id": "s8p5-hukm",
+      "scene": "hukm",
+      "voice": "NARRATOR",
+      "pauseBefore": 2.0,
+      "emotion": "plain steady grim human voice speaking survival law",
+      "text": "आज रात नाख़ून मत काटना। और कट जाएँ… तो गिनकर… सुबह से पहले आग में डाल देना।"
+    },
+    {
+      "id": "s8p5-cta",
+      "scene": "cta",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pauseBefore": 1.4,
+      "tail": 2.0,
+      "emotion": "whisper",
+      "text": "अध्याय दो… भाग छह… ठीक यहीं से शुरू होगा। फ़ॉलो कर लो।",
+      "captionText": "Chapter 2 (भाग 6)… ठीक यहीं से। Follow कर लो।"
+    }
   ]
 }
-

@@ -269,7 +269,7 @@ export const S8Part1: React.FC = () => {
         subLabel="पहला नाख़ून"
         counterLabel="🔴 नाख़ून: 0/20"
       />
-      {!inEnd && counterLabel && t < K.black && (
+      {!inEnd && counterLabel && t < K.black && !(t >= K.js1prep - 0.2 && t < K.js1 + 1.6) && (
         <S8Pill label={counterLabel} opacity={1} red={t >= K.nau} />
       )}
       <S8EndCard
@@ -278,8 +278,8 @@ export const S8Part1: React.FC = () => {
         seam={SEAM}
         nextPart={2}
         badge="🔴 नाख़ून: 1/20"
-        question="नाख़ून बदला कैसे?"
-        commentPrompt="आज आपके नाख़ून पूरे हैं?"
+        question="नानी की उँगली 60 साल से काली क्यों है?"
+        commentPrompt="आपके घर में रात को नाख़ून काटने पर कौन डाँटता है?"
       />
       {!inEnd && t >= K.gaon && <S8Brand />}
       <SoundDesign />

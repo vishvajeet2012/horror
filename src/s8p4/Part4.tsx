@@ -10,7 +10,7 @@ import tlData from '../generated/S8P4.json';
 import { makeTimeline, type TimelineData } from '../lib/timeline';
 import { Camera, ColorFlash, Flicker, Grain, Vignette } from '../lib/effects';
 import { Captions } from '../lib/captions';
-import { S8DragPhotoHalfFaceThumbScene, S8EndBg, S8RecapScene } from '../lib/s8-scenes';
+import { S8DragPhotoHalfFaceThumbScene, S8EndBg, S8RecapScene, S8TensionBeats } from '../lib/s8-scenes';
 import {
   S8Brand,
   S8Cue,
@@ -30,7 +30,9 @@ const s = tl.seg;
 const END = tl.duration;
 const LOOP = 0.6;
 const SEAM = END - LOOP;
-const duck = s8MakeDuck(typedData);
+// Mix fix (Dec 2026 audio_check: bed only ~4-6 dB under voice, STRICT is 8-16): every non-hit cue x0.55.
+const baseDuck = s8MakeDuck(typedData);
+const duck = (t: number) => baseDuck(t) * 0.55;
 
 export const K = {
   recap: s('s8p4-recap').start,
@@ -94,6 +96,9 @@ export const Shot: React.FC<{ t: number }> = ({ t }) => {
   return <S8EndBg t={t} />;
 };
 
+// Tension beats under the lore lines (Dec 2026 review: lecture stretch, add a scare beat every ~8 s)
+const BEATS = [s('s8p4-nani-bees').start + 3.5, s('s8p4-nani-rok').start + 2.2, s('s8p4-nani-sauda').start + 0.4];
+
 export const SoundDesign: React.FC = () => {
   const F = 'soundeffect/foley/';
   const H = 'soundeffect/human/';
@@ -106,6 +111,9 @@ export const SoundDesign: React.FC = () => {
   return (
     <>
       <S8VoiceTracks tlData={typedData} />
+      {BEATS.map((b) => (
+        <Cue key={`tb${b}`} src={`${F}nail-scratch.wav`} at={b + 0.2} vol={0.6} duck={duck} />
+      ))}
       <Cue src="sound/ambience/creepy-cavern-ambience.mp3" at={0} until={END} vol={0.14} duck={duck} loop />
       <Cue src="sound/ambience/purgatory-dark-moaning.mp3" at={K.rules} until={K.black} vol={0.1} duck={duck} loop />
       <Cue src="sound/drones/suspense-mystery-bass.mp3" at={K.title} until={K.black} vol={0.12} duck={duck} loop />
@@ -183,6 +191,7 @@ export const S8Part4: React.FC = () => {
           <AbsoluteFill style={{ filter: 'brightness(1.16) contrast(1.06)' }}>
             <svg width={1080} height={1920} viewBox="0 0 1080 1920">
               <Shot t={t} />
+              <S8TensionBeats t={t} at={BEATS} />
             </svg>
           </AbsoluteFill>
         </Camera>
@@ -224,7 +233,7 @@ export const S8Part4: React.FC = () => {
         nextPart={5}
         badge="🔴 नाख़ून: 19/20"
         question="अमावस की रात 20वाँ कौन लेगा?"
-        commentPrompt="आख़िरी रात कौन बचेगा?"
+        commentPrompt="माँ किसका सौदा कर रही थीं? 👇"
       />
       {!inEnd && t >= K.rules && <S8Brand />}
       <SoundDesign />

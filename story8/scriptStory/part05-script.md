@@ -101,22 +101,24 @@
 🖼️ Maa ke jale haath, bina nakhoon ke — **par Maa muskurati nahi.** Aankhen dar se Nani ki taraf jami hain.
 - **NARRATOR** (`s8p5-maa-bachi`, asamanjas dar, ~5s): माँ के हाथ जल गए थे… पर वो मुस्कुराई नहीं। वो बस… नानी की उँगली देख रही थीं।
 
-## ⚡ OPTION 1 IMPOSING CLIMAX · JS4 · 💥 (≈ 2:04 – 2:30)
+## ⚡ IMPOSING CLIMAX · JS4 · 💥 (≈ 2:04 – 2:30) — v3 (Dec 2026, purane niyamon ke andar)
+**v3 kyun:** review mein "raakh mein saabut 1964 nakhoon" + "…बीस" ne niyam 1/15 tode the (P2 ke hisaab se wo nakhoon nakhchuni le gayi thi; potli jali to wo bhi jalni chahiye thi). Ab ending sirf purane niyamon par tiki hai: niyam 1 ("जितने नाख़ून उसके पास… उतना तू उसका"), P2 Nani ("जो एक चला गया… वो उँगली आज तक उसकी है"), niyam 3 (aag).
 🖼️ Nani apna haath uthati hain: **60 saal baad chhooti hui chhoti ungli par phir se pitch-black nakhoon ug aata hai!**
 - **NARRATOR** (`s8p5-nani-ungli`, ~5.4s): साठ साल बाद जो काली उँगली छूटी थी… उस पर फिर से काला नाख़ून उग आया!
-🖼️ Chulhe ki aag bujh kar thandi raakh. Raakh ke beech **ek chhota 1964 wala kaala nakhoon** bilkul sabut chamakta hai — *"टक…"* (`steel-clink`) aur peeche darwaza poora khula, andheri shadow andar aati hui.
-- **NARRATOR** (`s8p5-ch2-ash`, `ear`, ~5.5s): चूल्हे की ठंडी राख में… उन्नीस सौ चौंसठ वाला नानी का पहला नाख़ून… गला ही नहीं था।
-- **NANI** (`s8p5-ch2-nani`, `close`, toot-te dar mein, ~8.2s): हमने उसे मारा नहीं, आरू… चौंसठ से जिसने उसे बाहर रोक रखा था… आज हमने वो आख़िरी बंधन जला दिया!
-🔊 2.0s sannata → aangan se tez **"टक… टक…"** (`nail-scratch.wav`) + `thriller-impact-swell.mp3`, lambi shadow room ke andar jhapati hai.
-- **NAKHCHUNI** (`s8p5-ch2-bees`, `whisper-around`, ~0.75s): …बीस।
+🖼️ Khula darwaza. Bahar, andhere mein neeche, **jhulsi hui aakriti** (wo jal kar bhaagi thi, aag ke paas nahi aayi). Uski **ek lambi ungli laalten ki kinaari mein uthti hai**, aur us par **ek akela kaala nakhoon** chamakta hai.
+- **NARRATOR** (`s8p5-ch2-ash`, `ear`, ~5.8s): और दरवाज़े के बाहर… अँधेरे में… एक जली हुई उँगली उठी। उस पर एक काला नाख़ून था।
+- **NANI** (`s8p5-ch2-nani`, `close`, toot-te dar mein, ~8.8s): सब लौट आए… पर मेरा चौंसठ वाला नहीं। वो उसने पोटली में रखा ही नहीं था… जितने नाख़ून उसके पास… उतना तू उसका।
+🔊 2.0s sannata → **"टक… टक…"** (`nail-scratch.wav`), aakriti andar jhapati hai.
+- **NAKHCHUNI** (`s8p5-ch2-bees`, reuse P1 ka `s8p1-ek.wav`, ~0.8s): …एक।  *(ginti phir se shuru; seedha P1 se loop)*
 🔊 **JS4 💥:** `hard-horror-hit.mp3` + `sub-boom.wav` + `monster-scream.mp3` + shake + crimson flash → **pitch black (`tinnitus-ring.wav`).**
+🅰️ Pill: **🔴 नाख़ून: 1/20 · गिनती फिर शुरू**
 
 ## आख़िरी हुक्म + END CARD (≈ 2:30 – 2:43)
 🖼️ Laalten mein Nani ka peetal ka cutter, **band dibiya mein**, laal dhaaga bandha.
 - **NARRATOR** (`s8p5-hukm`, aam awaaz, seedha viewer se, ~5.4s): आज रात नाख़ून मत काटना। और कट जाएँ… तो गिनकर… सुबह से पहले आग में डाल देना।
 🅰️ **आज रात नाख़ून मत काटना।** (safed) · laal: **कट जाएँ… तो आग में डाल देना।**
 - **NARRATOR** (`s8p5-cta`, `emotion: "whisper"`, ~4.1s): अध्याय दो… भाग छह… ठीक यहीं से शुरू होगा। फ़ॉलो कर लो।
-🅰️ End card: चौंसठ का आख़िरी बंधन टूट गया — क्या अब वो घर के अंदर रहेगी? · 👇 · **CHAPTER 2 · PART 6 में…** (bada laal) **…बीस के बाद अब क्या होगा?** · @hauntedtoons.horror · [ FOLLOW करो · ताकि CHAPTER 2 (PART 6) मिस न हो ]
+🅰️ End card: आपके घर में कटे नाख़ून कौन जलाता है? · 👇 · **CHAPTER 2 · PART 6 में…** (bada laal) **अब वो किसके नाख़ून गिन रही है?** · @hauntedtoons.horror · [ FOLLOW करो · ताकि CHAPTER 2 (PART 6) मिस न हो ]
 🖼️ **Loop seam:** aakhri 0.6s mein **P5 ka frame 0** (chulhe ki roshni mein angootha), laal pop ke bina; ambience: chulha.
 
 ---
@@ -128,8 +130,8 @@
 | Aaru ke badle | "तेरे बदले" · Maa: "आरू को छोड़ दे" | Maa beech mein khadi |
 | Nakhchuni ko is khoon ka bachcha chahiye tha | Nani ki kyun line (`s8p5-kyun`) | Caption + Nani closeup |
 | Potli chulhe mein jali | "पोटली जली…" (`s8p5-lautey`) | Angoothe se dhaaga, potli aag mein, Maa dabaati hain |
-| 1964 ka nakhoon bandhan tha, wo jala | "चौंसठ से जिसने उसे बाहर रोक रखा था… आज हमने वो आख़िरी बंधन जला दिया!" (`s8p5-ch2-nani`) | Nani ki pinky phir kaali + 1964 ash nail saamne + khula darwaza |
-| Aakhri imposing jhatka | "…बीस।" (`s8p5-ch2-bees`) | Looming giant shadow + flash + black |
+| Nani ka 1964 nakhoon potli mein tha hi nahi, isliye wo bachi | "सब लौट आए… पर मेरा चौंसठ वाला नहीं… जितने नाख़ून उसके पास… उतना तू उसका।" (`s8p5-ch2-nani`) | Nani ki pinky phir kaali + bahar uthi ungli par ek kaala nakhoon |
+| Aakhri imposing jhatka: ginti phir shuru | "…एक।" (`s8p5-ch2-bees`, P1 take) | Jhapat + flash + black, pill "नाख़ून: 1/20" |
 
 ---
 
@@ -165,8 +167,8 @@
 | s8p5-lautey | NARRATOR | narrator | पोटली जली… और उसकी चीख़ नीली आग में ग़ायब। मेरे उन्नीसों काले नाख़ून… गिरने लगे। |
 | s8p5-maa-bachi | NARRATOR | narrator | माँ के हाथ जल गए थे… पर वो मुस्कुराई नहीं। वो बस… नानी की उँगली देख रही थीं। |
 | s8p5-nani-ungli | NARRATOR | narrator | साठ साल बाद जो काली उँगली छूटी थी… उस पर फिर से काला नाख़ून उग आया! |
-| s8p5-ch2-ash | NARRATOR | `ear` | चूल्हे की ठंडी राख में… उन्नीस सौ चौंसठ वाला नानी का पहला नाख़ून… गला ही नहीं था। |
-| s8p5-ch2-nani | NANI | `close` | हमने उसे मारा नहीं, आरू… चौंसठ से जिसने उसे बाहर रोक रखा था… आज हमने वो आख़िरी बंधन जला दिया! |
-| s8p5-ch2-bees | NAKHCHUNI | `whisper-around` | …बीस। |
+| s8p5-ch2-ash | NARRATOR | `ear` | और दरवाज़े के बाहर… अँधेरे में… एक जली हुई उँगली उठी। उस पर एक काला नाख़ून था। |
+| s8p5-ch2-nani | NANI | `close` | सब लौट आए… पर मेरा चौंसठ वाला नहीं। वो उसने पोटली में रखा ही नहीं था… जितने नाख़ून उसके पास… उतना तू उसका। |
+| s8p5-ch2-bees | NAKHCHUNI | reuse `story8/voiceover/part1/fx/s8p1-ek.wav` | …एक। |
 | s8p5-hukm | NARRATOR | narrator | आज रात नाख़ून मत काटना। और कट जाएँ… तो गिनकर… सुबह से पहले आग में डाल देना। |
 | s8p5-cta | NARRATOR | `ear`, `emotion: "whisper"` | अध्याय दो… भाग छह… ठीक यहीं से शुरू होगा। फ़ॉलो कर लो। |

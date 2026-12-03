@@ -2,7 +2,7 @@
 // Frame 0 recap -> Hook -> PART 5 Title (19/20) -> Bound wrists at roaring chulha + Maa unbolting door ->
 // JS1 10 crooked ash-grey clawed fingers wrapping doorpost + circling -> Maa unwraps nail-less healed scars ->
 // TWIST BLACK CARD ("माँ 22 साल से… हर अमावस…") -> JS2 wrist lunge (19->20?) + pink thumb hooks potli into blue blaze ->
-// JS3 ghost-fire explosion shatters Nakhchuni -> Emotional embrace + 19 -> 0 heal -> Ch2 Seed: 1964 unmelted black nail in ash ->
+// JS3 the blue fire runs to her at the door, she drags herself out burning -> 19 -> 0 -> Nani's pinky re-blackens -> outside, one raised finger with the 1964 nail (never in the potli) ->
 // Closing law + tied box -> Chapter 2 (Part 6) EndCard -> 0.6s Loop.
 import React from 'react';
 import { AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig } from 'remotion';
@@ -33,7 +33,9 @@ const s = tl.seg;
 const END = tl.duration;
 const LOOP = 0.6;
 const SEAM = END - LOOP;
-const duck = s8MakeDuck(typedData);
+// Mix fix (Dec 2026 audio_check: bed only ~4-6 dB under voice, STRICT is 8-16): every non-hit cue x0.7.
+const baseDuck = s8MakeDuck(typedData);
+const duck = (t: number) => baseDuck(t) * 0.7;
 
 export const K = {
   recap: s('s8p5-recap').start,
@@ -204,9 +206,9 @@ export const S8Part5: React.FC = () => {
   const inEnd = t >= K.endCard && t < SEAM;
   const nailBadge =
     t >= K.js4
-      ? '🔴 …बीस। बंधन टूटा!'
+      ? '🔴 नाख़ून: 1/20 · गिनती फिर शुरू'
       : t >= K.ch2ash
-        ? '🔴 1964 का नाख़ून साबुत!'
+        ? '🔴 चौंसठ वाला नाख़ून उसके पास'
         : t >= K.naniUngli
           ? '🔴 नानी की उँगली फिर काली!'
           : t >= K.lautey
@@ -290,9 +292,9 @@ export const S8Part5: React.FC = () => {
         finale
         chapterNext
         nextPart={6}
-        badge="🔴 चौंसठ का बंधन टूटा · …बीस"
-        question="…बीस के बाद अब क्या होगा?"
-        commentPrompt="चौंसठ का आख़िरी बंधन टूट गया — क्या अब वो घर के अंदर रहेगी?"
+        badge="🔴 नाख़ून: 1/20 · गिनती फिर शुरू"
+        question="अब वो किसके नाख़ून गिन रही है?"
+        commentPrompt="आपके घर में कटे नाख़ून कौन जलाता है? 👇"
       />
       {!inEnd && t >= K.bound && <S8Brand />}
       <SoundDesign />

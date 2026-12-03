@@ -8,6 +8,7 @@ import { Diya, OldWomanSilhouette, Smoke, Village } from './props';
 import { Fog } from './effects';
 import {
   Lantern,
+  NakhchuniHand,
   NakhchuniSilhouette,
   NailState,
   S8_AMBER,
@@ -65,41 +66,30 @@ const CeilingRafters: React.FC<{ t: number; smearSpread?: number; dropAmount?: n
         <line x1={bx - 24} y1={0} x2={bx - 24} y2={660} stroke="#2a1b11" strokeWidth={3} opacity={0.55} />
       </g>
     ))}
-    {/* Wet pitch-black creeping stain between center rafters */}
+    {/* Lantern light from the room below washing up onto the ceiling, so the stain can be SEEN on a phone */}
+    <defs>
+      <radialGradient id="ceilUp" cx="50%" cy="100%" r="80%">
+        <stop offset="0%" stopColor="#c27a3a" stopOpacity={0.32} />
+        <stop offset="100%" stopColor="#c27a3a" stopOpacity={0} />
+      </radialGradient>
+    </defs>
+    <rect width={1080} height={660} fill="url(#ceilUp)" />
+    {/* Wet black creeping stain between center rafters, its edge catching the light (👁️ visible before the scare) */}
     <ellipse
       cx={540}
       cy={270 + dropAmount * 180}
       rx={110 + smearSpread * 170}
       ry={55 + smearSpread * 95 + dropAmount * 140}
       fill="#020204"
-      stroke="#1e0609"
-      strokeWidth={dropAmount > 0.2 ? 3 : 0}
+      stroke="#7a5a3a"
+      strokeOpacity={0.55 * (1 - dropAmount)}
+      strokeWidth={4}
     />
-    {/* Upside-down clinging creature silhouette peeling off rafters on JS2 with long claw reach */}
+    <ellipse cx={500} cy={235} rx={40 + smearSpread * 40} ry={10} fill="#9a7a58" opacity={0.18 * (1 - dropAmount)} />
+    {/* JS2: the stain IS her, peeling off the rafters upside down (creature v2, lit by the lantern) */}
     {dropAmount > 0.05 && (
-      <g transform={`translate(540 ${-80 + dropAmount * 430}) scale(${0.75 + dropAmount * 0.6})`} opacity={Math.min(1, dropAmount * 2.5)}>
-        {/* Hung torso & matted hanging hair locks dropping from rafters */}
-        <path d="M -95 -260 Q -120 -110 -55 -25 L 55 -25 Q 120 -110 95 -260 Z" fill="#060609" stroke="#241316" strokeWidth={3} />
-        <path d="M -52 -45 C -68 55 -62 125 -32 175 Q 0 135 32 175 C 62 125 68 55 52 -45 Z" fill="#030306" />
-        {/* Crooked bony arms reaching down with long curved talons */}
-        {[-1, 1].map((sd) => {
-          const rx = sd * (88 + nz(`rx${sd}`, t * 7) * 6);
-          return (
-            <g key={sd}>
-              <path d={`M ${sd * 48} -155 Q ${rx * 1.35} -25 ${rx * 0.72} 145`} stroke="#141318" strokeWidth={20} strokeLinecap="round" fill="none" />
-              {[-18, -6, 6, 18].map((dx, j) => (
-                <path
-                  key={j}
-                  d={`M ${rx * 0.72 + dx * 0.6} 145 Q ${rx * 0.72 + dx} 195 ${rx * 0.72 + dx * 1.15} 238`}
-                  stroke="#020204"
-                  strokeWidth={4.5}
-                  strokeLinecap="round"
-                  fill="none"
-                />
-              ))}
-            </g>
-          );
-        })}
+      <g opacity={Math.min(1, dropAmount * 2.5)}>
+        <NakhchuniSilhouette x={540} y={-120 + dropAmount * 520} t={t} hanging s={0.62 + dropAmount * 0.45} light={1} />
       </g>
     )}
   </g>
@@ -153,6 +143,12 @@ export const S8HookCutScene: React.FC<{
       strokeWidth={4}
       fill="none"
     />
+    {/* EASTER EGG (rewatch bait): in the dark far-right corner, a single long grey finger with a curled nail rests
+        on the cot's edge, still, barely lit. Nobody points at it; viewers find it on the second watch. */}
+    <g opacity={0.55}>
+      <NakhchuniHand id="hkEgg" x={1010} y={1010} t={t * 0.15} s={0.62} ang={62} curl={0.65} reach={0.9} light={0.35} rim="#8a5a30" />
+      <path d="M 960 940 H 1100 V 1010 Q 1030 1040 960 1000 Z" fill="#040508" />
+    </g>
     {/* Threat crimson wash as hook tightens */}
     {redPulse > 0 && (
       <rect width={1080} height={1920} fill={S8_RED} opacity={redPulse * 0.16} />
@@ -298,36 +294,14 @@ export const S8CotCutAndUnderBedScene: React.FC<{
         <path d="M -20 560 Q 260 690 540 610 T 1100 660 L 1100 0 H -20 Z" fill="#231615" stroke="#080405" strokeWidth={6} />
         <rect x={80} y={540} width={78} height={960} fill="#26170e" />
         <rect x={922} y={540} width={78} height={960} fill="#26170e" />
-        {/* Eerie crimson glow + emerging crooked shadow palms under mattress */}
-        <ellipse cx={540} cy={1260} rx={500} ry={290} fill={S8_RED} opacity={0.16 + reach * 0.34} />
-        <ellipse cx={330} cy={920 + reach * 60} rx={165} ry={125} fill="#0e0c10" />
-        <ellipse cx={750} cy={920 + reach * 60} rx={165} ry={125} fill="#0e0c10" />
-        {Array.from({ length: 12 }).map((_, i) => {
-          const baseX = i < 6 ? 190 + i * 54 : 580 + (i - 6) * 54;
-          const fanDeg = (i < 6 ? i - 2.5 : i - 8.5) * 4.5;
-          const len = 210 + (i % 3) * 55 + reach * 310 + Math.sin(t * 5 + i) * 14;
-          const isTappingPinky = i === 0 || i === 11;
-          return (
-            <g key={i} transform={`translate(${baseX} 920) rotate(${fanDeg})`}>
-              {/* Bony jointed finger widening subtly at knuckle */}
-              <path
-                d={`M -11 0 L -9 ${len * 0.52} L -12 ${len * 0.58} L -8 ${len} Q 0 ${len + 22} 8 ${len} L 12 ${len * 0.58} L 9 ${len * 0.52} L 11 0 Z`}
-                fill="#57565e"
-                stroke="#16151a"
-                strokeWidth={3}
-              />
-              {/* Knuckle creases */}
-              <line x1={-7} y1={len * 0.54} x2={7} y2={len * 0.54} stroke="#2a2830" strokeWidth={2.5} />
-              {/* Razor long curved grey/black claw */}
-              <path
-                d={`M -8 ${len - 2} Q 2 ${len + 68} 8 ${len - 2} Z`}
-                fill={isTappingPinky ? '#020204' : '#cfc7bd'}
-                stroke={isTappingPinky ? S8_RED : '#3a3530'}
-                strokeWidth={2}
-              />
-            </g>
-          );
-        })}
+        {/* Two real jointed grey hands slide out of the black under the cot, fingers curling toward us, the lantern
+            catching their knuckles and nails (creature v2). A faint red bleed only, no big red disc. */}
+        <ellipse cx={540} cy={1180} rx={460} ry={240} fill={S8_RED} opacity={0.05 + reach * 0.1} />
+        <rect x={150} y={640} width={780} height={280} fill="#000" />
+        <NakhchuniHand id="ubL" x={390} y={880 + reach * 40} t={t} s={2.1} ang={14 - reach * 10} curl={0.25 + reach * 0.55} reach={0.55 + reach * 0.75} light={0.9} rim="#e0a050" />
+        <NakhchuniHand id="ubR" x={700} y={900 + reach * 30} t={t + 0.7} s={2.0} ang={-12 + reach * 8} curl={0.3 + reach * 0.5} reach={0.5 + reach * 0.8} light={0.85} rim="#e0a050" />
+        {/* the dark the hands come out of, over their wrists */}
+        <path d="M 150 640 H 930 V 900 Q 540 960 150 900 Z" fill="#000" opacity={0.92} />
         {/* Mud floor plane at bottom */}
         <rect x={0} y={1490} width={1080} height={430} fill="#0c0806" />
       </g>
@@ -510,33 +484,35 @@ export const S8FistPaperAndLineScene: React.FC<{
 // ---------- 5. Shared Recap Frame for P2, P3, P4, P5 ----------
 
 export const S8RecapScene: React.FC<{ t: number; part: 2 | 3 | 4 | 5 }> = ({ t, part }) => {
-  const pulse = 0.28 + 0.08 * Math.sin(t * 7);
+  // Frame 0 of each part = that part's OWN nightmare image (Dec 2026 review: P2-P4 shared one red-disc template and
+  // showed the full creature on frame 0, killing the mystery). No red disc; the creature never fully shown here.
+  if (part === 2) {
+    // The hunched grey back digging in the cold hearth ash (P2's nightmare image), back only.
+    return <S8FlashbackBurnAndDhabbaScene t={t} mode="raakh-cliff" progress={0.15} />;
+  }
+  if (part === 3) {
+    // The atari wall studded with hundreds of henna-stained nails (P3's nightmare image).
+    return <S8AtariBellsAndFieldScene t={t} mode="bells-wall" progress={0.25} />;
+  }
+  if (part === 4) {
+    // Something hanging upside down in the black of the straw shed: out of focus, only a lantern edge on it.
+    return (
+      <g>
+        <rect width={1080} height={1920} fill="#030304" />
+        <Fog t={t} opacity={0.42} y={1300} color="140,165,200" />
+        <g style={{ filter: 'blur(5px)' }} opacity={0.85}>
+          <NakhchuniSilhouette x={560} y={120} t={t} hanging s={1.05} light={0.35} />
+        </g>
+        <Lantern x={250} y={1480} t={t} id="rc4" s={0.8} lit={0.6} glow={0.7} />
+      </g>
+    );
+  }
+  // part 5: the last pink thumb among nineteen black nails, by the chulha's glow (P4's cliffhanger).
   return (
     <g>
-      <rect width={1080} height={1920} fill="#040509" />
-      <ellipse cx={540} cy={920} rx={460} ry={460} fill={S8_RED} opacity={pulse} />
-      {part === 2 && (
-        <S8Hand x={540} y={1240} t={t} s={1.4} rot={-6} nails={nTuple('black', 'pink', 'pink', 'pink', 'pink')} dripBlack={1} />
-      )}
-      {part === 3 && (
-        <>
-          <S8Chulha x={540} y={1420} t={t} fire={0.18} blue={0.5} />
-          <NakhchuniSilhouette x={540} y={1280} t={t} crouched={1} s={0.95} />
-        </>
-      )}
-      {part === 4 && (
-        <>
-          <Fog t={t} opacity={0.48} y={1280} color="140,165,200" />
-          <NakhchuniSilhouette x={540} y={1360} t={t} s={1.2} />
-        </>
-      )}
-      {part === 5 && (
-        <>
-          <S8Room t={t} id="rc5" lit={0.4} doorOpen={0.4} />
-          <S8Hand x={540} y={1280} t={t} s={1.45} nails={nTuple('black', 'black', 'black', 'black', 'halfblack')} />
-        </>
-      )}
-      <rect width={1080} height={1920} fill="#05070e" opacity={0.35} />
+      <S8Room t={t} id="rc5" lit={0.4} doorOpen={0.4} hearthGlow={0.5} />
+      <S8Hand x={540} y={1280} t={t} s={1.45} nails={nTuple('black', 'black', 'black', 'black', 'halfblack')} dripBlack={1} />
+      <rect width={1080} height={1920} fill="#05070e" opacity={0.25} />
     </g>
   );
 };
@@ -859,8 +835,10 @@ export const S8AtariBellsAndFieldScene: React.FC<{
       <rect width={1080} height={1920} fill="url(#fld-mist)" />
       <Fog t={t} opacity={0.62} y={1360} color="145,170,210" />
       {/* 2x towering Nakhchuni silhouette emerging vertically right out of earth mist behind kneeling Maa */}
-      <g transform={`translate(0 ${360 - rise * 360})`} opacity={0.3 + rise * 0.7}>
-        <NakhchuniSilhouette x={600} y={1540} t={t} s={1.68} />
+      {/* 👁️ She is already there from the first frame of the field, bent like a dead tree in the fog behind Maa,
+          moon-rimmed; on the hit she straightens and rises. */}
+      <g transform={`translate(0 ${200 - rise * 200})`} opacity={0.62 + rise * 0.38}>
+        <NakhchuniSilhouette x={600} y={1540} t={t} s={1.68} crouched={1 - rise} light={0.75 + rise * 0.25} />
       </g>
       <rect x={0} y={1460} width={1080} height={460} fill="#06090e" />
       {/* Ragged field reeds at dark earth horizon */}
@@ -1056,29 +1034,9 @@ export const S8AmavasFinaleScene: React.FC<{
         <rect x={54} y={240} width={96} height={1380} fill="#1d1008" stroke="#0c0603" strokeWidth={4} />
         <rect x={930} y={240} width={96} height={1380} fill="#1d1008" stroke="#0c0603" strokeWidth={4} />
         <rect x={40} y={210} width={1000} height={82} fill="#160c05" stroke="#0a0502" strokeWidth={4} />
-        {/* 10 anatomical gnarled ash-grey clawed fingers wrapping INWARD around left & right wooden chaukhat jambs (JS1!) */}
-        {[-1, 1].map((sd) => {
-          const jx = sd < 0 ? 128 : 952;
-          const dir = sd < 0 ? 1 : -1;
-          return (
-            <g key={sd} transform={`translate(${jx} 910) scale(${dir} 1)`}>
-              {[-130, -68, -6, 56, 118].map((dy, i) => {
-                const reachX = 96 + (i % 2) * 24;
-                return (
-                  <g key={i}>
-                    <path
-                      d={`M -48 ${dy - 14} Q 26 ${dy - 18} ${reachX} ${dy + 4} Q 28 ${dy + 20} -48 ${dy + 14} Z`}
-                      fill="#5a5963"
-                      stroke="#141318"
-                      strokeWidth={3}
-                    />
-                    <path d={`M ${reachX - 6} ${dy - 2} Q ${reachX + 44} ${dy + 12} ${reachX + 36} ${dy + 28} Q ${reachX + 8} ${dy + 12} ${reachX - 6} ${dy + 10} Z`} fill="#050608" stroke={S8_RED} strokeWidth={1.6} />
-                  </g>
-                );
-              })}
-            </g>
-          );
-        })}
+        {/* JS1: two long jointed grey hands curl INWARD around the left and right chaukhat jambs (creature v2) */}
+        <NakhchuniHand id="fgL" x={150} y={880} t={t} s={1.5} ang={-78} curl={0.55 + p * 0.3} reach={0.8} light={0.95} rim="#e8a050" />
+        <NakhchuniHand id="fgR" x={930} y={900} t={t + 0.5} s={1.5} ang={78} curl={0.55 + p * 0.3} reach={0.8} light={0.95} rim="#e8a050" />
         {/* Shadowy tall Nakhchuni prowling just past the open doorframe outside firelight */}
         <NakhchuniSilhouette x={540 + Math.sin(t * 2.1) * 145 * p} y={1240} t={t} s={1.34} />
       </g>
@@ -1145,7 +1103,7 @@ export const S8AmavasFinaleScene: React.FC<{
     );
   }
 
-  // mode === 'burn-heal-end': JS3 blue flames shatter Nakhchuni -> Emotional embrace heal -> Ch2 1964 unmelted ash nail -> tied cutter box
+  // mode === 'burn-heal-end': JS3 blue fire runs to her at the door, she drags herself out burning -> false relief -> Nani's pinky regrows black -> outside: one raised finger with the single 1964 nail -> "…एक।" lunge -> tied cutter box
   const p = clamp01(progress);
   if (p < 0.34) {
     const burnP = p / 0.34;
@@ -1153,8 +1111,11 @@ export const S8AmavasFinaleScene: React.FC<{
       <g>
         <S8Room t={t} id="bhf" lit={0.78} hearthGlow={1} blueFire={1} />
         <S8Chulha x={540} y={1490} t={t} fire={1} blue={1} flare={1} s={1.28} />
-        <g opacity={1 - burnP * 0.88}>
-          <NakhchuniSilhouette x={540} y={1450} t={t} s={1.22 - burnP * 0.2} flaming={1} />
+        {/* She never comes near the hearth fire (rule): the blue fire runs from the burning potli along the floor to
+            her, at the doorway; burning, she drags herself backwards OUT into the dark (not "turned to ash"). */}
+        <path d={`M 540 1470 Q 700 ${1500 - burnP * 40} ${860 + burnP * 60} 1480`} stroke="#4ca8ff" strokeWidth={10 + burnP * 10} opacity={0.6 * Math.min(1, burnP * 3)} fill="none" strokeLinecap="round" />
+        <g opacity={1 - burnP * 0.75} transform={`translate(${burnP * 260} 0)`}>
+          <NakhchuniSilhouette x={880} y={1460} t={t} s={1.1} crouched={0.4 + burnP * 0.6} flaming={1} light={1} />
         </g>
         {Array.from({ length: 18 }).map((_, i) => (
           <circle
@@ -1207,13 +1168,12 @@ export const S8AmavasFinaleScene: React.FC<{
       <g>
         <S8Room t={t} id="ash5" lit={0.24} doorOpen={0.45 + cp * 0.55} boltOpen={1} hearthGlow={0.08} />
         <S8Chulha x={540} y={1375} t={t} fire={0.03} s={1.45} />
-        <ellipse cx={540} cy={1395} rx={220} ry={68} fill="#252429" stroke="#100f13" strokeWidth={4} />
-        {/* Untouched curved pitch-black 1964 nail gleaming crimson inside grey cooling hearth ash */}
-        <g transform={`translate(${540 + vib} 1370) rotate(-18) scale(1.65)`}>
-          <ellipse cx={0} cy={12} rx={28} ry={10} fill="#050406" opacity={0.65} />
-          <path d="M -18 14 C -24 -28 8 -48 26 -14 C 30 6 12 20 -18 14 Z" fill="#06070b" stroke={S8_RED} strokeWidth={3} />
+        {/* Outside the open door, low in the dark: the scorched thing, crouched. One long finger lifts into the
+            lantern edge, and on it a single black nail glints: Nani's 1964 nail, never in the potli. */}
+        <g transform={`translate(${780 + vib} 1180)`} opacity={0.55 + cp * 0.45}>
+          <NakhchuniHand id="ashF" x={0} y={0} t={t * 0.4} s={1.15} ang={176} curl={0.15} reach={1.1} light={0.7} rim="#8a4a30" />
+          <ellipse cx={8} cy={-300} rx={16} ry={9} fill={S8_RED} opacity={0.35 + 0.2 * Math.sin(t * 6)} />
         </g>
-        <ellipse cx={540} cy={1365} rx={170} ry={100} fill={S8_RED} opacity={0.2 + 0.09 * Math.sin(t * 7)} />
         {/* Towering shadow rising wide inside unlocked black doorway as "…बीस।" approaches */}
         <g
           transform={`translate(0 ${(1 - cp) * 90 - lungeIn * 140}) scale(${1 + lungeIn * 0.38})`}
@@ -1248,3 +1208,33 @@ export const S8EndBg: React.FC<{ t: number }> = ({ t }) => (
 );
 
 const clamp01 = (v: number) => Math.min(1, Math.max(0, v));
+
+// Tension beat for lore stretches (Dec 2026 review: "40s lecture, viewers swipe"): at each time in `at`, a long
+// grey finger slides in from a frame edge for ~1.1 s and taps once, then withdraws. Pair with a nail-scratch cue.
+export const S8TensionBeats: React.FC<{ t: number; at: number[] }> = ({ t, at }) => (
+  <g>
+    {at.map((a, i) => {
+      const lt = t - a;
+      if (lt < 0 || lt > 1.2) return null;
+      const inP = lt < 0.35 ? lt / 0.35 : lt > 0.85 ? (1.2 - lt) / 0.35 : 1;
+      const left = i % 2 === 0;
+      const y = 520 + (i % 3) * 260;
+      return (
+        <g key={i} opacity={0.9}>
+          <NakhchuniHand
+            id={`tb${i}`}
+            x={left ? -40 + inP * 150 : 1120 - inP * 150}
+            y={y}
+            t={t}
+            s={1.1}
+            ang={left ? -90 : 90}
+            curl={0.35 + Math.max(0, Math.sin(lt * 9)) * 0.25}
+            reach={0.9}
+            light={0.55}
+            rim="#b07a44"
+          />
+        </g>
+      );
+    })}
+  </g>
+);
