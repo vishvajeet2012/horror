@@ -1,7 +1,7 @@
 {
   "fps": 30,
-  "duration": 130.753,
-  "durationInFrames": 3923,
+  "duration": 132.913,
+  "durationInFrames": 3988,
   "segments": [
     {
       "id": "s8p2-open",
@@ -314,23 +314,38 @@
       "file": "story8/voiceover/part2/fx/s8p2-ungli.wav",
       "overlay": false,
       "start": 56.738,
-      "end": 59.048,
-      "fileDuration": 2.456,
+      "end": 61.208,
+      "fileDuration": 4.722,
       "captions": [
         {
           "text": "माँ…",
           "start": 56.738,
-          "end": 57.237
+          "end": 57.315
         },
         {
-          "text": "तुम्हारी उँगलियों में",
-          "start": 57.237,
-          "end": 58.424
+          "text": "कल रात",
+          "start": 57.315,
+          "end": 57.675
         },
         {
-          "text": "क्या हुआ?",
-          "start": 58.424,
-          "end": 59.048
+          "text": "तुम्हारी उँगली…",
+          "start": 57.675,
+          "end": 58.973
+        },
+        {
+          "text": "किसी ने",
+          "start": 58.973,
+          "end": 59.406
+        },
+        {
+          "text": "खींची थी?",
+          "start": 59.406,
+          "end": 60.127
+        },
+        {
+          "text": "और ये पट्टियाँ?",
+          "start": 60.127,
+          "end": 61.208
         }
       ]
     },
@@ -341,24 +356,24 @@
       "scene": "patti",
       "file": "story8/voiceover/part2/fx/s8p2-maa-jali.wav",
       "overlay": false,
-      "start": 59.448,
-      "end": 62.121,
+      "start": 61.608,
+      "end": 64.281,
       "fileDuration": 2.687,
       "captions": [
         {
           "text": "चूल्हे से जल",
-          "start": 59.448,
-          "end": 60.438
+          "start": 61.608,
+          "end": 62.598
         },
         {
           "text": "गई थीं।",
-          "start": 60.438,
-          "end": 61.23
+          "start": 62.598,
+          "end": 63.39
         },
         {
           "text": "तू सो जा।",
-          "start": 61.23,
-          "end": 62.121
+          "start": 63.39,
+          "end": 64.281
         }
       ]
     },
@@ -369,44 +384,44 @@
       "scene": "bind",
       "file": "story8/voiceover/part2/fx/s8p2-kundi.wav",
       "overlay": false,
-      "start": 62.921,
-      "end": 71.162,
+      "start": 65.081,
+      "end": 73.322,
       "fileDuration": 8.252,
       "captions": [
         {
           "text": "उसकी उँगलियाँ",
-          "start": 62.921,
-          "end": 64.173
+          "start": 65.081,
+          "end": 66.333
         },
         {
           "text": "रात को…",
-          "start": 64.173,
-          "end": 65.216
+          "start": 66.333,
+          "end": 67.376
         },
         {
           "text": "उसके लिए",
-          "start": 65.216,
-          "end": 65.946
+          "start": 67.376,
+          "end": 68.106
         },
         {
           "text": "कुंडी खोलेंगी।",
-          "start": 65.946,
-          "end": 67.511
+          "start": 68.106,
+          "end": 69.671
         },
         {
           "text": "और वो अंदर",
-          "start": 67.511,
-          "end": 68.345
+          "start": 69.671,
+          "end": 70.505
         },
         {
           "text": "तभी आती है…",
-          "start": 68.345,
-          "end": 69.702
+          "start": 70.505,
+          "end": 71.862
         },
         {
           "text": "जब कुंडी खुले।",
-          "start": 69.702,
-          "end": 71.162
+          "start": 71.862,
+          "end": 73.322
         }
       ]
     },
@@ -417,19 +432,19 @@
       "scene": "bind",
       "file": "story8/voiceover/part2/fx/s8p2-baandh.wav",
       "overlay": false,
-      "start": 71.562,
-      "end": 73.852,
+      "start": 73.722,
+      "end": 76.012,
       "fileDuration": 2.296,
       "captions": [
         {
           "text": "इसलिए आज तेरे",
-          "start": 71.562,
-          "end": 72.612
+          "start": 73.722,
+          "end": 74.772
         },
         {
           "text": "हाथ बँधेंगे।",
-          "start": 72.612,
-          "end": 73.852
+          "start": 74.772,
+          "end": 76.012
         }
       ]
     },
@@ -440,14 +455,14 @@
       "scene": "diya",
       "file": "story8/voiceover/part2/fx/s8p2-diya-n.wav",
       "overlay": false,
-      "start": 76.252,
-      "end": 77.26,
+      "start": 78.412,
+      "end": 79.42,
       "fileDuration": 1.634,
       "captions": [
         {
           "text": "आज भी दिया?",
-          "start": 76.252,
-          "end": 77.26
+          "start": 78.412,
+          "end": 79.42
         }
       ]
     },
@@ -458,19 +473,19 @@
       "scene": "diya",
       "file": "story8/voiceover/part2/fx/s8p2-diya-m.wav",
       "overlay": false,
-      "start": 77.61,
-      "end": 80.122,
+      "start": 79.77,
+      "end": 82.282,
       "fileDuration": 3.146,
       "captions": [
         {
           "text": "हाँ अम्मा…",
-          "start": 77.61,
-          "end": 79.243
+          "start": 79.77,
+          "end": 81.403
         },
         {
           "text": "दिया।",
-          "start": 79.243,
-          "end": 80.122
+          "start": 81.403,
+          "end": 82.282
         }
       ]
     },
@@ -481,29 +496,29 @@
       "scene": "diya",
       "file": "story8/voiceover/part2/fx/s8p2-socha.wav",
       "overlay": false,
-      "start": 80.572,
-      "end": 83.293,
+      "start": 82.732,
+      "end": 85.453,
       "fileDuration": 2.813,
       "captions": [
         {
           "text": "मैंने सोचा…",
-          "start": 80.572,
-          "end": 81.574
+          "start": 82.732,
+          "end": 83.734
         },
         {
           "text": "दिया जलाने",
-          "start": 81.574,
-          "end": 82.219
+          "start": 83.734,
+          "end": 84.379
         },
         {
           "text": "की बात हो",
-          "start": 82.219,
-          "end": 82.72
+          "start": 84.379,
+          "end": 84.88
         },
         {
           "text": "रही है।",
-          "start": 82.72,
-          "end": 83.293
+          "start": 84.88,
+          "end": 85.453
         }
       ]
     },
@@ -514,24 +529,24 @@
       "scene": "kat",
       "file": "story8/voiceover/part2/fx/s8p2-neend.wav",
       "overlay": false,
-      "start": 89.093,
-      "end": 91.474,
+      "start": 91.253,
+      "end": 93.634,
       "fileDuration": 2.532,
       "captions": [
         {
           "text": "मेरी नींद…",
-          "start": 89.093,
-          "end": 90.003
+          "start": 91.253,
+          "end": 92.163
         },
         {
           "text": "कैंची की आवाज़",
-          "start": 90.003,
-          "end": 90.844
+          "start": 92.163,
+          "end": 93.004
         },
         {
           "text": "से खुली।",
-          "start": 90.844,
-          "end": 91.474
+          "start": 93.004,
+          "end": 93.634
         }
       ]
     },
@@ -542,14 +557,14 @@
       "scene": "js2",
       "file": "story8/voiceover/part2/fx/s8p2-chaar.wav",
       "overlay": false,
-      "start": 95.474,
-      "end": 96.204,
+      "start": 97.634,
+      "end": 98.364,
       "fileDuration": 0.744,
       "captions": [
         {
           "text": "चार।",
-          "start": 95.474,
-          "end": 96.204
+          "start": 97.634,
+          "end": 98.364
         }
       ]
     },
@@ -560,24 +575,24 @@
       "scene": "misdirect",
       "file": "story8/voiceover/part2/fx/s8p2-maa-haath.wav",
       "overlay": false,
-      "start": 98.604,
-      "end": 100.989,
+      "start": 100.764,
+      "end": 103.149,
       "fileDuration": 2.396,
       "captions": [
         {
           "text": "आरू?",
-          "start": 98.604,
-          "end": 99.226
+          "start": 100.764,
+          "end": 101.386
         },
         {
           "text": "हाथ क्यों",
-          "start": 99.226,
-          "end": 100.056
+          "start": 101.386,
+          "end": 102.216
         },
         {
           "text": "खोल लिए?",
-          "start": 100.056,
-          "end": 100.989
+          "start": 102.216,
+          "end": 103.149
         }
       ]
     },
@@ -588,54 +603,54 @@
       "scene": "misdirect",
       "file": "story8/voiceover/part2/fx/s8p2-darwaza.wav",
       "overlay": false,
-      "start": 101.689,
-      "end": 108.563,
+      "start": 103.849,
+      "end": 110.723,
       "fileDuration": 7.05,
       "captions": [
         {
           "text": "पीछे का दरवाज़ा",
-          "start": 101.689,
-          "end": 102.592
+          "start": 103.849,
+          "end": 104.752
         },
         {
           "text": "खुला था।",
-          "start": 102.592,
-          "end": 103.217
+          "start": 104.752,
+          "end": 105.377
         },
         {
           "text": "गाँठ…",
-          "start": 103.217,
-          "end": 103.841
+          "start": 105.377,
+          "end": 106.001
         },
         {
           "text": "और कुंडी…",
-          "start": 103.841,
-          "end": 104.675
+          "start": 106.001,
+          "end": 106.835
         },
         {
           "text": "मेरी अपनी उँगलियों",
-          "start": 104.675,
-          "end": 105.786
+          "start": 106.835,
+          "end": 107.946
         },
         {
           "text": "ने खोली थीं।",
-          "start": 105.786,
-          "end": 106.619
+          "start": 107.946,
+          "end": 108.779
         },
         {
           "text": "और कैंची…",
-          "start": 106.619,
-          "end": 107.452
+          "start": 108.779,
+          "end": 109.612
         },
         {
           "text": "माँ के हाथ",
-          "start": 107.452,
-          "end": 108.008
+          "start": 109.612,
+          "end": 110.168
         },
         {
           "text": "में थी।",
-          "start": 108.008,
-          "end": 108.563
+          "start": 110.168,
+          "end": 110.723
         }
       ]
     },
@@ -646,24 +661,24 @@
       "scene": "misdirect",
       "file": "story8/voiceover/part2/fx/s8p2-maa-zameen.wav",
       "overlay": false,
-      "start": 108.963,
-      "end": 112.094,
+      "start": 111.123,
+      "end": 114.254,
       "fileDuration": 3.141,
       "captions": [
         {
           "text": "ज़मीन पे",
-          "start": 108.963,
-          "end": 109.876
+          "start": 111.123,
+          "end": 112.036
         },
         {
           "text": "पड़ी थी।",
-          "start": 109.876,
-          "end": 111.05
+          "start": 112.036,
+          "end": 113.21
         },
         {
           "text": "उठा ली।",
-          "start": 111.05,
-          "end": 112.094
+          "start": 113.21,
+          "end": 114.254
         }
       ]
     },
@@ -674,24 +689,24 @@
       "scene": "cliff",
       "file": "story8/voiceover/part2/fx/s8p2-raakh.wav",
       "overlay": false,
-      "start": 115.294,
-      "end": 117.89,
+      "start": 117.454,
+      "end": 120.05,
       "fileDuration": 2.596,
       "captions": [
         {
           "text": "वो राख में…",
-          "start": 115.294,
-          "end": 116.206
+          "start": 117.454,
+          "end": 118.366
         },
         {
           "text": "जले हुए नाख़ून",
-          "start": 116.206,
-          "end": 117.048
+          "start": 118.366,
+          "end": 119.208
         },
         {
           "text": "ढूँढ रही थी।",
-          "start": 117.048,
-          "end": 117.89
+          "start": 119.208,
+          "end": 120.05
         }
       ]
     },
@@ -702,14 +717,14 @@
       "scene": "cliff",
       "file": "story8/voiceover/part2/fx/s8p2-paanch.wav",
       "overlay": false,
-      "start": 121.49,
-      "end": 122.173,
+      "start": 123.65,
+      "end": 124.333,
       "fileDuration": 0.73,
       "captions": [
         {
           "text": "…पाँच।",
-          "start": 121.49,
-          "end": 122.173
+          "start": 123.65,
+          "end": 124.333
         }
       ]
     },
@@ -720,29 +735,29 @@
       "scene": "cta",
       "file": "story8/voiceover/part2/fx/s8p2-cta.wav",
       "overlay": false,
-      "start": 125.373,
-      "end": 128.536,
+      "start": 127.533,
+      "end": 130.696,
       "fileDuration": 3.231,
       "captions": [
         {
           "text": "भाग 3…",
-          "start": 125.373,
-          "end": 126.051
+          "start": 127.533,
+          "end": 128.211
         },
         {
           "text": "ठीक यहीं से",
-          "start": 126.051,
-          "end": 126.729
+          "start": 128.211,
+          "end": 128.889
         },
         {
           "text": "शुरू होगा।",
-          "start": 126.729,
-          "end": 127.557
+          "start": 128.889,
+          "end": 129.717
         },
         {
           "text": "Follow कर लो।",
-          "start": 127.557,
-          "end": 128.536
+          "start": 129.717,
+          "end": 130.696
         }
       ]
     },
@@ -753,8 +768,8 @@
       "scene": "loop",
       "file": "story8/voiceover/part2/fx/s8p2-loop.wav",
       "overlay": false,
-      "start": 129.936,
-      "end": 130.453,
+      "start": 132.096,
+      "end": 132.613,
       "fileDuration": 2.061,
       "captions": []
     }
@@ -798,47 +813,47 @@
     {
       "id": "patti",
       "start": 56.088,
-      "end": 62.471
+      "end": 64.631
     },
     {
       "id": "bind",
-      "start": 62.471,
-      "end": 74.202
+      "start": 64.631,
+      "end": 76.362
     },
     {
       "id": "diya",
-      "start": 74.202,
-      "end": 83.643
+      "start": 76.362,
+      "end": 85.803
     },
     {
       "id": "kat",
-      "start": 83.643,
-      "end": 91.824
+      "start": 85.803,
+      "end": 93.984
     },
     {
       "id": "js2",
-      "start": 91.824,
-      "end": 96.554
+      "start": 93.984,
+      "end": 98.714
     },
     {
       "id": "misdirect",
-      "start": 96.554,
-      "end": 112.444
+      "start": 98.714,
+      "end": 114.604
     },
     {
       "id": "cliff",
-      "start": 112.444,
-      "end": 122.523
+      "start": 114.604,
+      "end": 124.683
     },
     {
       "id": "cta",
-      "start": 122.523,
-      "end": 128.886
+      "start": 124.683,
+      "end": 131.046
     },
     {
       "id": "loop",
-      "start": 128.886,
-      "end": 130.753
+      "start": 131.046,
+      "end": 132.913
     }
   ]
 }

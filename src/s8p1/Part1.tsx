@@ -131,7 +131,7 @@ export const Shot: React.FC<{ t: number }> = ({ t }) => {
     return <S8FistPaperAndLineScene t={t} mode="nani-match" />;
   }
   if (t < K.dono) {
-    return <S8FistPaperAndLineScene t={t} mode="clench" />;
+    return <S8FistPaperAndLineScene t={t} mode="clench" pulse={t < s('s8p1-mutthi2').end - 0.6 ? 1 : 0} />;
   }
   if (t < K.js3) {
     return <S8FistPaperAndLineScene t={t} mode="maa-grip" grip={s8Prog(t, K.dono, K.js3)} />;
@@ -203,10 +203,10 @@ export const SoundDesign: React.FC = () => {
 
       {/* JS2: Paper blast in clenched fist + chitin rasp + dragging line `|` */}
       <Cue src={`${F}paper-rip.wav`} at={K.kaagaz + 1.8} vol={0.68} duck={duck} />
-      <Cue src={`${R}reverse-riser.wav`} at={K.js2 - 0.5} vol={0.62} duck={duck} />
-      <Cue src={`${F}papers-windstorm.mp3`} at={K.js2} until={K.mutthi} vol={0.62} duck={duck} fadeOut={0.4} />
-      <Cue src={`${I}glass-hit-suspense.mp3`} at={K.js2} vol={0.96} duck={duck} />
-      <Cue src={`${I}sub-boom.wav`} at={K.js2} vol={0.96} duck={duck} />
+      <Cue src={`${F}papers-windstorm.mp3`} at={K.js2 + 0.4} until={K.mutthi} vol={0.62} duck={duck} fadeOut={0.4} />
+      {/* 🤫 JS2: the paper bursts in silence, the sub-hit lands 0.4s later */}
+      <Cue src={`${I}sub-boom.wav`} at={K.js2 + 0.4} vol={1.0} duck={duck} />
+      <Cue src={`${I}glass-hit-suspense.mp3`} at={K.js2 + 0.4} vol={0.6} duck={duck} />
       <Cue src="sound/ambience/termites.wav" at={K.mutthi} until={K.line} vol={0.22} duck={duck} />
       <Cue src={`${F}nail-scratch.wav`} at={K.line} until={K.badli} vol={0.42} duck={duck} loop />
       <Cue src={`${H}creepy-heavy-breathing.mp3`} at={K.hilaai} until={K.relief} vol={0.32} duck={duck} fadeOut={0.4} />
@@ -269,7 +269,7 @@ export const S8Part1: React.FC = () => {
       <Vignette strength={0.84} />
       <Grain opacity={0.1} />
       {!inEnd && t < SEAM && (
-        <Captions t={t} tl={tl} hidden={['s8p1-hook', 's8p1-open', 's8p1-loop']} top={t < K.title ? 1280 : t >= K.dono && t < K.black ? 1560 : 1140} />
+        <Captions t={t} tl={tl} hidden={['s8p1-hook', 's8p1-open', 's8p1-loop']} top={t < K.title ? 1280 : t >= K.relief && t < K.black ? 380 : 1140} />
       )}
       <S8HookOverlay
         t={t}

@@ -107,8 +107,8 @@
       "scene": "patti",
       "voice": "NARRATOR",
       "pauseBefore": 1,
-      "emotion": "curious quiet question noticing bandages",
-      "text": "माँ… तुम्हारी उँगलियों में क्या हुआ?"
+      "emotion": "quiet suspicious question, staring at her bandaged fingers",
+      "text": "माँ… कल रात तुम्हारी उँगली… किसी ने खींची थी? और ये पट्टियाँ?"
     },
     {
       "id": "s8p2-maa-jali",

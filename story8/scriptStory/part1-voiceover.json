@@ -94,7 +94,7 @@
       "id": "s8p1-nau",
       "scene": "nau",
       "voice": "NARRATOR",
-      "pauseBefore": 5.4,
+      "pauseBefore": 5,
       "emotion": "breath stopped counting nails by dim flame",
       "text": "मैंने हथेली में गिने… नौ। फिर गिने… नौ। एक नाख़ून ग़ायब था… छोटी उँगली वाला।"
     },
@@ -102,7 +102,7 @@
       "id": "s8p1-ek",
       "scene": "onlysound",
       "voice": "NAKHCHUNI",
-      "fx": "ear",
+      "fx": "door",
       "pan": -0.25,
       "pauseBefore": 3.4,
       "rms": -18,
@@ -184,8 +184,8 @@
       "voice": "NARRATOR",
       "fx": "ear",
       "pauseBefore": 0.7,
-      "emotion": "terrified trembling whisper, barely breathing",
-      "text": "मेरे दोनों हाथ… मेरी मुट्ठी में बंद थे।"
+      "emotion": "terrified trembling whisper, slow realization",
+      "text": "मैंने तो… माँ को छुआ भी नहीं था।"
     },
     {
       "id": "s8p1-ek-around",
@@ -214,7 +214,7 @@
       "sfx": "story8/voiceover/part1/s8p1-ek.mp3",
       "text": "…एक।",
       "scene": "loop",
-      "pauseBefore": 1.4,
+      "pauseBefore": 1.1,
       "tail": 0.3,
       "noCaption": true,
       "emotion": "S1P1 standard: loop voice"

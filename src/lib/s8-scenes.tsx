@@ -373,7 +373,8 @@ export const S8FistPaperAndLineScene: React.FC<{
   lineLen?: number;
   lunge?: number;
   grip?: number;
-}> = ({ t, mode, burstPaper = 0, lineLen = 0, lunge = 0, grip = 0 }) => {
+  pulse?: number;
+}> = ({ t, mode, burstPaper = 0, lineLen = 0, lunge = 0, grip = 0, pulse = 0 }) => {
   // S1P1-standard false relief: Aaru crushes the black pinky inside his fist; it stops. Maa asleep, dim, behind.
   if (mode === 'clench') {
     const tremble = Math.sin(t * 23) * 2.2 + Math.sin(t * 9.7) * 1.4;
@@ -389,9 +390,10 @@ export const S8FistPaperAndLineScene: React.FC<{
           {[-90, -30, 30, 90].map((kx, i) => (
             <rect key={i} x={kx - 24} y={-35} width={48} height={95} rx={22} fill="#7c4d36" stroke="#24140d" strokeWidth={4} />
           ))}
-          {/* the black nail tip still peeking out between the last knuckles */}
-          <path d="M 112 18 Q 132 30 124 52 Q 114 40 104 30 Z" fill="#050405" stroke="#5a1a20" strokeWidth={2} />
+          {/* the black pinky nail jutting out of the fist, red-rimmed, throbbing until "रुक गई" */}
+          <path d="M 118 -6 Q 178 18 166 78 Q 140 50 106 30 Z" fill="#030203" stroke={S8_RED} strokeWidth={4} />
         </g>
+        <ellipse cx={690} cy={1200} rx={110} ry={90} fill={S8_RED} opacity={pulse * (0.18 + 0.14 * Math.sin(t * 8))} />
       </g>
     );
   }
@@ -409,18 +411,18 @@ export const S8FistPaperAndLineScene: React.FC<{
         </g>
         {/* deep shadow under the cot */}
         <rect x={0} y={1080} width={1080} height={840} fill="#020203" opacity={0.75} />
-        <NakhchuniHand
-          id="mgrip"
-          x={560 + pull}
-          y={1560 - g * 170}
-          t={t}
-          s={1.35}
-          ang={180}
-          curl={0.35 + g * 0.45}
-          reach={0.7 + g * 0.35}
-          light={0.55 + g * 0.3}
-          rim="#e0a050"
+        {/* Only the pull is shown (repetition budget: no third grey-hand reveal): the bandage strip on Maa's
+            fingertip is drawn taut, straight down into the black under the cot, and twitches. */}
+        <path
+          d={`M 688 1290 Q ${694 + pull} ${1480 + g * 40} ${700 + pull * 1.5} 1920`}
+          stroke="#cbbd9f"
+          strokeWidth={9 + g * 3}
+          fill="none"
+          strokeLinecap="round"
+          opacity={0.85}
         />
+        <path d={`M 688 1290 Q ${694 + pull} ${1480 + g * 40} ${700 + pull * 1.5} 1920`} stroke="#7a1a1f" strokeWidth={2} fill="none" opacity={0.6} />
+        <rect x={0} y={1460} width={1080} height={460} fill="#010102" opacity={0.6 + g * 0.2} />
       </g>
     );
   }
@@ -524,8 +526,10 @@ export const S8FistPaperAndLineScene: React.FC<{
       />
       {/* Bony crooked darkened hand & razor pinky claw lunging diagonally straight at carotid throat */}
       <g transform={`translate(${660 - k * 145} ${1640 - k * 660}) rotate(${-22 + k * 14}) scale(${1.15 + k * 0.3})`}>
-        <path d="M -52 160 L -44 -20 C -58 -85 -46 -135 0 -150 C 46 -135 58 -85 44 -20 L 52 160 Z" fill="#181214" stroke="#36191f" strokeWidth={4} />
-        <path d="M -22 -140 L -18 -385 Q 0 -415 18 -385 L 22 -140 Z" fill="#141013" stroke="#3f1a21" strokeWidth={3.5} />
+        <path d="M -52 160 L -44 -20 C -58 -85 -46 -135 0 -150 C 46 -135 58 -85 44 -20 L 52 160 Z" fill="#5f5a56" stroke="#2a2524" strokeWidth={4} />
+        <path d="M -22 -140 L -18 -385 Q 0 -415 18 -385 L 22 -140 Z" fill="#6b6561" stroke="#2c2725" strokeWidth={3.5} />
+        {/* grey mottled skin = the Nakhchuni's own hand, never Aaru's brown one */}
+        <path d="M -58 -60 L -96 -250 Q -84 -270 -70 -252 L -36 -80 Z" fill="#59544f" stroke="#2a2524" strokeWidth={3} />
         {/* Glistening obsidian pointed claw */}
         <path d="M -15 -382 Q 2 -530 15 -382 Q 0 -362 -15 -382 Z" fill="#020203" stroke={S8_RED} strokeWidth={2.5} />
       </g>
