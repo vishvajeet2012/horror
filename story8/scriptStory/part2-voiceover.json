@@ -28,12 +28,23 @@
   },
   "segments": [
     {
+      "id": "s8p2-open",
+      "voice": "NAKHCHUNI",
+      "fx": "far",
+      "sfx": "story8/voiceover/part1/s8p1-ek.mp3",
+      "text": "…एक।",
+      "scene": "open",
+      "pauseBefore": 0.15,
+      "noCaption": true,
+      "emotion": "S1P1 standard: danger voice first, far"
+    },
+    {
       "id": "s8p2-recap",
       "scene": "recap",
       "voice": "NANI",
       "sfx": "story8/voiceover/part1/fx/s8p1-badli.wav",
       "af": "atrim=0:5.2",
-      "pauseBefore": 0.15,
+      "pauseBefore": 0.35,
       "text": "वो तेरा नाख़ून ले नहीं गई, आरू… बदल गई। अब ये उँगली… उसकी है।"
     },
     {
@@ -66,19 +77,10 @@
       "text": "उस दिन से वो इस घर के ख़ून के पीछे है। उसे इस ख़ून का… एक बच्चा चाहिए।"
     },
     {
-      "id": "s8p2-aag",
-      "scene": "haq",
-      "voice": "NANI",
-      "fx": "close",
-      "pauseBefore": 0.5,
-      "emotion": "urgent warning guarding stove fire",
-      "text": "वो चूल्हे की आग के पास नहीं आती। चूल्हा जलता रखना।"
-    },
-    {
       "id": "s8p2-jalaa",
       "scene": "burn",
       "voice": "NARRATOR",
-      "pauseBefore": 5.5,
+      "pauseBefore": 7.5,
       "emotion": "resolute trembling whisper burning remaining nails",
       "text": "मैंने बचे हुए नौ नाख़ून… एक-एक करके आग में डाले।"
     },
@@ -92,10 +94,19 @@
       "text": "जल गए। अब वो ग़ुस्से में है।"
     },
     {
+      "id": "s8p2-aag",
+      "scene": "haq",
+      "voice": "NANI",
+      "fx": "close",
+      "pauseBefore": 0.6,
+      "emotion": "urgent warning guarding stove fire",
+      "text": "वो चूल्हे की आग के पास नहीं आती। चूल्हा जलता रखना।"
+    },
+    {
       "id": "s8p2-ungli",
       "scene": "patti",
       "voice": "NARRATOR",
-      "pauseBefore": 1.0,
+      "pauseBefore": 1,
       "emotion": "curious quiet question noticing bandages",
       "text": "माँ… तुम्हारी उँगलियों में क्या हुआ?"
     },
@@ -164,10 +175,10 @@
       "id": "s8p2-chaar",
       "scene": "js2",
       "voice": "NAKHCHUNI",
-      "fx": "ear",
+      "fx": "close",
       "pan": 0.1,
-      "pauseBefore": 3.4,
-      "rms": -17.0,
+      "pauseBefore": 4,
+      "rms": -17,
       "emotion": "dry satisfied whisper falling off ceiling",
       "text": "चार।"
     },
@@ -223,10 +234,21 @@
       "voice": "NARRATOR",
       "fx": "ear",
       "pauseBefore": 3.2,
-      "tail": 1.8,
       "emotion": "whisper",
       "text": "भाग 3… ठीक यहीं से शुरू होगा। फ़ॉलो कर लो।",
       "captionText": "भाग 3… ठीक यहीं से शुरू होगा। Follow कर लो।"
+    },
+    {
+      "id": "s8p2-loop",
+      "voice": "NAKHCHUNI",
+      "fx": "far",
+      "sfx": "story8/voiceover/part1/s8p1-ek.mp3",
+      "text": "…एक।",
+      "scene": "loop",
+      "pauseBefore": 1.4,
+      "tail": 0.3,
+      "noCaption": true,
+      "emotion": "S1P1 standard: loop voice"
     }
   ]
 }

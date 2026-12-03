@@ -28,11 +28,22 @@
   },
   "segments": [
     {
+      "id": "s8p3-open",
+      "voice": "NAKHCHUNI",
+      "fx": "far",
+      "sfx": "story8/voiceover/part2/s8p2-paanch.mp3",
+      "text": "…पाँच।",
+      "scene": "open",
+      "pauseBefore": 0.15,
+      "noCaption": true,
+      "emotion": "S1P1 standard: danger voice first, far"
+    },
+    {
       "id": "s8p3-recap",
       "scene": "recap",
       "voice": "NARRATOR",
       "sfx": "story8/voiceover/part2/fx/s8p2-raakh.wav",
-      "pauseBefore": 0.15,
+      "pauseBefore": 0.35,
       "text": "वो राख में… जले हुए नाख़ून ढूँढ रही थी।"
     },
     {
@@ -72,10 +83,20 @@
       "text": "रात दो बजे… पीछे वाली भूसे की कोठरी की छत से टक-टक आने लगी। जैसे कोई लंबा नाख़ून… लकड़ी पर चल रहा हो।"
     },
     {
+      "id": "s8p3-paanch-door",
+      "voice": "NAKHCHUNI",
+      "fx": "door",
+      "sfx": "story8/voiceover/part2/s8p2-paanch.mp3",
+      "text": "…पाँच।",
+      "scene": "takatak",
+      "pauseBefore": 2.4,
+      "emotion": "count from the shed roof"
+    },
+    {
       "id": "s8p3-seedhi",
       "scene": "takatak",
       "voice": "NARRATOR",
-      "pauseBefore": 6.6,
+      "pauseBefore": 2.2,
       "emotion": "firm fearful determination placing ladder",
       "text": "कुंडी बाहर से लगाकर… मैं लालटेन लेकर कोठरी तक गया। और सीढ़ी लगा दी।"
     },
@@ -110,8 +131,8 @@
       "voice": "NAKHCHUNI",
       "fx": "ear",
       "pan": -0.2,
-      "pauseBefore": 12.0,
-      "rms": -17.0,
+      "pauseBefore": 12,
+      "rms": -17,
       "emotion": "slow clinical raspy count in dead darkness",
       "text": "…नौ… दस… ग्यारह।"
     },
@@ -132,10 +153,19 @@
       "text": "पोटली… फिर उसके पास थी। हाथ की नौ उँगलियों के बाद… वो मेरे पैरों के दो नाख़ून भी काट ले गई थी।"
     },
     {
+      "id": "s8p3-nani-maa",
+      "scene": "khaali",
+      "voice": "NANI",
+      "fx": "door",
+      "pauseBefore": 1,
+      "emotion": "flat tired everyday voice, not scared, half asleep",
+      "text": "आरू… तेरी माँ कहाँ है?"
+    },
+    {
       "id": "s8p3-khaali",
       "scene": "cliff",
       "voice": "NARRATOR",
-      "pauseBefore": 2.4,
+      "pauseBefore": 0.8,
       "emotion": "hollow frozen shock peering through back door",
       "text": "माँ की खाट… ख़ाली थी।"
     },
@@ -153,11 +183,22 @@
       "scene": "cta",
       "voice": "NARRATOR",
       "fx": "ear",
-      "pauseBefore": 8.0,
-      "tail": 1.8,
+      "pauseBefore": 8,
       "emotion": "whisper",
       "text": "भाग 4… ठीक यहीं से शुरू होगा। फ़ॉलो कर लो।",
       "captionText": "भाग 4… ठीक यहीं से शुरू होगा। Follow कर लो।"
+    },
+    {
+      "id": "s8p3-loop",
+      "voice": "NAKHCHUNI",
+      "fx": "far",
+      "sfx": "story8/voiceover/part2/s8p2-paanch.mp3",
+      "text": "…पाँच।",
+      "scene": "loop",
+      "pauseBefore": 1.4,
+      "tail": 0.3,
+      "noCaption": true,
+      "emotion": "S1P1 standard: loop voice"
     }
   ]
 }

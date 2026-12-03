@@ -28,12 +28,23 @@
   },
   "segments": [
     {
+      "id": "s8p5-open",
+      "voice": "NAKHCHUNI",
+      "fx": "far",
+      "sfx": "story8/voiceover/part4/s8p4-unnees.mp3",
+      "text": "उन्नीस।",
+      "scene": "open",
+      "pauseBefore": 0.15,
+      "noCaption": true,
+      "emotion": "S1P1 standard: danger voice first, far"
+    },
+    {
       "id": "s8p5-recap",
       "scene": "recap",
       "voice": "NANI",
       "sfx": "story8/voiceover/part4/fx/s8p4-amavas.wav",
       "af": "atrim=0:3.2",
-      "pauseBefore": 0.15,
+      "pauseBefore": 0.35,
       "text": "कल अमावस है। कल वो आख़िरी लेने… ख़ुद अंदर आएगी।"
     },
     {
@@ -66,6 +77,15 @@
       "text": "आज वो पोटली साथ लाएगी। बीसवाँ उसी में जाता है। पोटली चूल्हे में गई… तो सब लौटेगा।"
     },
     {
+      "id": "s8p5-nani-chaunsath",
+      "scene": "plan",
+      "voice": "NANI",
+      "fx": "close",
+      "pauseBefore": 0.6,
+      "emotion": "low aside, to herself, bitter old memory",
+      "text": "बस मेरा चौंसठ वाला… उसने कभी पोटली में नहीं रखा।"
+    },
+    {
       "id": "s8p5-bees",
       "scene": "amavas",
       "voice": "NARRATOR",
@@ -74,11 +94,21 @@
       "text": "और बीस पूरे हुए… तो वो मुझे ले जाएगी। उसके पास उन्नीस थे।"
     },
     {
+      "id": "s8p5-unnees-door",
+      "voice": "NAKHCHUNI",
+      "fx": "door",
+      "sfx": "story8/voiceover/part4/s8p4-unnees.mp3",
+      "text": "उन्नीस।",
+      "scene": "door",
+      "pauseBefore": 5.5,
+      "emotion": "from behind the back door after three knocks"
+    },
+    {
       "id": "s8p5-maa-andar",
       "scene": "kundi",
       "voice": "MAA",
       "fx": "close",
-      "pauseBefore": 14.4,
+      "pauseBefore": 8,
       "emotion": "trembling quiet bravery lifting door latch",
       "text": "उसे अंदर आने दो। पोटली के साथ।"
     },
@@ -123,7 +153,7 @@
       "scene": "twist",
       "voice": "NANI",
       "fx": "close",
-      "pauseBefore": 2.0,
+      "pauseBefore": 2,
       "emotion": "quiet sorrowful explanation",
       "text": "उसे इस ख़ून का एक बच्चा चाहिए था… माँ के नाख़ून बस उसकी भूख टाल रहे थे।"
     },
@@ -182,7 +212,7 @@
       "scene": "ch2seed",
       "voice": "NAKHCHUNI",
       "fx": "whisper-around",
-      "pauseBefore": 2.0,
+      "pauseBefore": 3.2,
       "rms": -16.5,
       "emotion": "P1 take reused: the count starts again",
       "text": "…एक।",
@@ -192,7 +222,7 @@
       "id": "s8p5-hukm",
       "scene": "hukm",
       "voice": "NARRATOR",
-      "pauseBefore": 2.0,
+      "pauseBefore": 2,
       "emotion": "plain steady grim human voice speaking survival law",
       "text": "आज रात नाख़ून मत काटना। और कट जाएँ… तो गिनकर… सुबह से पहले आग में डाल देना।"
     },
@@ -202,10 +232,21 @@
       "voice": "NARRATOR",
       "fx": "ear",
       "pauseBefore": 1.4,
-      "tail": 2.0,
       "emotion": "whisper",
       "text": "अध्याय दो… भाग छह… ठीक यहीं से शुरू होगा। फ़ॉलो कर लो।",
       "captionText": "Chapter 2 (भाग 6)… ठीक यहीं से। Follow कर लो।"
+    },
+    {
+      "id": "s8p5-loop",
+      "voice": "NAKHCHUNI",
+      "fx": "far",
+      "sfx": "story8/voiceover/part1/s8p1-ek.mp3",
+      "text": "…एक।",
+      "scene": "loop",
+      "pauseBefore": 1.4,
+      "tail": 0.3,
+      "noCaption": true,
+      "emotion": "S1P1 standard: loop voice"
     }
   ]
 }

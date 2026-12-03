@@ -28,11 +28,23 @@
   },
   "segments": [
     {
+      "id": "s8p4-open",
+      "voice": "NAKHCHUNI",
+      "fx": "far",
+      "sfx": "story8/voiceover/part3/s8p3-ginti.mp3",
+      "text": "…ग्यारह।",
+      "scene": "open",
+      "pauseBefore": 0.15,
+      "noCaption": true,
+      "af": "atrim=start=1.8",
+      "emotion": "S1P1 standard: danger voice first, far"
+    },
+    {
       "id": "s8p4-recap",
       "scene": "recap",
       "voice": "MAA",
       "sfx": "story8/voiceover/part3/fx/s8p3-le.wav",
-      "pauseBefore": 0.15,
+      "pauseBefore": 0.35,
       "text": "ले…"
     },
     {
@@ -81,24 +93,6 @@
       "text": "बीस पूरे होते ही… वो तेरा हाथ पकड़कर तुझे ले जाएगी। और बीसवाँ लेने… वो पोटली साथ लाएगी। बीसवाँ उसी में जाता है।"
     },
     {
-      "id": "s8p4-nani-rok",
-      "scene": "rules",
-      "voice": "NANI",
-      "fx": "close",
-      "pauseBefore": 0.4,
-      "emotion": "low dark lore explaining monthly amavasya bargain",
-      "text": "हर अमावस कोई अपना… अपना एक नाख़ून उसे दे… तो वो रुकी रहती है। पर जिस रात तू ख़ुद काटे… वो रोक टूट जाती है।"
-    },
-    {
-      "id": "s8p4-nani-sauda",
-      "scene": "rules",
-      "voice": "NANI",
-      "fx": "close",
-      "pauseBefore": 0.35,
-      "emotion": "cold stark distinction",
-      "text": "दिया हुआ नाख़ून सौदा होता है। कटा हुआ… क़ब्ज़ा।"
-    },
-    {
       "id": "s8p4-haath",
       "scene": "pull",
       "voice": "NARRATOR",
@@ -107,18 +101,47 @@
       "text": "रात दो बजे… माँ फिर अपनी खाट पर नहीं थीं। और मेरे हाथ… मुझसे पूछे बिना… खाट से उतरने लगे।"
     },
     {
+      "id": "s8p4-nani-rok",
+      "scene": "rules",
+      "voice": "NANI",
+      "fx": "memory",
+      "pauseBefore": 0.8,
+      "emotion": "low dark lore explaining monthly amavasya bargain",
+      "text": "हर अमावस कोई अपना… अपना एक नाख़ून उसे दे… तो वो रुकी रहती है। पर जिस रात तू ख़ुद काटे… वो रोक टूट जाती है।"
+    },
+    {
+      "id": "s8p4-nani-sauda",
+      "scene": "rules",
+      "voice": "NANI",
+      "fx": "memory",
+      "pauseBefore": 0.35,
+      "emotion": "cold stark distinction",
+      "text": "दिया हुआ नाख़ून सौदा होता है। कटा हुआ… क़ब्ज़ा।"
+    },
+    {
       "id": "s8p4-ladna",
       "scene": "js1",
       "voice": "NARRATOR",
-      "pauseBefore": 4.2,
+      "pauseBefore": 3.6,
       "emotion": "gritted bruised resolve dragged along mud",
       "text": "मैंने लड़ना छोड़ दिया। ये हाथ उसके थे… तो ये उसी के पास ले जाएँगे। पोटली के पास।"
+    },
+    {
+      "id": "s8p4-gyarah-door",
+      "voice": "NAKHCHUNI",
+      "fx": "door",
+      "sfx": "story8/voiceover/part3/s8p3-ginti.mp3",
+      "text": "…ग्यारह।",
+      "af": "atrim=start=1.8",
+      "scene": "drag",
+      "pauseBefore": 2,
+      "emotion": "she calls him from the shed"
     },
     {
       "id": "s8p4-kadi",
       "scene": "kothri",
       "voice": "NARRATOR",
-      "pauseBefore": 5.6,
+      "pauseBefore": 2.2,
       "emotion": "alert whispered dread seeing pouch hung lower",
       "text": "पोटली… इस बार नीचे, कड़ी से लटक रही थी।"
     },
@@ -190,10 +213,22 @@
       "voice": "NARRATOR",
       "fx": "ear",
       "pauseBefore": 2.8,
-      "tail": 1.8,
       "emotion": "whisper",
       "text": "आख़िरी भाग… ठीक यहीं से। फ़ॉलो कर लो।",
       "captionText": "आख़िरी भाग… ठीक यहीं से। Follow कर लो।"
+    },
+    {
+      "id": "s8p4-loop",
+      "voice": "NAKHCHUNI",
+      "fx": "far",
+      "sfx": "story8/voiceover/part3/s8p3-ginti.mp3",
+      "text": "…ग्यारह।",
+      "scene": "loop",
+      "pauseBefore": 1.4,
+      "tail": 0.3,
+      "noCaption": true,
+      "af": "atrim=start=1.8",
+      "emotion": "S1P1 standard: loop voice"
     }
   ]
 }

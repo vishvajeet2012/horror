@@ -34,8 +34,7 @@ const typedData = tlData as TimelineData;
 export const tl = makeTimeline(typedData);
 const s = tl.seg;
 const END = tl.duration;
-const LOOP = 0.6;
-const SEAM = END - LOOP;
+const SEAM = s('s8p1-loop').start - 0.15; // S1P1 standard: frame-0 shot + far "…एक।" loop voice
 const duck = s8MakeDuck(typedData);
 
 export const K = {
@@ -63,8 +62,10 @@ export const K = {
   line: s('s8p1-ugaa').end + 0.2,
   hilaai: s('s8p1-hilaai').start - 0.2,
   badli: s('s8p1-badli').start - 0.2,
-  js3: s('s8p1-badli').end + 1.4,
-  black: s('s8p1-badli').end + 3.1,
+  silence: s('s8p1-badli').end + 0.3,
+  around: s('s8p1-ek-around').start,
+  js3: s('s8p1-ek-around').end + 0.8,
+  black: s('s8p1-ek-around').end + 2.5,
   cta: s('s8p1-cta').start,
 };
 
@@ -152,11 +153,14 @@ export const SoundDesign: React.FC = () => {
       {/* Continuous midnight cricket + dark room tone + full horror score arc across all acts (0 -> END) */}
       <Cue src="sound/ambience/night-crickets-loop.mp3" at={0} until={K.js1 - 0.3} vol={0.14} duck={duck} loop />
       <Cue src="sound/ambience/dark-room-tone.mp3" at={0} until={END} vol={0.16} duck={duck} loop />
-      <Cue src="sound/drones/low-drone-loop.wav" at={K.title} until={K.black} vol={0.12} duck={duck} loop fadeIn={0.8} />
+      <Cue src="sound/drones/low-drone-loop.wav" at={K.title} until={K.silence} vol={0.12} duck={duck} loop fadeIn={0.8} />
       <Cue src="sound/music/fright-night.mp3" at={K.title} until={K.cuts} vol={0.38} duck={duck} loop fadeIn={0.4} fadeOut={0.7} />
-      <Cue src="sound/music/tapis-score.mp3" at={K.cuts} until={K.mutthi} vol={0.28} duck={duck} loop fadeIn={0.7} fadeOut={0.6} />
-      <Cue src="sound/music/delirium-drone.mp3" at={K.mutthi} until={K.black} vol={0.21} duck={duck} loop fadeIn={0.6} fadeOut={0.3} />
-      <Cue src="sound/drones/horror-choir-transition.mp3" at={K.badli - 0.6} until={K.js3 - 0.1} vol={0.48} duck={duck} fadeIn={0.2} />
+      <Cue src="sound/music/tapis-score.mp3" at={K.cuts} until={K.js1prep} vol={0.28} duck={duck} loop fadeIn={0.7} fadeOut={0.2} />
+      <Cue src="sound/music/tapis-score.mp3" at={K.maa} until={K.mutthi} vol={0.26} duck={duck} loop fadeIn={1.2} fadeOut={0.6} />
+      <Cue src="sound/music/delirium-drone.mp3" at={K.mutthi} until={K.silence} vol={0.21} duck={duck} loop fadeIn={0.6} fadeOut={0.3} />
+      <Cue src="sound/drones/horror-choir-transition.mp3" at={K.badli - 0.6} until={K.silence} vol={0.48} duck={duck} fadeIn={0.2} fadeOut={0.3} />
+      {/* S1P1 standard row 7: ~3s silence weapon (only heartbeat + breathing) before the count circles his head and JS3 */}
+      <Cue src={`${H}slow-heartbeat.mp3`} at={K.silence} until={K.js3 - 0.1} vol={0.5} duck={duck} loop />
 
       {/* Title card + 11 PM village blackout + sweeping mud room */}
       <Cue src={`${I}sub-boom.wav`} at={K.title} vol={0.62} duck={duck} />
@@ -249,7 +253,7 @@ export const S8Part1: React.FC = () => {
       <Vignette strength={0.84} />
       <Grain opacity={0.1} />
       {!inEnd && t < SEAM && (
-        <Captions t={t} tl={tl} hidden={['s8p1-hook']} top={t < K.title ? 1280 : 1140} />
+        <Captions t={t} tl={tl} hidden={['s8p1-hook', 's8p1-open', 's8p1-loop']} top={t < K.title ? 1280 : 1140} />
       )}
       <S8HookOverlay
         t={t}

@@ -27,8 +27,7 @@ const typedData = tlData as TimelineData;
 export const tl = makeTimeline(typedData);
 const s = tl.seg;
 const END = tl.duration;
-const LOOP = 0.6;
-const SEAM = END - LOOP;
+const SEAM = s('s8p3-loop').start - 0.15; // S1P1 standard: frame-0 shot + far "…पाँच।" loop voice
 const duck = s8MakeDuck(typedData);
 
 export const K = {
@@ -52,8 +51,10 @@ export const K = {
   phir: s('s8p3-phir').start - 0.2,
   khaali: s('s8p3-khaali').start - 0.2,
   le: s('s8p3-le').start - 0.2,
-  js3: s('s8p3-le').end + 0.9,
-  black: s('s8p3-le').end + 3.8,
+  doorCount: s('s8p3-paanch-door').start,
+  leEnd: s('s8p3-le').end,
+  js3: s('s8p3-le').end + 3.2,
+  black: s('s8p3-le').end + 5.0,
   cta: s('s8p3-cta').start,
 };
 
@@ -106,14 +107,14 @@ export const SoundDesign: React.FC = () => {
       <Cue src="sound/ambience/scary-woods-night.mp3" at={0} until={END} vol={0.18} duck={duck} loop />
       <Cue src="sound/drones/drone-terror-ambience.mp3" at={K.title} until={K.black} vol={0.15} duck={duck} loop />
       <Cue src="sound/music/fright-night.mp3" at={K.title} until={K.js1} vol={0.44} duck={duck} loop fadeIn={0.4} fadeOut={0.4} />
-      <Cue src="sound/music/delirium-drone.mp3" at={K.js1} until={K.phir} vol={0.26} duck={duck} loop fadeIn={0.5} fadeOut={0.6} />
-      <Cue src="sound/music/xanthos-drone.mp3" at={K.phir} until={K.black} vol={0.28} duck={duck} loop fadeIn={0.6} fadeOut={0.3} />
-      <Cue src="sound/drones/horror-choir-transition.mp3" at={K.khaali} until={K.le + 1.5} vol={0.55} duck={duck} fadeIn={0.2} />
+      <Cue src="sound/music/delirium-drone.mp3" at={K.js1} until={K.js2} vol={0.26} duck={duck} loop fadeIn={0.5} fadeOut={0.6} />
+      <Cue src="sound/music/xanthos-drone.mp3" at={K.phir} until={K.le + 0.4} vol={0.28} duck={duck} loop fadeIn={0.6} fadeOut={0.3} />
+      <Cue src="sound/drones/horror-choir-transition.mp3" at={K.khaali} until={K.le + 0.4} vol={0.55} duck={duck} fadeIn={0.2} fadeOut={0.3} />
       <Cue src={`${I}sub-boom.wav`} at={K.title} vol={0.58} duck={duck} />
 
       {/* 2 AM roof scratch "टक-टक" & ladder climb */}
-      <Cue src={`${F}wood-tak.wav`} at={K.takatak} until={K.seedhi} vol={0.62} duck={duck} loop />
-      <Cue src={`${F}nail-scratch.wav`} at={K.takatak + 2.4} until={K.seedhi} vol={0.48} duck={duck} />
+      <Cue src={`${F}wood-tak.wav`} at={K.takatak} until={K.doorCount - 0.3} vol={0.62} duck={duck} loop />
+      <Cue src={`${F}nail-scratch.wav`} at={K.takatak + 2.4} until={K.doorCount - 0.3} vol={0.48} duck={duck} />
       <Cue src={`${F}creaky-wood.mp3`} at={K.seedhi} until={K.js1} vol={0.56} duck={duck} />
       <Cue src={`${F}old-door-lock.mp3`} at={K.seedhi + 2.2} vol={0.68} duck={duck} />
 
@@ -138,8 +139,9 @@ export const SoundDesign: React.FC = () => {
       <Cue src={`${F}earth-thud.wav`} at={K.ginti + 1.5} vol={0.85} duck={duck} />
 
       {/* JS3: Field dogs howling + Maa "ले…" + 2x Nakhchuni rise + epic impact */}
-      <Cue src={`${F}dogs-howling-chorus.mp3`} at={K.khaali} until={K.black} vol={0.24} duck={duck} />
-      <Cue src={`${R}suspense-swell.mp3`} at={K.le} until={K.js3 + 0.05} vol={0.62} duck={duck} />
+      <Cue src={`${F}dogs-howling-chorus.mp3`} at={K.khaali} until={K.le + 0.6} vol={0.24} duck={duck} fadeOut={0.4} />
+      {/* S1P1 standard row 7: ~3s silence weapon after "ले…" (wind + heartbeat only) */}
+      <Cue src={`${H}slow-heartbeat.mp3`} at={K.leEnd + 0.3} until={K.js3 - 0.1} vol={0.5} duck={duck} loop />
       <Cue src={`${R}thriller-impact-swell.mp3`} at={K.js3 - 0.8} until={K.js3 + 0.05} vol={0.78} duck={duck} />
       <Cue src={`${I}hard-horror-hit.mp3`} at={K.js3} vol={1.0} duck={duck} />
       <Cue src={`${I}epic-whoosh-impact.mp3`} at={K.js3 + 0.04} vol={0.95} duck={duck} />
@@ -191,7 +193,7 @@ export const S8Part3: React.FC = () => {
       <Vignette strength={0.85} />
       <Grain opacity={0.1} />
       {!inEnd && t < SEAM && (
-        <Captions t={t} tl={tl} hidden={['s8p3-hook']} top={t < K.title ? 1280 : 1140} />
+        <Captions t={t} tl={tl} hidden={['s8p3-hook', 's8p3-open', 's8p3-loop']} top={t < K.title ? 1280 : 1140} />
       )}
       <S8HookOverlay
         t={t}

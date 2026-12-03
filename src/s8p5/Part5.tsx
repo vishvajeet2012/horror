@@ -31,8 +31,7 @@ const typedData = tlData as TimelineData;
 export const tl = makeTimeline(typedData);
 const s = tl.seg;
 const END = tl.duration;
-const LOOP = 0.6;
-const SEAM = END - LOOP;
+const SEAM = s('s8p5-loop').start - 0.15; // S1P1 standard: frame-0 shot + far "…एक।" (count restarts) loop voice
 // Mix fix (Dec 2026 audio_check: bed only ~4-6 dB under voice, STRICT is 8-16): every non-hit cue x0.7.
 const baseDuck = s8MakeDuck(typedData);
 const duck = (t: number) => baseDuck(t) * 0.7;
@@ -45,12 +44,15 @@ export const K = {
   title: s('s8p5-hook').end + 0.12,
   titleEnd: s('s8p5-nani-paaya').start - 0.2,
   bound: s('s8p5-nani-paaya').start - 0.2,
+  doorCount: s('s8p5-unnees-door').start,
   maaDoor: s('s8p5-maa-andar').start - 0.2,
   js1: s('s8p5-maa-andar').end + 0.8,
   unnees: s('s8p5-unnees').start,
   maaLe: s('s8p5-maa-le').start - 0.2,
   unwrap: s('s8p5-maa-le').start + 1.2,
   twist: s('s8p5-twist').start - 0.4,
+  twistEnd: s('s8p5-twist').end,
+  ch2naniEnd: s('s8p5-ch2-nani').end,
   kyun: s('s8p5-kyun').start - 0.2,
   js2: s('s8p5-kyun').end + 0.6,
   angootha: s('s8p5-angootha').start - 0.2,
@@ -125,15 +127,20 @@ export const SoundDesign: React.FC = () => {
       <Cue src="sound/drones/drone-terror-long-organ.mp3" at={K.title} until={K.js3 + 1.2} vol={0.15} duck={duck} loop />
       <Cue src="sound/music/tapis-score.mp3" at={K.title} until={K.js1 + 0.2} vol={0.36} duck={duck} loop fadeIn={0.4} fadeOut={0.4} />
       <Cue src="sound/music/torn-threads.mp3" at={K.js1} until={K.twist} vol={0.28} duck={duck} loop fadeIn={0.3} fadeOut={0.4} />
-      <Cue src="sound/drones/horror-choir-transition.mp3" at={K.twist - 0.6} until={K.twist + 4.5} vol={0.52} duck={duck} fadeIn={0.2} />
+      <Cue src="sound/drones/horror-choir-transition.mp3" at={K.twistEnd + 1.5} until={K.twistEnd + 6.0} vol={0.52} duck={duck} fadeIn={0.2} />
       <Cue src="sound/music/delirium-drone.mp3" at={K.twist} until={K.lautey} vol={0.26} duck={duck} loop fadeIn={0.6} fadeOut={0.5} />
       <Cue src="sound/music/haunted-slow-orchestra.mp3" at={K.lautey} until={K.naniUngli + 0.3} vol={0.26} duck={duck} loop fadeIn={0.5} fadeOut={0.12} />
-      <Cue src="sound/drones/horror-choir-transition.mp3" at={K.naniUngli} until={K.ch2nani + 1.5} vol={0.38} duck={duck} fadeIn={0.2} fadeOut={0.4} />
-      <Cue src="sound/music/dark-shadows.mp3" at={K.naniUngli} until={K.endCard} vol={0.28} duck={duck} loop fadeIn={0.25} fadeOut={0.5} />
+      <Cue src="sound/drones/horror-choir-transition.mp3" at={K.naniUngli} until={K.ch2naniEnd} vol={0.38} duck={duck} fadeIn={0.2} fadeOut={0.4} />
+      <Cue src="sound/music/dark-shadows.mp3" at={K.naniUngli} until={K.ch2naniEnd} vol={0.28} duck={duck} loop fadeIn={0.25} fadeOut={0.3} />
+      <Cue src="sound/music/dark-shadows.mp3" at={K.hukm} until={K.endCard} vol={0.22} duck={duck} loop fadeIn={0.6} fadeOut={0.5} />
       <Cue src={`${I}sub-boom.wav`} at={K.title} vol={0.58} duck={duck} />
       <Cue src={`${F}campfire-crackles.mp3`} at={K.bound} until={K.ch2ash} vol={0.48} duck={duck} loop />
       <Cue src={`${F}big-fire-flame-burning.mp3`} at={K.potliFire} until={K.lautey} vol={0.52} duck={duck} />
 
+      {/* Three knocks on the back door -> "उन्नीस।" from behind it (voice journey far -> door -> around) */}
+      {[0, 0.55, 1.1].map((o) => (
+        <Cue key={`knock${o}`} src={`${F}knocking-wooden-door.mp3`} at={K.doorCount - 1.9 + o} until={K.doorCount - 1.9 + o + 0.4} vol={0.7} duck={duck} />
+      ))}
       {/* Dogs whimper -> rope bind & Maa opening bolt */}
       <Cue src={`${F}dog-whimper-sad.mp3`} at={K.maaDoor - 1.1} until={K.js1 - 1.2} vol={0.34} duck={duck} fadeOut={0.25} />
       <Cue src={`${F}thread-pull.wav`} at={K.bound + 0.5} vol={0.62} duck={duck} />
@@ -151,7 +158,8 @@ export const SoundDesign: React.FC = () => {
 
       {/* Unwrapping Maa scar + Twist Black Card */}
       <Cue src={`${F}razai-drag.wav`} at={K.unwrap} until={K.twist} vol={0.48} duck={duck} />
-      <Cue src={`${R}rumbling-swell.mp3`} at={K.twist - 0.8} until={K.twist + 0.1} vol={0.68} duck={duck} />
+      {/* S1P1 standard row 11: no choir/rumble on the twist line; they rise after it */}
+      <Cue src={`${R}rumbling-swell.mp3`} at={K.twistEnd + 1.5} until={K.twistEnd + 3.0} vol={0.6} duck={duck} fadeOut={0.4} />
       <Cue src={`${I}suspense-cinematic-impact.mp3`} at={K.twist} vol={0.96} duck={duck} />
 
       {/* JS2: Wrist lunge + pink thumb hooks potli into roaring blue fire */}
@@ -174,8 +182,9 @@ export const SoundDesign: React.FC = () => {
       <Cue src="sound/drones/mystery-heartbeat-transition.mp3" at={K.naniUngli} until={K.js4} vol={0.26} duck={duck} fadeIn={0.25} />
       <Cue src={`${F}scissors-snip.wav`} at={K.naniUngli + 1.8} vol={0.72} duck={duck} />
       <Cue src={`${F}steel-clink.wav`} at={K.ch2ash + 0.35} vol={0.78} duck={duck} />
-      <Cue src={`${F}nail-scratch.wav`} at={K.ch2nani + 4.2} until={K.bees20 - 0.25} vol={0.46} duck={duck} />
-      <Cue src={`${R}thriller-impact-swell.mp3`} at={K.bees20 - 0.9} until={K.js4 + 0.04} vol={0.68} duck={duck} />
+      <Cue src={`${F}nail-scratch.wav`} at={K.ch2nani + 4.2} until={K.ch2naniEnd} vol={0.46} duck={duck} />
+      {/* S1P1 standard row 7: ~3s of only heartbeat before the count restarts */}
+      <Cue src={`${R}thriller-impact-swell.mp3`} at={K.js4 - 0.3} until={K.js4 + 0.04} vol={0.68} duck={duck} />
       <Cue src={`${I}hard-horror-hit.mp3`} at={K.js4} vol={1.0} duck={duck} />
       <Cue src={`${I}sub-boom.wav`} at={K.js4} vol={1.0} duck={duck} />
       <Cue src={`${H}monster-scream.mp3`} at={K.js4 + 0.04} until={K.js4 + 0.65} vol={0.88} duck={duck} fadeOut={0.18} />
@@ -261,7 +270,7 @@ export const S8Part5: React.FC = () => {
       )}
 
       {!inEnd && t < SEAM && !(t >= K.black4 && t < K.hukm) && (
-        <Captions t={t} tl={tl} hidden={['s8p5-hook']} top={t < K.title ? 1280 : 1140} />
+        <Captions t={t} tl={tl} hidden={['s8p5-hook', 's8p5-open', 's8p5-loop']} top={t < K.title ? 1280 : 1140} />
       )}
       <S8HookOverlay
         t={t}

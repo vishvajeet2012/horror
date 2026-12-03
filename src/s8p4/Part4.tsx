@@ -28,8 +28,7 @@ const typedData = tlData as TimelineData;
 export const tl = makeTimeline(typedData);
 const s = tl.seg;
 const END = tl.duration;
-const LOOP = 0.6;
-const SEAM = END - LOOP;
+const SEAM = s('s8p4-loop').start - 0.15; // S1P1 standard: frame-0 shot + far "…ग्यारह।" loop voice
 // Mix fix (Dec 2026 audio_check: bed only ~4-6 dB under voice, STRICT is 8-16): every non-hit cue x0.55.
 const baseDuck = s8MakeDuck(typedData);
 const duck = (t: number) => baseDuck(t) * 0.55;
@@ -43,11 +42,12 @@ export const K = {
   titleEnd: s('s8p4-kisse').start - 0.2,
   rules: s('s8p4-kisse').start - 0.2,
   haath: s('s8p4-haath').start - 0.2,
-  js1: s('s8p4-haath').end + 2.6,
+  // Nani's rok/sauda warning now echoes (memory fx) while the hands drag him; the slam lands after it
+  js1: s('s8p4-nani-sauda').end + 2.0,
   kadi: s('s8p4-kadi').start - 0.2,
   photo: s('s8p4-photo').start - 0.2,
-  js2: s('s8p4-photo').end + 2.7,
-  rapid: s('s8p4-photo').end + 3.8,
+  js2: s('s8p4-photo').end + 3.3,
+  rapid: s('s8p4-photo').end + 4.4,
   unnees: s('s8p4-unnees').start,
   aag: s('s8p4-aag').start - 0.2,
   ek: s('s8p4-ek').start - 0.2,
@@ -118,9 +118,12 @@ export const SoundDesign: React.FC = () => {
       <Cue src="sound/ambience/purgatory-dark-moaning.mp3" at={K.rules} until={K.black} vol={0.1} duck={duck} loop />
       <Cue src="sound/drones/suspense-mystery-bass.mp3" at={K.title} until={K.black} vol={0.12} duck={duck} loop />
       <Cue src="sound/music/piano-horror.mp3" at={K.title} until={K.photo + 0.4} vol={0.36} duck={duck} loop fadeIn={0.4} fadeOut={0.6} />
-      <Cue src="sound/music/hanging-score.mp3" at={K.photo} until={K.js2} vol={0.25} duck={duck} loop fadeIn={0.4} fadeOut={0.1} />
+      <Cue src="sound/music/hanging-score.mp3" at={K.photo} until={K.js2 - 3.2} vol={0.25} duck={duck} loop fadeIn={0.4} fadeOut={0.3} />
+      {/* S1P1 standard row 7: ~3s of only room tone + single heartbeats before the half-face */}
+      <Cue src={`soundeffect/human/single-heartbeat.mp3`} at={K.js2 - 2.6} vol={0.7} duck={duck} />
+      <Cue src={`soundeffect/human/single-heartbeat.mp3`} at={K.js2 - 1.5} vol={0.75} duck={duck} />
       <Cue src={`${F}cursed-music-box.wav`} at={K.photo} until={K.js2 - 2.6} vol={0.4} duck={duck} fadeIn={0.3} fadeOut={0.25} />
-      <Cue src="sound/music/dark-shadows.mp3" at={K.js2} until={K.black} vol={0.21} duck={duck} loop fadeIn={0.5} fadeOut={0.3} />
+      <Cue src="sound/music/dark-shadows.mp3" at={K.js2} until={K.js3 - 2.0} vol={0.21} duck={duck} loop fadeIn={0.5} fadeOut={0.3} />
       <Cue src={`${I}sub-boom.wav`} at={K.title} vol={0.58} duck={duck} />
 
       {/* JS1: Self-moving hands slam floor & drag body toward door bolt */}
@@ -152,7 +155,6 @@ export const SoundDesign: React.FC = () => {
       {/* JS3: Black streak creeping up lone pink thumb + "कल।" */}
       <Cue src={`${H}fast-heartbeat.mp3`} at={K.ek} until={K.js3 - 0.15} vol={0.48} duck={duck} loop />
       <Cue src={`${F}scissors-snip.wav`} at={K.js3 - 0.05} vol={0.88} duck={duck} />
-      <Cue src={`${I}trailer-whoosh-hit.mp3`} at={K.js3} vol={0.96} duck={duck} />
       <Cue src={`${I}sub-boom.wav`} at={K.js3} vol={1.0} duck={duck} />
       <Cue src={`${H}tinnitus-ring.wav`} at={K.js3 + 0.15} until={K.cta - 0.4} vol={0.14} duck={duck} fadeOut={0.6} />
       <Cue src="sound/music/haunted-slow-orchestra.mp3" at={K.black} until={END} vol={0.28} duck={duck} fadeIn={0.8} fadeOut={0.6} />
@@ -202,7 +204,7 @@ export const S8Part4: React.FC = () => {
       <Vignette strength={0.85} />
       <Grain opacity={0.1} />
       {!inEnd && t < SEAM && (
-        <Captions t={t} tl={tl} hidden={['s8p4-hook']} top={t < K.title ? 1280 : t >= K.ek ? 980 : 1140} />
+        <Captions t={t} tl={tl} hidden={['s8p4-hook', 's8p4-open', 's8p4-loop']} top={t < K.title ? 1280 : t >= K.ek ? 980 : 1140} />
       )}
       <S8HookOverlay
         t={t}

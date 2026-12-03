@@ -27,8 +27,7 @@ const typedData = tlData as TimelineData;
 export const tl = makeTimeline(typedData);
 const s = tl.seg;
 const END = tl.duration;
-const LOOP = 0.6;
-const SEAM = END - LOOP;
+const SEAM = s('s8p2-loop').start - 0.15; // S1P1 standard: frame-0 shot + far "…एक।" loop voice
 const duck = s8MakeDuck(typedData);
 
 export const K = {
@@ -118,7 +117,7 @@ export const Shot: React.FC<{ t: number }> = ({ t }) => {
 };
 
 // Tension beats under the lore lines (Dec 2026 review: lecture stretch, add a scare beat every ~8 s)
-const BEATS = [K.sepia + 4.6, K.haq + 0.8, s('s8p2-aag').end + 1.0];
+const BEATS = [K.sepia + 4.6, K.haq + 0.8, s('s8p2-haq').end + 1.0];
 
 export const SoundDesign: React.FC = () => {
   const F = 'soundeffect/foley/';
@@ -137,8 +136,8 @@ export const SoundDesign: React.FC = () => {
       <Cue src="sound/drones/creepy-organ-drone.mp3" at={K.title} until={K.black} vol={0.15} duck={duck} loop />
       {/* Horror piano 1964 memory (snaps off on JS1) -> prowling horror strings -> heavy torn dread -> EndCard */}
       <Cue src="sound/music/piano-horror.mp3" at={K.title} until={K.js1} vol={0.46} duck={duck} loop fadeIn={0.4} fadeOut={0.05} />
-      <Cue src="sound/music/dark-shadows.mp3" at={K.maaBand} until={K.darwaza} vol={0.28} duck={duck} loop fadeIn={0.8} fadeOut={0.6} />
-      <Cue src="sound/music/torn-threads.mp3" at={K.darwaza} until={K.black} vol={0.26} duck={duck} loop fadeIn={0.6} fadeOut={0.3} />
+      <Cue src="sound/music/dark-shadows.mp3" at={K.maaBand} until={K.neend} vol={0.28} duck={duck} loop fadeIn={0.8} fadeOut={0.3} />
+      <Cue src="sound/music/torn-threads.mp3" at={K.darwaza} until={s('s8p2-raakh').end} vol={0.26} duck={duck} loop fadeIn={0.6} fadeOut={0.3} />
       <Cue src={`${I}sub-boom.wav`} at={K.title} vol={0.58} duck={duck} />
       <Cue src={`${F}campfire-crackles.mp3`} at={K.burn} until={K.maaBand} vol={0.52} duck={duck} loop />
 
@@ -168,10 +167,8 @@ export const SoundDesign: React.FC = () => {
 
       {/* JS3: Ash digging freeze "पाँच" (5th stealth cut on foot) */}
       <Cue src={`${F}soil-shift.wav`} at={K.raakh} until={K.js3} vol={0.52} duck={duck} />
-      <Cue src="sound/drones/deep-drums-suspense-swell.mp3" at={K.js3 - 1.0} until={K.js3 + 0.1} vol={0.68} duck={duck} />
-      <Cue src={`${R}thriller-impact-swell.mp3`} at={K.js3 - 0.85} until={K.js3 + 0.05} vol={0.76} duck={duck} />
+      {/* 🤫 silent cliff (S1P1 standard rows 7/11): music already cut, only soil + one snip + sub hit */}
       <Cue src={`${F}scissors-snip.wav`} at={K.js3 - 0.05} vol={0.9} duck={duck} />
-      <Cue src={`${I}suspense-cinematic-impact.mp3`} at={K.js3} vol={0.96} duck={duck} />
       <Cue src={`${I}sub-boom.wav`} at={K.js3} vol={1.0} duck={duck} />
       <Cue src={`${H}hollow-moan.wav`} at={K.js3 + 0.1} vol={0.76} duck={duck} />
       <Cue src="sound/music/haunted-slow-orchestra.mp3" at={K.black} until={END} vol={0.36} duck={duck} fadeIn={0.8} fadeOut={0.6} />
@@ -224,7 +221,7 @@ export const S8Part2: React.FC = () => {
       <Vignette strength={0.85} />
       <Grain opacity={0.1} />
       {!inEnd && t < SEAM && (
-        <Captions t={t} tl={tl} hidden={['s8p2-hook']} top={t < K.title ? 1280 : t >= K.raakh ? 950 : 1140} />
+        <Captions t={t} tl={tl} hidden={['s8p2-hook', 's8p2-open', 's8p2-loop']} top={t < K.title ? 1280 : t >= K.raakh ? 950 : 1140} />
       )}
       <S8HookOverlay
         t={t}

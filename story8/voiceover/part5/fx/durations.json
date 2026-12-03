@@ -1,4 +1,8 @@
 {
+  "s8p5-open": {
+    "speech": 0.943,
+    "file": 1.898
+  },
   "s8p5-recap": {
     "speech": 3.145,
     "file": 3.395
@@ -15,9 +19,17 @@
     "speech": 6.945,
     "file": 6.958
   },
+  "s8p5-nani-chaunsath": {
+    "speech": 4.395,
+    "file": 4.409
+  },
   "s8p5-bees": {
     "speech": 3.638,
     "file": 3.8
+  },
+  "s8p5-unnees-door": {
+    "speech": 0.943,
+    "file": 0.943
   },
   "s8p5-maa-andar": {
     "speech": 3.952,
@@ -78,5 +90,9 @@
   "s8p5-cta": {
     "speech": 4.149,
     "file": 4.15
+  },
+  "s8p5-loop": {
+    "speech": 0.517,
+    "file": 2.061
   }
 }
