@@ -189,7 +189,7 @@ const SoundDesign: React.FC = () => {
       <Cue src={`${F}notif-ping.wav`} at={K.screenOff - 0.05} vol={0.35} duck={duck} />
 
       {/* JS1: one heartbeat, then the late blink */}
-      <Cue src={`${H}single-heartbeat.mp3`} at={s('s9p1-palak').end + 0.05} vol={0.8} duck={duck} />
+      <Cue src={`${H}single-heartbeat.mp3`} at={s('s9p1-palak').end + 0.05} vol={0.55} duck={duck} />
       <Cue src={`${R}horror-swish.mp3`} at={K.js1 - 0.35} until={K.js1 + 0.1} vol={0.5} duck={duck} />
       <Cue src={`${I}hard-horror-hit.mp3`} at={K.js1} until={K.js1 + 1.6} vol={1} duck={duck} fadeOut={0.4} />
       <Cue src={`${I}sub-boom.wav`} at={K.js1} vol={1} duck={duck} />
