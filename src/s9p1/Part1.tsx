@@ -173,7 +173,7 @@ const SoundDesign: React.FC = () => {
 
       {/* Maa's grief: tapis score under the video */}
       <Cue src="sound/music/tapis-score.mp3" at={K.maa} until={K.door - 0.3} vol={0.26} duck={duck} loop fadeIn={1} fadeOut={0.8} />
-      <Cue src={`${H}sad-crying.mp3`} at={K.maa + 2} until={K.maaScreen + 4} vol={0.12} duck={duck} fadeIn={1} fadeOut={1} />
+      <Cue src={`${H}sad-crying.mp3`} at={K.maa + 2} until={K.maaScreen + 4} vol={0.07} duck={duck} fadeIn={1} fadeOut={1} />
       <Cue src={`${G}call-end.wav`} at={K.maaScreen - 0.1} vol={0.3} duck={duck} />
 
       {/* door call -> kothri walk */}
@@ -193,11 +193,11 @@ const SoundDesign: React.FC = () => {
 
       {/* false relief, then the silence weapon: the stopped clock starts ticking */}
       <Cue src="sound/drones/cinematic-room-tone.mp3" at={K.rahat} until={K.silence} vol={0.2} duck={duck} fadeOut={0.3} />
-      <Cue src={`${F}clock-tick-tock.mp3`} at={K.silence} until={K.js3} vol={0.55} duck={duck} loop />
+      <Cue src={`${F}clock-tick-tock.mp3`} at={K.silence} until={K.js3} vol={0.42} duck={duck} loop />
       <Cue src={`${H}slow-heartbeat.mp3`} at={K.silence} until={K.js3 - 0.1} vol={0.45} duck={duck} loop />
       <Cue src={`${H}child-breath.wav`} at={K.chinki - 1.5} until={K.abhi} vol={0.2} duck={duck} />
       {/* 18+: in the silence, a wet old breath right at the ear; before JS3, a nail tapping from inside the phone under the pillow */}
-      <Cue src={`${H}single-zombie-breath.mp3`} at={K.silence + 1.4} vol={0.32} duck={duck} />
+      <Cue src={`${H}single-zombie-breath.mp3`} at={K.silence + 1.4} vol={0.24} duck={duck} />
       <Cue src={`${F}wood-tak-2.wav`} at={s('s9p1-abhi').end + 1.2} vol={0.3} duck={duck} />
       <Cue src={`${F}wood-tak-2.wav`} at={s('s9p1-abhi').end + 2.3} vol={0.36} duck={duck} />
       <Cue src="sound/drones/suspense-mystery-bass.mp3" at={K.abhi} until={s('s9p1-abhi').end} vol={0.24} duck={duck} fadeIn={0.6} fadeOut={0.3} />
