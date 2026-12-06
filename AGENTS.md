@@ -66,6 +66,14 @@ Part 1 hi naye logon tak jaata hai. Baad ke parts zyadatar sirf followers dekhte
 - **Music sirf flashback mein**, aur "रुक जातीं" par ek dum cut.
 - **Rahat ka pal:** "हाँ माँ?" narrator ki aam awaaz mein → khaali aangan + hawa → peeche se asli awaaz + hard hit + kaan mein seeti.
 
+### S1 P1 ke 5 khambe (STRICT, user Dec 2026: "story 1 part 1 mein ye sab tha jo story 9 mein nahi tha")
+Har story ke har part mein ye paanchon hon. Script, voiceover aur animation teeno inke hisaab se banein.
+1. **Dar seedha primal ho.** Raat mein koi aapko bulaaye / pukaare, aisa dar jo viewer ko samajhna na pade, turant lage. Clever idea (jaise "aks 1 second late") hook mein akela mat rakho. Pehle primal dar (awaaz bulaati hai), phir clever idea.
+2. **Teen pukaar = natural countdown.** Bala teen baar bulaaye (pehli… doosri… teesri), har baar paas aur zyada bhavuk, aur ginti screen par dikhe (1/3 → 2/3 → 3/3). Niyam mein pehle bata do ki teesri baar kya hoga. Har story ki pukaar uski apni ho (S9: "इधर देख"), S1 ka "naam pukarna" copy nahi.
+3. **Sabse bada twist sahi jagah.** Teesri pukaar ke paas ek **asli insaan ki bilkul saadhi, neend bhari line** jo poori kahani palat de (S1: "आरू? इतनी रात को… किससे बात कर रहा है?"). Naqli awaaz bhavuk, asli saadhi. Lines S1 se copy nahi, story ki apni.
+4. **Cliffhanger niyam ko hi khatarnaak bana de.** Jo niyam bataya gaya tha, wahi jaal nikle ya aadha nikle (S1: "मैंने तुझे आधा ही नियम बताया था…"). Story ki apni line ho.
+5. **Loop trick.** Aakhri awaaz wahi khatre ki awaaz (same take) jo frame 0 par thi, aur aakhri shot frame 0 jaisa, taaki rewatch par phir dar lage.
+
 ### HAR PART = S1 P1 STANDARD (STRICT, user Dec 2026)
 User: *"jaise Story 1 Part 1 strong hai, waise hi har part ka video bane."* Ye checklist **har story ke har part** par lagu hai, P1 se finale tak (sirf P1 par nahi). Script likhte waqt, voiceover JSON banate waqt aur render se pehle review mein, har point **haan/na** mein jaancho. Ek bhi "na" ho to render mat karo; ya to theek karo, ya user se poochho.
 
@@ -288,6 +296,15 @@ User (Nov 2026): **"sound hi horror scene ko zyada horror banata hai"** aur **"m
    - Beech ke act se climax tak doosri layer: `sound/drones/creepy-organ-drone.mp3` (aadhe volume par).
    - Melodic music (piano, strings, orchestra) pehle jaisa sirf mood ke liye aur jhatke par cut. Drone ke aane se baaki beds dheeme karo taaki `audio_check` ka bed 8–16 dB wala niyam pass rahe.
    - Reference code: `DroneBed` / `DRONE_CURVE` in `src/s9p1/Part1.tsx` (S1 P1 original: `src/s1p1/Part1.tsx` line ~130).
+9. **Sirf S1 P1 ki awaazein (STRICT, user Dec 2026: "jo sound story 1 part 1 mein use hua wo hi use karna hai, no extra sound").** Har naye part ke music/SFX mein sirf ye 31 files (voiceover ke alawa kuch aur nahi):
+   - ambience: `sound/ambience/dark-room-tone.mp3`, `night-crickets-loop.mp3`, `scary-graveyard-wind.mp3`, `terror-night-ambiance.mp3`
+   - drones/music: `sound/drones/low-drone-loop.wav`, `creepy-organ-drone.mp3`, `drone-terror-ambience.mp3`, `sound/music/haunted-slow-orchestra.mp3`
+   - foley: `soundeffect/foley/clock-tick-tock.mp3`, `diya-flame-flutter.wav`, `dog-howl-distant.mp3`, `old-door-lock.mp3`, `owl-shriek.mp3`, `scary-wooden-door-opening.mp3`
+   - glitch: `soundeffect/glitch/glitch-static.mp3`, `power-cut.wav`
+   - human: `soundeffect/human/fast-heartbeat.mp3`, `single-heartbeat.mp3`, `sleep-breathing.mp3`, `slow-heartbeat.mp3`, `tinnitus-ring.wav`
+   - impacts: `soundeffect/impacts/cinematic-whoosh-deep-impact.mp3`, `glass-hit-suspense.mp3`, `hard-horror-hit.mp3`, `horror-impact.mp3`, `sub-boom.wav`
+   - risers: `soundeffect/risers/flame-out-swoosh.mp3`, `horror-swish.mp3`, `reverse-riser.wav`, `suspense-swell.mp3`, `terror-sweep.mp3`
+   Ye rule upar ke rule 2/3 ki lambi track-list se upar hai: koi aur music/foley chahiye to pehle user se poochho.
 
 ## Real Survival stories (YouTube, STRICT)
 

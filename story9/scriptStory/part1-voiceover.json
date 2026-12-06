@@ -49,8 +49,8 @@
       "fx": "ear",
       "pan": 0.15,
       "pauseBefore": 0.3,
-      "emotion": "low urgent midnight warning at the ear",
-      "text": "आज रात… फ़ोन की काली स्क्रीन में अपना चेहरा मत देखना।"
+      "emotion": "low urgent midnight warning at the ear, the quoted words almost whispered",
+      "text": "आज रात… अगर कोई कहे \"इधर देख\"… तो फ़ोन की काली स्क्रीन में मत देखना।"
     },
     {
       "id": "s9p1-hook2",
@@ -66,9 +66,9 @@
       "id": "s9p1-haveli",
       "scene": "haveli",
       "voice": "NARRATOR",
-      "pauseBefore": 1.5,
+      "pauseBefore": 1.0,
       "emotion": "quiet observant storyteller entering a dark old house",
-      "text": "दादा जी को गए… चार दिन हुए थे। हवेली के हर आईने पर सफ़ेद चादर बँधी थी… ताकि हम उनमें न देखें। और उनकी दीवार घड़ी… उनके जाने वाली रात से रुकी थी।"
+      "text": "दादा जी को गए… चार दिन हुए थे। हवेली के हर आईने पर सफ़ेद चादर बँधी थी… ताकि हम उनमें न देखें।"
     },
     {
       "id": "s9p1-niyam",
@@ -84,16 +84,25 @@
       "scene": "niyam",
       "voice": "DADI",
       "fx": "memory",
-      "pauseBefore": 1.6,
+      "pauseBefore": 1.1,
       "emotion": "lower, graver, slow, every word a warning",
       "text": "जिस रात देख लिया… एक बार हो या सौ बार… उस रात तेरा अक्स तुझसे एक सेकंड और देर से चलेगा। [pause] …सात सेकंड हुए… तो तू अंदर।",
       "captionText": "जिस रात देख लिया… एक बार हो या सौ बार… उस रात तेरा अक्स तुझसे एक सेकंड और देर से चलेगा। …सात सेकंड हुए… तो तू अंदर।"
     },
     {
+      "id": "s9p1-niyam3",
+      "scene": "niyam",
+      "voice": "DADI",
+      "fx": "memory",
+      "pauseBefore": 0.6,
+      "emotion": "low, slow, counting on her fingers, a warning",
+      "text": "वो तीन बार बुलाता है, कबीर… तीसरी बार… तेरे चेहरे के सामने।"
+    },
+    {
       "id": "s9p1-dobaje",
       "scene": "raat",
       "voice": "NARRATOR",
-      "pauseBefore": 0.9,
+      "pauseBefore": 0.6,
       "emotion": "hushed, night, curious dare turning uneasy",
       "text": "रात के दो बजे… मैंने सोचा, देखूँ तो सही। फ़ोन बंद किया… और उस काली स्क्रीन में… मेरा चेहरा था।"
     },
@@ -116,11 +125,22 @@
       "text": "देर से… एक पूरा सेकंड देर से।"
     },
     {
+      "id": "s9p1-call1",
+      "scene": "maa",
+      "voice": "DADA",
+      "fx": "far",
+      "source": "s9p1-open",
+      "text": "…इधर देख।",
+      "pauseBefore": 0.7,
+      "noCaption": true,
+      "emotion": "call 1/3, same far take as the open"
+    },
+    {
       "id": "s9p1-video",
       "scene": "maa",
       "voice": "DADA",
       "fx": "room",
-      "pauseBefore": 1.2,
+      "pauseBefore": 0.5,
       "emotion": "cheerful old grandfather in a happy home video, laughing",
       "text": "अरे इधर देख, बेटा… फ़ोटो खींच रही है तेरी माँ!"
     },
@@ -145,16 +165,16 @@
       "id": "s9p1-maa-screen",
       "scene": "maa",
       "voice": "NARRATOR",
-      "pauseBefore": 1,
+      "pauseBefore": 0.6,
       "emotion": "quiet, uneasy, noticing",
-      "text": "वीडियो ख़त्म होते ही… माँ अपनी काली स्क्रीन में… देर तक देखती रहीं। हर रात देखती थीं।"
+      "text": "माँ… हर रात अपनी काली स्क्रीन में… देर तक देखती थीं।"
     },
     {
       "id": "s9p1-door",
       "scene": "door",
       "voice": "DADA",
       "fx": "door",
-      "pauseBefore": 2.2,
+      "pauseBefore": 1.6,
       "emotion": "the same old man, closer now, behind cloth and wood, coaxing, warmer, more human",
       "text": "…कबीर… इधर देख।"
     },
@@ -165,7 +185,7 @@
       "fx": "ear",
       "pauseBefore": 0.6,
       "emotion": "cold realization, quick whisper",
-      "text": "वो आवाज़ वीडियो से नहीं आ रही थी। माँ का फ़ोन बंद था। और चिंकी… बिस्तर पर नहीं थी।"
+      "text": "वो आवाज़ वीडियो से नहीं थी। और चिंकी… बिस्तर पर नहीं थी।"
     },
     {
       "id": "s9p1-kothri",
@@ -189,7 +209,7 @@
       "scene": "shh",
       "voice": "NARRATOR",
       "fx": "ear",
-      "pauseBefore": 3.8,
+      "pauseBefore": 3.0,
       "emotion": "trembling whisper, barely breathing",
       "text": "आईने में… चिंकी के कंधे पर… किसी का हाथ था।"
     },
@@ -207,7 +227,7 @@
       "voice": "NARRATOR",
       "pauseBefore": 1,
       "emotion": "exhale, relieved, plain everyday voice",
-      "text": "रस्सी बँध गई थी। फ़ोन मैंने उल्टा करके तकिये के नीचे दबा दिया। अब घर में… कोई काँच खुला नहीं था।"
+      "text": "फ़ोन मैंने उल्टा करके तकिये के नीचे दबा दिया। अब घर में… कोई काँच खुला नहीं था।"
     },
     {
       "id": "s9p1-chinki",
@@ -215,7 +235,7 @@
       "voice": "CHINKI",
       "fx": "close",
       "pan": 0.25,
-      "pauseBefore": 3.8,
+      "pauseBefore": 3.2,
       "emotion": "sleepy little girl mumbling, completely ordinary, eyes closed",
       "text": "भैया… सो जाओ ना… दादा जी तकिये के नीचे से बोल रहे हैं।"
     },
@@ -236,23 +256,32 @@
       "pan": 0.25,
       "pauseBefore": 0.5,
       "emotion": "sleepy, matter-of-fact, yawning",
-      "text": "वही जो पहले बोले थे… आँखें बंद करके चादर खोल दे। अब कह रहे हैं… भैया को भी दिखा दे।"
+      "text": "वही जो पहले बोले थे… चादर खोल दे। अब कह रहे हैं… भैया को भी दिखा दे।"
     },
     {
       "id": "s9p1-close",
       "scene": "phone",
       "voice": "DADA",
       "fx": "close",
-      "pauseBefore": 3.8,
+      "pauseBefore": 3.3,
       "emotion": "very close, human, pleading, grandfatherly, tender and hungry at once, right in front of the face",
       "text": "कबीर… बेटा… बस एक बार… इधर देख… तेरा चेहरा देखना है।"
+    },
+    {
+      "id": "s9p1-maa-real",
+      "scene": "phone",
+      "voice": "MAA",
+      "fx": "room",
+      "pauseBefore": 0.9,
+      "emotion": "completely ordinary, half asleep, mumbling from her cot, not scared at all, flat",
+      "text": "कबीर? किससे बात कर रहा है? …दादा जी की आवाज़… मुझे भी आ रही है।"
     },
     {
       "id": "s9p1-haath",
       "scene": "cliff",
       "voice": "DADI",
       "fx": "close",
-      "pauseBefore": 1.8,
+      "pauseBefore": 1.6,
       "emotion": "out of breath, sharp, an old woman who knew all along",
       "text": "चादर सिर्फ़ इंसान का हाथ खोलता है, कबीर… इसीलिए वो चिंकी को बुलाता है।"
     },
@@ -270,7 +299,7 @@
       "scene": "cta",
       "voice": "NARRATOR",
       "fx": "ear",
-      "pauseBefore": 2.2,
+      "pauseBefore": 1.8,
       "emotion": "whisper",
       "text": "भाग 2… ठीक यहीं से शुरू होगा। फ़ॉलो कर लो।",
       "captionText": "भाग 2… ठीक यहीं से शुरू होगा। Follow कर लो।"

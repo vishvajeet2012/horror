@@ -4,16 +4,16 @@
     "file": 2.439
   },
   "s9p1-hook": {
-    "speech": 3.167,
-    "file": 3.225
+    "speech": 4.612,
+    "file": 4.632
   },
   "s9p1-hook2": {
     "speech": 3.688,
     "file": 3.764
   },
   "s9p1-haveli": {
-    "speech": 9.441,
-    "file": 9.554
+    "speech": 6.43,
+    "file": 6.5
   },
   "s9p1-niyam": {
     "speech": 10.427,
@@ -22,6 +22,10 @@
   "s9p1-niyam2": {
     "speech": 9.935,
     "file": 10.434
+  },
+  "s9p1-niyam3": {
+    "speech": 6.109,
+    "file": 6.568
   },
   "s9p1-dobaje": {
     "speech": 6.854,
@@ -34,6 +38,10 @@
   "s9p1-der": {
     "speech": 2.213,
     "file": 2.213
+  },
+  "s9p1-call1": {
+    "speech": 0.84,
+    "file": 2.439
   },
   "s9p1-video": {
     "speech": 4.727,
@@ -48,16 +56,16 @@
     "file": 3.262
   },
   "s9p1-maa-screen": {
-    "speech": 5.071,
-    "file": 5.245
+    "speech": 3.593,
+    "file": 3.718
   },
   "s9p1-door": {
     "speech": 2.437,
     "file": 2.533
   },
   "s9p1-nahi": {
-    "speech": 5.751,
-    "file": 5.786
+    "speech": 3.419,
+    "file": 3.419
   },
   "s9p1-kothri": {
     "speech": 1.677,
@@ -76,8 +84,8 @@
     "file": 4.386
   },
   "s9p1-rahat": {
-    "speech": 6.129,
-    "file": 6.263
+    "speech": 4.683,
+    "file": 4.807
   },
   "s9p1-chinki": {
     "speech": 5.831,
@@ -88,12 +96,16 @@
     "file": 1.695
   },
   "s9p1-abhi": {
-    "speech": 8.564,
-    "file": 8.578
+    "speech": 6.449,
+    "file": 6.449
   },
   "s9p1-close": {
     "speech": 7.68,
     "file": 7.693
+  },
+  "s9p1-maa-real": {
+    "speech": 6.793,
+    "file": 7.171
   },
   "s9p1-haath": {
     "speech": 5.985,

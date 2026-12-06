@@ -69,7 +69,10 @@ export const K = {
   ripple: s8WordAt(tl, 's9p1-niyam', 'पानी', s('s9p1-niyam').start + 5.5) - 0.2,
   saat: s8WordAt(tl, 's9p1-niyam2', 'सात', s('s9p1-niyam2').start + 6) - 0.3,
   close: s('s9p1-close').start,
-  js3: s('s9p1-close').end + 0.35,
+  niyam3: s('s9p1-niyam3').start - 0.15,
+  call1: s('s9p1-call1').start,
+  maaReal: s('s9p1-maa-real').start - 0.25,
+  js3: s('s9p1-maa-real').end + 0.35, // call 3 -> Maa's plain sleepy line -> the palm
   flip: s('s9p1-haath').start - 0.5,
   tak: s('s9p1-chaadar').end + 0.5,
   black: s('s9p1-chaadar').end + 0.65,
@@ -121,6 +124,7 @@ const Shot: React.FC<{ t: number }> = ({ t }) => {
   if (t < K.rahat) return <S9KothriScene t={t} cover={0.5 + 0.5 * s8Prog(t, K.bandhi + 0.5, K.bandhi + 3.2)} chinki={t < K.bandhi + 3.4} />;
   if (t < K.chinki) return <S9CotScene t={t} mode="relief" lamp={0.6} clockRun={t >= K.silence} />;
   if (t < K.abhi) return <S9CotScene t={t} mode="chinki" lamp={0.55} clockRun />;
+  if (t >= K.maaReal && t < K.js3 - 0.25) return <S9CotScene t={t} mode="maa" maaPhone={0.22} lamp={0.45} />;
   if (t < K.flip) {
     return <S9PhoneFaceScene t={t} chinkiHold lanternLight={0.4} hand={s8Prog(t, K.js3 - 0.08, K.js3 + 0.2)} smear={s8Prog(t, K.js3 + 0.1, K.js3 + 0.6)} stare={t >= K.close ? 0.6 : 0} />;
   }
@@ -155,101 +159,90 @@ const DroneBed: React.FC<{ src: string; from: number; to: number; gain: number; 
 );
 
 const SoundDesign: React.FC = () => {
+  // Sound rule 9: ONLY the 31 sounds S1 P1 used (plus the voiceover). Nothing else.
   const F = 'soundeffect/foley/';
   const G = 'soundeffect/glitch/';
   const H = 'soundeffect/human/';
   const I = 'soundeffect/impacts/';
   const R = 'soundeffect/risers/';
   const SCARES = [K.js1, K.js2, K.js3];
-  const Cue: React.FC<Omit<React.ComponentProps<typeof S8Cue>, 'scares'>> = (p) => <S8Cue {...p} scares={SCARES} bedGain={0.27} />; // other beds x0.5: the constant S1-style drone now fills the gaps (bed must stay 8-16 dB under voice)
+  const Cue: React.FC<Omit<React.ComponentProps<typeof S8Cue>, 'scares'>> = (p) => <S8Cue {...p} scares={SCARES} bedGain={0.27} />; // other beds x0.5 under the constant drone (bed 8-16 dB under voice)
   return (
     <>
       <S8VoiceTracks tlData={typedData} />
-      {/* the never-ending drone (S1 P1 style) + a creepy organ layer from the door call to the black */}
+      {/* the never-ending S1 drone + organ layer from the door call */}
       <DroneBed src="sound/drones/low-drone-loop.wav" from={0} to={END} gain={1} scares={SCARES} />
       <DroneBed src="sound/drones/creepy-organ-drone.mp3" from={K.door} to={K.black} gain={0.5} scares={SCARES} />
-      {/* continuous night: crickets + room tone (never digital zero) */}
-      <Cue src="sound/ambience/night-crickets-loop.mp3" at={0} until={K.door} vol={0.14} duck={duck} loop />
+      {/* night: room tone always; crickets + sleep breathing like S1's night; terror ambience from the door call */}
       <Cue src="sound/ambience/dark-room-tone.mp3" at={0} until={END} vol={0.18} duck={duck} loop />
-      <Cue src="sound/ambience/soft-wind-interior.mp3" at={K.door} until={K.rahat} vol={0.14} duck={duck} loop fadeIn={0.8} />
-      <Cue src="sound/ambience/night-crickets-loop.mp3" at={SEAM} until={END} vol={0.14} duck={duck} loop />
+      <Cue src="sound/ambience/night-crickets-loop.mp3" at={0} until={K.door} vol={0.16} duck={duck} loop />
+      <Cue src={`${H}sleep-breathing.mp3`} at={K.raat} until={K.palak} vol={0.3} duck={duck} loop fadeIn={0.8} />
+      <Cue src="sound/ambience/terror-night-ambiance.mp3" at={K.door} until={K.rahat} vol={0.2} duck={duck} fadeIn={1} />
+      <Cue src="sound/ambience/night-crickets-loop.mp3" at={SEAM} until={END} vol={0.16} duck={duck} loop />
 
-      {/* music in every act; cut on silent beats */}
-      <Cue src="sound/music/xanthos-drone.mp3" at={0.3} until={K.title} vol={0.3} duck={duck} fadeIn={0.4} />
-      <Cue src={`${I}sub-boom.wav`} at={K.title} vol={0.6} duck={duck} />
-      <Cue src="sound/music/haunted-slow-orchestra.mp3" at={K.title} until={K.niyam} vol={0.3} duck={duck} fadeIn={0.2} fadeOut={0.8} />
-      <Cue src={`${F}razai-drag.wav`} at={K.haveli + 3} until={K.haveli + 6} vol={0.3} duck={duck} />
-      <Cue src="sound/music/piano-horror.mp3" at={K.niyam} until={s('s9p1-niyam2').end} vol={0.3} duck={duck} loop fadeIn={0.6} fadeOut={0.2} />
-      <Cue src={`${F}diya-flame-flutter.wav`} at={K.niyam} until={K.raat} vol={0.4} duck={duck} />
+      {/* open + title (S1's opening drone and title hit) */}
+      <Cue src="sound/drones/drone-terror-ambience.mp3" at={0.2} until={K.title + 0.3} vol={0.26} duck={duck} fadeIn={1.5} fadeOut={0.3} />
+      <Cue src={`${I}glass-hit-suspense.mp3`} at={K.hookEnd - 0.4} vol={0.5} duck={duck} />
+      <Cue src={`${I}sub-boom.wav`} at={K.title} vol={0.7} duck={duck} />
+      <Cue src={`${I}cinematic-whoosh-deep-impact.mp3`} at={K.title} vol={0.45} duck={duck} />
+      <Cue src={`${G}glitch-static.mp3`} at={K.title + 0.03} vol={0.25} duck={duck} />
+      <Cue src={`${F}dog-howl-distant.mp3`} at={K.haveli + 2} vol={0.14} duck={duck} />
+
+      {/* Dadi's memory: music only in the flashback (S1), cut dead after the rule */}
+      <Cue src="sound/music/haunted-slow-orchestra.mp3" at={K.niyam} until={s('s9p1-niyam3').end + 0.05} vol={0.34} duck={duck} fadeIn={1.2} />
+      <Cue src={`${F}diya-flame-flutter.wav`} at={K.niyam} until={K.raat} vol={0.4} duck={duck} loop />
       <Cue src={`${I}glass-hit-suspense.mp3`} at={K.flame} vol={0.55} duck={duck} />
-      <Cue src={`${F}well-drip.wav`} at={K.ripple} vol={0.55} duck={duck} />
-      <Cue src={`${F}creaky-wood.mp3`} at={K.saat} until={K.saat + 2.4} vol={0.55} duck={duck} />
-      <Cue src={`${F}thread-pull.wav`} at={K.saat + 0.1} vol={0.6} duck={duck} />
-      <Cue src="sound/music/selpan-drone.mp3" at={K.raat} until={K.palak} vol={0.22} duck={duck} fadeIn={0.8} fadeOut={0.4} />
-      <Cue src={`${F}notif-ping.wav`} at={K.screenOff - 0.05} vol={0.35} duck={duck} />
+      <Cue src={`${R}suspense-swell.mp3`} at={K.saat - 0.2} vol={0.35} duck={duck} />
+      <Cue src={`${F}old-door-lock.mp3`} at={K.saat + 0.2} vol={0.35} duck={duck} />
+      <Cue src={`${R}flame-out-swoosh.mp3`} at={s('s9p1-niyam3').end + 0.05} vol={0.45} duck={duck} />
+      <Cue src={`${G}power-cut.wav`} at={K.screenOff - 0.05} vol={0.3} duck={duck} />
 
-      {/* JS1: one heartbeat, then the late blink */}
+      {/* JS1: one heartbeat, then the late blink; the grin */}
       <Cue src={`${H}single-heartbeat.mp3`} at={s('s9p1-palak').end + 0.05} vol={0.55} duck={duck} />
       <Cue src={`${R}horror-swish.mp3`} at={K.js1 - 0.35} until={K.js1 + 0.1} vol={0.5} duck={duck} />
       <Cue src={`${I}hard-horror-hit.mp3`} at={K.js1} until={K.js1 + 1.6} vol={1} duck={duck} fadeOut={0.4} />
       <Cue src={`${I}sub-boom.wav`} at={K.js1} vol={1} duck={duck} />
-      <Cue src={`${F}earth-thud.wav`} at={K.js1 + 2.1} vol={0.6} duck={duck} />
-      {/* 18+: the reflection's jaw cracks open into the grin */}
-      <Cue src={`${F}neck-creak.wav`} at={K.js1 + 0.5} vol={0.7} duck={duck} />
-      <Cue src={`${F}bone-snap.wav`} at={K.js1 + 0.85} vol={0.6} duck={duck} />
+      <Cue src={`${G}glitch-static.mp3`} at={K.js1 + 0.6} vol={0.35} duck={duck} />
       <Cue src={`${H}tinnitus-ring.wav`} at={K.js1 + 0.3} until={K.maa} vol={0.14} duck={duck} fadeOut={0.6} />
 
-      {/* Maa's grief: tapis score under the video */}
-      <Cue src="sound/music/tapis-score.mp3" at={K.maa} until={K.door - 0.3} vol={0.26} duck={duck} loop fadeIn={1} fadeOut={0.8} />
-      <Cue src={`${H}sad-crying.mp3`} at={K.maa + 2} until={K.maaScreen + 4} vol={0.07} duck={duck} fadeIn={1} fadeOut={1} />
-      <Cue src={`${G}call-end.wav`} at={K.maaScreen - 0.1} vol={0.3} duck={duck} />
+      {/* call 1 (far) -> mistaken for Maa's old video; S1's orchestra, soft */}
+      <Cue src="sound/music/haunted-slow-orchestra.mp3" at={K.maa} until={K.door - 0.3} vol={0.22} duck={duck} fadeIn={1} fadeOut={0.8} />
+      <Cue src={`${F}owl-shriek.mp3`} at={K.maaScreen + 1.5} vol={0.1} duck={duck} />
 
-      {/* door call -> kothri walk */}
-      <Cue src="sound/music/echoes-drone.mp3" at={K.door} until={K.js2 - 1.5} vol={0.26} duck={duck} loop fadeIn={0.8} fadeOut={0.3} />
-      <Cue src={`${F}barefoot-steps.wav`} at={K.kothri} until={K.kona + 1} vol={0.45} duck={duck} />
-      <Cue src={`${F}slow-floorboard-creak.mp3`} at={K.kothri + 1.2} vol={0.4} duck={duck} />
-      <Cue src={`${F}thread-pull.wav`} at={K.kona + 1.5} vol={0.35} duck={duck} />
+      {/* call 2 at the door -> kothri */}
+      <Cue src={`${F}old-door-lock.mp3`} at={K.door - 0.6} vol={0.4} duck={duck} />
+      <Cue src={`${F}scary-wooden-door-opening.mp3`} at={K.kothri + 0.3} vol={0.6} duck={duck} />
+      <Cue src="sound/ambience/scary-graveyard-wind.mp3" at={K.kothri + 0.5} until={K.js2 - 1.6} vol={0.3} duck={duck} fadeIn={0.4} fadeOut={0.4} />
 
-      {/* JS2 🤫: silent hand + shh, then the sub-hit and a glass crack */}
+      {/* JS2 🤫: silent hand, then the sub-hit */}
       <Cue src={`${I}sub-boom.wav`} at={K.js2 + 0.5} vol={1} duck={duck} />
-      <Cue src={`${G}glass-crack.wav`} at={K.js2 + 0.5} vol={0.75} duck={duck} />
-      <Cue src={`${H}whispers.mp3`} at={K.js2 + 0.6} until={K.bandhi} vol={0.18} duck={duck} fadeOut={0.5} />
-      <Cue src="sound/music/delirium-drone.mp3" at={K.js2 + 0.6} until={K.rahat} vol={0.24} duck={duck} fadeIn={0.4} fadeOut={0.5} />
-      <Cue src={`${F}thread-pull.wav`} at={K.bandhi + 0.8} vol={0.5} duck={duck} />
-      <Cue src={`${F}barefoot-steps.wav`} at={K.bandhi + 3} until={K.rahat + 0.5} vol={0.5} duck={duck} />
-      <Cue src={`${H}strong-breathing.mp3`} at={K.bandhi} until={K.rahat + 2} vol={0.28} duck={duck} fadeOut={0.6} />
+      <Cue src={`${I}glass-hit-suspense.mp3`} at={K.js2 + 0.5} vol={0.8} duck={duck} />
+      <Cue src={`${R}terror-sweep.mp3`} at={K.js2 + 0.7} vol={0.3} duck={duck} />
+      <Cue src={`${H}fast-heartbeat.mp3`} at={K.bandhi} until={K.rahat + 1.5} vol={0.3} duck={duck} loop fadeOut={0.6} />
 
-      {/* false relief, then the silence weapon: the stopped clock starts ticking */}
-      <Cue src="sound/drones/cinematic-room-tone.mp3" at={K.rahat} until={K.silence} vol={0.2} duck={duck} fadeOut={0.3} />
+      {/* false relief, then the silence weapon: the stopped clock starts ticking (S1: clock + heartbeat) */}
       <Cue src={`${F}clock-tick-tock.mp3`} at={K.silence} until={K.js3} vol={0.42} duck={duck} loop />
       <Cue src={`${H}slow-heartbeat.mp3`} at={K.silence} until={K.js3 - 0.1} vol={0.45} duck={duck} loop />
-      <Cue src={`${H}child-breath.wav`} at={K.chinki - 1.5} until={K.abhi} vol={0.2} duck={duck} />
-      {/* 18+: in the silence, a wet old breath right at the ear; before JS3, a nail tapping from inside the phone under the pillow */}
-      <Cue src={`${H}single-zombie-breath.mp3`} at={K.silence + 1.4} vol={0.24} duck={duck} />
-      <Cue src={`${F}wood-tak-2.wav`} at={s('s9p1-abhi').end + 1.2} vol={0.3} duck={duck} />
-      <Cue src={`${F}wood-tak-2.wav`} at={s('s9p1-abhi').end + 2.3} vol={0.36} duck={duck} />
-      <Cue src="sound/drones/suspense-mystery-bass.mp3" at={K.abhi} until={s('s9p1-abhi').end} vol={0.24} duck={duck} fadeIn={0.6} fadeOut={0.3} />
+      <Cue src={`${H}sleep-breathing.mp3`} at={K.chinki - 1.5} until={K.abhi} vol={0.22} duck={duck} />
+      <Cue src={`${R}suspense-swell.mp3`} at={K.abhi} vol={0.3} duck={duck} />
 
-      {/* 18+: Dada's close plea doubled by a slowed, deeper copy of itself (the hunger under the love) */}
-      <Sequence from={Math.round(s('s9p1-close').start * 30)} durationInFrames={Math.round((K.js3 - s('s9p1-close').start) * 30)}>
+      {/* call 3 doubled by a slowed, deeper copy of itself */}
+      <Sequence from={Math.round(s('s9p1-close').start * 30)} durationInFrames={Math.round((s('s9p1-close').end + 0.3 - s('s9p1-close').start) * 30)}>
         <Html5Audio src={staticFile('story9/voiceover/part1/fx/s9p1-close.wav')} playbackRate={0.84} volume={0.3} />
       </Sequence>
-      {/* JS3: palm out of the screen */}
-      <Cue src={`${R}thriller-impact-swell.mp3`} at={K.js3 - 0.85} until={K.js3 + 0.05} vol={0.75} duck={duck} />
-      <Cue src={`${I}hard-horror-hit-low.wav`} at={K.js3} vol={1} duck={duck} />
+
+      {/* JS3: right after Maa's plain line, the palm out of the screen */}
+      <Cue src={`${R}reverse-riser.wav`} at={K.js3 - 0.9} until={K.js3 + 0.05} vol={0.6} duck={duck} />
+      <Cue src={`${I}horror-impact.mp3`} at={K.js3} vol={1} duck={duck} />
+      <Cue src={`${I}hard-horror-hit.mp3`} at={K.js3} vol={0.9} duck={duck} />
       <Cue src={`${I}glass-hit-suspense.mp3`} at={K.js3} vol={1} duck={duck} />
       <Cue src={`${I}sub-boom.wav`} at={K.js3} vol={1} duck={duck} />
-      <Cue src={`${F}glass-slide.wav`} at={K.js3 + 0.05} vol={0.8} duck={duck} />
-      {/* 18+: long nails dragging down the inside of the glass, a dead man's breath behind it */}
-      <Cue src={`${F}nail-scratch.wav`} at={K.js3 + 0.4} until={K.js3 + 1.6} vol={0.5} duck={duck} fadeOut={0.3} />
-      <Cue src={`${H}gasping-zombie.mp3`} at={K.js3 + 0.6} until={K.flip - 0.4} vol={0.1} duck={duck} fadeOut={0.4} />
       <Cue src={`${H}tinnitus-ring.wav`} at={K.js3 + 0.3} until={K.flip + 1} vol={0.14} duck={duck} fadeOut={0.5} />
 
       {/* Dadi + cliff "टक" */}
-      <Cue src={`${F}slow-floorboard-creak.mp3`} at={K.flip - 0.6} vol={0.5} duck={duck} />
-      <Cue src={`${F}wood-hit.mp3`} at={K.flip + 0.45} vol={0.9} duck={duck} />
-      <Cue src="sound/drones/drone-terror-ambience.mp3" at={K.flip + 0.6} until={K.tak} vol={0.26} duck={duck} fadeIn={0.8} fadeOut={0.2} />
-      <Cue src={`${F}wood-tak.wav`} at={K.tak} vol={1} duck={duck} />
+      <Cue src={`${I}sub-boom.wav`} at={K.flip + 0.45} vol={0.6} duck={duck} />
+      <Cue src="sound/drones/drone-terror-ambience.mp3" at={K.flip + 0.6} until={K.tak} vol={0.24} duck={duck} fadeIn={0.8} fadeOut={0.2} />
+      <Cue src={`${F}old-door-lock.mp3`} at={K.tak} vol={0.9} duck={duck} />
       <Cue src={`${I}glass-hit-suspense.mp3`} at={K.tak + 0.02} vol={0.85} duck={duck} />
       <Cue src="sound/music/haunted-slow-orchestra.mp3" at={K.black + 0.4} until={SEAM} vol={0.32} duck={duck} fadeIn={0.8} fadeOut={0.4} />
     </>
@@ -273,7 +266,7 @@ export const S9Part1: React.FC = () => {
   const inEnd = t >= K.cta && t < SEAM;
   const counter = t >= K.js1 + 1.6 ? '🔴 देरी: 1/7' : t >= K.raat ? 'देरी: 0/7' : undefined;
   const capTop =
-    t < K.title ? 1560 : (t >= K.niyam && t < K.raat) ? 380 : (t >= K.raat && t < K.maa) || (t >= K.abhi && t < K.flip) ? 1600 : (t >= K.kona && t < K.rahat) ? 1700 : t >= K.flip ? 420 : 1140;
+    t >= K.maaReal && t < K.js3 ? 1700 : t >= K.niyam3 && t < K.raat ? 1560 : t < K.title ? 1560 : (t >= K.niyam && t < K.raat) ? 380 : (t >= K.raat && t < K.maa) || (t >= K.abhi && t < K.flip) ? 1600 : (t >= K.kona && t < K.rahat) ? 1700 : t >= K.flip ? 420 : 1140;
 
   return (
     <AbsoluteFill style={{ background: '#030304' }}>
@@ -299,12 +292,12 @@ export const S9Part1: React.FC = () => {
         seam={SEAM}
         end={END}
         cta={K.cta}
-        line1="आज रात… फ़ोन की काली स्क्रीन में अपना चेहरा मत देखना।"
+        line1="आज रात… कोई कहे ‘इधर देख’… तो फ़ोन की काली स्क्रीन में मत देखना।"
         line2Red="वो साथ में झपका?"
         line1Size={84}
         top={380}
       />
-      <S8TitleCard t={t} start={K.title} end={K.titleEnd} title="आईना मत देखना" partLabel="PART 1" subLabel="पहली देरी" counterLabel="देरी: 0/7" />
+      <S8TitleCard t={t} start={K.title} end={K.titleEnd} title="आईना मत देखना" partLabel="PART 1" subLabel="पहली देरी" counterLabel="देरी: 0/7 · इधर देख 0/3" />
       {!inEnd && counter && t < K.black && !(t >= K.js1 - 1.2 && t < K.js1 + 1.6) && (
         <S8Pill label={counter} opacity={1} red={t >= K.js1} size={t >= K.js1 + 1.6 && t < K.js1 + 3.4 ? 64 : 46} />
       )}
@@ -313,6 +306,19 @@ export const S9Part1: React.FC = () => {
           7 = अंदर
         </div>
       )}
+      {/* S1 pillar 2: three calls = a countdown the viewer counts along (Dadi set it up: the 3rd is in front of your face) */}
+      {(() => {
+        const calls: [number, number, string][] = [
+          [K.niyam3, s('s9p1-niyam3').end, 'इधर देख · 0/3'],
+          [K.call1, K.call1 + 2.4, 'इधर देख · 1/3'],
+          [s('s9p1-door').start, s('s9p1-door').start + 2.6, 'इधर देख · 2/3'],
+          [K.close, K.close + 3.0, 'इधर देख · 3/3'],
+        ];
+        const c = calls.find(([a0, b0]) => t >= a0 && t < b0);
+        if (!c) return null;
+        const pop = Math.min(1, (t - c[0]) / 0.18);
+        return <S8Pill label={c[2]} opacity={pop} top={340} red={c[2] !== 'इधर देख · 0/3'} size={c[2].endsWith('3/3') ? 70 : 60} />;
+      })()}
       <S8EndCard
         t={t}
         cta={K.cta}
