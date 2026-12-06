@@ -72,7 +72,7 @@ export const K = {
   niyam3: s('s9p1-niyam3').start - 0.15,
   call1: s('s9p1-call1').start,
   maaReal: s('s9p1-maa-real').start - 0.25,
-  js3: s('s9p1-maa-real').end + 0.8, // call 3 -> Maa's plain sleepy line -> the palm
+  js3: s('s9p1-maa-real').end + 2.6, // call 3 -> Maa's plain sleepy line -> the palm
   flip: s('s9p1-haath').start - 0.5,
   tak: s('s9p1-chaadar').end + 0.5,
   black: s('s9p1-chaadar').end + 0.65,

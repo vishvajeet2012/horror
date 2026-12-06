@@ -174,7 +174,7 @@
       "scene": "door",
       "voice": "DADA",
       "fx": "door",
-      "pauseBefore": 1.6,
+      "pauseBefore": 1.3,
       "emotion": "the same old man, closer now, behind cloth and wood, coaxing, warmer, more human",
       "text": "…कबीर… इधर देख।"
     },
@@ -235,7 +235,7 @@
       "voice": "CHINKI",
       "fx": "close",
       "pan": 0.25,
-      "pauseBefore": 3.2,
+      "pauseBefore": 3.0,
       "emotion": "sleepy little girl mumbling, completely ordinary, eyes closed",
       "text": "भैया… सो जाओ ना… दादा जी तकिये के नीचे से बोल रहे हैं।"
     },
@@ -263,7 +263,7 @@
       "scene": "phone",
       "voice": "DADA",
       "fx": "close",
-      "pauseBefore": 3.3,
+      "pauseBefore": 3.0,
       "emotion": "very close, human, pleading, grandfatherly, tender and hungry at once, right in front of the face",
       "text": "कबीर… बेटा… बस एक बार… इधर देख… तेरा चेहरा देखना है।"
     },
@@ -281,7 +281,7 @@
       "scene": "cliff",
       "voice": "DADI",
       "fx": "close",
-      "pauseBefore": 2.2,
+      "pauseBefore": 4.0,
       "emotion": "out of breath, sharp, an old woman who knew all along",
       "text": "चादर सिर्फ़ इंसान का हाथ खोलता है, कबीर… इसीलिए वो चिंकी को बुलाता है।"
     },

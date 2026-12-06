@@ -1,7 +1,7 @@
 {
   "fps": 30,
-  "duration": 176.477,
-  "durationInFrames": 5295,
+  "duration": 177.477,
+  "durationInFrames": 5325,
   "segments": [
     {
       "id": "s9p1-open",
@@ -588,19 +588,19 @@
       "scene": "door",
       "file": "story9/voiceover/part1/fx/s9p1-door.wav",
       "overlay": false,
-      "start": 83.368,
-      "end": 85.805,
+      "start": 83.068,
+      "end": 85.505,
       "fileDuration": 2.533,
       "captions": [
         {
           "text": "…कबीर…",
-          "start": 83.368,
-          "end": 84.587
+          "start": 83.068,
+          "end": 84.287
         },
         {
           "text": "इधर देख।",
-          "start": 84.587,
-          "end": 85.805
+          "start": 84.287,
+          "end": 85.505
         }
       ]
     },
@@ -611,34 +611,34 @@
       "scene": "door",
       "file": "story9/voiceover/part1/fx/s9p1-nahi.wav",
       "overlay": false,
-      "start": 86.405,
-      "end": 89.824,
+      "start": 86.105,
+      "end": 89.524,
       "fileDuration": 3.419,
       "captions": [
         {
           "text": "वो आवाज़ वीडियो",
-          "start": 86.405,
-          "end": 87.244
+          "start": 86.105,
+          "end": 86.944
         },
         {
           "text": "से नहीं थी।",
-          "start": 87.244,
-          "end": 87.953
+          "start": 86.944,
+          "end": 87.653
         },
         {
           "text": "और चिंकी…",
-          "start": 87.953,
-          "end": 88.727
+          "start": 87.653,
+          "end": 88.427
         },
         {
           "text": "बिस्तर पर",
-          "start": 88.727,
-          "end": 89.243
+          "start": 88.427,
+          "end": 88.943
         },
         {
           "text": "नहीं थी।",
-          "start": 89.243,
-          "end": 89.824
+          "start": 88.943,
+          "end": 89.524
         }
       ]
     },
@@ -649,19 +649,19 @@
       "scene": "kothri",
       "file": "story9/voiceover/part1/fx/s9p1-kothri.wav",
       "overlay": false,
-      "start": 90.624,
-      "end": 92.301,
+      "start": 90.324,
+      "end": 92.001,
       "fileDuration": 1.855,
       "captions": [
         {
           "text": "मैं लालटेन लेकर",
-          "start": 90.624,
-          "end": 91.462
+          "start": 90.324,
+          "end": 91.162
         },
         {
           "text": "कोठरी तक गया।",
-          "start": 91.462,
-          "end": 92.301
+          "start": 91.162,
+          "end": 92.001
         }
       ]
     },
@@ -672,49 +672,49 @@
       "scene": "kothri",
       "file": "story9/voiceover/part1/fx/s9p1-kona.wav",
       "overlay": false,
-      "start": 93.301,
-      "end": 99.635,
+      "start": 93.001,
+      "end": 99.335,
       "fileDuration": 6.334,
       "captions": [
         {
           "text": "चादर की रस्सी",
-          "start": 93.301,
-          "end": 94.034
+          "start": 93.001,
+          "end": 93.734
         },
         {
           "text": "खुली पड़ी थी।",
-          "start": 94.034,
-          "end": 94.901
+          "start": 93.734,
+          "end": 94.601
         },
         {
           "text": "पास में एक",
-          "start": 94.901,
-          "end": 95.435
+          "start": 94.601,
+          "end": 95.135
         },
         {
           "text": "पीढ़ा रखा था…",
-          "start": 95.435,
-          "end": 96.435
+          "start": 95.135,
+          "end": 96.135
         },
         {
           "text": "और चिंकी…",
-          "start": 96.435,
-          "end": 97.235
+          "start": 96.135,
+          "end": 96.935
         },
         {
           "text": "आँखें बंद किए…",
-          "start": 97.235,
-          "end": 98.302
+          "start": 96.935,
+          "end": 98.002
         },
         {
           "text": "आईने के सामने",
-          "start": 98.302,
-          "end": 99.035
+          "start": 98.002,
+          "end": 98.735
         },
         {
           "text": "खड़ी थी।",
-          "start": 99.035,
-          "end": 99.635
+          "start": 98.735,
+          "end": 99.335
         }
       ]
     },
@@ -725,34 +725,34 @@
       "scene": "shh",
       "file": "story9/voiceover/part1/fx/s9p1-shh.wav",
       "overlay": false,
-      "start": 102.635,
-      "end": 105.908,
+      "start": 102.335,
+      "end": 105.608,
       "fileDuration": 3.353,
       "captions": [
         {
           "text": "आईने में…",
-          "start": 102.635,
-          "end": 103.528
+          "start": 102.335,
+          "end": 103.228
         },
         {
           "text": "चिंकी के",
-          "start": 103.528,
-          "end": 104.048
+          "start": 103.228,
+          "end": 103.748
         },
         {
           "text": "कंधे पर…",
-          "start": 104.048,
-          "end": 104.867
+          "start": 103.748,
+          "end": 104.567
         },
         {
           "text": "किसी का",
-          "start": 104.867,
-          "end": 105.313
+          "start": 104.567,
+          "end": 105.013
         },
         {
           "text": "हाथ था।",
-          "start": 105.313,
-          "end": 105.908
+          "start": 105.013,
+          "end": 105.608
         }
       ]
     },
@@ -763,29 +763,29 @@
       "scene": "relief",
       "file": "story9/voiceover/part1/fx/s9p1-bandhi.wav",
       "overlay": false,
-      "start": 106.908,
-      "end": 111.171,
+      "start": 106.608,
+      "end": 110.871,
       "fileDuration": 4.386,
       "captions": [
         {
           "text": "आँखें बंद करके",
-          "start": 106.908,
-          "end": 107.838
+          "start": 106.608,
+          "end": 107.538
         },
         {
           "text": "रस्सी बाँधी…",
-          "start": 107.838,
-          "end": 109.001
+          "start": 107.538,
+          "end": 108.701
         },
         {
           "text": "चिंकी को उठाया…",
-          "start": 109.001,
-          "end": 110.318
+          "start": 108.701,
+          "end": 110.018
         },
         {
           "text": "और भाग आया।",
-          "start": 110.318,
-          "end": 111.171
+          "start": 110.018,
+          "end": 110.871
         }
       ]
     },
@@ -796,39 +796,39 @@
       "scene": "relief",
       "file": "story9/voiceover/part1/fx/s9p1-rahat.wav",
       "overlay": false,
-      "start": 112.171,
-      "end": 116.854,
+      "start": 111.871,
+      "end": 116.554,
       "fileDuration": 4.807,
       "captions": [
         {
           "text": "फ़ोन मैंने उल्टा",
-          "start": 112.171,
-          "end": 113.094
+          "start": 111.871,
+          "end": 112.794
         },
         {
           "text": "करके तकिये के",
-          "start": 113.094,
-          "end": 113.82
+          "start": 112.794,
+          "end": 113.52
         },
         {
           "text": "नीचे दबा दिया।",
-          "start": 113.82,
-          "end": 114.743
+          "start": 113.52,
+          "end": 114.443
         },
         {
           "text": "अब घर में…",
-          "start": 114.743,
-          "end": 115.535
+          "start": 114.443,
+          "end": 115.235
         },
         {
           "text": "कोई काँच खुला",
-          "start": 115.535,
-          "end": 116.26
+          "start": 115.235,
+          "end": 115.96
         },
         {
           "text": "नहीं था।",
-          "start": 116.26,
-          "end": 116.854
+          "start": 115.96,
+          "end": 116.554
         }
       ]
     },
@@ -839,34 +839,34 @@
       "scene": "chinki",
       "file": "story9/voiceover/part1/fx/s9p1-chinki.wav",
       "overlay": false,
-      "start": 120.054,
-      "end": 125.885,
+      "start": 119.554,
+      "end": 125.385,
       "fileDuration": 5.845,
       "captions": [
         {
           "text": "भैया…",
-          "start": 120.054,
-          "end": 121.063
+          "start": 119.554,
+          "end": 120.563
         },
         {
           "text": "सो जाओ ना…",
-          "start": 121.063,
-          "end": 122.409
+          "start": 120.563,
+          "end": 121.909
         },
         {
           "text": "दादा जी तकिये",
-          "start": 122.409,
-          "end": 123.642
+          "start": 121.909,
+          "end": 123.142
         },
         {
           "text": "के नीचे से",
-          "start": 123.642,
-          "end": 124.539
+          "start": 123.142,
+          "end": 124.039
         },
         {
           "text": "बोल रहे हैं।",
-          "start": 124.539,
-          "end": 125.885
+          "start": 124.039,
+          "end": 125.385
         }
       ]
     },
@@ -877,19 +877,19 @@
       "scene": "chinki",
       "file": "story9/voiceover/part1/fx/s9p1-kab.wav",
       "overlay": false,
-      "start": 126.385,
-      "end": 128.015,
+      "start": 125.885,
+      "end": 127.515,
       "fileDuration": 1.695,
       "captions": [
         {
           "text": "क्या…",
-          "start": 126.385,
-          "end": 127.084
+          "start": 125.885,
+          "end": 126.584
         },
         {
           "text": "बोल रहे हैं?",
-          "start": 127.084,
-          "end": 128.015
+          "start": 126.584,
+          "end": 127.515
         }
       ]
     },
@@ -900,44 +900,44 @@
       "scene": "chinki",
       "file": "story9/voiceover/part1/fx/s9p1-abhi.wav",
       "overlay": false,
-      "start": 128.515,
-      "end": 134.964,
+      "start": 128.015,
+      "end": 134.464,
       "fileDuration": 6.449,
       "captions": [
         {
           "text": "वही जो पहले",
-          "start": 128.515,
-          "end": 129.422
+          "start": 128.015,
+          "end": 128.922
         },
         {
           "text": "बोले थे…",
-          "start": 129.422,
-          "end": 130.53
+          "start": 128.922,
+          "end": 130.03
         },
         {
           "text": "चादर खोल दे।",
-          "start": 130.53,
-          "end": 131.739
+          "start": 130.03,
+          "end": 131.239
         },
         {
           "text": "अब कह",
-          "start": 131.739,
-          "end": 132.143
+          "start": 131.239,
+          "end": 131.643
         },
         {
           "text": "रहे हैं…",
-          "start": 132.143,
-          "end": 133.251
+          "start": 131.643,
+          "end": 132.751
         },
         {
           "text": "भैया को भी",
-          "start": 133.251,
-          "end": 134.057
+          "start": 132.751,
+          "end": 133.557
         },
         {
           "text": "दिखा दे।",
-          "start": 134.057,
-          "end": 134.964
+          "start": 133.557,
+          "end": 134.464
         }
       ]
     },
@@ -948,39 +948,39 @@
       "scene": "phone",
       "file": "story9/voiceover/part1/fx/s9p1-close.wav",
       "overlay": false,
-      "start": 138.264,
-      "end": 145.944,
+      "start": 137.464,
+      "end": 145.144,
       "fileDuration": 7.693,
       "captions": [
         {
           "text": "कबीर…",
-          "start": 138.264,
-          "end": 139.416
+          "start": 137.464,
+          "end": 138.616
         },
         {
           "text": "बेटा…",
-          "start": 139.416,
-          "end": 140.568
+          "start": 138.616,
+          "end": 139.768
         },
         {
           "text": "बस एक बार…",
-          "start": 140.568,
-          "end": 142.104
+          "start": 139.768,
+          "end": 141.304
         },
         {
           "text": "इधर देख…",
-          "start": 142.104,
-          "end": 143.512
+          "start": 141.304,
+          "end": 142.712
         },
         {
           "text": "तेरा चेहरा",
-          "start": 143.512,
-          "end": 144.664
+          "start": 142.712,
+          "end": 143.864
         },
         {
           "text": "देखना है।",
-          "start": 144.664,
-          "end": 145.944
+          "start": 143.864,
+          "end": 145.144
         }
       ]
     },
@@ -991,44 +991,44 @@
       "scene": "phone",
       "file": "story9/voiceover/part1/fx/s9p1-maa-real.wav",
       "overlay": false,
-      "start": 146.844,
-      "end": 153.637,
+      "start": 146.044,
+      "end": 152.837,
       "fileDuration": 7.171,
       "captions": [
         {
           "text": "कबीर?",
-          "start": 146.844,
-          "end": 147.664
+          "start": 146.044,
+          "end": 146.864
         },
         {
           "text": "किससे बात कर",
-          "start": 147.664,
-          "end": 148.835
+          "start": 146.864,
+          "end": 148.035
         },
         {
           "text": "रहा है?",
-          "start": 148.835,
-          "end": 149.772
+          "start": 148.035,
+          "end": 148.972
         },
         {
           "text": "…दादा जी",
-          "start": 149.772,
-          "end": 150.475
+          "start": 148.972,
+          "end": 149.675
         },
         {
           "text": "की आवाज़…",
-          "start": 150.475,
-          "end": 151.88
+          "start": 149.675,
+          "end": 151.08
         },
         {
           "text": "मुझे भी आ",
-          "start": 151.88,
-          "end": 152.7
+          "start": 151.08,
+          "end": 151.9
         },
         {
           "text": "रही है।",
-          "start": 152.7,
-          "end": 153.637
+          "start": 151.9,
+          "end": 152.837
         }
       ]
     },
@@ -1039,39 +1039,39 @@
       "scene": "cliff",
       "file": "story9/voiceover/part1/fx/s9p1-haath.wav",
       "overlay": false,
-      "start": 155.837,
-      "end": 161.822,
+      "start": 156.837,
+      "end": 162.822,
       "fileDuration": 5.989,
       "captions": [
         {
           "text": "चादर सिर्फ़",
-          "start": 155.837,
-          "end": 156.802
+          "start": 156.837,
+          "end": 157.802
         },
         {
           "text": "इंसान का हाथ",
-          "start": 156.802,
-          "end": 157.768
+          "start": 157.802,
+          "end": 158.768
         },
         {
           "text": "खोलता है,",
-          "start": 157.768,
-          "end": 158.443
+          "start": 158.768,
+          "end": 159.443
         },
         {
           "text": "कबीर…",
-          "start": 158.443,
-          "end": 159.312
+          "start": 159.443,
+          "end": 160.312
         },
         {
           "text": "इसीलिए वो चिंकी",
-          "start": 159.312,
-          "end": 160.567
+          "start": 160.312,
+          "end": 161.567
         },
         {
           "text": "को बुलाता है।",
-          "start": 160.567,
-          "end": 161.822
+          "start": 161.567,
+          "end": 162.822
         }
       ]
     },
@@ -1082,44 +1082,44 @@
       "scene": "cliff",
       "file": "story9/voiceover/part1/fx/s9p1-chaadar.wav",
       "overlay": false,
-      "start": 162.322,
-      "end": 169.849,
+      "start": 163.322,
+      "end": 170.849,
       "fileDuration": 7.541,
       "captions": [
         {
           "text": "चादर इसलिए नहीं",
-          "start": 162.322,
-          "end": 163.501
+          "start": 163.322,
+          "end": 164.501
         },
         {
           "text": "बाँधी थी",
-          "start": 163.501,
-          "end": 164.136
+          "start": 164.501,
+          "end": 165.136
         },
         {
           "text": "कि हम अंदर",
-          "start": 164.136,
-          "end": 164.861
+          "start": 165.136,
+          "end": 165.861
         },
         {
           "text": "न देखें…",
-          "start": 164.861,
-          "end": 165.859
+          "start": 165.861,
+          "end": 166.859
         },
         {
           "text": "इसलिए बाँधी थी…",
-          "start": 165.859,
-          "end": 167.4
+          "start": 166.859,
+          "end": 168.4
         },
         {
           "text": "कि अंदर वाला…",
-          "start": 167.4,
-          "end": 168.761
+          "start": 168.4,
+          "end": 169.761
         },
         {
           "text": "बाहर न देखे।",
-          "start": 168.761,
-          "end": 169.849
+          "start": 169.761,
+          "end": 170.849
         }
       ]
     },
@@ -1130,29 +1130,29 @@
       "scene": "cta",
       "file": "story9/voiceover/part1/fx/s9p1-cta.wav",
       "overlay": false,
-      "start": 171.649,
-      "end": 174.507,
+      "start": 172.649,
+      "end": 175.507,
       "fileDuration": 2.954,
       "captions": [
         {
           "text": "भाग 2…",
-          "start": 171.649,
-          "end": 172.261
+          "start": 172.649,
+          "end": 173.261
         },
         {
           "text": "ठीक यहीं से",
-          "start": 172.261,
-          "end": 172.874
+          "start": 173.261,
+          "end": 173.874
         },
         {
           "text": "शुरू होगा।",
-          "start": 172.874,
-          "end": 173.622
+          "start": 173.874,
+          "end": 174.622
         },
         {
           "text": "Follow कर लो।",
-          "start": 173.622,
-          "end": 174.507
+          "start": 174.622,
+          "end": 175.507
         }
       ]
     },
@@ -1163,8 +1163,8 @@
       "scene": "loop",
       "file": "story9/voiceover/part1/fx/s9p1-loop.wav",
       "overlay": false,
-      "start": 175.337,
-      "end": 176.177,
+      "start": 176.337,
+      "end": 177.177,
       "fileDuration": 2.439,
       "captions": []
     }
@@ -1208,47 +1208,47 @@
     {
       "id": "door",
       "start": 82.118,
-      "end": 90.174
+      "end": 89.874
     },
     {
       "id": "kothri",
-      "start": 90.174,
-      "end": 99.985
+      "start": 89.874,
+      "end": 99.685
     },
     {
       "id": "shh",
-      "start": 99.985,
-      "end": 106.258
+      "start": 99.685,
+      "end": 105.958
     },
     {
       "id": "relief",
-      "start": 106.258,
-      "end": 117.204
+      "start": 105.958,
+      "end": 116.904
     },
     {
       "id": "chinki",
-      "start": 117.204,
-      "end": 135.314
+      "start": 116.904,
+      "end": 134.814
     },
     {
       "id": "phone",
-      "start": 135.314,
-      "end": 153.987
+      "start": 134.814,
+      "end": 153.187
     },
     {
       "id": "cliff",
-      "start": 153.987,
-      "end": 170.199
+      "start": 153.187,
+      "end": 171.199
     },
     {
       "id": "cta",
-      "start": 170.199,
-      "end": 174.857
+      "start": 171.199,
+      "end": 175.857
     },
     {
       "id": "loop",
-      "start": 174.857,
-      "end": 176.477
+      "start": 175.857,
+      "end": 177.477
     }
   ]
 }
