@@ -25,8 +25,10 @@ export const S9BoyFace: React.FC<{
   fill?: string;
   rim?: string;
   mouth?: number;
-}> = ({ x, y, s = 1, eyes = 1, stare = 0, fill = '#16222f', rim = S9_GLASS, mouth = 0 }) => {
+  grin?: number;
+}> = ({ x, y, s = 1, eyes = 1, stare = 0, fill = '#16222f', rim = S9_GLASS, mouth = 0, grin = 0 }) => {
   const ey = 6 * c01(eyes);
+  const g = c01(grin);
   return (
     <g transform={`translate(${x} ${y}) scale(${s})`}>
       {/* shoulders */}
@@ -49,7 +51,7 @@ export const S9BoyFace: React.FC<{
           {eyes > 0.08 ? (
             <>
               <path d={`M -24 0 Q 0 ${-ey * 2.6} 24 0 Q 0 ${ey * 2.6} -24 0 Z`} fill={stare > 0.05 ? '#dfe9f2' : '#9fb4c7'} opacity={0.55 + 0.45 * stare} />
-              <circle cx={0} cy={0} r={Math.max(1, ey * 1.4)} fill="#04070b" />
+              <circle cx={0} cy={0} r={Math.max(1, ey * 1.4 * (1 - 0.7 * g))} fill="#04070b" />
               {stare > 0.05 && <circle cx={4} cy={-3} r={3} fill="#fff" opacity={stare} />}
             </>
           ) : (
@@ -59,7 +61,34 @@ export const S9BoyFace: React.FC<{
       ))}
       {/* nose + mouth */}
       <path d="M 0 0 L -8 52 L 6 56" stroke="#5f7a92" strokeWidth={3} fill="none" opacity={0.5} />
-      <path d={`M -26 92 Q 0 ${100 + mouth * 22} 26 92`} stroke="#5f7a92" strokeWidth={4} fill="none" opacity={0.6} />
+      {g < 0.02 ? (
+        <path d={`M -26 92 Q 0 ${100 + mouth * 22} 26 92`} stroke="#5f7a92" strokeWidth={4} fill="none" opacity={0.6} />
+      ) : (
+        // the reflection's smile: stretches past where a mouth can go, corners pulled up toward the eyes,
+        // an old man's yellowed teeth with gaps (not Kabir's), skin tearing thin at the corners. No blood.
+        <g>
+          <path
+            d={`M ${-26 - 70 * g} ${92 - 70 * g} Q 0 ${100 + 70 * g} ${26 + 70 * g} ${92 - 70 * g} Q 0 ${100 + 20 * g} ${-26 - 70 * g} ${92 - 70 * g} Z`}
+            fill="#020304"
+            stroke="#5f7a92"
+            strokeWidth={3}
+            strokeOpacity={0.7}
+          />
+          {Array.from({ length: 11 }).map((_, i) => {
+            // hang each tooth from the upper lip curve (quadratic: corners at yc, control at 100 + 20g)
+            const W = 26 + 70 * g, yc = 92 - 70 * g, cy = 100 + 20 * g;
+            const tau = 0.08 + (i / 10) * 0.84;
+            const tx = -W + 2 * W * tau;
+            const ty = (1 - tau) * (1 - tau) * yc + 2 * tau * (1 - tau) * cy + tau * tau * yc;
+            return i === 3 || i === 8 ? null : (
+              <rect key={i} x={tx - 6} y={ty - 1} width={11} height={14 * g + 3} rx={2} fill="#b8ae8c" opacity={0.85} />
+            );
+          })}
+          {[-1, 1].map((sd) => (
+            <path key={sd} d={`M ${sd * (26 + 70 * g)} ${92 - 70 * g} l ${sd * 14 * g} ${-18 * g} M ${sd * (26 + 62 * g)} ${92 - 60 * g} l ${sd * 16 * g} ${-6 * g}`} stroke="#7c95ab" strokeWidth={2} opacity={0.7 * g} />
+          ))}
+        </g>
+      )}
     </g>
   );
 };
@@ -134,8 +163,9 @@ export const S9Mirror: React.FC<{
 };
 
 // An old palm pressing flat against glass from the other side: spread fingers, silver ring with a red stone.
-export const S9GlassHand: React.FC<{ x: number; y: number; s?: number; press?: number }> = ({ x, y, s = 1, press = 1 }) => {
+export const S9GlassHand: React.FC<{ x: number; y: number; s?: number; press?: number; rot?: number }> = ({ x, y, s = 1, press = 1, rot = 0 }) => {
   const p = c01(press);
+  const r = c01(rot);
   return (
     <g transform={`translate(${x} ${y}) scale(${s * (0.75 + 0.25 * p)})`} opacity={0.25 + 0.75 * p}>
       <path
@@ -153,6 +183,18 @@ export const S9GlassHand: React.FC<{ x: number; y: number; s?: number; press?: n
         <ellipse key={i} cx={cx} cy={cy} rx={13} ry={18} fill="#f4f8fb" opacity={0.55 * p} />
       ))}
       <path d="M -60 40 Q -10 70 50 30" stroke="#7d8a95" strokeWidth={3} fill="none" opacity={0.6} />
+      {/* four days in the ground: grey-green mottling, long cracked yellow nails grown past the fingertips */}
+      {r > 0.01 && (
+        <g opacity={r}>
+          {[[-60, -20, 26], [10, -10, 34], [-20, 60, 22], [50, -120, 16], [-90, -90, 14], [30, 90, 18]].map(([cx, cy, rr], i) => (
+            <ellipse key={i} cx={cx} cy={cy} rx={rr} ry={rr * 0.7} fill="#5d6b58" opacity={0.55} />
+          ))}
+          {[[-104, -168, -112, -236], [-46, -232, -48, -300], [9, -254, 12, -326], [61, -226, 72, -292], [112, -128, 136, -176]].map(([x1, y1, x2, y2], i) => (
+            <path key={i} d={`M ${x1 - 7} ${y1} Q ${(x1 + x2) / 2 + 10} ${(y1 + y2) / 2} ${x2} ${y2} L ${x1 + 7} ${y1} Z`} fill="#7d6c3a" stroke="#2e2510" strokeWidth={2} />
+          ))}
+          <path d="M -40 -60 q 30 20 70 -4 M -30 0 q 40 18 80 -8" stroke="#46523f" strokeWidth={3} fill="none" opacity={0.7} />
+        </g>
+      )}
       {/* silver ring, red stone (Dada ji) */}
       <rect x={-6} y={-112} width={28} height={14} rx={6} fill="#d8dde2" stroke="#6b737a" strokeWidth={2} />
       <circle cx={8} cy={-105} r={7} fill={S9_RED} />
@@ -226,7 +268,9 @@ export const S9PhoneFaceScene: React.FC<{
   lanternLight?: number;
   chinkiHold?: boolean;
   lunge?: number;
-}> = ({ t, refEyes = 1, stare = 0, screen = 0, drop = 0, hand = 0, roomBehind = true, lanternLight = 0.7, chinkiHold = false, lunge = 0 }) => {
+  grin?: number;
+  smear?: number;
+}> = ({ t, refEyes = 1, stare = 0, screen = 0, drop = 0, hand = 0, roomBehind = true, lanternLight = 0.7, chinkiHold = false, lunge = 0, grin = 0, smear = 0 }) => {
   const d = c01(drop);
   const breathe = Math.sin(t * 1.4) * 4;
   return (
@@ -251,9 +295,23 @@ export const S9PhoneFaceScene: React.FC<{
             </g>
           )}
           <g transform={`rotate(${-9 * c01(lunge)} 0 40)`}>
-            <S9BoyFace x={0} y={40 + 30 * c01(lunge)} s={1.05 + 0.32 * c01(lunge)} eyes={refEyes} stare={stare} />
+            <S9BoyFace x={0} y={40 + 30 * c01(lunge)} s={1.05 + 0.32 * c01(lunge)} eyes={refEyes} stare={stare} grin={grin} />
           </g>
-          {hand > 0.01 && <S9GlassHand x={10} y={10} s={1.35} press={hand} />}
+          {hand > 0.01 && <S9GlassHand x={10} y={10} s={1.35} press={hand} rot={1} />}
+          {smear > 0.01 && (
+            <g opacity={c01(smear)}>
+              {/* the glass bulged outward where it pressed: crack star + greasy finger streaks */}
+              {Array.from({ length: 9 }).map((_, i) => {
+                const a = (i / 9) * Math.PI * 2 + 0.3;
+                const L = 120 + (i % 3) * 70;
+                return <path key={i} d={`M 10 -40 L ${10 + Math.cos(a) * L * 0.5} ${-40 + Math.sin(a) * L * 0.5 + 8} L ${10 + Math.cos(a) * L} ${-40 + Math.sin(a) * L}`} stroke="#dbe7f0" strokeWidth={2.5} fill="none" opacity={0.6} />;
+              })}
+              <circle cx={10} cy={-40} r={60} fill="none" stroke="#dbe7f0" strokeWidth={2} opacity={0.35} />
+              {[-70, -20, 30, 80].map((dx, i) => (
+                <path key={`s${i}`} d={`M ${dx} ${-250 + i * 8} C ${dx + 6} -120 ${dx - 8} 40 ${dx + 4} ${180 + i * 30}`} stroke="#9aa89a" strokeWidth={14} fill="none" opacity={0.18} strokeLinecap="round" />
+              ))}
+            </g>
+          )}
         </S9Phone>
         {chinkiHold ? (
           <g>

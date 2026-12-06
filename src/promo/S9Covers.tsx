@@ -21,7 +21,7 @@ const COVER_TEXT: Record<Part, { pill: string; line1: string; line2: string; sto
 
 const Picture: React.FC<{ part: Part; story?: boolean }> = ({ story = false }) => (
   <g transform={`translate(0 ${story ? 120 : 20})`}>
-    <S9PhoneFaceScene t={1.2} refEyes={1} stare={1} lanternLight={0.8} />
+    <S9PhoneFaceScene t={1.2} refEyes={1} stare={1} grin={0.85} lanternLight={0.8} />
   </g>
 );
 
@@ -38,6 +38,7 @@ export const S9Cover: React.FC<{ part: Part }> = ({ part }) => {
       <Vignette strength={0.5} />
       <div style={{ ...center, top: 262, fontFamily: FONT.title, fontSize: 150, color: '#f4f4f4', textShadow: OUTLINE, lineHeight: 1.15 }}>आईना मत देखना</div>
       <div style={{ ...center, top: 462, fontFamily: FONT.caption, fontWeight: 800, fontSize: 70, color: '#ff3b3b', textShadow: redGlow, letterSpacing: 2 }}>PART {part}</div>
+      <div style={{ position: 'absolute', left: 760, top: 466, width: 104, height: 104, borderRadius: 52, border: `6px solid ${RED}`, background: 'rgba(10,4,6,0.85)', color: '#fff', fontFamily: FONT.caption, fontWeight: 800, fontSize: 40, display: 'flex', alignItems: 'center', justifyContent: 'center', textShadow: OUTLINE }}>18+</div>
       <div style={{ ...center, top: 570, display: 'flex', justifyContent: 'center' }}>
         <div style={{ fontFamily: FONT.caption, fontWeight: 800, fontSize: 46, color: '#fff', padding: '6px 30px', borderRadius: 14, border: `4px solid ${RED}`, background: 'rgba(120,10,16,0.6)', textShadow: OUTLINE }}>🔴 {c.pill}</div>
       </div>

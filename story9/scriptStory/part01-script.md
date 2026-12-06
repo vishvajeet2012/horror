@@ -87,3 +87,11 @@ v2 = independent review (Dec 2026) ke 5 fixes: Chinki insaani haath, ginti /7 ka
 - "इधर देख" = asli Dada ka 1984 se pehle ka takiya-kalaam; aks ne nakal ki (P2 mein ek line).
 - Chinki ne aankhein band rakhi thi, isliye uski deri 0.
 - Length 174.4s, AGENTS rule 9 (2:45–2:55) ke andar. JS1 pill par 1.8s bada "देरी: 1/7" + "7 = अंदर".
+
+## 18+ pass (user, Dec 2026: "horror 18+ disturbing")
+Timing aur lines nahi badli. Khoon/gore nahi, Chinki par kuch disturbing nahi (Instagram reach + bachcha).
+- JS1: late blink ke baad phone 1s haath mein rehta hai; aks ka muh kaanon tak khinch kar Dada ke peele, toote daanton wali muskaan banta hai (jabde ki chatak: neck-creak + bone-snap), phir phone girta hai.
+- 119–123 sannate mein kaan ke paas geeli boodhi saans; JS3 se pehle takiye ke neeche phone mein andar se do "टक".
+- Dada ki close line ke neeche usi take ki dheemi (0.84x), bhaari copy: pyaar ke neeche bhookh.
+- JS3 hatheli: chaar din purani, sadi hui (hari-sleti dhabbe, lambe mude peele nakhoon); dabav se kaanch chatakta hai, ungliyon ki chiknai ki lakeeren rehti hain; nakhoon andar se kaanch par ghisatte hain + saans.
+- Cover par 18+ badge.

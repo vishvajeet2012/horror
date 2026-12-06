@@ -6,7 +6,7 @@
 // clock starts, 3.8s ticking -> Chinki: "…दादा जी तकिये के नीचे से बोल रहे हैं।" -> she turns the black screen to him -> 3s tick-tick ->
 // "कबीर… बेटा… बस एक बार… इधर देख।" -> JS3 palm presses out of the screen -> Dadi flips it -> "टक" -> CTA -> loop.
 import React from 'react';
-import { AbsoluteFill, useCurrentFrame, useVideoConfig } from 'remotion';
+import { AbsoluteFill, Html5Audio, Sequence, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import tlData from '../generated/S9P1.json';
 import { makeTimeline, type TimelineData } from '../lib/timeline';
 import { Camera, ColorFlash, Flicker, Grain, Vignette } from '../lib/effects';
@@ -95,11 +95,13 @@ const Shot: React.FC<{ t: number }> = ({ t }) => {
     // his blink at "पलक"; the reflection keeps staring one heartbeat, then blinks (JS1), then stares
     const refEyes = t >= K.js1 - 0.05 && t < K.js1 + 0.2 ? 0 : 1;
     const stare = t >= K.js1 + 0.2 ? 1 : 0;
-    const drop = s8Prog(t, K.js1 + 0.45, K.js1 + 1.3);
+    const drop = s8Prog(t, K.js1 + 1.45, K.js1 + 2.15);
     const lunge = s8Prog(t, K.js1 + 0.2, K.js1 + 0.45);
-    return <S9PhoneFaceScene t={t} screen={screen} refEyes={refEyes} stare={stare} drop={drop} lunge={lunge} />;
+    // 18+ pass: as the phone falls, the reflection's mouth stretches into Dada's dentures grin (jaw crack)
+    const grin = s8Prog(t, K.js1 + 0.5, K.js1 + 1.05);
+    return <S9PhoneFaceScene t={t} screen={screen} refEyes={refEyes} stare={stare} drop={drop} lunge={lunge} grin={grin} />;
   }
-  if (t < K.maa) return <S9PhoneFaceScene t={t} drop={1} stare={1} lanternLight={0.35} />;
+  if (t < K.maa) return <S9PhoneFaceScene t={t} drop={1} stare={1} grin={1} lanternLight={0.35} />;
   if (t < K.maaScreen) return <S9CotScene t={t} mode="maa" maaPhone={1} />;
   if (t < K.door) return <S9CotScene t={t} mode="maa" maaPhone={0.22} lamp={0.4} />;
   if (t < K.chinkiGone) return <S9CorridorScene t={t} sway={0.8} lit={0.55} />; // the call: kothri door ajar at the end
@@ -119,7 +121,7 @@ const Shot: React.FC<{ t: number }> = ({ t }) => {
   if (t < K.chinki) return <S9CotScene t={t} mode="relief" lamp={0.6} clockRun={t >= K.silence} />;
   if (t < K.abhi) return <S9CotScene t={t} mode="chinki" lamp={0.55} clockRun />;
   if (t < K.flip) {
-    return <S9PhoneFaceScene t={t} chinkiHold lanternLight={0.4} hand={s8Prog(t, K.js3 - 0.08, K.js3 + 0.2)} stare={t >= K.close ? 0.6 : 0} />;
+    return <S9PhoneFaceScene t={t} chinkiHold lanternLight={0.4} hand={s8Prog(t, K.js3 - 0.08, K.js3 + 0.2)} smear={s8Prog(t, K.js3 + 0.1, K.js3 + 0.6)} stare={t >= K.close ? 0.6 : 0} />;
   }
   if (t < K.black) return <S9FlipScene t={t} press={s8Prog(t, K.flip, K.flip + 0.5)} tak={t >= K.tak ? 1 - s8Prog(t, K.tak, K.tak + 0.3) : 0} />;
   if (t < K.cta) return <rect width={1080} height={1920} fill="#020204" />;
@@ -133,7 +135,7 @@ const SoundDesign: React.FC = () => {
   const I = 'soundeffect/impacts/';
   const R = 'soundeffect/risers/';
   const SCARES = [K.js1, K.js2, K.js3];
-  const Cue: React.FC<Omit<React.ComponentProps<typeof S8Cue>, 'scares'>> = (p) => <S8Cue {...p} scares={SCARES} bedGain={0.39} />; // beds x0.72: v1 render bed was 6.7 dB under voice (needs 8-16)
+  const Cue: React.FC<Omit<React.ComponentProps<typeof S8Cue>, 'scares'>> = (p) => <S8Cue {...p} scares={SCARES} bedGain={0.37} />; // beds x0.69: v1 render bed was 6.7 dB under voice (needs 8-16)
   return (
     <>
       <S8VoiceTracks tlData={typedData} />
@@ -163,7 +165,10 @@ const SoundDesign: React.FC = () => {
       <Cue src={`${R}horror-swish.mp3`} at={K.js1 - 0.35} until={K.js1 + 0.1} vol={0.5} duck={duck} />
       <Cue src={`${I}hard-horror-hit.mp3`} at={K.js1} until={K.js1 + 1.6} vol={1} duck={duck} fadeOut={0.4} />
       <Cue src={`${I}sub-boom.wav`} at={K.js1} vol={1} duck={duck} />
-      <Cue src={`${F}earth-thud.wav`} at={K.js1 + 1.25} vol={0.6} duck={duck} />
+      <Cue src={`${F}earth-thud.wav`} at={K.js1 + 2.1} vol={0.6} duck={duck} />
+      {/* 18+: the reflection's jaw cracks open into the grin */}
+      <Cue src={`${F}neck-creak.wav`} at={K.js1 + 0.5} vol={0.7} duck={duck} />
+      <Cue src={`${F}bone-snap.wav`} at={K.js1 + 0.85} vol={0.6} duck={duck} />
       <Cue src={`${H}tinnitus-ring.wav`} at={K.js1 + 0.3} until={K.maa} vol={0.14} duck={duck} fadeOut={0.6} />
 
       {/* Maa's grief: tapis score under the video */}
@@ -191,14 +196,25 @@ const SoundDesign: React.FC = () => {
       <Cue src={`${F}clock-tick-tock.mp3`} at={K.silence} until={K.js3} vol={0.55} duck={duck} loop />
       <Cue src={`${H}slow-heartbeat.mp3`} at={K.silence} until={K.js3 - 0.1} vol={0.45} duck={duck} loop />
       <Cue src={`${H}child-breath.wav`} at={K.chinki - 1.5} until={K.abhi} vol={0.2} duck={duck} />
+      {/* 18+: in the silence, a wet old breath right at the ear; before JS3, a nail tapping from inside the phone under the pillow */}
+      <Cue src={`${H}single-zombie-breath.mp3`} at={K.silence + 1.4} vol={0.32} duck={duck} />
+      <Cue src={`${F}wood-tak-2.wav`} at={s('s9p1-abhi').end + 1.2} vol={0.3} duck={duck} />
+      <Cue src={`${F}wood-tak-2.wav`} at={s('s9p1-abhi').end + 2.3} vol={0.36} duck={duck} />
       <Cue src="sound/drones/suspense-mystery-bass.mp3" at={K.abhi} until={s('s9p1-abhi').end} vol={0.24} duck={duck} fadeIn={0.6} fadeOut={0.3} />
 
+      {/* 18+: Dada's close plea doubled by a slowed, deeper copy of itself (the hunger under the love) */}
+      <Sequence from={Math.round(s('s9p1-close').start * 30)} durationInFrames={Math.round((K.js3 - s('s9p1-close').start) * 30)}>
+        <Html5Audio src={staticFile('story9/voiceover/part1/fx/s9p1-close.wav')} playbackRate={0.84} volume={0.3} />
+      </Sequence>
       {/* JS3: palm out of the screen */}
       <Cue src={`${R}thriller-impact-swell.mp3`} at={K.js3 - 0.85} until={K.js3 + 0.05} vol={0.75} duck={duck} />
       <Cue src={`${I}hard-horror-hit-low.wav`} at={K.js3} vol={1} duck={duck} />
       <Cue src={`${I}glass-hit-suspense.mp3`} at={K.js3} vol={1} duck={duck} />
       <Cue src={`${I}sub-boom.wav`} at={K.js3} vol={1} duck={duck} />
       <Cue src={`${F}glass-slide.wav`} at={K.js3 + 0.05} vol={0.8} duck={duck} />
+      {/* 18+: long nails dragging down the inside of the glass, a dead man's breath behind it */}
+      <Cue src={`${F}nail-scratch.wav`} at={K.js3 + 0.4} until={K.js3 + 1.6} vol={0.5} duck={duck} fadeOut={0.3} />
+      <Cue src={`${H}gasping-zombie.mp3`} at={K.js3 + 0.6} until={K.flip - 0.4} vol={0.16} duck={duck} fadeOut={0.4} />
       <Cue src={`${H}tinnitus-ring.wav`} at={K.js3 + 0.3} until={K.flip + 1} vol={0.14} duck={duck} fadeOut={0.5} />
 
       {/* Dadi + cliff "टक" */}
