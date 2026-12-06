@@ -76,6 +76,7 @@ export const K = {
   flip: s('s9p1-haath').start - 0.5,
   tak: s('s9p1-chaadar').end + 0.5,
   black: s('s9p1-chaadar').end + 0.65,
+  aadhaHit: s('s9p1-aadha').end + 0.85, // S1P1 cliff: half the rule -> reverse riser -> hit in the dark
   cta: s('s9p1-cta').start - 0.15,
 };
 
@@ -243,7 +244,11 @@ const SoundDesign: React.FC = () => {
       <Cue src="sound/drones/drone-terror-ambience.mp3" at={K.flip + 0.6} until={K.tak} vol={0.24} duck={duck} fadeIn={0.8} fadeOut={0.2} />
       <Cue src={`${F}old-door-lock.mp3`} at={K.tak} vol={0.9} duck={duck} />
       <Cue src={`${I}glass-hit-suspense.mp3`} at={K.tak + 0.02} vol={0.85} duck={duck} />
-      <Cue src="sound/music/haunted-slow-orchestra.mp3" at={K.black + 0.4} until={SEAM} vol={0.32} duck={duck} fadeIn={0.8} fadeOut={0.4} />
+      {/* Dadi whispers "आधा ही नियम" around the head in the dark -> reverse riser -> hit */}
+      <Cue src={`${R}reverse-riser.wav`} at={K.aadhaHit - 0.8} until={K.aadhaHit + 0.05} vol={0.3} duck={duck} />
+      <Cue src={`${I}hard-horror-hit.mp3`} at={K.aadhaHit} vol={0.85} duck={duck} />
+      <Cue src={`${I}sub-boom.wav`} at={K.aadhaHit} vol={0.9} duck={duck} />
+      <Cue src="sound/music/haunted-slow-orchestra.mp3" at={K.aadhaHit + 0.3} until={SEAM} vol={0.32} duck={duck} fadeIn={0.8} fadeOut={0.4} />
     </>
   );
 };
@@ -253,7 +258,7 @@ export const S9Part1: React.FC = () => {
   const { fps } = useVideoConfig();
   const t = frame / fps;
   const hit = (a: number) => t >= a && t < a + 0.45;
-  const shake = hit(K.js1) || hit(K.js3) ? 28 : hit(K.js2 + 0.5) ? 14 : t >= K.tak && t < K.tak + 0.2 ? 10 : 2;
+  const shake = hit(K.js1) || hit(K.js3) ? 28 : hit(K.js2 + 0.5) ? 14 : t >= K.tak && t < K.tak + 0.2 ? 10 : hit(K.aadhaHit) ? 14 : 2;
   const camPush =
     t >= K.raat && t < K.js1
       ? s8Prog(t, K.raat, K.js1)

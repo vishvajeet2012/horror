@@ -1,6 +1,6 @@
 # Story 9 · आईना मत देखना · PART 1 — "पहली देरी"
 
-Ginti: **देरी 0/7 → 1/7**, **इधर देख 0/3 → 3/3** · length **177.5s (2:57.5)** · Bible: `series-bible.md`
+Ginti: **देरी 0/7 → 1/7**, **इधर देख 0/3 → 3/3** · length **182.0s (3:02)** · Bible: `series-bible.md`
 Audio source of truth: `part1-voiceover.json` (ye doc usse 100% sync; time `src/generated/S9P1.json` se). Code: `src/s9p1/Part1.tsx`, scenes `src/lib/s9-scenes.tsx`.
 Ek jagah (haveli: kamra + kothri), ek raat, ek niyam. 18+ disturbing (body-horror, gore nahi, Chinki par kuch nahi). Review: user ke kehne par is version ka review nahi hua.
 
@@ -10,7 +10,8 @@ Ek jagah (haveli: kamra + kothri), ek raat, ek niyam. 18+ disturbing (body-horro
 | 1 | Primal dar | Frame 0 par Dada ki door se "…इधर देख", phir hook: "आज रात… अगर कोई कहे ‘इधर देख’… तो फ़ोन की काली स्क्रीन में मत देखना।" Bulane wali awaaz pehle, clever idea (late aks) baad mein |
 | 2 | Teen pukaar = countdown | Dadi: "वो तीन बार बुलाता है… तीसरी बार… तेरे चेहरे के सामने।" Pukaar 1 (62s, far, Maa ka video samjhi gayi) → 2 (83s, darwaza) → 3 (138s, chehre ke saamne). Screen par 0/3 → 1/3 → 2/3 → 3/3 |
 | 3 | Sabse bada twist sahi jagah | Teesri pukaar ke theek baad Maa ki saadhi, neend bhari line: "कबीर? किससे बात कर रहा है? …दादा जी की आवाज़… मुझे भी आ रही है।" (awaaz sach hai, aur Maa bhi sun rahi hai) → JS3 |
-| 4 | Cliffhanger niyam ko khatarnaak banaye | "चादर इसलिए नहीं बाँधी थी कि हम अंदर न देखें… कि अंदर वाला… बाहर न देखे।" |
+| 4 | Cliffhanger niyam ko khatarnaak banaye | "चादर इसलिए नहीं बाँधी थी कि हम अंदर न देखें… कि अंदर वाला… बाहर न देखे।" → काले में दादी (whisper-around): "मैंने तुझे आधा ही नियम बताया था… कबीर।" (user ki script se) |
+| 172.1 | दादी · whisper-around | मैंने तुझे आधा ही नियम बताया था… कबीर। | काला; सिर के चारों तरफ़ घूमती फुसफुसाहट, लाल caption → reverse riser → hit + sub-boom (काले में shake) → orchestra |
 | 5 | Loop | Aakhri awaaz wahi far take (`source: s9p1-open`) + frame 0 shot |
 
 ## Beat table
@@ -45,8 +46,8 @@ Ek jagah (haveli: kamra + kothri), ek raat, ek niyam. 18+ disturbing (body-horro
 | 146.0 | माँ · room | कबीर? किससे बात कर रहा है? …दादा जी की आवाज़… मुझे भी आ रही है। | **सबसे बड़ा twist (S1 खंभा 3):** माँ अपनी खाट पर उठ बैठी है, बिलकुल आम, नींद भरी आवाज़. उसके फ़ोन में दादा का हाथ |
 | 156.8 | दादी · close | चादर सिर्फ़ इंसान का हाथ खोलता है, कबीर… इसीलिए वो चिंकी को बुलाता है। | **JS3 💥 (maa-real.end + 2.6s, beech mein sirf ghadi + dhadkan):** स्क्रीन के अंदर से चार दिन पुरानी सड़ी हथेली (लंबे पीले नाख़ून, अंगूठी) काँच पर दबती है, काँच चटकता है (लाल flash). फिर दादी (सफ़ेद पल्लू, लालटेन) फ़ोन उल्टा दबाती है |
 | 163.3 | दादी · close | चादर इसलिए नहीं बाँधी थी कि हम अंदर न देखें… इसलिए बाँधी थी… कि अंदर वाला… बाहर न देखे। | उल्टे फ़ोन के किनारों से रोशनी → अंदर से **"टक"** → काला |
-| 172.6 | नैरेटर (कबीर) · ear | भाग 2… ठीक यहीं से शुरू होगा। फ़ॉलो कर लो। | काला → end card: "PART 2 में… दादा जी… आईने के अंदर कैसे पहुँचे?" · FOLLOW करो · ताकि PART 2 मिस न हो · comment: "आपकी फ़ोन स्क्रीन… अभी काली है?" |
-| 176.3 | दादा जी · far | …इधर देख। | **Loop seam:** वही frame 0 shot (काली स्क्रीन, चेहरा) + वही far take |
+| 177.1 | नैरेटर (कबीर) · ear | भाग 2… ठीक यहीं से शुरू होगा। फ़ॉलो कर लो। | काला → end card: "PART 2 में… दादा जी… आईने के अंदर कैसे पहुँचे?" · FOLLOW करो · ताकि PART 2 मिस न हो · comment: "आपकी फ़ोन स्क्रीन… अभी काली है?" |
+| 180.8 | दादा जी · far | …इधर देख। | **Loop seam:** वही frame 0 shot (काली स्क्रीन, चेहरा) + वही far take |
 
 ## Jump scares
 | # | t | Kism | Taiyaari → jhatka → baad |
@@ -54,7 +55,7 @@ Ek jagah (haveli: kamra + kothri), ek raat, ek niyam. 18+ disturbing (body-horro
 | JS1 | 56.8 | 💥 uncanny + 18+ grin | ek dhadkan → late jhapak + hit + jhapat → muskaan (glitch) → phone girta → seeti |
 | JS2 | 101.0 | 🤫 → sub-hit | music cut, push-in → haath kandhe par → शश्श → sub-boom + kaanch |
 | JS3 | 155.4 | 💥 asli | jhoothi rahat → sannata (ghadi + dhadkan + drone) → Chinki → pukaar 3/3 → Maa ki aam line → sadi hatheli + horror-impact |
-| Cliff | 171.3 | 🎭 chhota | ulta phone → andar se "टक" → kaala |
+| Cliff | 171.3 / 176.3 | 🎭 chhota | ulta phone → andar se "टक" → kaala → "आधा ही नियम" whisper → reverse riser → hit |
 
 ## Awaaz (AGENTS Sound rules 8 + 9)
 - Sirf S1 P1 ki 31 awaazein + voiceover. `low-drone-loop` frame 0 se ant tak, kabhi cut nahi, climax (JS3) tak badhta; `creepy-organ-drone` darwaze ki pukaar se kaale frame tak.

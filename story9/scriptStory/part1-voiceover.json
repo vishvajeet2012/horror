@@ -295,11 +295,20 @@
       "text": "चादर इसलिए नहीं बाँधी थी कि हम अंदर न देखें… इसलिए बाँधी थी… कि अंदर वाला… बाहर न देखे।"
     },
     {
+      "id": "s9p1-aadha",
+      "scene": "black",
+      "voice": "DADI",
+      "fx": "whisper-around",
+      "pauseBefore": 1.3,
+      "emotion": "S1P1 standard cliff: in the dark, slow, guilty, terrified whisper circling the head, a confession",
+      "text": "मैंने तुझे आधा ही नियम बताया था… कबीर।"
+    },
+    {
       "id": "s9p1-cta",
       "scene": "cta",
       "voice": "NARRATOR",
       "fx": "ear",
-      "pauseBefore": 1.8,
+      "pauseBefore": 1.7,
       "emotion": "whisper",
       "text": "भाग 2… ठीक यहीं से शुरू होगा। फ़ॉलो कर लो।",
       "captionText": "भाग 2… ठीक यहीं से शुरू होगा। Follow कर लो।"

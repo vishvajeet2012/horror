@@ -1,7 +1,7 @@
 {
   "fps": 30,
-  "duration": 177.477,
-  "durationInFrames": 5325,
+  "duration": 181.967,
+  "durationInFrames": 5460,
   "segments": [
     {
       "id": "s9p1-open",
@@ -1124,35 +1124,68 @@
       ]
     },
     {
+      "id": "s9p1-aadha",
+      "voice": "DADI",
+      "fx": "whisper-around",
+      "scene": "black",
+      "file": "story9/voiceover/part1/fx/s9p1-aadha.wav",
+      "overlay": false,
+      "start": 172.149,
+      "end": 175.439,
+      "fileDuration": 3.29,
+      "captions": [
+        {
+          "text": "मैंने तुझे",
+          "start": 172.149,
+          "end": 172.949
+        },
+        {
+          "text": "आधा ही नियम",
+          "start": 172.949,
+          "end": 173.75
+        },
+        {
+          "text": "बताया था…",
+          "start": 173.75,
+          "end": 174.817
+        },
+        {
+          "text": "कबीर।",
+          "start": 174.817,
+          "end": 175.439
+        }
+      ]
+    },
+    {
       "id": "s9p1-cta",
       "voice": "NARRATOR",
       "fx": "ear",
       "scene": "cta",
       "file": "story9/voiceover/part1/fx/s9p1-cta.wav",
       "overlay": false,
-      "start": 172.649,
-      "end": 175.507,
+      "start": 177.139,
+      "end": 179.997,
       "fileDuration": 2.954,
       "captions": [
         {
           "text": "भाग 2…",
-          "start": 172.649,
-          "end": 173.261
+          "start": 177.139,
+          "end": 177.751
         },
         {
           "text": "ठीक यहीं से",
-          "start": 173.261,
-          "end": 173.874
+          "start": 177.751,
+          "end": 178.364
         },
         {
           "text": "शुरू होगा।",
-          "start": 173.874,
-          "end": 174.622
+          "start": 178.364,
+          "end": 179.112
         },
         {
           "text": "Follow कर लो।",
-          "start": 174.622,
-          "end": 175.507
+          "start": 179.112,
+          "end": 179.997
         }
       ]
     },
@@ -1163,8 +1196,8 @@
       "scene": "loop",
       "file": "story9/voiceover/part1/fx/s9p1-loop.wav",
       "overlay": false,
-      "start": 176.337,
-      "end": 177.177,
+      "start": 180.827,
+      "end": 181.667,
       "fileDuration": 2.439,
       "captions": []
     }
@@ -1241,14 +1274,19 @@
       "end": 171.199
     },
     {
-      "id": "cta",
+      "id": "black",
       "start": 171.199,
-      "end": 175.857
+      "end": 175.789
+    },
+    {
+      "id": "cta",
+      "start": 175.789,
+      "end": 180.347
     },
     {
       "id": "loop",
-      "start": 175.857,
-      "end": 177.477
+      "start": 180.347,
+      "end": 181.967
     }
   ]
 }
