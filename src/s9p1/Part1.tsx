@@ -111,7 +111,7 @@ const Shot: React.FC<{ t: number }> = ({ t }) => {
         t={t}
         cover={0.5}
         handOn={s8Prog(t, K.js2 - 1.3, K.js2 - 0.4)}
-        shh={s8Prog(t, K.js2 - 0.4, K.js2 + 0.5)}
+        shh={s8Prog(t, K.js2 - 0.4, K.js2 + 0.5) * (1 - s8Prog(t, K.js2 + 1.0, K.js2 + 1.5))}
       />
     );
   }
@@ -133,7 +133,7 @@ const SoundDesign: React.FC = () => {
   const I = 'soundeffect/impacts/';
   const R = 'soundeffect/risers/';
   const SCARES = [K.js1, K.js2, K.js3];
-  const Cue: React.FC<Omit<React.ComponentProps<typeof S8Cue>, 'scares'>> = (p) => <S8Cue {...p} scares={SCARES} />;
+  const Cue: React.FC<Omit<React.ComponentProps<typeof S8Cue>, 'scares'>> = (p) => <S8Cue {...p} scares={SCARES} bedGain={0.39} />; // beds x0.72: v1 render bed was 6.7 dB under voice (needs 8-16)
   return (
     <>
       <S8VoiceTracks tlData={typedData} />

@@ -485,7 +485,7 @@ export const S9KothriScene: React.FC<{
           ))}
           {/* an old hand (silver ring, red stone) on her shoulder; then it slides up over her lips: shh */}
           {ho > 0.01 && (
-            <g opacity={ho} transform={`translate(${lerp(95, 30, sh)} ${lerp(205, 120, sh)}) rotate(${lerp(-70, -15, sh)})`}>
+            <g opacity={ho} transform={`translate(${lerp(118, 30, sh)} ${lerp(235, 120, sh)}) rotate(${lerp(-70, -15, sh)})`}>
               <S9GlassHand x={0} y={0} s={0.42} press={0.9} />
             </g>
           )}
@@ -513,6 +513,21 @@ export const S9FlipScene: React.FC<{ t: number; press?: number; tak?: number }> 
     <g>
       <rect width={1080} height={1920} fill="#040304" />
       <rect y={1100} width={1080} height={820} fill="#0b0806" />
+      {/* Dadi: came running, half-lit by her lantern, white sari pallu over her head, face turned away (never shown).
+          Her arm (red blouse sleeve) is the one pressing the phone. */}
+      <g transform={`translate(250 ${830 + Math.sin(t * 2.2) * 5})`}>
+        <ellipse cx={-40} cy={200} rx={300} ry={480} fill="#ffb55a" opacity={0.1} />
+        <path d="M -60 40 C -150 120 -190 320 -200 900 L 260 900 C 250 600 230 300 170 120 C 130 40 40 10 -60 40 Z" fill="#2a211b" />
+        {/* head under the white pallu, seen from behind/side */}
+        <ellipse cx={30} cy={-30} rx={92} ry={100} fill="#211a15" />
+        <path d="M -70 -20 C -70 -130 130 -150 130 -20 C 150 60 190 140 200 260" stroke="#ece6d8" strokeWidth={20} fill="none" />
+        <path d="M -70 -20 C -90 60 -150 140 -170 300" stroke="#ece6d8" strokeWidth={16} fill="none" opacity={0.85} />
+        <path d="M -62 -40 C -60 -120 110 -140 122 -30 L 120 30 C 70 -20 -20 -20 -62 40 Z" fill="#d9d2c3" opacity={0.55} />
+        {/* lantern-side rim light */}
+        <path d="M -150 140 C -185 330 -195 600 -200 900" stroke="#ffb55a" strokeWidth={6} fill="none" opacity={0.5} />
+        {/* grey hair at the pallu edge */}
+        <path d="M -40 30 q 30 -12 70 -4" stroke="#9a968f" strokeWidth={4} fill="none" opacity={0.7} />
+      </g>
       {/* Dadi's lantern set down beside her: she came running */}
       <Lantern x={170} y={980} s={0.85} t={t} id="s9flip-lan" lit={0.9} glow={0.55} />
       <g transform={`translate(540 ${1300 + tak * -10})`}>
@@ -521,11 +536,19 @@ export const S9FlipScene: React.FC<{ t: number; press?: number; tak?: number }> 
         <circle cx={0} cy={-220} r={26} fill="#1e2228" />
       </g>
       {/* wrinkled old hand flat on the back of the phone */}
-      <g transform={`translate(560 ${1200 - (1 - c01(press)) * 300})`}>
-        <path d="M -210 -40 C -150 -120 60 -140 150 -90 L 300 -150 C 330 -160 340 -120 310 -100 L 170 -30 C 180 20 150 60 90 70 L -200 60 Z" fill="#6a4630" stroke="#2b1a10" strokeWidth={4} />
-        {Array.from({ length: 5 }).map((_, i) => (
-          <path key={i} d={`M ${-150 + i * 50} -60 q 20 30 0 60`} stroke="#3d2618" strokeWidth={3} fill="none" opacity={0.7} />
+      <g transform={`translate(520 ${1210 - (1 - c01(press)) * 300}) scale(0.75)`}>
+        {/* flat old palm pressing down: four fingers spread over the phone back, thumb tucked */}
+        <path d="M -210 -40 C -150 -110 40 -120 120 -80 L 170 -60 C 200 -30 200 40 170 60 L 90 75 L -200 60 Z" fill="#6a4630" stroke="#2b1a10" strokeWidth={5} />
+        {[-66, -28, 10, 48].map((dy, i) => (
+          <path key={i} d={`M 150 ${dy * 0.8} C 220 ${dy - 6} 290 ${dy - 4} 300 ${dy + 6} C 312 ${dy + 34} 230 ${dy + 36} 150 ${dy * 0.8 + 34} Z`} fill="#6a4630" stroke="#2b1a10" strokeWidth={4} />
         ))}
+        {[-66, -28, 10, 48].map((dy, i) => (
+          <path key={`k${i}`} d={`M ${215 + i * 3} ${dy + 8} q 6 7 0 14`} stroke="#3d2618" strokeWidth={3} fill="none" opacity={0.8} />
+        ))}
+        {Array.from({ length: 6 }).map((_, i) => (
+          <path key={`w${i}`} d={`M ${-150 + i * 45} -55 q 18 28 0 56`} stroke="#3d2618" strokeWidth={3} fill="none" opacity={0.6} />
+        ))}
+        <circle cx={-40} cy={10} r={6} fill="#3d2618" opacity={0.5} />
         <path d="M -200 60 L -420 120 L -420 -20 L -200 -40 Z" fill="#7a2226" opacity={0.85} />
       </g>
     </g>

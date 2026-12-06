@@ -284,7 +284,8 @@ export const S8Cue: React.FC<{
   fadeIn?: number;
   fadeOut?: number;
   loop?: boolean;
-}> = ({ src, at, until, vol, duck, scares = [], fadeIn = 0.04, fadeOut = 0.25, loop }) => {
+  bedGain?: number;
+}> = ({ src, at, until, vol, duck, scares = [], fadeIn = 0.04, fadeOut = 0.25, loop, bedGain: bedBase = S8_BED_GAIN }) => {
   const slice = React.useContext(S8SliceContext);
   const from = Math.max(0, Math.round(at * 30));
   const dur = until ? Math.max(1, Math.round((until - at) * 30)) : undefined;
@@ -307,7 +308,7 @@ export const S8Cue: React.FC<{
             ? (sFi > 0 ? Math.min(1, Math.max(0, (tAbs - slice.from) / sFi)) : tAbs >= slice.from ? 1 : 0) *
               (sFo > 0 ? Math.min(1, Math.max(0, (slice.to - tAbs) / sFo)) : tAbs <= slice.to ? 1 : 0)
             : 1;
-          const bedGain = bed ? S8_BED_GAIN * s8ScareDip(tAbs, scares) : 1;
+          const bedGain = bed ? bedBase * s8ScareDip(tAbs, scares) : 1;
           const dk = hit ? 1 : duck(tAbs);
           const v = vol * bedGain * fi * fo * sEnv * dk;
           return Number.isFinite(v) ? Math.min(1, Math.max(0, v)) : 0;
