@@ -135,7 +135,7 @@ const SoundDesign: React.FC = () => {
   const I = 'soundeffect/impacts/';
   const R = 'soundeffect/risers/';
   const SCARES = [K.js1, K.js2, K.js3];
-  const Cue: React.FC<Omit<React.ComponentProps<typeof S8Cue>, 'scares'>> = (p) => <S8Cue {...p} scares={SCARES} bedGain={0.37} />; // beds x0.69: v1 render bed was 6.7 dB under voice (needs 8-16)
+  const Cue: React.FC<Omit<React.ComponentProps<typeof S8Cue>, 'scares'>> = (p) => <S8Cue {...p} scares={SCARES} bedGain={0.33} />; // beds x0.61 (18+ render: bed 7.6 dB under voice, needs 8-16): v1 render bed was 6.7 dB under voice (needs 8-16)
   return (
     <>
       <S8VoiceTracks tlData={typedData} />
@@ -214,7 +214,7 @@ const SoundDesign: React.FC = () => {
       <Cue src={`${F}glass-slide.wav`} at={K.js3 + 0.05} vol={0.8} duck={duck} />
       {/* 18+: long nails dragging down the inside of the glass, a dead man's breath behind it */}
       <Cue src={`${F}nail-scratch.wav`} at={K.js3 + 0.4} until={K.js3 + 1.6} vol={0.5} duck={duck} fadeOut={0.3} />
-      <Cue src={`${H}gasping-zombie.mp3`} at={K.js3 + 0.6} until={K.flip - 0.4} vol={0.16} duck={duck} fadeOut={0.4} />
+      <Cue src={`${H}gasping-zombie.mp3`} at={K.js3 + 0.6} until={K.flip - 0.4} vol={0.1} duck={duck} fadeOut={0.4} />
       <Cue src={`${H}tinnitus-ring.wav`} at={K.js3 + 0.3} until={K.flip + 1} vol={0.14} duck={duck} fadeOut={0.5} />
 
       {/* Dadi + cliff "टक" */}
