@@ -1,0 +1,291 @@
+{
+  "_note": "Story 9 (आईना मत देखना) Part 1 'पहली देरी' audio source of truth (part01-script.md).",
+  "composition": "S9P1",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/part1",
+  "voices": {
+    "NARRATOR": {
+      "id": "2f4654989a3147b0a775db4f9a13ae74",
+      "name": "janam (Kabir, first person)",
+      "speed": 0.9
+    },
+    "DADI": {
+      "id": "3f2fd929173049bc95de9b3ef49e4f23",
+      "name": "Old crying India woman (Dadi Kalavati)",
+      "speed": 0.88
+    },
+    "MAA": {
+      "id": "6e596a1d9dab47f6b130983b8db64ab9",
+      "name": "Sweety Banaras (Maa Savitri)",
+      "speed": 0.92
+    },
+    "CHINKI": {
+      "id": "945bff296ae44c5583b0bb413cc23aab",
+      "name": "Kid sweet (Chinki, 7)",
+      "speed": 0.95
+    },
+    "DADA": {
+      "id": "e196010bae9b4f358c668a50ff66f746",
+      "name": "Amit ji, old storyteller (Dada ji, from inside the glass)",
+      "speed": 0.82
+    }
+  },
+  "segments": [
+    {
+      "id": "s9p1-open",
+      "scene": "open",
+      "voice": "DADA",
+      "fx": "far",
+      "pauseBefore": 0.15,
+      "noCaption": true,
+      "emotion": "old man calling softly from a far closed room, hollow, patient",
+      "text": "…इधर देख।"
+    },
+    {
+      "id": "s9p1-hook",
+      "scene": "hook",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pan": 0.15,
+      "pauseBefore": 0.3,
+      "emotion": "low urgent midnight warning at the ear",
+      "text": "आज रात… फ़ोन की काली स्क्रीन में अपना चेहरा मत देखना।"
+    },
+    {
+      "id": "s9p1-hook2",
+      "scene": "hook",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pan": 0.15,
+      "pauseBefore": 0.35,
+      "emotion": "slow, testing, a dare, last words almost breathed",
+      "text": "और अगर देख लिया… तो पलक झपकाना। …वो साथ में झपका ना?"
+    },
+    {
+      "id": "s9p1-haveli",
+      "scene": "haveli",
+      "voice": "NARRATOR",
+      "pauseBefore": 1.5,
+      "emotion": "quiet observant storyteller entering a dark old house",
+      "text": "दादा जी को गए… चार दिन हुए थे। हवेली के हर आईने पर सफ़ेद चादर बँधी थी… ताकि हम उनमें न देखें। और उनकी दीवार घड़ी… उनके जाने वाली रात से रुकी थी।"
+    },
+    {
+      "id": "s9p1-niyam",
+      "scene": "niyam",
+      "voice": "DADI",
+      "fx": "memory",
+      "pauseBefore": 0.6,
+      "emotion": "80-year-old grandmother, warm but firm, teaching an old rule",
+      "text": "सूरज ढलने के बाद… किसी चमकती चीज़ में अपना मुँह मत देखना, कबीर। आईना, पानी, थाली… फ़ोन की काली स्क्रीन भी।"
+    },
+    {
+      "id": "s9p1-niyam2",
+      "scene": "niyam",
+      "voice": "DADI",
+      "fx": "memory",
+      "pauseBefore": 1.6,
+      "emotion": "lower, graver, slow, every word a warning",
+      "text": "जिस रात देख लिया… एक बार हो या सौ बार… उस रात तेरा अक्स तुझसे एक सेकंड और देर से चलेगा। [pause] …सात सेकंड हुए… तो तू अंदर।",
+      "captionText": "जिस रात देख लिया… एक बार हो या सौ बार… उस रात तेरा अक्स तुझसे एक सेकंड और देर से चलेगा। …सात सेकंड हुए… तो तू अंदर।"
+    },
+    {
+      "id": "s9p1-dobaje",
+      "scene": "raat",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.9,
+      "emotion": "hushed, night, curious dare turning uneasy",
+      "text": "रात के दो बजे… मैंने सोचा, देखूँ तो सही। फ़ोन बंद किया… और उस काली स्क्रीन में… मेरा चेहरा था।"
+    },
+    {
+      "id": "s9p1-palak",
+      "scene": "raat",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pauseBefore": 0.5,
+      "emotion": "whisper, testing, holding breath",
+      "text": "मैंने पलक झपकाई…"
+    },
+    {
+      "id": "s9p1-der",
+      "scene": "js1",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pauseBefore": 3.4,
+      "emotion": "shaken breathless whisper after a scare",
+      "text": "देर से… एक पूरा सेकंड देर से।"
+    },
+    {
+      "id": "s9p1-video",
+      "scene": "maa",
+      "voice": "DADA",
+      "fx": "room",
+      "pauseBefore": 1.2,
+      "emotion": "cheerful old grandfather in a happy home video, laughing",
+      "text": "अरे इधर देख, बेटा… फ़ोटो खींच रही है तेरी माँ!"
+    },
+    {
+      "id": "s9p1-maa-video",
+      "scene": "maa",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.6,
+      "emotion": "relieved but sad, soft",
+      "text": "माँ… फिर दादा जी के पुराने वीडियो देख रही थीं। \"इधर देख\"… दादा जी का तकिया-कलाम था।"
+    },
+    {
+      "id": "s9p1-maa-so",
+      "scene": "maa",
+      "voice": "MAA",
+      "fx": "room",
+      "pauseBefore": 0.5,
+      "emotion": "tired, teary, half asleep, completely ordinary",
+      "text": "सो जा कबीर… कुछ नहीं है।"
+    },
+    {
+      "id": "s9p1-maa-screen",
+      "scene": "maa",
+      "voice": "NARRATOR",
+      "pauseBefore": 1,
+      "emotion": "quiet, uneasy, noticing",
+      "text": "वीडियो ख़त्म होते ही… माँ अपनी काली स्क्रीन में… देर तक देखती रहीं। हर रात देखती थीं।"
+    },
+    {
+      "id": "s9p1-door",
+      "scene": "door",
+      "voice": "DADA",
+      "fx": "door",
+      "pauseBefore": 2.2,
+      "emotion": "the same old man, closer now, behind cloth and wood, coaxing, warmer, more human",
+      "text": "…कबीर… इधर देख।"
+    },
+    {
+      "id": "s9p1-nahi",
+      "scene": "door",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pauseBefore": 0.6,
+      "emotion": "cold realization, quick whisper",
+      "text": "वो आवाज़ वीडियो से नहीं आ रही थी। माँ का फ़ोन बंद था। और चिंकी… बिस्तर पर नहीं थी।"
+    },
+    {
+      "id": "s9p1-kothri",
+      "scene": "kothri",
+      "voice": "NARRATOR",
+      "pauseBefore": 0.8,
+      "emotion": "slow footsteps tension, quiet",
+      "text": "मैं लालटेन लेकर कोठरी तक गया।"
+    },
+    {
+      "id": "s9p1-kona",
+      "scene": "kothri",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pauseBefore": 1,
+      "emotion": "whisper, dread",
+      "text": "चादर की रस्सी खुली पड़ी थी। पास में एक पीढ़ा रखा था… और चिंकी… आँखें बंद किए… आईने के सामने खड़ी थी।"
+    },
+    {
+      "id": "s9p1-shh",
+      "scene": "shh",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pauseBefore": 3.8,
+      "emotion": "trembling whisper, barely breathing",
+      "text": "आईने में… चिंकी के कंधे पर… किसी का हाथ था।"
+    },
+    {
+      "id": "s9p1-bandhi",
+      "scene": "relief",
+      "voice": "NARRATOR",
+      "pauseBefore": 1,
+      "emotion": "fast, breathless, then settling",
+      "text": "आँखें बंद करके रस्सी बाँधी… चिंकी को उठाया… और भाग आया।"
+    },
+    {
+      "id": "s9p1-rahat",
+      "scene": "relief",
+      "voice": "NARRATOR",
+      "pauseBefore": 1,
+      "emotion": "exhale, relieved, plain everyday voice",
+      "text": "रस्सी बँध गई थी। फ़ोन मैंने उल्टा करके तकिये के नीचे दबा दिया। अब घर में… कोई काँच खुला नहीं था।"
+    },
+    {
+      "id": "s9p1-chinki",
+      "scene": "chinki",
+      "voice": "CHINKI",
+      "fx": "close",
+      "pan": 0.25,
+      "pauseBefore": 3.8,
+      "emotion": "sleepy little girl mumbling, completely ordinary, eyes closed",
+      "text": "भैया… सो जाओ ना… दादा जी तकिये के नीचे से बोल रहे हैं।"
+    },
+    {
+      "id": "s9p1-kab",
+      "scene": "chinki",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pauseBefore": 0.5,
+      "emotion": "frozen whisper",
+      "text": "क्या… बोल रहे हैं?"
+    },
+    {
+      "id": "s9p1-abhi",
+      "scene": "chinki",
+      "voice": "CHINKI",
+      "fx": "close",
+      "pan": 0.25,
+      "pauseBefore": 0.5,
+      "emotion": "sleepy, matter-of-fact, yawning",
+      "text": "वही जो पहले बोले थे… आँखें बंद करके चादर खोल दे। अब कह रहे हैं… भैया को भी दिखा दे।"
+    },
+    {
+      "id": "s9p1-close",
+      "scene": "phone",
+      "voice": "DADA",
+      "fx": "close",
+      "pauseBefore": 3.8,
+      "emotion": "very close, human, pleading, grandfatherly, tender and hungry at once, right in front of the face",
+      "text": "कबीर… बेटा… बस एक बार… इधर देख… तेरा चेहरा देखना है।"
+    },
+    {
+      "id": "s9p1-haath",
+      "scene": "cliff",
+      "voice": "DADI",
+      "fx": "close",
+      "pauseBefore": 1.8,
+      "emotion": "out of breath, sharp, an old woman who knew all along",
+      "text": "चादर सिर्फ़ इंसान का हाथ खोलता है, कबीर… इसीलिए वो चिंकी को बुलाता है।"
+    },
+    {
+      "id": "s9p1-chaadar",
+      "scene": "cliff",
+      "voice": "DADI",
+      "fx": "close",
+      "pauseBefore": 0.5,
+      "emotion": "grave, slow, terrified whisper building, staring at the little girl",
+      "text": "चादर इसलिए नहीं बाँधी थी कि हम अंदर न देखें… इसलिए बाँधी थी… कि अंदर वाला… बाहर न देखे।"
+    },
+    {
+      "id": "s9p1-cta",
+      "scene": "cta",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pauseBefore": 2.2,
+      "emotion": "whisper",
+      "text": "भाग 2… ठीक यहीं से शुरू होगा। फ़ॉलो कर लो।",
+      "captionText": "भाग 2… ठीक यहीं से शुरू होगा। Follow कर लो।"
+    },
+    {
+      "id": "s9p1-loop",
+      "scene": "loop",
+      "voice": "DADA",
+      "fx": "far",
+      "source": "s9p1-open",
+      "text": "…इधर देख।",
+      "pauseBefore": 0.83,
+      "tail": 0.3,
+      "noCaption": true,
+      "emotion": "S1P1 standard: loop voice, same take as open"
+    }
+  ]
+}

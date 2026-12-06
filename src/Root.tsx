@@ -57,11 +57,13 @@ import s8p2 from './generated/S8P2.json';
 import s8p3 from './generated/S8P3.json';
 import s8p4 from './generated/S8P4.json';
 import s8p5 from './generated/S8P5.json';
+import s9p1 from './generated/S9P1.json';
 import { S8Part1 } from './s8p1/Part1';
 import { S8Part2 } from './s8p2/Part2';
 import { S8Part3 } from './s8p3/Part3';
 import { S8Part4 } from './s8p4/Part4';
 import { S8Part5 } from './s8p5/Part5';
+import { S9Part1 } from './s9p1/Part1';
 import rs1 from './generated/RS1.json';
 import { RealSurvivalVideo1, RS1_TOTAL_FRAMES } from './rs1/Video1';
 import { RS1Thumb } from './rs1/Thumb';
@@ -191,6 +193,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="S8P3" component={S8Part3} width={1080} height={1920} fps={s8p3.fps} durationInFrames={s8p3.durationInFrames} />
     <Composition id="S8P4" component={S8Part4} width={1080} height={1920} fps={s8p4.fps} durationInFrames={s8p4.durationInFrames} />
     <Composition id="S8P5" component={S8Part5} width={1080} height={1920} fps={s8p5.fps} durationInFrames={s8p5.durationInFrames} />
+    <Composition id="S9P1" component={S9Part1} width={1080} height={1920} fps={s9p1.fps} durationInFrames={s9p1.durationInFrames} />
     <Composition id="RS1" component={RealSurvivalVideo1} width={YT.width} height={YT.height} fps={rs1.fps} durationInFrames={RS1_TOTAL_FRAMES} />
     <Composition id="RS1Thumb" component={RS1Thumb} width={YT.width} height={YT.height} fps={30} durationInFrames={1} />
     <Composition id="S7Covers345" component={S7Covers345} width={1080} height={1920} fps={30} durationInFrames={3} />

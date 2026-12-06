@@ -96,14 +96,15 @@ export const S8TitleCard: React.FC<{
   partLabel: string;
   subLabel: string;
   counterLabel?: string;
-}> = ({ t, start, end, partLabel, subLabel, counterLabel }) => {
+  title?: string;
+}> = ({ t, start, end, partLabel, subLabel, counterLabel, title = 'नाख़ून मत काटना' }) => {
   if (t < start || t >= end) return null;
   const a = s8Fade(t, start, end, 0.25);
   return (
     <AbsoluteFill style={{ pointerEvents: 'none' }}>
       <div style={{ ...s8TextStyle(46, '#ff9a3d'), top: 590, opacity: a, letterSpacing: 4 }}>{partLabel}</div>
       <div style={{ ...s8TextStyle(112, '#fff5e4', FONT.title), top: 655, opacity: a, lineHeight: 1.15 }}>
-        नाख़ून मत काटना
+        {title}
       </div>
       <div style={{ ...s8TextStyle(48, '#ffd29d'), top: 820, opacity: a, letterSpacing: 2 }}>{subLabel}</div>
       {counterLabel && (

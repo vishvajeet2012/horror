@@ -1,0 +1,1211 @@
+{
+  "fps": 30,
+  "duration": 174.372,
+  "durationInFrames": 5232,
+  "segments": [
+    {
+      "id": "s9p1-open",
+      "voice": "DADA",
+      "fx": "far",
+      "scene": "open",
+      "file": "story9/voiceover/part1/fx/s9p1-open.wav",
+      "overlay": false,
+      "start": 0.15,
+      "end": 0.99,
+      "fileDuration": 2.439,
+      "captions": []
+    },
+    {
+      "id": "s9p1-hook",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "hook",
+      "file": "story9/voiceover/part1/fx/s9p1-hook.wav",
+      "overlay": false,
+      "start": 1.29,
+      "end": 4.457,
+      "fileDuration": 3.225,
+      "captions": [
+        {
+          "text": "आज रात…",
+          "start": 1.29,
+          "end": 1.936
+        },
+        {
+          "text": "फ़ोन की काली",
+          "start": 1.936,
+          "end": 2.583
+        },
+        {
+          "text": "स्क्रीन में अपना",
+          "start": 2.583,
+          "end": 3.488
+        },
+        {
+          "text": "चेहरा मत देखना।",
+          "start": 3.488,
+          "end": 4.457
+        }
+      ]
+    },
+    {
+      "id": "s9p1-hook2",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "hook",
+      "file": "story9/voiceover/part1/fx/s9p1-hook2.wav",
+      "overlay": false,
+      "start": 4.807,
+      "end": 8.495,
+      "fileDuration": 3.764,
+      "captions": [
+        {
+          "text": "और अगर",
+          "start": 4.807,
+          "end": 5.191
+        },
+        {
+          "text": "देख लिया…",
+          "start": 5.191,
+          "end": 6.113
+        },
+        {
+          "text": "तो पलक झपकाना।",
+          "start": 6.113,
+          "end": 7.189
+        },
+        {
+          "text": "…वो साथ में",
+          "start": 7.189,
+          "end": 7.803
+        },
+        {
+          "text": "झपका ना?",
+          "start": 7.803,
+          "end": 8.495
+        }
+      ]
+    },
+    {
+      "id": "s9p1-haveli",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "haveli",
+      "file": "story9/voiceover/part1/fx/s9p1-haveli.wav",
+      "overlay": false,
+      "start": 9.995,
+      "end": 19.436,
+      "fileDuration": 9.554,
+      "captions": [
+        {
+          "text": "दादा जी",
+          "start": 9.995,
+          "end": 10.431
+        },
+        {
+          "text": "को गए…",
+          "start": 10.431,
+          "end": 11.084
+        },
+        {
+          "text": "चार दिन",
+          "start": 11.084,
+          "end": 11.52
+        },
+        {
+          "text": "हुए थे।",
+          "start": 11.52,
+          "end": 12.101
+        },
+        {
+          "text": "हवेली के हर",
+          "start": 12.101,
+          "end": 12.755
+        },
+        {
+          "text": "आईने पर सफ़ेद",
+          "start": 12.755,
+          "end": 13.554
+        },
+        {
+          "text": "चादर बँधी थी…",
+          "start": 13.554,
+          "end": 14.643
+        },
+        {
+          "text": "ताकि हम उनमें",
+          "start": 14.643,
+          "end": 15.442
+        },
+        {
+          "text": "न देखें।",
+          "start": 15.442,
+          "end": 16.095
+        },
+        {
+          "text": "और उनकी",
+          "start": 16.095,
+          "end": 16.531
+        },
+        {
+          "text": "दीवार घड़ी…",
+          "start": 16.531,
+          "end": 17.548
+        },
+        {
+          "text": "उनके जाने",
+          "start": 17.548,
+          "end": 18.129
+        },
+        {
+          "text": "वाली रात से",
+          "start": 18.129,
+          "end": 18.782
+        },
+        {
+          "text": "रुकी थी।",
+          "start": 18.782,
+          "end": 19.436
+        }
+      ]
+    },
+    {
+      "id": "s9p1-niyam",
+      "voice": "DADI",
+      "fx": "memory",
+      "scene": "niyam",
+      "file": "story9/voiceover/part1/fx/s9p1-niyam.wav",
+      "overlay": false,
+      "start": 20.036,
+      "end": 30.463,
+      "fileDuration": 10.917,
+      "captions": [
+        {
+          "text": "सूरज ढलने",
+          "start": 20.036,
+          "end": 20.914
+        },
+        {
+          "text": "के बाद…",
+          "start": 20.914,
+          "end": 22.012
+        },
+        {
+          "text": "किसी चमकती चीज़",
+          "start": 22.012,
+          "end": 23.438
+        },
+        {
+          "text": "में अपना मुँह",
+          "start": 23.438,
+          "end": 24.646
+        },
+        {
+          "text": "मत देखना,",
+          "start": 24.646,
+          "end": 25.414
+        },
+        {
+          "text": "कबीर।",
+          "start": 25.414,
+          "end": 26.182
+        },
+        {
+          "text": "आईना,",
+          "start": 26.182,
+          "end": 26.621
+        },
+        {
+          "text": "पानी,",
+          "start": 26.621,
+          "end": 27.061
+        },
+        {
+          "text": "थाली…",
+          "start": 27.061,
+          "end": 28.048
+        },
+        {
+          "text": "फ़ोन की काली",
+          "start": 28.048,
+          "end": 29.146
+        },
+        {
+          "text": "स्क्रीन भी।",
+          "start": 29.146,
+          "end": 30.463
+        }
+      ]
+    },
+    {
+      "id": "s9p1-niyam2",
+      "voice": "DADI",
+      "fx": "memory",
+      "scene": "niyam",
+      "file": "story9/voiceover/part1/fx/s9p1-niyam2.wav",
+      "overlay": false,
+      "start": 32.063,
+      "end": 41.998,
+      "fileDuration": 10.434,
+      "captions": [
+        {
+          "text": "जिस रात",
+          "start": 32.063,
+          "end": 32.636
+        },
+        {
+          "text": "देख लिया…",
+          "start": 32.636,
+          "end": 33.783
+        },
+        {
+          "text": "एक बार हो",
+          "start": 33.783,
+          "end": 34.451
+        },
+        {
+          "text": "या सौ बार…",
+          "start": 34.451,
+          "end": 35.598
+        },
+        {
+          "text": "उस रात तेरा",
+          "start": 35.598,
+          "end": 36.457
+        },
+        {
+          "text": "अक्स तुझसे एक",
+          "start": 36.457,
+          "end": 37.508
+        },
+        {
+          "text": "सेकंड और देर",
+          "start": 37.508,
+          "end": 38.463
+        },
+        {
+          "text": "से चलेगा।",
+          "start": 38.463,
+          "end": 39.419
+        },
+        {
+          "text": "…सात सेकंड हुए…",
+          "start": 39.419,
+          "end": 40.947
+        },
+        {
+          "text": "तो तू अंदर।",
+          "start": 40.947,
+          "end": 41.998
+        }
+      ]
+    },
+    {
+      "id": "s9p1-dobaje",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "raat",
+      "file": "story9/voiceover/part1/fx/s9p1-dobaje.wav",
+      "overlay": false,
+      "start": 42.898,
+      "end": 49.752,
+      "fileDuration": 6.984,
+      "captions": [
+        {
+          "text": "रात के",
+          "start": 42.898,
+          "end": 43.279
+        },
+        {
+          "text": "दो बजे…",
+          "start": 43.279,
+          "end": 44.04
+        },
+        {
+          "text": "मैंने सोचा,",
+          "start": 44.04,
+          "end": 44.726
+        },
+        {
+          "text": "देखूँ तो सही।",
+          "start": 44.726,
+          "end": 45.716
+        },
+        {
+          "text": "फ़ोन बंद किया…",
+          "start": 45.716,
+          "end": 46.934
+        },
+        {
+          "text": "और उस काली",
+          "start": 46.934,
+          "end": 47.543
+        },
+        {
+          "text": "स्क्रीन में…",
+          "start": 47.543,
+          "end": 48.686
+        },
+        {
+          "text": "मेरा चेहरा था।",
+          "start": 48.686,
+          "end": 49.752
+        }
+      ]
+    },
+    {
+      "id": "s9p1-palak",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "raat",
+      "file": "story9/voiceover/part1/fx/s9p1-palak.wav",
+      "overlay": false,
+      "start": 50.252,
+      "end": 51.872,
+      "fileDuration": 1.657,
+      "captions": [
+        {
+          "text": "मैंने पलक झपकाई…",
+          "start": 50.252,
+          "end": 51.872
+        }
+      ]
+    },
+    {
+      "id": "s9p1-der",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "js1",
+      "file": "story9/voiceover/part1/fx/s9p1-der.wav",
+      "overlay": false,
+      "start": 55.272,
+      "end": 57.485,
+      "fileDuration": 2.213,
+      "captions": [
+        {
+          "text": "देर से…",
+          "start": 55.272,
+          "end": 56.035
+        },
+        {
+          "text": "एक पूरा सेकंड",
+          "start": 56.035,
+          "end": 56.875
+        },
+        {
+          "text": "देर से।",
+          "start": 56.875,
+          "end": 57.485
+        }
+      ]
+    },
+    {
+      "id": "s9p1-video",
+      "voice": "DADA",
+      "fx": "room",
+      "scene": "maa",
+      "file": "story9/voiceover/part1/fx/s9p1-video.wav",
+      "overlay": false,
+      "start": 58.685,
+      "end": 63.412,
+      "fileDuration": 5.49,
+      "captions": [
+        {
+          "text": "अरे इधर देख,",
+          "start": 58.685,
+          "end": 59.749
+        },
+        {
+          "text": "बेटा…",
+          "start": 59.749,
+          "end": 60.812
+        },
+        {
+          "text": "फ़ोटो खींच रही",
+          "start": 60.812,
+          "end": 62.23
+        },
+        {
+          "text": "है तेरी माँ!",
+          "start": 62.23,
+          "end": 63.412
+        }
+      ]
+    },
+    {
+      "id": "s9p1-maa-video",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "maa",
+      "file": "story9/voiceover/part1/fx/s9p1-maa-video.wav",
+      "overlay": false,
+      "start": 64.012,
+      "end": 69.607,
+      "fileDuration": 5.744,
+      "captions": [
+        {
+          "text": "माँ…",
+          "start": 64.012,
+          "end": 64.579
+        },
+        {
+          "text": "फिर दादा जी",
+          "start": 64.579,
+          "end": 65.216
+        },
+        {
+          "text": "के पुराने वीडियो",
+          "start": 65.216,
+          "end": 66.208
+        },
+        {
+          "text": "देख रही थीं।",
+          "start": 66.208,
+          "end": 67.057
+        },
+        {
+          "text": "\"इधर देख\"…",
+          "start": 67.057,
+          "end": 67.978
+        },
+        {
+          "text": "दादा जी का",
+          "start": 67.978,
+          "end": 68.545
+        },
+        {
+          "text": "तकिया-कलाम था।",
+          "start": 68.545,
+          "end": 69.607
+        }
+      ]
+    },
+    {
+      "id": "s9p1-maa-so",
+      "voice": "MAA",
+      "fx": "room",
+      "scene": "maa",
+      "file": "story9/voiceover/part1/fx/s9p1-maa-so.wav",
+      "overlay": false,
+      "start": 70.107,
+      "end": 72.892,
+      "fileDuration": 3.262,
+      "captions": [
+        {
+          "text": "सो जा कबीर…",
+          "start": 70.107,
+          "end": 71.555
+        },
+        {
+          "text": "कुछ नहीं है।",
+          "start": 71.555,
+          "end": 72.892
+        }
+      ]
+    },
+    {
+      "id": "s9p1-maa-screen",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "maa",
+      "file": "story9/voiceover/part1/fx/s9p1-maa-screen.wav",
+      "overlay": false,
+      "start": 73.892,
+      "end": 78.963,
+      "fileDuration": 5.245,
+      "captions": [
+        {
+          "text": "वीडियो ख़त्म",
+          "start": 73.892,
+          "end": 74.581
+        },
+        {
+          "text": "होते ही…",
+          "start": 74.581,
+          "end": 75.269
+        },
+        {
+          "text": "माँ अपनी काली",
+          "start": 75.269,
+          "end": 75.958
+        },
+        {
+          "text": "स्क्रीन में…",
+          "start": 75.958,
+          "end": 76.897
+        },
+        {
+          "text": "देर तक",
+          "start": 76.897,
+          "end": 77.21
+        },
+        {
+          "text": "देखती रहीं।",
+          "start": 77.21,
+          "end": 77.961
+        },
+        {
+          "text": "हर रात",
+          "start": 77.961,
+          "end": 78.274
+        },
+        {
+          "text": "देखती थीं।",
+          "start": 78.274,
+          "end": 78.963
+        }
+      ]
+    },
+    {
+      "id": "s9p1-door",
+      "voice": "DADA",
+      "fx": "door",
+      "scene": "door",
+      "file": "story9/voiceover/part1/fx/s9p1-door.wav",
+      "overlay": false,
+      "start": 81.163,
+      "end": 83.6,
+      "fileDuration": 2.533,
+      "captions": [
+        {
+          "text": "…कबीर…",
+          "start": 81.163,
+          "end": 82.382
+        },
+        {
+          "text": "इधर देख।",
+          "start": 82.382,
+          "end": 83.6
+        }
+      ]
+    },
+    {
+      "id": "s9p1-nahi",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "door",
+      "file": "story9/voiceover/part1/fx/s9p1-nahi.wav",
+      "overlay": false,
+      "start": 84.2,
+      "end": 89.951,
+      "fileDuration": 5.786,
+      "captions": [
+        {
+          "text": "वो आवाज़ वीडियो",
+          "start": 84.2,
+          "end": 85.21
+        },
+        {
+          "text": "से नहीं आ",
+          "start": 85.21,
+          "end": 85.754
+        },
+        {
+          "text": "रही थी।",
+          "start": 85.754,
+          "end": 86.376
+        },
+        {
+          "text": "माँ का फ़ोन",
+          "start": 86.376,
+          "end": 87.075
+        },
+        {
+          "text": "बंद था।",
+          "start": 87.075,
+          "end": 87.697
+        },
+        {
+          "text": "और चिंकी…",
+          "start": 87.697,
+          "end": 88.63
+        },
+        {
+          "text": "बिस्तर पर",
+          "start": 88.63,
+          "end": 89.252
+        },
+        {
+          "text": "नहीं थी।",
+          "start": 89.252,
+          "end": 89.951
+        }
+      ]
+    },
+    {
+      "id": "s9p1-kothri",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "kothri",
+      "file": "story9/voiceover/part1/fx/s9p1-kothri.wav",
+      "overlay": false,
+      "start": 90.751,
+      "end": 92.428,
+      "fileDuration": 1.855,
+      "captions": [
+        {
+          "text": "मैं लालटेन लेकर",
+          "start": 90.751,
+          "end": 91.589
+        },
+        {
+          "text": "कोठरी तक गया।",
+          "start": 91.589,
+          "end": 92.428
+        }
+      ]
+    },
+    {
+      "id": "s9p1-kona",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "kothri",
+      "file": "story9/voiceover/part1/fx/s9p1-kona.wav",
+      "overlay": false,
+      "start": 93.428,
+      "end": 99.762,
+      "fileDuration": 6.334,
+      "captions": [
+        {
+          "text": "चादर की रस्सी",
+          "start": 93.428,
+          "end": 94.161
+        },
+        {
+          "text": "खुली पड़ी थी।",
+          "start": 94.161,
+          "end": 95.028
+        },
+        {
+          "text": "पास में एक",
+          "start": 95.028,
+          "end": 95.562
+        },
+        {
+          "text": "पीढ़ा रखा था…",
+          "start": 95.562,
+          "end": 96.562
+        },
+        {
+          "text": "और चिंकी…",
+          "start": 96.562,
+          "end": 97.362
+        },
+        {
+          "text": "आँखें बंद किए…",
+          "start": 97.362,
+          "end": 98.429
+        },
+        {
+          "text": "आईने के सामने",
+          "start": 98.429,
+          "end": 99.162
+        },
+        {
+          "text": "खड़ी थी।",
+          "start": 99.162,
+          "end": 99.762
+        }
+      ]
+    },
+    {
+      "id": "s9p1-shh",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "shh",
+      "file": "story9/voiceover/part1/fx/s9p1-shh.wav",
+      "overlay": false,
+      "start": 103.562,
+      "end": 106.835,
+      "fileDuration": 3.353,
+      "captions": [
+        {
+          "text": "आईने में…",
+          "start": 103.562,
+          "end": 104.455
+        },
+        {
+          "text": "चिंकी के",
+          "start": 104.455,
+          "end": 104.975
+        },
+        {
+          "text": "कंधे पर…",
+          "start": 104.975,
+          "end": 105.794
+        },
+        {
+          "text": "किसी का",
+          "start": 105.794,
+          "end": 106.24
+        },
+        {
+          "text": "हाथ था।",
+          "start": 106.24,
+          "end": 106.835
+        }
+      ]
+    },
+    {
+      "id": "s9p1-bandhi",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "relief",
+      "file": "story9/voiceover/part1/fx/s9p1-bandhi.wav",
+      "overlay": false,
+      "start": 107.835,
+      "end": 112.098,
+      "fileDuration": 4.386,
+      "captions": [
+        {
+          "text": "आँखें बंद करके",
+          "start": 107.835,
+          "end": 108.765
+        },
+        {
+          "text": "रस्सी बाँधी…",
+          "start": 108.765,
+          "end": 109.928
+        },
+        {
+          "text": "चिंकी को उठाया…",
+          "start": 109.928,
+          "end": 111.245
+        },
+        {
+          "text": "और भाग आया।",
+          "start": 111.245,
+          "end": 112.098
+        }
+      ]
+    },
+    {
+      "id": "s9p1-rahat",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "relief",
+      "file": "story9/voiceover/part1/fx/s9p1-rahat.wav",
+      "overlay": false,
+      "start": 113.098,
+      "end": 119.227,
+      "fileDuration": 6.263,
+      "captions": [
+        {
+          "text": "रस्सी बँध",
+          "start": 113.098,
+          "end": 113.668
+        },
+        {
+          "text": "गई थी।",
+          "start": 113.668,
+          "end": 114.167
+        },
+        {
+          "text": "फ़ोन मैंने उल्टा",
+          "start": 114.167,
+          "end": 115.165
+        },
+        {
+          "text": "करके तकिये के",
+          "start": 115.165,
+          "end": 115.949
+        },
+        {
+          "text": "नीचे दबा दिया।",
+          "start": 115.949,
+          "end": 116.946
+        },
+        {
+          "text": "अब घर में…",
+          "start": 116.946,
+          "end": 117.802
+        },
+        {
+          "text": "कोई काँच खुला",
+          "start": 117.802,
+          "end": 118.586
+        },
+        {
+          "text": "नहीं था।",
+          "start": 118.586,
+          "end": 119.227
+        }
+      ]
+    },
+    {
+      "id": "s9p1-chinki",
+      "voice": "CHINKI",
+      "fx": "close",
+      "scene": "chinki",
+      "file": "story9/voiceover/part1/fx/s9p1-chinki.wav",
+      "overlay": false,
+      "start": 123.027,
+      "end": 128.858,
+      "fileDuration": 5.845,
+      "captions": [
+        {
+          "text": "भैया…",
+          "start": 123.027,
+          "end": 124.036
+        },
+        {
+          "text": "सो जाओ ना…",
+          "start": 124.036,
+          "end": 125.382
+        },
+        {
+          "text": "दादा जी तकिये",
+          "start": 125.382,
+          "end": 126.615
+        },
+        {
+          "text": "के नीचे से",
+          "start": 126.615,
+          "end": 127.512
+        },
+        {
+          "text": "बोल रहे हैं।",
+          "start": 127.512,
+          "end": 128.858
+        }
+      ]
+    },
+    {
+      "id": "s9p1-kab",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "chinki",
+      "file": "story9/voiceover/part1/fx/s9p1-kab.wav",
+      "overlay": false,
+      "start": 129.358,
+      "end": 130.988,
+      "fileDuration": 1.695,
+      "captions": [
+        {
+          "text": "क्या…",
+          "start": 129.358,
+          "end": 130.057
+        },
+        {
+          "text": "बोल रहे हैं?",
+          "start": 130.057,
+          "end": 130.988
+        }
+      ]
+    },
+    {
+      "id": "s9p1-abhi",
+      "voice": "CHINKI",
+      "fx": "close",
+      "scene": "chinki",
+      "file": "story9/voiceover/part1/fx/s9p1-abhi.wav",
+      "overlay": false,
+      "start": 131.488,
+      "end": 140.052,
+      "fileDuration": 8.578,
+      "captions": [
+        {
+          "text": "वही जो पहले",
+          "start": 131.488,
+          "end": 132.502
+        },
+        {
+          "text": "बोले थे…",
+          "start": 132.502,
+          "end": 133.742
+        },
+        {
+          "text": "आँखें बंद करके",
+          "start": 133.742,
+          "end": 135.094
+        },
+        {
+          "text": "चादर खोल दे।",
+          "start": 135.094,
+          "end": 136.446
+        },
+        {
+          "text": "अब कह",
+          "start": 136.446,
+          "end": 136.897
+        },
+        {
+          "text": "रहे हैं…",
+          "start": 136.897,
+          "end": 138.136
+        },
+        {
+          "text": "भैया को भी",
+          "start": 138.136,
+          "end": 139.038
+        },
+        {
+          "text": "दिखा दे।",
+          "start": 139.038,
+          "end": 140.052
+        }
+      ]
+    },
+    {
+      "id": "s9p1-close",
+      "voice": "DADA",
+      "fx": "close",
+      "scene": "phone",
+      "file": "story9/voiceover/part1/fx/s9p1-close.wav",
+      "overlay": false,
+      "start": 143.852,
+      "end": 151.532,
+      "fileDuration": 7.693,
+      "captions": [
+        {
+          "text": "कबीर…",
+          "start": 143.852,
+          "end": 145.004
+        },
+        {
+          "text": "बेटा…",
+          "start": 145.004,
+          "end": 146.156
+        },
+        {
+          "text": "बस एक बार…",
+          "start": 146.156,
+          "end": 147.692
+        },
+        {
+          "text": "इधर देख…",
+          "start": 147.692,
+          "end": 149.1
+        },
+        {
+          "text": "तेरा चेहरा",
+          "start": 149.1,
+          "end": 150.252
+        },
+        {
+          "text": "देखना है।",
+          "start": 150.252,
+          "end": 151.532
+        }
+      ]
+    },
+    {
+      "id": "s9p1-haath",
+      "voice": "DADI",
+      "fx": "close",
+      "scene": "cliff",
+      "file": "story9/voiceover/part1/fx/s9p1-haath.wav",
+      "overlay": false,
+      "start": 153.332,
+      "end": 159.317,
+      "fileDuration": 5.989,
+      "captions": [
+        {
+          "text": "चादर सिर्फ़",
+          "start": 153.332,
+          "end": 154.297
+        },
+        {
+          "text": "इंसान का हाथ",
+          "start": 154.297,
+          "end": 155.263
+        },
+        {
+          "text": "खोलता है,",
+          "start": 155.263,
+          "end": 155.938
+        },
+        {
+          "text": "कबीर…",
+          "start": 155.938,
+          "end": 156.807
+        },
+        {
+          "text": "इसीलिए वो चिंकी",
+          "start": 156.807,
+          "end": 158.062
+        },
+        {
+          "text": "को बुलाता है।",
+          "start": 158.062,
+          "end": 159.317
+        }
+      ]
+    },
+    {
+      "id": "s9p1-chaadar",
+      "voice": "DADI",
+      "fx": "close",
+      "scene": "cliff",
+      "file": "story9/voiceover/part1/fx/s9p1-chaadar.wav",
+      "overlay": false,
+      "start": 159.817,
+      "end": 167.344,
+      "fileDuration": 7.541,
+      "captions": [
+        {
+          "text": "चादर इसलिए नहीं",
+          "start": 159.817,
+          "end": 160.996
+        },
+        {
+          "text": "बाँधी थी",
+          "start": 160.996,
+          "end": 161.631
+        },
+        {
+          "text": "कि हम अंदर",
+          "start": 161.631,
+          "end": 162.356
+        },
+        {
+          "text": "न देखें…",
+          "start": 162.356,
+          "end": 163.354
+        },
+        {
+          "text": "इसलिए बाँधी थी…",
+          "start": 163.354,
+          "end": 164.895
+        },
+        {
+          "text": "कि अंदर वाला…",
+          "start": 164.895,
+          "end": 166.256
+        },
+        {
+          "text": "बाहर न देखे।",
+          "start": 166.256,
+          "end": 167.344
+        }
+      ]
+    },
+    {
+      "id": "s9p1-cta",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "cta",
+      "file": "story9/voiceover/part1/fx/s9p1-cta.wav",
+      "overlay": false,
+      "start": 169.544,
+      "end": 172.402,
+      "fileDuration": 2.954,
+      "captions": [
+        {
+          "text": "भाग 2…",
+          "start": 169.544,
+          "end": 170.156
+        },
+        {
+          "text": "ठीक यहीं से",
+          "start": 170.156,
+          "end": 170.769
+        },
+        {
+          "text": "शुरू होगा।",
+          "start": 170.769,
+          "end": 171.517
+        },
+        {
+          "text": "Follow कर लो।",
+          "start": 171.517,
+          "end": 172.402
+        }
+      ]
+    },
+    {
+      "id": "s9p1-loop",
+      "voice": "DADA",
+      "fx": "far",
+      "scene": "loop",
+      "file": "story9/voiceover/part1/fx/s9p1-loop.wav",
+      "overlay": false,
+      "start": 173.232,
+      "end": 174.072,
+      "fileDuration": 2.439,
+      "captions": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "open",
+      "start": 0,
+      "end": 1.14
+    },
+    {
+      "id": "hook",
+      "start": 1.14,
+      "end": 8.845
+    },
+    {
+      "id": "haveli",
+      "start": 8.845,
+      "end": 19.736
+    },
+    {
+      "id": "niyam",
+      "start": 19.736,
+      "end": 42.348
+    },
+    {
+      "id": "raat",
+      "start": 42.348,
+      "end": 52.222
+    },
+    {
+      "id": "js1",
+      "start": 52.222,
+      "end": 57.835
+    },
+    {
+      "id": "maa",
+      "start": 57.835,
+      "end": 79.313
+    },
+    {
+      "id": "door",
+      "start": 79.313,
+      "end": 90.301
+    },
+    {
+      "id": "kothri",
+      "start": 90.301,
+      "end": 100.112
+    },
+    {
+      "id": "shh",
+      "start": 100.112,
+      "end": 107.185
+    },
+    {
+      "id": "relief",
+      "start": 107.185,
+      "end": 119.577
+    },
+    {
+      "id": "chinki",
+      "start": 119.577,
+      "end": 140.402
+    },
+    {
+      "id": "phone",
+      "start": 140.402,
+      "end": 151.882
+    },
+    {
+      "id": "cliff",
+      "start": 151.882,
+      "end": 167.694
+    },
+    {
+      "id": "cta",
+      "start": 167.694,
+      "end": 172.752
+    },
+    {
+      "id": "loop",
+      "start": 172.752,
+      "end": 174.372
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "s9p1-open": {
+    "speech": 0.84,
+    "file": 2.439
+  },
+  "s9p1-hook": {
+    "speech": 3.167,
+    "file": 3.225
+  },
+  "s9p1-hook2": {
+    "speech": 3.688,
+    "file": 3.764
+  },
+  "s9p1-haveli": {
+    "speech": 9.441,
+    "file": 9.554
+  },
+  "s9p1-niyam": {
+    "speech": 10.427,
+    "file": 10.917
+  },
+  "s9p1-niyam2": {
+    "speech": 9.935,
+    "file": 10.434
+  },
+  "s9p1-dobaje": {
+    "speech": 6.854,
+    "file": 6.984
+  },
+  "s9p1-palak": {
+    "speech": 1.62,
+    "file": 1.657
+  },
+  "s9p1-der": {
+    "speech": 2.213,
+    "file": 2.213
+  },
+  "s9p1-video": {
+    "speech": 4.727,
+    "file": 5.49
+  },
+  "s9p1-maa-video": {
+    "speech": 5.595,
+    "file": 5.744
+  },
+  "s9p1-maa-so": {
+    "speech": 2.785,
+    "file": 3.262
+  },
+  "s9p1-maa-screen": {
+    "speech": 5.071,
+    "file": 5.245
+  },
+  "s9p1-door": {
+    "speech": 2.437,
+    "file": 2.533
+  },
+  "s9p1-nahi": {
+    "speech": 5.751,
+    "file": 5.786
+  },
+  "s9p1-kothri": {
+    "speech": 1.677,
+    "file": 1.855
+  },
+  "s9p1-kona": {
+    "speech": 6.334,
+    "file": 6.334
+  },
+  "s9p1-shh": {
+    "speech": 3.273,
+    "file": 3.353
+  },
+  "s9p1-bandhi": {
+    "speech": 4.263,
+    "file": 4.386
+  },
+  "s9p1-rahat": {
+    "speech": 6.129,
+    "file": 6.263
+  },
+  "s9p1-chinki": {
+    "speech": 5.831,
+    "file": 5.845
+  },
+  "s9p1-kab": {
+    "speech": 1.63,
+    "file": 1.695
+  },
+  "s9p1-abhi": {
+    "speech": 8.564,
+    "file": 8.578
+  },
+  "s9p1-close": {
+    "speech": 7.68,
+    "file": 7.693
+  },
+  "s9p1-haath": {
+    "speech": 5.985,
+    "file": 5.989
+  },
+  "s9p1-chaadar": {
+    "speech": 7.527,
+    "file": 7.541
+  },
+  "s9p1-cta": {
+    "speech": 2.858,
+    "file": 2.954
+  },
+  "s9p1-loop": {
+    "speech": 0.84,
+    "file": 2.439
+  }
+}

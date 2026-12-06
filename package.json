@@ -368,7 +368,13 @@
     "timeline:rp1": "node tools/build-timeline.mjs real-places/video1/voiceover.json",
     "render:rp1": "npm run sync && remotion render RP1 real-places/video1/begunkodor-station-youtube.mp4 --gl=angle --video-bitrate=4.2M --concurrency=4 --timeout=180000",
     "master:rp1": "node tools/master-audio.mjs real-places/video1/begunkodor-station-youtube.mp4 real-places/video1/begunkodor-station-youtube.mp4",
-    "thumb:rp1": "remotion still RP1Thumb real-places/video1/begunkodor-station-thumbnail.png --gl=angle"
+    "thumb:rp1": "remotion still RP1Thumb real-places/video1/begunkodor-station-thumbnail.png --gl=angle",
+    "vo:s9p1": "node tools/fish-tts.mjs story9/scriptStory/part1-voiceover.json",
+    "fx:s9p1": "node tools/voice-fx.mjs story9/scriptStory/part1-voiceover.json",
+    "timeline:s9p1": "node tools/build-timeline.mjs story9/scriptStory/part1-voiceover.json",
+    "render:s9p1": "npm run sync && remotion render S9P1 story9/video/part1/aaina-mat-dekhna-part1.mp4 --gl=angle --video-bitrate=16M --concurrency=3 --timeout=120000",
+    "master:s9p1": "node tools/master-audio.mjs story9/video/part1/aaina-mat-dekhna-part1.mp4 story9/video/part1/aaina-mat-dekhna-part1.mp4",
+    "instagram:s9p1": "node tools/instagram.mjs story9/video/part1/aaina-mat-dekhna-part1.mp4"
   },
   "dependencies": {
     "@remotion/cli": "4.0.535",
