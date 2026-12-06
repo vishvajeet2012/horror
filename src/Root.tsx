@@ -139,6 +139,7 @@ import { S7Story2 } from './s7p2/StoryPromo';
 import { S5Story2 } from './s5p2/StoryPromo';
 import { PromoTwoReels } from './promo/TwoReels';
 import { S6Cover, S6Story } from './promo/S6Covers';
+import { S9Cover, S9Story } from './promo/S9Covers';
 import s7p1 from './generated/S7P1.json';
 import { S7Part2 } from './s7p2/Part2';
 import s7p2 from './generated/S7P2.json';
@@ -266,6 +267,8 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="PromoTwoReels" component={PromoTwoReels} width={1080} height={1920} fps={30} durationInFrames={1} />
     <Composition id="S6Cover" component={S6Cover} width={1080} height={1920} fps={30} durationInFrames={1} defaultProps={{ part: 1 as 1 | 2 | 3 | 4 | 5 | 6 }} />
     <Composition id="S6Story" component={S6Story} width={1080} height={1920} fps={30} durationInFrames={1} defaultProps={{ part: 1 as 1 | 2 | 3 | 4 | 5 | 6 }} />
+    <Composition id="S9Cover" component={S9Cover} width={1080} height={1920} fps={30} durationInFrames={1} defaultProps={{ part: 1 as const }} />
+    <Composition id="S9Story" component={S9Story} width={1080} height={1920} fps={30} durationInFrames={1} defaultProps={{ part: 1 as const }} />
     <Composition id="S7P2" component={S7Part2} width={1080} height={1920} fps={s7p2.fps} durationInFrames={s7p2.durationInFrames} />
     <Composition id="IGS6Clean" component={S6Trailer} width={1080} height={1920} fps={igs6.fps} durationInFrames={igs6.durationInFrames} defaultProps={{ song: false }} />
     {/* YouTube (16:9) */}
