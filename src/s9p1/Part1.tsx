@@ -72,7 +72,7 @@ export const K = {
   niyam3: s('s9p1-niyam3').start - 0.15,
   call1: s('s9p1-call1').start,
   maaReal: s('s9p1-maa-real').start - 0.25,
-  js3: s('s9p1-maa-real').end + 0.35, // call 3 -> Maa's plain sleepy line -> the palm
+  js3: s('s9p1-maa-real').end + 0.8, // call 3 -> Maa's plain sleepy line -> the palm
   flip: s('s9p1-haath').start - 0.5,
   tak: s('s9p1-chaadar').end + 0.5,
   black: s('s9p1-chaadar').end + 0.65,
@@ -191,7 +191,7 @@ const SoundDesign: React.FC = () => {
       {/* Dadi's memory: music only in the flashback (S1), cut dead after the rule */}
       <Cue src="sound/music/haunted-slow-orchestra.mp3" at={K.niyam} until={s('s9p1-niyam3').end + 0.05} vol={0.34} duck={duck} fadeIn={1.2} />
       <Cue src={`${F}diya-flame-flutter.wav`} at={K.niyam} until={K.raat} vol={0.4} duck={duck} loop />
-      <Cue src={`${I}glass-hit-suspense.mp3`} at={K.flame} vol={0.55} duck={duck} />
+      <Cue src={`${I}glass-hit-suspense.mp3`} at={K.flame} vol={0.18} duck={duck} />
       <Cue src={`${R}suspense-swell.mp3`} at={K.saat - 0.2} vol={0.35} duck={duck} />
       <Cue src={`${F}old-door-lock.mp3`} at={K.saat + 0.2} vol={0.35} duck={duck} />
       <Cue src={`${R}flame-out-swoosh.mp3`} at={s('s9p1-niyam3').end + 0.05} vol={0.45} duck={duck} />
@@ -211,7 +211,7 @@ const SoundDesign: React.FC = () => {
 
       {/* call 2 at the door -> kothri */}
       <Cue src={`${F}old-door-lock.mp3`} at={K.door - 0.6} vol={0.4} duck={duck} />
-      <Cue src={`${F}scary-wooden-door-opening.mp3`} at={K.kothri + 0.3} vol={0.6} duck={duck} />
+      <Cue src={`${F}scary-wooden-door-opening.mp3`} at={K.kothri + 0.3} vol={0.3} duck={duck} />
       <Cue src="sound/ambience/scary-graveyard-wind.mp3" at={K.kothri + 0.5} until={K.js2 - 1.6} vol={0.3} duck={duck} fadeIn={0.4} fadeOut={0.4} />
 
       {/* JS2 🤫: silent hand, then the sub-hit */}
@@ -221,18 +221,17 @@ const SoundDesign: React.FC = () => {
       <Cue src={`${H}fast-heartbeat.mp3`} at={K.bandhi} until={K.rahat + 1.5} vol={0.3} duck={duck} loop fadeOut={0.6} />
 
       {/* false relief, then the silence weapon: the stopped clock starts ticking (S1: clock + heartbeat) */}
-      <Cue src={`${F}clock-tick-tock.mp3`} at={K.silence} until={K.js3} vol={0.42} duck={duck} loop />
-      <Cue src={`${H}slow-heartbeat.mp3`} at={K.silence} until={K.js3 - 0.1} vol={0.45} duck={duck} loop />
+      <Cue src={`${F}clock-tick-tock.mp3`} at={K.silence} until={K.js3} vol={0.3} duck={duck} loop />
+      <Cue src={`${H}slow-heartbeat.mp3`} at={K.silence} until={K.js3 - 0.1} vol={0.32} duck={duck} loop />
       <Cue src={`${H}sleep-breathing.mp3`} at={K.chinki - 1.5} until={K.abhi} vol={0.22} duck={duck} />
-      <Cue src={`${R}suspense-swell.mp3`} at={K.abhi} vol={0.3} duck={duck} />
-
+      
       {/* call 3 doubled by a slowed, deeper copy of itself */}
       <Sequence from={Math.round(s('s9p1-close').start * 30)} durationInFrames={Math.round((s('s9p1-close').end + 0.3 - s('s9p1-close').start) * 30)}>
         <Html5Audio src={staticFile('story9/voiceover/part1/fx/s9p1-close.wav')} playbackRate={0.84} volume={0.3} />
       </Sequence>
 
       {/* JS3: right after Maa's plain line, the palm out of the screen */}
-      <Cue src={`${R}reverse-riser.wav`} at={K.js3 - 0.9} until={K.js3 + 0.05} vol={0.6} duck={duck} />
+      <Cue src={`${R}reverse-riser.wav`} at={K.js3 - 0.9} until={K.js3 + 0.05} vol={0.25} duck={duck} />
       <Cue src={`${I}horror-impact.mp3`} at={K.js3} vol={1} duck={duck} />
       <Cue src={`${I}hard-horror-hit.mp3`} at={K.js3} vol={0.9} duck={duck} />
       <Cue src={`${I}glass-hit-suspense.mp3`} at={K.js3} vol={1} duck={duck} />

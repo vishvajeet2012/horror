@@ -1,7 +1,7 @@
 {
   "fps": 30,
-  "duration": 175.877,
-  "durationInFrames": 5277,
+  "duration": 176.477,
+  "durationInFrames": 5295,
   "segments": [
     {
       "id": "s9p1-open",
@@ -1039,39 +1039,39 @@
       "scene": "cliff",
       "file": "story9/voiceover/part1/fx/s9p1-haath.wav",
       "overlay": false,
-      "start": 155.237,
-      "end": 161.222,
+      "start": 155.837,
+      "end": 161.822,
       "fileDuration": 5.989,
       "captions": [
         {
           "text": "चादर सिर्फ़",
-          "start": 155.237,
-          "end": 156.202
+          "start": 155.837,
+          "end": 156.802
         },
         {
           "text": "इंसान का हाथ",
-          "start": 156.202,
-          "end": 157.168
+          "start": 156.802,
+          "end": 157.768
         },
         {
           "text": "खोलता है,",
-          "start": 157.168,
-          "end": 157.843
+          "start": 157.768,
+          "end": 158.443
         },
         {
           "text": "कबीर…",
-          "start": 157.843,
-          "end": 158.712
+          "start": 158.443,
+          "end": 159.312
         },
         {
           "text": "इसीलिए वो चिंकी",
-          "start": 158.712,
-          "end": 159.967
+          "start": 159.312,
+          "end": 160.567
         },
         {
           "text": "को बुलाता है।",
-          "start": 159.967,
-          "end": 161.222
+          "start": 160.567,
+          "end": 161.822
         }
       ]
     },
@@ -1082,44 +1082,44 @@
       "scene": "cliff",
       "file": "story9/voiceover/part1/fx/s9p1-chaadar.wav",
       "overlay": false,
-      "start": 161.722,
-      "end": 169.249,
+      "start": 162.322,
+      "end": 169.849,
       "fileDuration": 7.541,
       "captions": [
         {
           "text": "चादर इसलिए नहीं",
-          "start": 161.722,
-          "end": 162.901
+          "start": 162.322,
+          "end": 163.501
         },
         {
           "text": "बाँधी थी",
-          "start": 162.901,
-          "end": 163.536
+          "start": 163.501,
+          "end": 164.136
         },
         {
           "text": "कि हम अंदर",
-          "start": 163.536,
-          "end": 164.261
+          "start": 164.136,
+          "end": 164.861
         },
         {
           "text": "न देखें…",
-          "start": 164.261,
-          "end": 165.259
+          "start": 164.861,
+          "end": 165.859
         },
         {
           "text": "इसलिए बाँधी थी…",
-          "start": 165.259,
-          "end": 166.8
+          "start": 165.859,
+          "end": 167.4
         },
         {
           "text": "कि अंदर वाला…",
-          "start": 166.8,
-          "end": 168.161
+          "start": 167.4,
+          "end": 168.761
         },
         {
           "text": "बाहर न देखे।",
-          "start": 168.161,
-          "end": 169.249
+          "start": 168.761,
+          "end": 169.849
         }
       ]
     },
@@ -1130,29 +1130,29 @@
       "scene": "cta",
       "file": "story9/voiceover/part1/fx/s9p1-cta.wav",
       "overlay": false,
-      "start": 171.049,
-      "end": 173.907,
+      "start": 171.649,
+      "end": 174.507,
       "fileDuration": 2.954,
       "captions": [
         {
           "text": "भाग 2…",
-          "start": 171.049,
-          "end": 171.661
+          "start": 171.649,
+          "end": 172.261
         },
         {
           "text": "ठीक यहीं से",
-          "start": 171.661,
-          "end": 172.274
+          "start": 172.261,
+          "end": 172.874
         },
         {
           "text": "शुरू होगा।",
-          "start": 172.274,
-          "end": 173.022
+          "start": 172.874,
+          "end": 173.622
         },
         {
           "text": "Follow कर लो।",
-          "start": 173.022,
-          "end": 173.907
+          "start": 173.622,
+          "end": 174.507
         }
       ]
     },
@@ -1163,8 +1163,8 @@
       "scene": "loop",
       "file": "story9/voiceover/part1/fx/s9p1-loop.wav",
       "overlay": false,
-      "start": 174.737,
-      "end": 175.577,
+      "start": 175.337,
+      "end": 176.177,
       "fileDuration": 2.439,
       "captions": []
     }
@@ -1238,17 +1238,17 @@
     {
       "id": "cliff",
       "start": 153.987,
-      "end": 169.599
+      "end": 170.199
     },
     {
       "id": "cta",
-      "start": 169.599,
-      "end": 174.257
+      "start": 170.199,
+      "end": 174.857
     },
     {
       "id": "loop",
-      "start": 174.257,
-      "end": 175.877
+      "start": 174.857,
+      "end": 176.477
     }
   ]
 }
