@@ -6,7 +6,7 @@
 // clock starts, 3.8s ticking -> Chinki: "…दादा जी तकिये के नीचे से बोल रहे हैं।" -> she turns the black screen to him -> 3s tick-tick ->
 // "कबीर… बेटा… बस एक बार… इधर देख।" -> JS3 palm presses out of the screen -> Dadi flips it -> "टक" -> CTA -> loop.
 import React from 'react';
-import { AbsoluteFill, Html5Audio, Sequence, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import { AbsoluteFill, Html5Audio, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import tlData from '../generated/S9P1.json';
 import { makeTimeline, type TimelineData } from '../lib/timeline';
 import { Camera, ColorFlash, Flicker, Grain, Vignette } from '../lib/effects';
@@ -31,6 +31,7 @@ import {
   S8TitleCard,
   S8VoiceTracks,
   s8WordAt,
+  s8ScareDip,
 } from '../lib/s8-ui';
 
 const typedData = tlData as TimelineData;
@@ -128,6 +129,31 @@ const Shot: React.FC<{ t: number }> = ({ t }) => {
   return <S9EndBg t={t} />;
 };
 
+// S1 P1's secret: one deep drone that never stops (raat -> cut) and keeps rising toward the climax.
+// Here it runs the whole reel (frame 0 -> loop seam -> end, so the loop matches), ducks under voices,
+// dips before every scare (so the hits still jump >= +10 dB), and swells into JS3.
+const DRONE_CURVE = (t: number) =>
+  interpolate(
+    t,
+    [0, K.title, K.raat, K.door, K.kona, K.silence, K.js3, K.flip, K.black, SEAM, END],
+    [0.1, 0.12, 0.15, 0.18, 0.22, 0.24, 0.34, 0.26, 0.14, 0.1, 0.1],
+    { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' },
+  );
+const DroneBed: React.FC<{ src: string; from: number; to: number; gain: number; scares: readonly number[] }> = ({ src, from, to, gain, scares }) => (
+  <Sequence from={Math.round(from * 30)} durationInFrames={Math.round((to - from) * 30)}>
+    <Html5Audio
+      src={staticFile(src)}
+      loop
+      volume={(f) => {
+        const t = from + f / 30;
+        const fi = Math.min(1, (t - from) / 1.2);
+        const v = DRONE_CURVE(t) * gain * fi * duck(t) * s8ScareDip(t, scares);
+        return Number.isFinite(v) ? Math.min(1, Math.max(0, v)) : 0;
+      }}
+    />
+  </Sequence>
+);
+
 const SoundDesign: React.FC = () => {
   const F = 'soundeffect/foley/';
   const G = 'soundeffect/glitch/';
@@ -135,10 +161,13 @@ const SoundDesign: React.FC = () => {
   const I = 'soundeffect/impacts/';
   const R = 'soundeffect/risers/';
   const SCARES = [K.js1, K.js2, K.js3];
-  const Cue: React.FC<Omit<React.ComponentProps<typeof S8Cue>, 'scares'>> = (p) => <S8Cue {...p} scares={SCARES} bedGain={0.33} />; // beds x0.61 (18+ render: bed 7.6 dB under voice, needs 8-16): v1 render bed was 6.7 dB under voice (needs 8-16)
+  const Cue: React.FC<Omit<React.ComponentProps<typeof S8Cue>, 'scares'>> = (p) => <S8Cue {...p} scares={SCARES} bedGain={0.27} />; // other beds x0.5: the constant S1-style drone now fills the gaps (bed must stay 8-16 dB under voice)
   return (
     <>
       <S8VoiceTracks tlData={typedData} />
+      {/* the never-ending drone (S1 P1 style) + a creepy organ layer from the door call to the black */}
+      <DroneBed src="sound/drones/low-drone-loop.wav" from={0} to={END} gain={1} scares={SCARES} />
+      <DroneBed src="sound/drones/creepy-organ-drone.mp3" from={K.door} to={K.black} gain={0.5} scares={SCARES} />
       {/* continuous night: crickets + room tone (never digital zero) */}
       <Cue src="sound/ambience/night-crickets-loop.mp3" at={0} until={K.door} vol={0.14} duck={duck} loop />
       <Cue src="sound/ambience/dark-room-tone.mp3" at={0} until={END} vol={0.18} duck={duck} loop />
@@ -156,7 +185,6 @@ const SoundDesign: React.FC = () => {
       <Cue src={`${F}well-drip.wav`} at={K.ripple} vol={0.55} duck={duck} />
       <Cue src={`${F}creaky-wood.mp3`} at={K.saat} until={K.saat + 2.4} vol={0.55} duck={duck} />
       <Cue src={`${F}thread-pull.wav`} at={K.saat + 0.1} vol={0.6} duck={duck} />
-      <Cue src="sound/drones/low-drone-loop.wav" at={K.raat} until={K.js1 + 1.5} vol={0.16} duck={duck} loop fadeIn={0.8} />
       <Cue src="sound/music/selpan-drone.mp3" at={K.raat} until={K.palak} vol={0.22} duck={duck} fadeIn={0.8} fadeOut={0.4} />
       <Cue src={`${F}notif-ping.wav`} at={K.screenOff - 0.05} vol={0.35} duck={duck} />
 

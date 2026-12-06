@@ -81,7 +81,7 @@ User: *"jaise Story 1 Part 1 strong hai, waise hi har part ka video bane."* Ye c
 | 8 | **Lore chhota:** ek jagah ≤ 12s, do lore lines ke beech ek darr beat. Part ka zyada hissa "ho raha hai", "bataya ja raha hai" nahi. | niyam 10s, phir seedha raat |
 | 9 | **Part khud ek poori kahani:** ek jagah, ek raat, ek khatra 5s mein samajh aaye; part ke andar poora jhatka + twist, sirf setup nahi. | darwaza khola → peeche asli maa |
 | 10 | **Cliffhanger niyam badle ya naya sawaal khole** + chhota whisper CTA (rule 13). | "मैंने तुझे आधा ही नियम बताया था" |
-| 11 | **Music sirf mood ke liye,** aur sannate/jhatke wale beat par ek dum cut (Sound rule 2 ke saath). | flashback mein music, "रुक जातीं" par cut |
+| 11 | **Music sirf mood ke liye,** aur sannate/jhatke wale beat par ek dum cut (Sound rule 2 ke saath). **Lekin S1 wala low drone kabhi nahi rukta** (Sound rule 8): frame 0 se ant tak, climax tak badhta hua. | flashback mein music, "रुक जातीं" par cut; `low-drone-loop` raat se ant tak 0.12 → 0.6 |
 | 12 | **Independent review** (naya agent) har part ko is table ke against bhi jaanche; har part Dar/Suspense/Intezaar/Thrill/Clarity mein ≥ 9. | — |
 
 Note: S1 ka mechanic (naam ×3 pukarna) copy mat karo; sirf ye *banawat* har part mein lao.
@@ -282,6 +282,12 @@ User (Nov 2026): **"sound hi horror scene ko zyada horror banata hai"** aur **"m
    - koi digital silence (> 0.5s, < −60 dB) nahi
    Tool fail kare (exit 1) to upload se pehle mix theek karo.
 7. Mastering (`tools/master-audio.mjs`, −16 LUFS) sab kuch barabar karta hai. Isliye farak mix mein hi banao: beds ko upar/neeche aur hits ko duck se bahar rakho.
+8. **S1 P1 ka "kabhi na rukne wala drone" (STRICT, user Dec 2026: "story 1 part 1 mein ek music jo har time chalti rehti hai, wo use karna hoga").** Har story ke har part mein (reels, YouTube, Real Survival):
+   - `sound/drones/low-drone-loop.wav` **frame 0 se aakhri frame tak lagaatar** chale (loop seam par bhi, taaki loop jude). Ye kabhi cut nahi hota, sannate wale beat mein bhi nahi. Sannata = baaki music/awaazein band, drone aur dhadkan/ghadi chalti rahe.
+   - Volume **dheere-dheere badhe**: shuru mein halka (~0.1), beech mein ~0.2, sabse bade jump scare / climax par sabse tez (~0.35), end card par wapas ~0.1. Voice ke neeche duck ho, aur har jump scare se 2s pehle dip ho (taaki hit ≥ +10 dB rahe).
+   - Beech ke act se climax tak doosri layer: `sound/drones/creepy-organ-drone.mp3` (aadhe volume par).
+   - Melodic music (piano, strings, orchestra) pehle jaisa sirf mood ke liye aur jhatke par cut. Drone ke aane se baaki beds dheeme karo taaki `audio_check` ka bed 8–16 dB wala niyam pass rahe.
+   - Reference code: `DroneBed` / `DRONE_CURVE` in `src/s9p1/Part1.tsx` (S1 P1 original: `src/s1p1/Part1.tsx` line ~130).
 
 ## Real Survival stories (YouTube, STRICT)
 

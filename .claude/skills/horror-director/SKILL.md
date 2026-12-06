@@ -47,6 +47,7 @@ Script ke baad production (TTS → fx → timeline → stills → cloud render) 
 8. Har shot mein teen details: mahaul ka dabaav + shareer ki chhoti harkat + awaaz/visual motif? (dramaturgy §2)
 9. Ek uncanny beat (jaani-pehchaani cheez + ek galti) har part mein? (horror-craft §3)
 10. Cliff niyam badalta / naya sawaal kholta hai, end card teaser ka jawab agla part **sach mein** deta hai?
+11. **S1 P1 ka drone** (`low-drone-loop`) frame 0 se ant tak lagaatar, climax tak badhta hua, kabhi cut nahi? (AGENTS Sound rule 8)
 
 ## Credits
 
