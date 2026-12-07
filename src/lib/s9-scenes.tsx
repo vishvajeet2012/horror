@@ -361,30 +361,125 @@ export const S9CorridorScene: React.FC<{ t: number; sway?: number; lit?: number;
 };
 
 // ---------- 3. Dadi by the diya (memory) / her eye ----------
-export const S9DadiScene: React.FC<{ t: number; mode: 'wide' | 'eye'; flameUp?: number; ripple?: number }> = ({ t, mode, flameUp = 0, ripple = 0 }) => {
+export const S9DadiScene: React.FC<{ t: number; mode: 'wide' | 'eye'; flameUp?: number; ripple?: number; p?: number }> = ({ t, mode, flameUp = 0, ripple = 0, p = 0 }) => {
   if (mode === 'eye') {
-    const blink = c01(1 - Math.max(0, Math.sin(t * 0.9) - 0.96) * 25);
+    // Extreme close-up of Dadi's old eye by the diya: full-bleed skin (no box edges), warm diya light from the
+    // lower left falling off smoothly into the dark, hooded lid, cloudy iris, red veins. Slow push-in; the
+    // pupil widens toward "तेरे चेहरे के सामने". Easter egg: the diya flame AND a small dark figure (the one
+    // standing behind the viewer) sit in her catchlight.
+    const P = c01(p);
+    const fl = 0.86 + 0.14 * nz('s9de-fl', t * 2.6);
+    const shut = Math.max(0, Math.sin(t * 0.9) - 0.96) * 25;
+    const open = c01(1 - shut);
+    const ex = 540 + 6 * nz('s9de-sx', t * 0.7); // micro saccades
+    const ey = 1000 + 4 * nz('s9de-sy', t * 0.7);
+    const zoom = 1.32 + 0.14 * P;
+    const up = 1000 - 175 * open; // upper lid control
+    const lo = 1000 + 105 * open;
+    const lidPath = `M 270 1008 Q 540 ${up} 812 990 Q 540 ${lo} 270 1008 Z`;
+    const pupil = 26 + 18 * P + 3 * nz('s9de-pu', t);
     return (
       <g>
-        <rect width={1080} height={1920} fill="#060406" />
         <defs>
-          <radialGradient id="s9de-w" cx={300} cy={1100} r={800} gradientUnits="userSpaceOnUse">
-            <stop offset="0%" stopColor={S9_AMBER} stopOpacity={0.5} />
-            <stop offset="100%" stopColor="#060406" stopOpacity={0} />
+          <linearGradient id="s9de-skin" x1="0" y1="0" x2="1" y2="0.25">
+            <stop offset="0%" stopColor="#6b4329" />
+            <stop offset="38%" stopColor="#523221" />
+            <stop offset="70%" stopColor="#21130c" />
+            <stop offset="100%" stopColor="#070405" />
+          </linearGradient>
+          <radialGradient id="s9de-diya" cx={150} cy={1500} r={1150} gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stopColor={S9_AMBER} stopOpacity={0.55 * fl} />
+            <stop offset="55%" stopColor={S9_AMBER} stopOpacity={0.12 * fl} />
+            <stop offset="100%" stopColor={S9_AMBER} stopOpacity={0} />
           </radialGradient>
+          <radialGradient id="s9de-scl" cx={ex - 40} cy={ey - 10} r={300} gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stopColor="#e6d6b8" />
+            <stop offset="60%" stopColor="#bfa785" />
+            <stop offset="100%" stopColor="#5e4632" />
+          </radialGradient>
+          <radialGradient id="s9de-iris" cx={ex} cy={ey} r={82} gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stopColor="#3a2414" />
+            <stop offset="55%" stopColor="#5b3a1f" />
+            <stop offset="85%" stopColor="#2a1a0f" />
+            <stop offset="100%" stopColor="#0d0806" />
+          </radialGradient>
+          <radialGradient id="s9de-cloud" cx={ex + 8} cy={ey + 6} r={70} gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stopColor="#9fb3c2" stopOpacity={0.35} />
+            <stop offset="100%" stopColor="#9fb3c2" stopOpacity={0} />
+          </radialGradient>
+          <linearGradient id="s9de-lidsh" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stopColor="#000" stopOpacity={0.75} />
+            <stop offset="35%" stopColor="#000" stopOpacity={0} />
+          </linearGradient>
+          <linearGradient id="s9de-dark" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="45%" stopColor="#050304" stopOpacity={0} />
+            <stop offset="100%" stopColor="#050304" stopOpacity={0.85} />
+          </linearGradient>
+          <filter id="s9de-pores" x="0" y="0" width="100%" height="100%">
+            <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves={2} seed={9} />
+            <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.55 0" />
+          </filter>
+          <clipPath id="s9de-open"><path d={lidPath} /></clipPath>
         </defs>
-        <rect width={1080} height={1920} fill="url(#s9de-w)" />
-        {/* wrinkled skin around one eye, half in shadow */}
-        <path d="M 120 760 C 360 620 760 620 980 760 L 980 1280 C 760 1380 360 1380 120 1280 Z" fill="#4a2f1e" />
-        <path d="M 540 620 L 980 620 L 980 1380 L 540 1380 Z" fill="#090507" opacity={0.75} />
-        {Array.from({ length: 7 }).map((_, i) => (
-          <path key={i} d={`M ${200 + i * 20} ${880 + i * 40} q 160 -40 320 0`} stroke="#2b1a10" strokeWidth={5} fill="none" opacity={0.7} />
-        ))}
-        <path d={`M 330 1020 Q 540 ${1020 - 120 * blink} 750 1020 Q 540 ${1020 + 90 * blink} 330 1020 Z`} fill="#d9cbb4" />
-        <circle cx={530} cy={1020} r={70 * blink} fill="#1c120c" />
-        <circle cx={530} cy={1020} r={30 * blink} fill="#030202" />
-        <circle cx={505} cy={998} r={10 * blink} fill="#ffe3b0" opacity={0.9} />
-        <path d="M 320 1010 Q 540 880 760 1010" stroke="#1d110a" strokeWidth={10} fill="none" />
+        <g transform={`translate(540 1000) scale(${zoom}) translate(-540 -1000)`}>
+          <rect x={-200} y={-200} width={1480} height={2320} fill="url(#s9de-skin)" />
+          <rect x={-200} y={-200} width={1480} height={2320} filter="url(#s9de-pores)" opacity={0.35} />
+          <rect x={-200} y={-200} width={1480} height={2320} fill="url(#s9de-diya)" />
+          {/* brow: a soft dark band + dense grey/black hairs in two rows */}
+          <path d="M 200 760 Q 520 610 860 735 Q 520 660 200 790 Z" fill="#1d120b" opacity={0.55} />
+          {Array.from({ length: 120 }).map((_, i) => {
+            const u = (i % 60) / 59;
+            const row = i < 60 ? 0 : 1;
+            const x = 205 + u * 650 + 5 * Math.sin(i * 12.7);
+            const y = 765 - 115 * Math.sin(u * Math.PI * 0.92) + row * 18 + 6 * Math.sin(i * 7.3);
+            const len = 22 + 8 * Math.sin(i * 3.7);
+            return <path key={i} d={`M ${x} ${y} q ${len * 0.5} ${-6 - 4 * row} ${len} ${-4 + 6 * Math.cos(i * 2.3)}`} stroke={i % 4 === 0 ? '#a89886' : '#1a0f09'} strokeWidth={3.2} strokeLinecap="round" fill="none" opacity={0.75} />;
+          })}
+          {/* hooded lid: folds of skin hanging over the eye */}
+          <path d={`M 230 960 Q 540 ${790 + 60 * (1 - open)} 860 950 Q 540 ${860 + 70 * (1 - open)} 230 960 Z`} fill="#3c2517" opacity={0.85} />
+          <path d={`M 250 930 Q 540 ${800 + 50 * (1 - open)} 840 925`} stroke="#1c100a" strokeWidth={6} fill="none" opacity={0.8} />
+          <path d={`M 240 905 Q 540 780 850 900`} stroke="#24150d" strokeWidth={4} fill="none" opacity={0.6} />
+          {/* crow's feet (lit side) */}
+          {[-2, -1, 0, 1, 2, 3].map((k) => (
+            <path key={k} d={`M 236 ${1000 + k * 16} q -30 ${k * 8 - 12} -70 ${k * 22 - 8}`} stroke="#2a180e" strokeWidth={3} fill="none" opacity={0.4} strokeLinecap="round" />
+          ))}
+          {/* under-eye bags */}
+          {[0, 1, 2].map((k) => (
+            <path key={k} d={`M ${300 - k * 20} ${1075 + k * 42} Q 540 ${1140 + k * 52} ${790 + k * 20} ${1060 + k * 40}`} stroke="#2a180e" strokeWidth={5 - k} fill="none" opacity={0.65 - k * 0.12} />
+          ))}
+          {/* the eye */}
+          <g clipPath="url(#s9de-open)">
+            <rect x={240} y={800} width={600} height={360} fill="url(#s9de-scl)" />
+            {/* red veins toward the iris */}
+            {[[300, 1010, 400, 995, 445, 1005], [320, 1035, 410, 1030, 450, 1022], [780, 995, 690, 990, 630, 1002], [770, 1020, 700, 1028, 640, 1020], [350, 975, 410, 985, 455, 992]].map((v, i) => (
+              <path key={i} d={`M ${v[0]} ${v[1]} Q ${v[2]} ${v[3]} ${v[4]} ${v[5]}`} stroke="#8e1f1c" strokeWidth={2.2} fill="none" opacity={0.6} />
+            ))}
+            <circle cx={ex} cy={ey} r={82} fill="url(#s9de-iris)" />
+            {Array.from({ length: 28 }).map((_, i) => {
+              const a = (i / 28) * Math.PI * 2;
+              return <line key={i} x1={ex + Math.cos(a) * (pupil + 4)} y1={ey + Math.sin(a) * (pupil + 4)} x2={ex + Math.cos(a) * 76} y2={ey + Math.sin(a) * 76} stroke="#7a5230" strokeWidth={2} opacity={0.45} />;
+            })}
+            <circle cx={ex} cy={ey} r={82} fill="url(#s9de-cloud)" />
+            <circle cx={ex} cy={ey} r={pupil} fill="#020101" />
+            {/* catchlight: the diya flame + a small dark figure standing behind (Easter egg) */}
+            <path d={`M ${ex - 34} ${ey - 30} q -9 -12 0 -30 q 9 18 0 30 Z`} fill="#ffe2a6" opacity={0.9 * fl} />
+            <ellipse cx={ex - 34} cy={ey - 34} rx={14} ry={9} fill="#ffcf7a" opacity={0.25 * fl} />
+            <path d={`M ${ex + 22} ${ey - 26} q 5 -6 10 0 l 3 22 l -16 0 Z`} fill="#000" opacity={0.55 * P} />
+            <rect x={240} y={800} width={600} height={360} fill="url(#s9de-lidsh)" />
+          </g>
+          {/* wet waterline + lashes */}
+          <path d={`M 290 1012 Q 540 ${lo - 4} 795 994`} stroke="#e9c9a8" strokeWidth={3} fill="none" opacity={0.5 * open} />
+          <path d={`M 270 1008 Q 540 ${up} 812 990`} stroke="#0e0806" strokeWidth={9} fill="none" />
+          {Array.from({ length: 14 }).map((_, i) => {
+            const u = 0.08 + (i / 13) * 0.84;
+            const x = (1 - u) * (1 - u) * 270 + 2 * u * (1 - u) * 540 + u * u * 812;
+            const y = (1 - u) * (1 - u) * 1008 + 2 * u * (1 - u) * up + u * u * 990;
+            return <path key={i} d={`M ${x} ${y} q ${6 - 12 * u} -16 ${10 - 20 * u} -26`} stroke="#120a06" strokeWidth={3} fill="none" opacity={0.8} />;
+          })}
+          {/* smooth fall-off into darkness on the far side (no hard split) */}
+          <rect x={-200} y={-200} width={1480} height={2320} fill="url(#s9de-dark)" />
+        </g>
+        <rect width={1080} height={1920} fill="#000" opacity={0.08 * (1 - fl)} />
       </g>
     );
   }

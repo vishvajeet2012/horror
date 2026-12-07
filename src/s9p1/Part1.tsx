@@ -94,7 +94,7 @@ const Shot: React.FC<{ t: number }> = ({ t }) => {
   }
   // rule-6 tension beat on "सात सेकंड हुए…": the corridor mirror's rope pulls taut by itself
   if (t >= K.saat && t < K.saat + 2.6) return <S9CorridorScene t={t} ropePull={s8Prog(t, K.saat, K.saat + 0.6)} lit={0.6} />;
-  if (t < K.raat) return <S9DadiScene t={t} mode="eye" />;
+  if (t < K.raat) return <S9DadiScene t={t} mode="eye" p={s8Prog(t, K.niyam2, K.raat)} />;
   if (t < s('s9p1-der').start - 0.1) {
     const screen = t < K.screenOff ? 1 : 0;
     // his blink at "पलक"; the reflection keeps staring one heartbeat, then blinks (JS1), then stares
