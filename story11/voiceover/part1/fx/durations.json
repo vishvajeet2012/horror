@@ -1,0 +1,106 @@
+{
+  "s11p1-open": {
+    "speech": 2.775,
+    "file": 4.341
+  },
+  "s11p1-hook": {
+    "speech": 4.13,
+    "file": 4.186
+  },
+  "s11p1-hook2": {
+    "speech": 2.356,
+    "file": 2.41
+  },
+  "s11p1-ghar": {
+    "speech": 5.183,
+    "file": 5.344
+  },
+  "s11p1-khidki": {
+    "speech": 4.003,
+    "file": 4.149
+  },
+  "s11p1-niyam": {
+    "speech": 6.515,
+    "file": 6.88
+  },
+  "s11p1-niyam2": {
+    "speech": 3.838,
+    "file": 4.124
+  },
+  "s11p1-ruk": {
+    "speech": 4.688,
+    "file": 4.841
+  },
+  "s11p1-niyam3": {
+    "speech": 3.724,
+    "file": 4.24
+  },
+  "s11p1-raat": {
+    "speech": 6.116,
+    "file": 6.222
+  },
+  "s11p1-k1": {
+    "speech": 5.56,
+    "file": 7.147
+  },
+  "s11p1-saans": {
+    "speech": 3.66,
+    "file": 3.661
+  },
+  "s11p1-saans2": {
+    "speech": 2.458,
+    "file": 2.458
+  },
+  "s11p1-k2": {
+    "speech": 7.453,
+    "file": 7.588
+  },
+  "s11p1-pakad": {
+    "speech": 3.627,
+    "file": 3.689
+  },
+  "s11p1-kheench": {
+    "speech": 2.854,
+    "file": 2.864
+  },
+  "s11p1-nahi": {
+    "speech": 3.169,
+    "file": 3.212
+  },
+  "s11p1-k3": {
+    "speech": 7.3,
+    "file": 7.307
+  },
+  "s11p1-band": {
+    "speech": 1.051,
+    "file": 1.13
+  },
+  "s11p1-rahat": {
+    "speech": 4.524,
+    "file": 4.66
+  },
+  "s11p1-nani": {
+    "speech": 6.222,
+    "file": 6.903
+  },
+  "s11p1-bahar": {
+    "speech": 1.467,
+    "file": 1.467
+  },
+  "s11p1-to": {
+    "speech": 0.893,
+    "file": 0.963
+  },
+  "s11p1-cliff": {
+    "speech": 4.914,
+    "file": 4.92
+  },
+  "s11p1-cta": {
+    "speech": 3.048,
+    "file": 3.081
+  },
+  "s11p1-loop": {
+    "speech": 2.775,
+    "file": 4.341
+  }
+}

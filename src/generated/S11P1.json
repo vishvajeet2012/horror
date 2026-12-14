@@ -1,0 +1,1040 @@
+{
+  "fps": 30,
+  "duration": 142.003,
+  "durationInFrames": 4261,
+  "segments": [
+    {
+      "id": "s11p1-open",
+      "voice": "MAA",
+      "fx": "far",
+      "scene": "open",
+      "file": "story11/voiceover/part1/fx/s11p1-open.wav",
+      "overlay": false,
+      "start": 0.15,
+      "end": 2.925,
+      "fileDuration": 4.341,
+      "captions": []
+    },
+    {
+      "id": "s11p1-hook",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "hook",
+      "file": "story11/voiceover/part1/fx/s11p1-hook.wav",
+      "overlay": false,
+      "start": 3.175,
+      "end": 7.305,
+      "fileDuration": 4.186,
+      "captions": [
+        {
+          "text": "आज रात…",
+          "start": 3.175,
+          "end": 3.94
+        },
+        {
+          "text": "अगर कोई",
+          "start": 3.94,
+          "end": 4.399
+        },
+        {
+          "text": "तीन बार आपकी",
+          "start": 4.399,
+          "end": 5.164
+        },
+        {
+          "text": "कुंडी खड़काए…",
+          "start": 5.164,
+          "end": 6.387
+        },
+        {
+          "text": "तो खोलना मत।",
+          "start": 6.387,
+          "end": 7.305
+        }
+      ]
+    },
+    {
+      "id": "s11p1-hook2",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "hook2",
+      "file": "story11/voiceover/part1/fx/s11p1-hook2.wav",
+      "overlay": false,
+      "start": 7.605,
+      "end": 9.961,
+      "fileDuration": 2.41,
+      "captions": [
+        {
+          "text": "चाहे बाहर से…",
+          "start": 7.605,
+          "end": 8.644
+        },
+        {
+          "text": "आपकी माँ की",
+          "start": 8.644,
+          "end": 9.268
+        },
+        {
+          "text": "आवाज़ आए।",
+          "start": 9.268,
+          "end": 9.961
+        }
+      ]
+    },
+    {
+      "id": "s11p1-ghar",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "ghar",
+      "file": "story11/voiceover/part1/fx/s11p1-ghar.wav",
+      "overlay": false,
+      "start": 11.661,
+      "end": 16.844,
+      "fileDuration": 5.344,
+      "captions": [
+        {
+          "text": "उस रात पापा",
+          "start": 11.661,
+          "end": 12.558
+        },
+        {
+          "text": "शहर में थे।",
+          "start": 12.558,
+          "end": 13.654
+        },
+        {
+          "text": "घर में",
+          "start": 13.654,
+          "end": 14.153
+        },
+        {
+          "text": "बस मैं…",
+          "start": 14.153,
+          "end": 15.15
+        },
+        {
+          "text": "माँ…",
+          "start": 15.15,
+          "end": 15.947
+        },
+        {
+          "text": "और नानी।",
+          "start": 15.947,
+          "end": 16.844
+        }
+      ]
+    },
+    {
+      "id": "s11p1-khidki",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "khidki",
+      "file": "story11/voiceover/part1/fx/s11p1-khidki.wav",
+      "overlay": false,
+      "start": 17.244,
+      "end": 21.247,
+      "fileDuration": 4.149,
+      "captions": [
+        {
+          "text": "पीछे वाली",
+          "start": 17.244,
+          "end": 17.729
+        },
+        {
+          "text": "खिड़की की कुंडी",
+          "start": 17.729,
+          "end": 18.518
+        },
+        {
+          "text": "टूटी थी…",
+          "start": 18.518,
+          "end": 19.185
+        },
+        {
+          "text": "माँ ने उसे",
+          "start": 19.185,
+          "end": 19.67
+        },
+        {
+          "text": "अपने दुपट्टे से",
+          "start": 19.67,
+          "end": 20.459
+        },
+        {
+          "text": "बाँध दिया था।",
+          "start": 20.459,
+          "end": 21.247
+        }
+      ]
+    },
+    {
+      "id": "s11p1-niyam",
+      "voice": "NANI",
+      "fx": "memory",
+      "scene": "niyam",
+      "file": "story11/voiceover/part1/fx/s11p1-niyam.wav",
+      "overlay": false,
+      "start": 22.047,
+      "end": 28.562,
+      "fileDuration": 6.88,
+      "captions": [
+        {
+          "text": "अमावस की रात",
+          "start": 22.047,
+          "end": 22.965
+        },
+        {
+          "text": "वो आता है,",
+          "start": 22.965,
+          "end": 23.607
+        },
+        {
+          "text": "मुन्ना…",
+          "start": 23.607,
+          "end": 24.616
+        },
+        {
+          "text": "तीन बार कुंडी",
+          "start": 24.616,
+          "end": 25.626
+        },
+        {
+          "text": "खड़काता है…",
+          "start": 25.626,
+          "end": 26.91
+        },
+        {
+          "text": "अपनों की",
+          "start": 26.91,
+          "end": 27.553
+        },
+        {
+          "text": "आवाज़ में।",
+          "start": 27.553,
+          "end": 28.562
+        }
+      ]
+    },
+    {
+      "id": "s11p1-niyam2",
+      "voice": "NANI",
+      "fx": "memory",
+      "scene": "niyam2",
+      "file": "story11/voiceover/part1/fx/s11p1-niyam2.wav",
+      "overlay": false,
+      "start": 29.162,
+      "end": 33,
+      "fileDuration": 4.124,
+      "captions": [
+        {
+          "text": "तीसरी बार भी",
+          "start": 29.162,
+          "end": 29.93
+        },
+        {
+          "text": "मत खोलना…",
+          "start": 29.93,
+          "end": 30.851
+        },
+        {
+          "text": "तीसरी बार",
+          "start": 30.851,
+          "end": 31.465
+        },
+        {
+          "text": "वो सबसे सच्चा",
+          "start": 31.465,
+          "end": 32.309
+        },
+        {
+          "text": "लगता है।",
+          "start": 32.309,
+          "end": 33
+        }
+      ]
+    },
+    {
+      "id": "s11p1-ruk",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "ruk",
+      "file": "story11/voiceover/part1/fx/s11p1-ruk.wav",
+      "overlay": false,
+      "start": 33.5,
+      "end": 38.188,
+      "fileDuration": 4.841,
+      "captions": [
+        {
+          "text": "नानी ये कहकर…",
+          "start": 33.5,
+          "end": 34.653
+        },
+        {
+          "text": "दरवाज़े की तरफ़",
+          "start": 34.653,
+          "end": 35.652
+        },
+        {
+          "text": "देखती रहतीं…",
+          "start": 35.652,
+          "end": 36.805
+        },
+        {
+          "text": "जैसे कुछ और",
+          "start": 36.805,
+          "end": 37.496
+        },
+        {
+          "text": "कहना हो।",
+          "start": 37.496,
+          "end": 38.188
+        }
+      ]
+    },
+    {
+      "id": "s11p1-niyam3",
+      "voice": "NANI",
+      "fx": "memory",
+      "scene": "niyam3",
+      "file": "story11/voiceover/part1/fx/s11p1-niyam3.wav",
+      "overlay": false,
+      "start": 38.688,
+      "end": 42.412,
+      "fileDuration": 4.24,
+      "captions": [
+        {
+          "text": "कुंडी न खुली…",
+          "start": 38.688,
+          "end": 40.085
+        },
+        {
+          "text": "तो वो चला",
+          "start": 40.085,
+          "end": 40.736
+        },
+        {
+          "text": "जाता है।",
+          "start": 40.736,
+          "end": 41.574
+        },
+        {
+          "text": "सुबह तक।",
+          "start": 41.574,
+          "end": 42.412
+        }
+      ]
+    },
+    {
+      "id": "s11p1-raat",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "raat",
+      "file": "story11/voiceover/part1/fx/s11p1-raat.wav",
+      "overlay": false,
+      "start": 43.412,
+      "end": 49.528,
+      "fileDuration": 6.222,
+      "captions": [
+        {
+          "text": "रात के",
+          "start": 43.412,
+          "end": 43.814
+        },
+        {
+          "text": "ढाई बजे…",
+          "start": 43.814,
+          "end": 44.7
+        },
+        {
+          "text": "लालटेन धीमी थी।",
+          "start": 44.7,
+          "end": 45.907
+        },
+        {
+          "text": "माँ अपनी",
+          "start": 45.907,
+          "end": 46.47
+        },
+        {
+          "text": "चारपाई पर…",
+          "start": 46.47,
+          "end": 47.516
+        },
+        {
+          "text": "सिर तक",
+          "start": 47.516,
+          "end": 47.919
+        },
+        {
+          "text": "रज़ाई ओढ़े सो",
+          "start": 47.919,
+          "end": 48.804
+        },
+        {
+          "text": "रही थीं।",
+          "start": 48.804,
+          "end": 49.528
+        }
+      ]
+    },
+    {
+      "id": "s11p1-k1",
+      "voice": "MAA",
+      "fx": "far",
+      "scene": "k1",
+      "file": "story11/voiceover/part1/fx/s11p1-k1.wav",
+      "overlay": false,
+      "start": 52.728,
+      "end": 58.288,
+      "fileDuration": 7.147,
+      "captions": [
+        {
+          "text": "मुन्ना…",
+          "start": 52.728,
+          "end": 54.257
+        },
+        {
+          "text": "उठ…",
+          "start": 54.257,
+          "end": 55.23
+        },
+        {
+          "text": "कुंडी खोल…",
+          "start": 55.23,
+          "end": 57.037
+        },
+        {
+          "text": "मैं हूँ।",
+          "start": 57.037,
+          "end": 58.288
+        }
+      ]
+    },
+    {
+      "id": "s11p1-saans",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "saans",
+      "file": "story11/voiceover/part1/fx/s11p1-saans.wav",
+      "overlay": false,
+      "start": 59.188,
+      "end": 62.848,
+      "fileDuration": 3.661,
+      "captions": [
+        {
+          "text": "माँ की",
+          "start": 59.188,
+          "end": 59.577
+        },
+        {
+          "text": "आवाज़ थी।",
+          "start": 59.577,
+          "end": 60.356
+        },
+        {
+          "text": "पर माँ तो…",
+          "start": 60.356,
+          "end": 61.291
+        },
+        {
+          "text": "मेरे सामने सो",
+          "start": 61.291,
+          "end": 62.147
+        },
+        {
+          "text": "रही थीं।",
+          "start": 62.147,
+          "end": 62.848
+        }
+      ]
+    },
+    {
+      "id": "s11p1-saans2",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "saans2",
+      "file": "story11/voiceover/part1/fx/s11p1-saans2.wav",
+      "overlay": false,
+      "start": 63.448,
+      "end": 65.906,
+      "fileDuration": 2.458,
+      "captions": [
+        {
+          "text": "रज़ाई धीरे-धीरे…",
+          "start": 63.448,
+          "end": 64.71
+        },
+        {
+          "text": "ऊपर-नीचे हो",
+          "start": 64.71,
+          "end": 65.375
+        },
+        {
+          "text": "रही थी।",
+          "start": 65.375,
+          "end": 65.906
+        }
+      ]
+    },
+    {
+      "id": "s11p1-k2",
+      "voice": "MAA",
+      "fx": "door",
+      "scene": "k2",
+      "file": "story11/voiceover/part1/fx/s11p1-k2.wav",
+      "overlay": false,
+      "start": 68.106,
+      "end": 75.559,
+      "fileDuration": 7.588,
+      "captions": [
+        {
+          "text": "मुन्ना…",
+          "start": 68.106,
+          "end": 69.496
+        },
+        {
+          "text": "जल्दी खोल…",
+          "start": 69.496,
+          "end": 71.138
+        },
+        {
+          "text": "बहुत अँधेरा है…",
+          "start": 71.138,
+          "end": 73.285
+        },
+        {
+          "text": "मुझे डर लग",
+          "start": 73.285,
+          "end": 74.296
+        },
+        {
+          "text": "रहा है…",
+          "start": 74.296,
+          "end": 75.559
+        }
+      ]
+    },
+    {
+      "id": "s11p1-pakad",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "pakad",
+      "file": "story11/voiceover/part1/fx/s11p1-pakad.wav",
+      "overlay": false,
+      "start": 76.359,
+      "end": 79.986,
+      "fileDuration": 3.689,
+      "captions": [
+        {
+          "text": "मैं दरवाज़े",
+          "start": 76.359,
+          "end": 77.057
+        },
+        {
+          "text": "तक गया…",
+          "start": 77.057,
+          "end": 77.754
+        },
+        {
+          "text": "और कुंडी को",
+          "start": 77.754,
+          "end": 78.382
+        },
+        {
+          "text": "दोनों हाथों से",
+          "start": 78.382,
+          "end": 79.219
+        },
+        {
+          "text": "पकड़ लिया।",
+          "start": 79.219,
+          "end": 79.986
+        }
+      ]
+    },
+    {
+      "id": "s11p1-kheench",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "kheench",
+      "file": "story11/voiceover/part1/fx/s11p1-kheench.wav",
+      "overlay": false,
+      "start": 83.386,
+      "end": 86.24,
+      "fileDuration": 2.864,
+      "captions": [
+        {
+          "text": "किसी ने",
+          "start": 83.386,
+          "end": 83.804
+        },
+        {
+          "text": "बाहर से…",
+          "start": 83.804,
+          "end": 84.569
+        },
+        {
+          "text": "पूरी ताक़त से",
+          "start": 84.569,
+          "end": 85.335
+        },
+        {
+          "text": "कुंडी खींची।",
+          "start": 85.335,
+          "end": 86.24
+        }
+      ]
+    },
+    {
+      "id": "s11p1-nahi",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "nahi",
+      "file": "story11/voiceover/part1/fx/s11p1-nahi.wav",
+      "overlay": false,
+      "start": 87.24,
+      "end": 90.409,
+      "fileDuration": 3.212,
+      "captions": [
+        {
+          "text": "तीसरी बार",
+          "start": 87.24,
+          "end": 87.747
+        },
+        {
+          "text": "भी नहीं।",
+          "start": 87.747,
+          "end": 88.317
+        },
+        {
+          "text": "नानी ने",
+          "start": 88.317,
+          "end": 88.698
+        },
+        {
+          "text": "कहा था…",
+          "start": 88.698,
+          "end": 89.332
+        },
+        {
+          "text": "तीसरी बार",
+          "start": 89.332,
+          "end": 89.839
+        },
+        {
+          "text": "भी नहीं।",
+          "start": 89.839,
+          "end": 90.409
+        }
+      ]
+    },
+    {
+      "id": "s11p1-k3",
+      "voice": "MAA",
+      "fx": "close",
+      "scene": "k3",
+      "file": "story11/voiceover/part1/fx/s11p1-k3.wav",
+      "overlay": false,
+      "start": 94.409,
+      "end": 101.709,
+      "fileDuration": 7.307,
+      "captions": [
+        {
+          "text": "बेटा…",
+          "start": 94.409,
+          "end": 95.452
+        },
+        {
+          "text": "मैं हूँ…",
+          "start": 95.452,
+          "end": 96.726
+        },
+        {
+          "text": "ठंड लग",
+          "start": 96.726,
+          "end": 97.306
+        },
+        {
+          "text": "रही है…",
+          "start": 97.306,
+          "end": 98.465
+        },
+        {
+          "text": "बस एक बार…",
+          "start": 98.465,
+          "end": 99.855
+        },
+        {
+          "text": "खिड़की खोल दे…",
+          "start": 99.855,
+          "end": 101.709
+        }
+      ]
+    },
+    {
+      "id": "s11p1-band",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "band",
+      "file": "story11/voiceover/part1/fx/s11p1-band.wav",
+      "overlay": false,
+      "start": 103.109,
+      "end": 104.16,
+      "fileDuration": 1.13,
+      "captions": [
+        {
+          "text": "मैंने नहीं खोला।",
+          "start": 103.109,
+          "end": 104.16
+        }
+      ]
+    },
+    {
+      "id": "s11p1-rahat",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "scene": "rahat",
+      "file": "story11/voiceover/part1/fx/s11p1-rahat.wav",
+      "overlay": false,
+      "start": 105.76,
+      "end": 110.284,
+      "fileDuration": 4.66,
+      "captions": [
+        {
+          "text": "फिर सब चुप",
+          "start": 105.76,
+          "end": 106.395
+        },
+        {
+          "text": "हो गया।",
+          "start": 106.395,
+          "end": 107.03
+        },
+        {
+          "text": "कुंडी नहीं",
+          "start": 107.03,
+          "end": 107.744
+        },
+        {
+          "text": "खुली थी…",
+          "start": 107.744,
+          "end": 108.617
+        },
+        {
+          "text": "अब वो सुबह",
+          "start": 108.617,
+          "end": 109.252
+        },
+        {
+          "text": "तक नहीं आएगा।",
+          "start": 109.252,
+          "end": 110.284
+        }
+      ]
+    },
+    {
+      "id": "s11p1-nani",
+      "voice": "NANI",
+      "fx": "room",
+      "scene": "nani",
+      "file": "story11/voiceover/part1/fx/s11p1-nani.wav",
+      "overlay": false,
+      "start": 111.684,
+      "end": 117.906,
+      "fileDuration": 6.903,
+      "captions": [
+        {
+          "text": "मुन्ना?",
+          "start": 111.684,
+          "end": 112.473
+        },
+        {
+          "text": "…तेरी माँ नल",
+          "start": 112.473,
+          "end": 113.261
+        },
+        {
+          "text": "पर गई थी…",
+          "start": 113.261,
+          "end": 114.225
+        },
+        {
+          "text": "मैंने पीछे से",
+          "start": 114.225,
+          "end": 115.189
+        },
+        {
+          "text": "कुंडी लगाई थी…",
+          "start": 115.189,
+          "end": 116.591
+        },
+        {
+          "text": "तूने खोली नहीं?",
+          "start": 116.591,
+          "end": 117.906
+        }
+      ]
+    },
+    {
+      "id": "s11p1-bahar",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "bahar",
+      "file": "story11/voiceover/part1/fx/s11p1-bahar.wav",
+      "overlay": false,
+      "start": 119.206,
+      "end": 120.673,
+      "fileDuration": 1.467,
+      "captions": [
+        {
+          "text": "माँ…",
+          "start": 119.206,
+          "end": 119.858
+        },
+        {
+          "text": "बाहर थीं।",
+          "start": 119.858,
+          "end": 120.673
+        }
+      ]
+    },
+    {
+      "id": "s11p1-to",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "to",
+      "file": "story11/voiceover/part1/fx/s11p1-to.wav",
+      "overlay": false,
+      "start": 121.573,
+      "end": 122.466,
+      "fileDuration": 0.963,
+      "captions": [
+        {
+          "text": "तो रज़ाई में…",
+          "start": 121.573,
+          "end": 122.466
+        }
+      ]
+    },
+    {
+      "id": "s11p1-cliff",
+      "voice": "NANI",
+      "fx": "whisper-around",
+      "scene": "cliff",
+      "file": "story11/voiceover/part1/fx/s11p1-cliff.wav",
+      "overlay": false,
+      "start": 128.466,
+      "end": 133.38,
+      "fileDuration": 4.92,
+      "captions": [
+        {
+          "text": "मैंने कहा था",
+          "start": 128.466,
+          "end": 129.376
+        },
+        {
+          "text": "कुंडी मत खोलना…",
+          "start": 129.376,
+          "end": 130.923
+        },
+        {
+          "text": "ये कब",
+          "start": 130.923,
+          "end": 131.287
+        },
+        {
+          "text": "कहा था…",
+          "start": 131.287,
+          "end": 132.197
+        },
+        {
+          "text": "कि वो",
+          "start": 132.197,
+          "end": 132.561
+        },
+        {
+          "text": "बाहर है?",
+          "start": 132.561,
+          "end": 133.38
+        }
+      ]
+    },
+    {
+      "id": "s11p1-cta",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "scene": "cta",
+      "file": "story11/voiceover/part1/fx/s11p1-cta.wav",
+      "overlay": false,
+      "start": 135.08,
+      "end": 138.128,
+      "fileDuration": 3.081,
+      "captions": [
+        {
+          "text": "भाग 2…",
+          "start": 135.08,
+          "end": 135.733
+        },
+        {
+          "text": "ठीक यहीं से",
+          "start": 135.733,
+          "end": 136.386
+        },
+        {
+          "text": "शुरू होगा।",
+          "start": 136.386,
+          "end": 137.185
+        },
+        {
+          "text": "Follow कर लो।",
+          "start": 137.185,
+          "end": 138.128
+        }
+      ]
+    },
+    {
+      "id": "s11p1-loop",
+      "voice": "MAA",
+      "fx": "far",
+      "scene": "loop",
+      "file": "story11/voiceover/part1/fx/s11p1-loop.wav",
+      "overlay": false,
+      "start": 138.928,
+      "end": 141.703,
+      "fileDuration": 4.341,
+      "captions": []
+    }
+  ],
+  "scenes": [
+    {
+      "id": "open",
+      "start": 0,
+      "end": 3.05
+    },
+    {
+      "id": "hook",
+      "start": 3.05,
+      "end": 7.455
+    },
+    {
+      "id": "hook2",
+      "start": 7.455,
+      "end": 10.311
+    },
+    {
+      "id": "ghar",
+      "start": 10.311,
+      "end": 17.044
+    },
+    {
+      "id": "khidki",
+      "start": 17.044,
+      "end": 21.597
+    },
+    {
+      "id": "niyam",
+      "start": 21.597,
+      "end": 28.862
+    },
+    {
+      "id": "niyam2",
+      "start": 28.862,
+      "end": 33.25
+    },
+    {
+      "id": "ruk",
+      "start": 33.25,
+      "end": 38.438
+    },
+    {
+      "id": "niyam3",
+      "start": 38.438,
+      "end": 42.762
+    },
+    {
+      "id": "raat",
+      "start": 42.762,
+      "end": 49.878
+    },
+    {
+      "id": "k1",
+      "start": 49.878,
+      "end": 58.638
+    },
+    {
+      "id": "saans",
+      "start": 58.638,
+      "end": 63.148
+    },
+    {
+      "id": "saans2",
+      "start": 63.148,
+      "end": 66.256
+    },
+    {
+      "id": "k2",
+      "start": 66.256,
+      "end": 75.909
+    },
+    {
+      "id": "pakad",
+      "start": 75.909,
+      "end": 80.336
+    },
+    {
+      "id": "kheench",
+      "start": 80.336,
+      "end": 86.59
+    },
+    {
+      "id": "nahi",
+      "start": 86.59,
+      "end": 90.759
+    },
+    {
+      "id": "k3",
+      "start": 90.759,
+      "end": 102.059
+    },
+    {
+      "id": "band",
+      "start": 102.059,
+      "end": 104.51
+    },
+    {
+      "id": "rahat",
+      "start": 104.51,
+      "end": 110.634
+    },
+    {
+      "id": "nani",
+      "start": 110.634,
+      "end": 118.256
+    },
+    {
+      "id": "bahar",
+      "start": 118.256,
+      "end": 121.023
+    },
+    {
+      "id": "to",
+      "start": 121.023,
+      "end": 122.816
+    },
+    {
+      "id": "cliff",
+      "start": 122.816,
+      "end": 133.73
+    },
+    {
+      "id": "cta",
+      "start": 133.73,
+      "end": 138.478
+    },
+    {
+      "id": "loop",
+      "start": 138.478,
+      "end": 142.003
+    }
+  ]
+}

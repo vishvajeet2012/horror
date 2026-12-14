@@ -1,0 +1,265 @@
+{
+  "_note": "Story 11 (कुंडी मत खोलना) Part 1 audio source of truth (part01-script.md). Voices = S1 P1's three voices only.",
+  "composition": "S11P1",
+  "model": "s2.1-pro-free",
+  "emotionTags": true,
+  "outDir": "../voiceover/part1",
+  "voices": {
+    "NARRATOR": {
+      "id": "2f4654989a3147b0a775db4f9a13ae74",
+      "name": "janam (Munna, first person)",
+      "speed": 0.9
+    },
+    "MAA": {
+      "id": "6e596a1d9dab47f6b130983b8db64ab9",
+      "name": "Sweety Banaras (Maa)",
+      "speed": 1
+    },
+    "NANI": {
+      "id": "3f2fd929173049bc95de9b3ef49e4f23",
+      "name": "Old crying India woman (Nani)",
+      "speed": 1
+    }
+  },
+  "segments": [
+    {
+      "id": "s11p1-open",
+      "scene": "open",
+      "voice": "MAA",
+      "fx": "far",
+      "pauseBefore": 0.15,
+      "emotion": "mother calling from far outside the house at night, soft, tired, echoing, a little scared",
+      "text": "मुन्ना… कुंडी खोल…",
+      "noCaption": true
+    },
+    {
+      "id": "s11p1-hook",
+      "scene": "hook",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pauseBefore": 0.25,
+      "emotion": "low, close, serious warning straight to the listener",
+      "text": "आज रात… अगर कोई तीन बार आपकी कुंडी खड़काए… तो खोलना मत।"
+    },
+    {
+      "id": "s11p1-hook2",
+      "scene": "hook2",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pauseBefore": 0.3,
+      "emotion": "slower, heavier",
+      "text": "चाहे बाहर से… आपकी माँ की आवाज़ आए।"
+    },
+    {
+      "id": "s11p1-ghar",
+      "scene": "ghar",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 1.7,
+      "emotion": "quiet storytelling, remembering",
+      "text": "उस रात पापा शहर में थे। घर में बस मैं… माँ… और नानी।"
+    },
+    {
+      "id": "s11p1-khidki",
+      "scene": "khidki",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 0.4,
+      "emotion": "quiet, noticing something wrong",
+      "text": "पीछे वाली खिड़की की कुंडी टूटी थी… माँ ने उसे अपने दुपट्टे से बाँध दिया था।"
+    },
+    {
+      "id": "s11p1-niyam",
+      "scene": "niyam",
+      "voice": "NANI",
+      "fx": "memory",
+      "pauseBefore": 0.8,
+      "emotion": "old grandmother, warm but grave, teaching a child by the diya",
+      "text": "अमावस की रात वो आता है, मुन्ना… तीन बार कुंडी खड़काता है… अपनों की आवाज़ में।"
+    },
+    {
+      "id": "s11p1-niyam2",
+      "scene": "niyam2",
+      "voice": "NANI",
+      "fx": "memory",
+      "pauseBefore": 0.6,
+      "emotion": "slower, firm, a warning she means",
+      "text": "तीसरी बार भी मत खोलना… तीसरी बार वो सबसे सच्चा लगता है।"
+    },
+    {
+      "id": "s11p1-ruk",
+      "scene": "ruk",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 0.5,
+      "emotion": "quiet, uneasy",
+      "text": "नानी ये कहकर… दरवाज़े की तरफ़ देखती रहतीं… जैसे कुछ और कहना हो।"
+    },
+    {
+      "id": "s11p1-niyam3",
+      "scene": "niyam3",
+      "voice": "NANI",
+      "fx": "memory",
+      "pauseBefore": 0.5,
+      "emotion": "soft, reassuring, final",
+      "text": "कुंडी न खुली… तो वो चला जाता है। सुबह तक।"
+    },
+    {
+      "id": "s11p1-raat",
+      "scene": "raat",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 1.0,
+      "emotion": "hushed, night, slow",
+      "text": "रात के ढाई बजे… लालटेन धीमी थी। माँ अपनी चारपाई पर… सिर तक रज़ाई ओढ़े सो रही थीं।"
+    },
+    {
+      "id": "s11p1-k1",
+      "scene": "k1",
+      "voice": "MAA",
+      "fx": "far",
+      "pauseBefore": 3.2,
+      "emotion": "mother outside in the dark, calling her son to wake up, tired, cold, pleading softly",
+      "text": "मुन्ना… उठ… कुंडी खोल… मैं हूँ।"
+    },
+    {
+      "id": "s11p1-saans",
+      "scene": "saans",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pauseBefore": 0.9,
+      "emotion": "whisper, confused, scared",
+      "text": "माँ की आवाज़ थी। पर माँ तो… मेरे सामने सो रही थीं।"
+    },
+    {
+      "id": "s11p1-saans2",
+      "scene": "saans2",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pauseBefore": 0.6,
+      "emotion": "whisper, trying to calm himself",
+      "text": "रज़ाई धीरे-धीरे… ऊपर-नीचे हो रही थी।"
+    },
+    {
+      "id": "s11p1-k2",
+      "scene": "k2",
+      "voice": "MAA",
+      "fx": "door",
+      "pauseBefore": 2.2,
+      "emotion": "mother right behind the door, crying, scared of the dark, begging",
+      "text": "मुन्ना… जल्दी खोल… बहुत अँधेरा है… मुझे डर लग रहा है…"
+    },
+    {
+      "id": "s11p1-pakad",
+      "scene": "pakad",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pauseBefore": 0.8,
+      "emotion": "tense whisper",
+      "text": "मैं दरवाज़े तक गया… और कुंडी को दोनों हाथों से पकड़ लिया।"
+    },
+    {
+      "id": "s11p1-kheench",
+      "scene": "kheench",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pauseBefore": 3.4,
+      "emotion": "shaken, breathless",
+      "text": "किसी ने बाहर से… पूरी ताक़त से कुंडी खींची।"
+    },
+    {
+      "id": "s11p1-nahi",
+      "scene": "nahi",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pauseBefore": 1.0,
+      "emotion": "whisper, gritted, deciding",
+      "text": "तीसरी बार भी नहीं। नानी ने कहा था… तीसरी बार भी नहीं।"
+    },
+    {
+      "id": "s11p1-k3",
+      "scene": "k3",
+      "voice": "MAA",
+      "fx": "close",
+      "pauseBefore": 4.0,
+      "emotion": "mother whispering right behind his head through the window, sobbing, most human and loving, freezing",
+      "text": "बेटा… मैं हूँ… ठंड लग रही है… बस एक बार… खिड़की खोल दे…"
+    },
+    {
+      "id": "s11p1-band",
+      "scene": "band",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pauseBefore": 1.4,
+      "emotion": "whisper, broken",
+      "text": "मैंने नहीं खोला।"
+    },
+    {
+      "id": "s11p1-rahat",
+      "scene": "rahat",
+      "voice": "NARRATOR",
+      "fx": "narrator",
+      "pauseBefore": 1.6,
+      "emotion": "exhale, relief, quiet",
+      "text": "फिर सब चुप हो गया। कुंडी नहीं खुली थी… अब वो सुबह तक नहीं आएगा।"
+    },
+    {
+      "id": "s11p1-nani",
+      "scene": "nani",
+      "voice": "NANI",
+      "fx": "room",
+      "pauseBefore": 1.4,
+      "emotion": "completely ordinary, half asleep old woman mumbling from her cot, not scared at all, flat",
+      "text": "मुन्ना? …तेरी माँ नल पर गई थी… मैंने पीछे से कुंडी लगाई थी… तूने खोली नहीं?"
+    },
+    {
+      "id": "s11p1-bahar",
+      "scene": "bahar",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pauseBefore": 1.3,
+      "emotion": "whisper, horror dawning",
+      "text": "माँ… बाहर थीं।"
+    },
+    {
+      "id": "s11p1-to",
+      "scene": "to",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pauseBefore": 0.9,
+      "emotion": "barely audible, terrified",
+      "text": "तो रज़ाई में…"
+    },
+    {
+      "id": "s11p1-cliff",
+      "scene": "cliff",
+      "voice": "NANI",
+      "fx": "whisper-around",
+      "pauseBefore": 6.0,
+      "emotion": "old woman in the dark, guilty, terrified whisper circling the head",
+      "text": "मैंने कहा था कुंडी मत खोलना… ये कब कहा था… कि वो बाहर है?"
+    },
+    {
+      "id": "s11p1-cta",
+      "scene": "cta",
+      "voice": "NARRATOR",
+      "fx": "ear",
+      "pauseBefore": 1.7,
+      "emotion": "whisper",
+      "text": "भाग 2… ठीक यहीं से शुरू होगा। फ़ॉलो कर लो।",
+      "captionText": "भाग 2… ठीक यहीं से शुरू होगा। Follow कर लो।"
+    },
+    {
+      "id": "s11p1-loop",
+      "scene": "loop",
+      "voice": "MAA",
+      "fx": "far",
+      "pauseBefore": 0.8,
+      "emotion": "S1P1 standard: loop voice, same take as open",
+      "text": "मुन्ना… कुंडी खोल…",
+      "source": "s11p1-open",
+      "tail": 0.3,
+      "noCaption": true
+    }
+  ]
+}

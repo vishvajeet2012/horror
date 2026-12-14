@@ -58,18 +58,25 @@ import s8p3 from './generated/S8P3.json';
 import s8p4 from './generated/S8P4.json';
 import s8p5 from './generated/S8P5.json';
 import s9p1 from './generated/S9P1.json';
+import s11p1 from './generated/S11P1.json';
+import s10p1 from './generated/S10P1.json';
 import { S8Part1 } from './s8p1/Part1';
 import { S8Part2 } from './s8p2/Part2';
 import { S8Part3 } from './s8p3/Part3';
 import { S8Part4 } from './s8p4/Part4';
 import { S8Part5 } from './s8p5/Part5';
 import { S9Part1 } from './s9p1/Part1';
+import { S11Part1 } from './s11p1/Part1';
+import { S10Part1 } from './s10p1/Part1';
 import rs1 from './generated/RS1.json';
 import { RealSurvivalVideo1, RS1_TOTAL_FRAMES } from './rs1/Video1';
 import { RS1Thumb } from './rs1/Thumb';
 import rp1 from './generated/RP1.json';
 import { RealPlacesVideo1, RP1_TOTAL_FRAMES } from './rp1/Video1';
 import { RP1Thumb } from './rp1/Thumb';
+import rp2 from './generated/RP2.json';
+import { RealPlacesVideo2, RP2_TOTAL_FRAMES } from './rp2/Video2';
+import { RP2Thumb } from './rp2/Thumb';
 import { S7Part4 } from './s7p4/Part4';
 import { S7Part4Anim } from './s7p4/Part4Anim';
 import { S7Part3 } from './s7p3/Part3';
@@ -195,6 +202,8 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="S8P4" component={S8Part4} width={1080} height={1920} fps={s8p4.fps} durationInFrames={s8p4.durationInFrames} />
     <Composition id="S8P5" component={S8Part5} width={1080} height={1920} fps={s8p5.fps} durationInFrames={s8p5.durationInFrames} />
     <Composition id="S9P1" component={S9Part1} width={1080} height={1920} fps={s9p1.fps} durationInFrames={s9p1.durationInFrames} />
+    <Composition id="S11P1" component={S11Part1} width={1080} height={1920} fps={s11p1.fps} durationInFrames={s11p1.durationInFrames} />
+    <Composition id="S10P1" component={S10Part1} width={1080} height={1920} fps={s10p1.fps} durationInFrames={s10p1.durationInFrames} />
     <Composition id="RS1" component={RealSurvivalVideo1} width={YT.width} height={YT.height} fps={rs1.fps} durationInFrames={RS1_TOTAL_FRAMES} />
     <Composition id="RS1Thumb" component={RS1Thumb} width={YT.width} height={YT.height} fps={30} durationInFrames={1} />
     <Composition id="S7Covers345" component={S7Covers345} width={1080} height={1920} fps={30} durationInFrames={3} />
@@ -307,5 +316,7 @@ export const RemotionRoot: React.FC = () => (
     <Composition id="YTIntro" component={ChannelIntro} width={YT.width} height={YT.height} fps={30} durationInFrames={INTRO_SECONDS * 30} />
     <Composition id="RP1" component={RealPlacesVideo1} width={YT.width} height={YT.height} fps={rp1.fps} durationInFrames={RP1_TOTAL_FRAMES} />
     <Composition id="RP1Thumb" component={RP1Thumb} width={YT.width} height={YT.height} fps={30} durationInFrames={1} />
+    <Composition id="RP2" component={RealPlacesVideo2} width={YT.width} height={YT.height} fps={rp2.fps} durationInFrames={RP2_TOTAL_FRAMES} />
+    <Composition id="RP2Thumb" component={RP2Thumb} width={YT.width} height={YT.height} fps={30} durationInFrames={1} />
   </>
 );
